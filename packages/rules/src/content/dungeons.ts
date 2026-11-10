@@ -241,7 +241,7 @@ export const DUNGEONS: readonly DungeonDefinition[] = [
         gear: DUNGEON_3_GEAR,
         deck: [
           ...copies(1, "elf.canopyVinewarden", "epic"),
-          ...copies(1, "feral.caveBear", "common"),
+          ...copies(1, "feral.cragLizard", "common"),
           ...copies(1, "elf.brambleDuelist", "common"),
           ...copies(1, "warrior.cleave", "uncommon"),
         ],

@@ -124,7 +124,7 @@ describe("simulateSkillSwap", () => {
     expect(report).toMatchObject({
       skillId: "priest.smite",
       deckId: "wildHunt",
-      creatureId: "feral.bristlebackBoar",
+      creatureId: "feral.frostfangLynx",
       sameCountdown: true,
       countdownChange: 0,
     });

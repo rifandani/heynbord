@@ -878,7 +878,7 @@ Skill Cards use a separate Base Rank mix. In v1, only a Specialist has Base Rank
 
 A Race shows its identity through its Main Keywords and its Race Keyword (3.2), not through a profile of card types ([ADR-0029](../adr/0029-keywords-set-speed-and-range-and-there-are-no-roles.md)).
 
-Each Race has 12 Physical Creature Cards and 4 Creature Cards with its secondary Damage Type: Holy for Human and Elf, Frost for Undead and Feral, and Fire for Orc and Goblin. Feral has no card with Countdown 1. Each Race has one Uncommon melee Pivot Card. Its two Epic Cards are one named champion with Unique and one archetypal powerhouse. Its 1 Legendary Card is a Specialist: a named champion with Unique, one Class and 2 or 3 Main Keywords of the set ([ADR-0013](../adr/0013-v1-has-90-creature-cards.md), [ADR-0048](../adr/0048-a-base-rank-legendary-creature-card-is-a-specialist.md), [ADR-0054](../adr/0054-each-specialist-has-a-second-keyword.md)).
+Each Race has 12 Physical Creature Cards and 4 Creature Cards with its secondary Damage Type: Holy for Human and Elf, Frost for Undead and Feral, and Fire for Orc and Goblin. Feral has 1 card with Countdown 1: Bristleback Boar. Each Race has one Uncommon melee Pivot Card. Its two Epic Cards are one named champion with Unique and one archetypal powerhouse. Its 1 Legendary Card is a Specialist: a named champion with Unique, one Class and 2 or 3 Main Keywords of the set ([ADR-0013](../adr/0013-v1-has-90-creature-cards.md), [ADR-0048](../adr/0048-a-base-rank-legendary-creature-card-is-a-specialist.md), [ADR-0054](../adr/0054-each-specialist-has-a-second-keyword.md)).
 
 ## 13. Balance process
 

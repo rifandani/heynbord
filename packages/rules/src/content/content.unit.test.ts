@@ -973,7 +973,7 @@ describe("card content (CRD-01, technical design 3.5)", () => {
   it("gives Sabotage N × 4, Trample 3 and Rally N × 3 power points (GDD 13)", () => {
     expect(power("goblin.tunnelSaboteur")).toBe(17);
     expect(power("goblin.grandGearjammer")).toBe(40);
-    expect(power("feral.bristlebackBoar")).toBe(17);
+    expect(power("feral.bristlebackBoar")).toBe(14);
     expect(power("feral.webSpitter")).toBe(19);
     expect(power("feral.frostElkMatriarch")).toBe(24);
     // Unique and Wall use 0 points.
@@ -1240,10 +1240,12 @@ describe("Race shape (GDD 12, ADR-0013)", () => {
     });
   });
 
-  it("gives Feral no card with Countdown 1", () => {
-    expect(raceCards("feral").filter((card) => card.countdown === 1)).toEqual(
-      []
-    );
+  it("gives Feral only Bristleback Boar with Countdown 1", () => {
+    expect(
+      raceCards("feral")
+        .filter((card) => card.countdown === 1)
+        .map((card) => card.id)
+    ).toEqual(["feral.bristlebackBoar"]);
   });
 
   it("gives each Race exactly one Race Keyword, and no two Races the same (ADR-0025)", () => {

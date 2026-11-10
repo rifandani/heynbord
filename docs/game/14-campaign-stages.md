@@ -312,17 +312,24 @@ The columns are the same as in 2.2.
 
 | Stage | Hero HP | Gear | Deck size | Closed Lanes | Start Units | First-win card | Recommended level | Win rate (Vanguard / Raiders) | Expected Gear | Win rate at Expected Gear (Vanguard / Raiders) | Star Turn | 3★ share (no Gear / Expected Gear) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3-1 | 52 | 0 / 0 / 0 / 0 | 18 | — | — | Rootbound Guard (Common) | 10 | 64% / 69% | 5 / 5 / 5 / 5 | 72% / 76% | 20 | 34% / 37% |
-| 3-2 | 48 | 0 / 0 / 0 / 0 | 18 | — | — | Bramble Nest (Uncommon) | 10 | 72% / 74% | 6 / 5 / 5 / 5 | 77% / 78% | 20 | 36% / 37% |
-| 3-3 | 52 | 0 / 0 / 0 / 0 | 19 | — | — | Acorn Tender (Common) | 11 | 61% / 76% | 6 / 6 / 5 / 5 | 66% / 79% | 20 | 35% / 37% |
-| 3-4 | 36 | 0 / 0 / 0 / 0 | 20 | — | — | Fernwing Courier (Common) | 11 | 65% / 74% | 6 / 6 / 6 / 5 | 73% / 78% | 18 | 38% / 40% |
-| 3-5 | 32 | 0 / 0 / 0 / 0 | 20 | — | — | Mosspitcher Lookout (Common) | 12 | 67% / 66% | 6 / 6 / 6 / 6 | 75% / 72% | 22 | 38% / 40% |
+| 3-1 | 48 | 0 / 0 / 0 / 0 | 18 | — | — | Rootbound Guard (Common) | 10 | 63% / 70% | 5 / 5 / 5 / 5 | 71% / 77% | 20 | 36% / 38% |
+| 3-2 | 50 | 0 / 0 / 0 / 0 | 18 | — | — | Bramble Nest (Uncommon) | 10 | 69% / 72% | 6 / 5 / 5 / 5 | 74% / 77% | 20 | 32% / 33% |
+| 3-3 | 52 | 0 / 0 / 0 / 0 | 19 | — | — | Acorn Tender (Common) | 11 | 63% / 76% | 6 / 6 / 5 / 5 | 72% / 80% | 20 | 43% / 44% |
+| 3-4 | 36 | 0 / 0 / 0 / 0 | 20 | — | — | Fernwing Courier (Common) | 11 | 62% / 74% | 6 / 6 / 6 / 5 | 70% / 78% | 18 | 36% / 39% |
+| 3-5 | 32 | 0 / 0 / 0 / 0 | 20 | — | — | Mosspitcher Lookout (Common) | 12 | 71% / 71% | 6 / 6 / 6 / 6 | 76% / 78% | 22 | 39% / 40% |
 | 3-6 | 52 | 0 / 0 / 0 / 0 | 20 | — | — | Sidestep Shiv (Uncommon) | 12 | 69% / 69% | 7 / 7 / 7 / 6 | 77% / 77% | 21 | 36% / 41% |
-| 3-7 | 52 | 0 / 0 / 0 / 0 | 21 | — | — | Seedwind Shepherd (Rare) | 13 | 68% / 71% | 7 / 7 / 7 / 7 | 75% / 75% | 21 | 38% / 42% |
-| 3-8 | 52 | 0 / 0 / 0 / 0 | 21 | Lane 3 | — | Canopy Skirmisher (Uncommon) | 13 | 63% / 66% | 8 / 7 / 7 / 7 | 71% / 73% | 22 | 37% / 42% |
-| 3-9 | 18 | 0 / 0 / 0 / 0 | 22 | — | — | Elderreed Dartmaster (Rare) | 13 | 63% / 66% | 8 / 8 / 7 / 7 | 72% / 75% | 18 | 38% / 39% |
-| 3-10 | 56 | 0 / 0 / 0 / 0 | 23 | — | Canopy Vinewarden (Epic), Lane 2, Column 11 | Lethiel, First Gardener (Epic) | 14 | 25% / 34% | 8 / 8 / 8 / 7 | 33% / 41% | 26 | 26% / 30% |
+| 3-7 | 52 | 0 / 0 / 0 / 0 | 21 | — | — | Seedwind Shepherd (Rare) | 13 | 70% / 73% | 7 / 7 / 7 / 7 | 76% / 78% | 21 | 42% / 44% |
+| 3-8 | 52 | 0 / 0 / 0 / 0 | 21 | Lane 3 | — | Canopy Skirmisher (Uncommon) | 13 | 68% / 69% | 8 / 7 / 7 / 7 | 76% / 77% | 22 | 38% / 43% |
+| 3-9 | 18 | 0 / 0 / 0 / 0 | 22 | — | — | Elderreed Dartmaster (Rare) | 13 | 63% / 65% | 8 / 8 / 7 / 7 | 72% / 74% | 18 | 40% / 41% |
+| 3-10 | 56 | 0 / 0 / 0 / 0 | 23 | — | Canopy Vinewarden (Epic), Lane 2, Column 11 | Lethiel, First Gardener (Epic) | 14 | 26% / 37% | 8 / 8 / 8 / 7 | 35% / 45% | 26 | 30% / 31% |
 
+
+**Retune of 2026-11-10.** Bristleback Boar (3/3, 5 HP at Rare) and Bramble Duelist (5/4) have Countdown 1 (they had Countdown 2, at 3/6 and 5/5) ([10 — Card Concepts, 4.2 and 7.1](./10-card-concepts.md)). With the new cards and no retune, `bun rules:sim:check` (1000 Battles) had 42 misses: most enemy Decks with these cards became too easy. A run after the retune had all rows on their target. Vanguard and Raiders with no Gear, then with the Expected Gear:
+
+- **3-1:** both Bramble Duelists are Rare (they were Uncommon), and Hero HP 48 (it was 52). Before: 67% / 74%, then 73% / 81%. Now: 63% / 70%, then 71% / 77%.
+- **3-2:** both Bramble Duelists are Uncommon (they were Common), and Hero HP 50 (it was 48). Before: 75% / 77%, then 80% / 82%. Now: 69% / 72%, then 74% / 77%.
+- **3-3:** a Canopy Skirmisher (R) replaces 1 Dewkeeper (R). Before: 59% / 78%, then 67% / 83%. Now: 63% / 76%, then 72% / 80%. Other tests: no change to the Rank or the Hero HP put both the Vanguard row with no Gear and the Raiders row with the Expected Gear on target.
+- **3-4:** Sidestep Shiv is Epic (it was Rare), and the last Scrap-Plate Guard is Uncommon (it was Common). Before: 71% / 79%, then 78% / 84%. Now: 62% / 74%, then 70% / 78%.
 
 **Retune of 2026-11-05 (issue [#192](https://github.com/rifandani/heynbord/issues/192)).** See 2.2. "Before" is the run with the new lines and no retune.
 
@@ -363,10 +370,10 @@ Notes from the first tuning:
 
 | Stage | Deck |
 | --- | --- |
-| 3-1 | 3× Rootbound Guard (U), 2× Dewkeeper (R), 2× Bramble Duelist (U), 2× Ankle Snatcher (U), 2× Tunnel Saboteur (U), 2× Scrap-Plate Guard (U), 2× Junk Slinger (U), 1× Fuse Runner (U), 1× Shield Bash (U), 1× Scrap-Plate Guard (C) |
-| 3-2 | 2× Bramble Nest (R), 2× Rootbound Guard (U), 1× Junk Slinger (U), 1× Junk Slinger (C), 2× Bomb Lobber (U), 2× Tunnel Saboteur (C), 2× Bramble Duelist (C), 1× Junk Barricade (U), 2× Dewkeeper (U), 2× Ankle Snatcher (C), 1× Shield Wall (C) |
-| 3-3 | 1× Acorn Tender (U), 1× Scrap-Plate Guard (U), 1× Mosspitcher Lookout (U), 1× Acorn Tender (U), 1× Bramble Duelist (U), 1× Rootbound Guard (U), 2× Dewkeeper (R), 1× Tunnel Saboteur (U), 1× Acorn Tender (U), 1× Scrap-Plate Guard (C), 1× Fuse Runner (C), 1× Frost Shards (C), 1× Fireball (U), 1× Fuse Runner (C), 1× Scrap-Plate Guard (C), 1× Ankle Snatcher (C), 1× Tunnel Saboteur (C), 1× Ankle Snatcher (C) |
-| 3-4 | 1× Fernwing Courier (U), 1× Warning Shot (U), 1× Sidestep Shiv (R), 1× Pinning Shot (U), 1× Bramble Duelist (U), 2× Pinning Shot (U), 1× Acorn Tender (U), 1× Canopy Skirmisher (R), 2× Fernwing Courier (U), 1× Canopy Skirmisher (R), 1× Scrap-Plate Guard (U), 1× Canopy Skirmisher (R), 1× Harrying Shot (U), 1× Scrap-Plate Guard (U), 2× Bramble Duelist (C), 1× Scrap-Plate Guard (C), 1× Harrying Shot (U) |
+| 3-1 | 3× Rootbound Guard (U), 2× Dewkeeper (R), 2× Bramble Duelist (R), 2× Ankle Snatcher (U), 2× Tunnel Saboteur (U), 2× Scrap-Plate Guard (U), 2× Junk Slinger (U), 1× Fuse Runner (U), 1× Shield Bash (U), 1× Scrap-Plate Guard (C) |
+| 3-2 | 2× Bramble Nest (R), 2× Rootbound Guard (U), 1× Junk Slinger (U), 1× Junk Slinger (C), 2× Bomb Lobber (U), 2× Tunnel Saboteur (C), 2× Bramble Duelist (U), 1× Junk Barricade (U), 2× Dewkeeper (U), 2× Ankle Snatcher (C), 1× Shield Wall (C) |
+| 3-3 | 1× Acorn Tender (U), 1× Scrap-Plate Guard (U), 1× Mosspitcher Lookout (U), 1× Acorn Tender (U), 1× Bramble Duelist (U), 1× Rootbound Guard (U), 1× Canopy Skirmisher (R), 1× Dewkeeper (R), 1× Tunnel Saboteur (U), 1× Acorn Tender (U), 1× Scrap-Plate Guard (C), 1× Fuse Runner (C), 1× Frost Shards (C), 1× Fireball (U), 1× Fuse Runner (C), 1× Scrap-Plate Guard (C), 1× Ankle Snatcher (C), 1× Tunnel Saboteur (C), 1× Ankle Snatcher (C) |
+| 3-4 | 1× Fernwing Courier (U), 1× Warning Shot (U), 1× Sidestep Shiv (E), 1× Pinning Shot (U), 1× Bramble Duelist (U), 2× Pinning Shot (U), 1× Acorn Tender (U), 1× Canopy Skirmisher (R), 2× Fernwing Courier (U), 1× Canopy Skirmisher (R), 1× Scrap-Plate Guard (U), 1× Canopy Skirmisher (R), 1× Harrying Shot (U), 1× Scrap-Plate Guard (U), 2× Bramble Duelist (C), 1× Scrap-Plate Guard (U), 1× Harrying Shot (U) |
 | 3-5 | 3× Mosspitcher Lookout (U), 3× Bramble Duelist (U), 1× Thornline Archer (R), 1× Acorn Tender (U), 2× Bramble Nest (R), 2× Rootbound Guard (U), 1× Scrap-Plate Guard (U), 1× Scrap-Plate Guard (C), 1× Ankle Snatcher (C), 1× Tunnel Saboteur (C), 1× Venom Arrow (R), 1× Pinning Shot (C), 1× Warning Shot (C), 1× Quick Shot (C) |
 | 3-6 | 3× Sidestep Shiv (R), 2× Glade Turnblade (R), 2× Scrap-Plate Guard (C), 2× Ankle Snatcher (C), 2× Tunnel Saboteur (C), 2× Fuse Runner (C), 1× Grease Trapper (U), 1× Junk Walker (R), 1× Bomb Lobber (U), 1× Rocket Barrel Rider (U), 1× Mosspitcher Lookout (C), 1× Spear Throw (C), 1× War Drums (U) |
 | 3-7 | 1× Seedwind Shepherd (E), 2× Dewkeeper (R), 2× Rootbound Guard (U), 1× Rootbound Guard (C), 2× Mosspitcher Lookout (C), 2× Bramble Duelist (C), 2× Acorn Tender (C), 1× Bramble Nest (U), 2× Scrap-Plate Guard (C), 1× Junk Slinger (C), 1× Prayer of Healing (U), 1× Cleanse (R), 2× Mend (C), 1× Smite (C) |
@@ -406,17 +413,27 @@ The columns are the same as in 2.2.
 
 | Stage | Hero HP | Gear | Deck size | Closed Lanes | Start Units | First-win card | Recommended level | Win rate (Vanguard / Raiders) | Expected Gear | Win rate at Expected Gear (Vanguard / Raiders) | Star Turn | 3★ share (no Gear / Expected Gear) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4-1 | 56 | 0 / 0 / 0 / 0 | 23 | — | — | Bristleback Boar (Common) | 15 | 64% / 60% | 8 / 8 / 8 / 8 | 73% / 69% | 23 | 38% / 40% |
-| 4-2 | 52 | 0 / 0 / 0 / 0 | 23 | — | — | Cave Bear (Common) | 15 | 68% / 66% | 9 / 8 / 8 / 8 | 76% / 77% | 23 | 39% / 43% |
-| 4-3 | 47 | 0 / 0 / 0 / 0 | 24 | — | — | Crag Lizard (Common) | 16 | 61% / 69% | 9 / 9 / 8 / 8 | 71% / 77% | 24 | 35% / 37% |
-| 4-4 | 54 | 0 / 0 / 0 / 0 | 24 | Lane 1, opens on Turn 5 · Lane 3, opens on Turn 5 | — | Crag Rhino (Uncommon) | 16 | 60% / 70% | 9 / 9 / 9 / 8 | 71% / 79% | 24 | 39% / 44% |
-| 4-5 | 56 | 0 / 0 / 0 / 0 | 25 | — | — | Web Spitter (Common) | 17 | 71% / 70% | 9 / 9 / 9 / 9 | 78% / 77% | 23 | 38% / 41% |
-| 4-6 | 38 | 0 / 0 / 0 / 0 | 25 | — | — | Boulder Tortoise (Uncommon) | 17 | 65% / 68% | 10 / 10 / 10 / 9 | 72% / 80% | 22 | 39% / 39% |
-| 4-7 | 56 | 0 / 0 / 0 / 0 | 25 | — | — | Tailsweep Basilisk (Uncommon) | 17 | 67% / 65% | 10 / 10 / 10 / 10 | 79% / 75% | 23 | 35% / 40% |
-| 4-8 | 54 | 0 / 0 / 0 / 2 | 27 | — | — | Cave Troll (Uncommon) | 18 | 61% / 70% | 10 / 10 / 10 / 10 | 71% / 78% | 22 | 37% / 41% |
-| 4-9 | 39 | 0 / 0 / 0 / 0 | 26 | — | — | Amberwing Dart (Rare) | 18 | 61% / 65% | 10 / 10 / 10 / 10 | 70% / 77% | 21 | 35% / 39% |
-| 4-10 | 65 | 2 / 0 / 0 / 0 | 28 | — | Mountain Colossus (Epic), Lane 3, Column 11 · Bramble Nest (Uncommon), Lane 1, Column 10 | Mountain Colossus (Epic) | 19 | 27% / 44% | 10 / 10 / 10 / 10 | 34% / 55% | 25 | 27% / 31% |
+| 4-1 | 56 | 0 / 0 / 0 / 0 | 23 | — | — | Bristleback Boar (Common) | 15 | 72% / 72% | 8 / 8 / 8 / 8 | 79% / 78% | 23 | 40% / 43% |
+| 4-2 | 54 | 0 / 0 / 0 / 0 | 23 | — | — | Cave Bear (Common) | 15 | 65% / 69% | 9 / 8 / 8 / 8 | 75% / 76% | 23 | 36% / 38% |
+| 4-3 | 53 | 0 / 0 / 0 / 0 | 24 | — | — | Crag Lizard (Common) | 16 | 65% / 69% | 9 / 9 / 8 / 8 | 73% / 78% | 24 | 32% / 36% |
+| 4-4 | 56 | 0 / 0 / 0 / 0 | 24 | Lane 1, opens on Turn 5 · Lane 3, opens on Turn 5 | — | Crag Rhino (Uncommon) | 16 | 63% / 69% | 9 / 9 / 9 / 8 | 72% / 76% | 24 | 46% / 50% |
+| 4-5 | 60 | 0 / 0 / 0 / 0 | 25 | — | — | Web Spitter (Common) | 17 | 65% / 65% | 9 / 9 / 9 / 9 | 75% / 74% | 23 | 34% / 38% |
+| 4-6 | 44 | 0 / 0 / 0 / 0 | 25 | — | — | Boulder Tortoise (Uncommon) | 17 | 68% / 67% | 10 / 10 / 10 / 9 | 76% / 76% | 22 | 31% / 36% |
+| 4-7 | 52 | 0 / 0 / 0 / 0 | 25 | — | — | Tailsweep Basilisk (Uncommon) | 17 | 68% / 67% | 10 / 10 / 10 / 10 | 75% / 76% | 23 | 33% / 40% |
+| 4-8 | 54 | 0 / 0 / 0 / 2 | 27 | — | — | Cave Troll (Uncommon) | 18 | 64% / 68% | 10 / 10 / 10 / 10 | 74% / 78% | 22 | 35% / 38% |
+| 4-9 | 39 | 0 / 0 / 0 / 0 | 26 | — | — | Amberwing Dart (Rare) | 18 | 65% / 68% | 10 / 10 / 10 / 10 | 77% / 76% | 21 | 40% / 43% |
+| 4-10 | 69 | 2 / 0 / 0 / 0 | 28 | — | Mountain Colossus (Epic), Lane 3, Column 11 · Bramble Nest (Uncommon), Lane 1, Column 10 | Mountain Colossus (Epic) | 19 | 26% / 43% | 10 / 10 / 10 / 10 | 33% / 51% | 25 | 29% / 34% |
 
+
+**Retune of 2026-11-10.** Bristleback Boar (3/3, 5 HP at Rare) and Bramble Duelist (5/4) have Countdown 1 (they had Countdown 2, at 3/6 and 5/5) ([10 — Card Concepts, 4.2 and 7.1](./10-card-concepts.md)). With the new cards and no retune, `bun rules:sim:check` (1000 Battles) had 42 misses: most enemy Decks with these cards became too easy. A run after the retune had all rows on their target. Vanguard and Raiders with no Gear, then with the Expected Gear:
+
+- **4-2:** both Bramble Duelists and the Bristleback Boar are Uncommon (they were Common), and Hero HP 54 (it was 52). Before: 72% / 73%, then 80% / 82%. Now: 65% / 69%, then 75% / 76%.
+- **4-3:** 2 Bramble Duelists and 1 Bristleback Boar are Rare (they were Uncommon), and Hero HP 53 (it was 47). Before: 68% / 75%, then 76% / 83%. Now: 65% / 69%, then 73% / 78%.
+- **4-4:** both Bristleback Boars are Uncommon (they were Common), and Hero HP 56 (it was 54). The 3★ share with the Expected Gear was 50.1%. Before: 65% / 70%, then 75% / 78%. Now: 63% / 69%, then 72% / 76%.
+- **4-5:** the 3 Bramble Duelists are Uncommon (they were Common), 1 Bristleback Boar is Rare (it was Uncommon), the Dewkeeper is Epic (it was Rare), and Hero HP 60 (it was 56). Before: 78% / 75%, then 85% / 82%. Now: 65% / 65%, then 75% / 74%.
+- **4-6:** both Bristleback Boars are Rare (they were Uncommon), 2 Bramble Duelists are Uncommon (they were Common), and Hero HP 44 (it was 38). Before: 72% / 74%, then 80% / 81%. Now: 68% / 67%, then 76% / 76%.
+- **4-7:** both Bramble Duelists and both Bristleback Boars are Uncommon (they were Common), 1 Glade Turnblade is Rare (it was Uncommon), and Hero HP 52 (it was 56). Before: 76% / 75%, then 84% / 82%. Now: 68% / 67%, then 75% / 76%.
+- **4-10 (Boss):** an Amberwing Dart (R) replaces the Crag Rhino (U). The 3 Bristleback Boars are 1 Rare and 2 Uncommon (they were Common), 1 Bramble Duelist is Uncommon, the Boulder Tortoise is Rare (it was Uncommon), and Hero HP 69 (it was 65). Before: 31% / 52%, then 42% / 63%. Now: 26% / 43%, then 33% / 51%.
 
 **Retune of 2026-11-03.** A run of `bun rules:sim:check` on 2026-11-03 (1000 Battles) had all rows on their target. This is the full Base Rank rebalance of issue [#189](https://github.com/rifandani/heynbord/issues/189): each card uses the fitted Power Budget of [ADR-0055](../adr/0055-a-higher-base-rank-gives-a-power-budget-bonus.md), and the Main Archetypes, the Starter Decks and the campaign Decks are retuned to it. Hero HP changed on 9 Stages, and the enemy Rank and the Star Turn on all 10 Stages. 4-4: a third Thornline Archer (U) replaces 1 of the 2 Cave Trolls (U). 4-10: 3 Frostfang Lynx (C), 2 Mosspitcher Lookouts (C) and a second Shield Bash (C) replace 2 Crag Rhinos (U), 1 Boulder Tortoise (U), the Tailsweep Basilisk (U), 1 Thornline Archer (U) and Expose Weakness (R). No Stage of this Region changed its first-win card, Deck size, Start Units or Closed Lanes.
 
@@ -467,15 +484,15 @@ Notes from the first tuning:
 | Stage | Deck |
 | --- | --- |
 | 4-1 | 3× Bristleback Boar (U), 2× Crag Rhino (R), 2× Cave Bear (U), 2× Crag Lizard (U), 3× Bramble Duelist (U), 2× Rootbound Guard (U), 2× Mosspitcher Lookout (U), 2× Fernwing Courier (U), 1× Thornline Archer (R), 1× Glade Turnblade (U), 1× Shield Bash (C), 1× Spear Throw (C), 1× War Drums (U) |
-| 4-2 | 3× Cave Bear (U), 2× Cave Troll (U), 2× Crag Lizard (C), 1× Bristleback Boar (C), 2× Mosspitcher Lookout (C), 2× Thornline Archer (U), 2× Dewkeeper (U), 2× Bramble Duelist (C), 2× Acorn Tender (C), 2× Mend (C), 1× Blessing of Light (C), 1× Radiant Strike (C), 1× Smite (C) |
-| 4-3 | 2× Expose Weakness (E), 3× Crag Lizard (U), 2× Bristleback Boar (U), 2× Crag Rhino (R), 2× Cave Bear (U), 3× Bramble Duelist (U), 2× Glade Turnblade (R), 2× Rootbound Guard (U), 2× Acorn Tender (U), 1× Mosspitcher Lookout (U), 1× Mosspitcher Lookout (C), 1× Shield Bash (C), 1× Shoulder Charge (C) |
-| 4-4 | 2× Crag Rhino (R), 1× Crag Rhino (U), 2× Bristleback Boar (C), 1× Thornline Archer (U), 1× Cave Troll (U), 2× Crag Lizard (C), 2× Canopy Skirmisher (U), 2× Fernwing Courier (C), 2× Thornline Archer (U), 2× Mosspitcher Lookout (C), 1× Rootbound Guard (C), 1× Quick Shot (C), 1× Warning Shot (U), 1× Harrying Shot (C), 1× Skybreaker (U), 2× Bramble Duelist (C) |
-| 4-5 | 3× Web Spitter (U), 1× Tailsweep Basilisk (R), 2× Bristleback Boar (U), 1× Crag Rhino (R), 1× Acorn Tender (U), 1× Mosspitcher Lookout (U), 1× Dewkeeper (R), 1× Pinning Shot (C), 2× Quick Shot (C), 3× Bramble Duelist (C), 1× Rootbound Guard (C), 3× Fernwing Courier (C), 2× Warning Shot (C), 1× Crag Lizard (C), 2× Harrying Shot (C) |
-| 4-6 | 3× Boulder Tortoise (R), 2× Crag Rhino (R), 2× Bristleback Boar (U), 2× Mosspitcher Lookout (U), 1× Thornline Archer (R), 3× Acorn Tender (C), 1× Dewkeeper (U), 1× Frost Bolt (C), 1× Fireball (C), 1× Frost Shards (C), 1× Arc Lightning (U), 1× Frost Wave (U), 1× Web Spitter (C), 3× Bramble Duelist (C), 2× Fernwing Courier (C) |
-| 4-7 | 2× Call to Arms (R), 3× Tailsweep Basilisk (U), 2× Bristleback Boar (C), 2× Crag Rhino (U), 2× Cave Bear (C), 2× Glade Turnblade (U), 2× Canopy Skirmisher (U), 2× Rootbound Guard (C), 2× Mosspitcher Lookout (C), 1× Seedwind Shepherd (R), 1× Shield Bash (C), 1× War Drums (U), 1× Spear Throw (C), 2× Bramble Duelist (C) |
+| 4-2 | 3× Cave Bear (U), 2× Cave Troll (U), 2× Crag Lizard (C), 1× Bristleback Boar (U), 2× Mosspitcher Lookout (C), 2× Thornline Archer (U), 2× Dewkeeper (U), 2× Bramble Duelist (U), 2× Acorn Tender (C), 2× Mend (C), 1× Blessing of Light (C), 1× Radiant Strike (C), 1× Smite (C) |
+| 4-3 | 2× Expose Weakness (E), 3× Crag Lizard (U), 1× Bristleback Boar (R), 1× Bristleback Boar (U), 2× Crag Rhino (R), 2× Cave Bear (U), 2× Bramble Duelist (R), 1× Bramble Duelist (U), 2× Glade Turnblade (R), 2× Rootbound Guard (U), 2× Acorn Tender (U), 1× Mosspitcher Lookout (U), 1× Mosspitcher Lookout (C), 1× Shield Bash (C), 1× Shoulder Charge (C) |
+| 4-4 | 2× Crag Rhino (R), 1× Crag Rhino (U), 2× Bristleback Boar (U), 1× Thornline Archer (U), 1× Cave Troll (U), 2× Crag Lizard (C), 2× Canopy Skirmisher (U), 2× Fernwing Courier (C), 2× Thornline Archer (U), 2× Mosspitcher Lookout (C), 1× Rootbound Guard (C), 1× Quick Shot (C), 1× Warning Shot (U), 1× Harrying Shot (C), 1× Skybreaker (U), 2× Bramble Duelist (C) |
+| 4-5 | 3× Web Spitter (U), 1× Tailsweep Basilisk (R), 1× Bristleback Boar (R), 1× Bristleback Boar (U), 1× Crag Rhino (R), 1× Acorn Tender (U), 1× Mosspitcher Lookout (U), 1× Dewkeeper (E), 1× Pinning Shot (C), 2× Quick Shot (C), 3× Bramble Duelist (U), 1× Rootbound Guard (C), 3× Fernwing Courier (C), 2× Warning Shot (C), 1× Crag Lizard (C), 2× Harrying Shot (C) |
+| 4-6 | 3× Boulder Tortoise (R), 2× Crag Rhino (R), 2× Bristleback Boar (R), 2× Mosspitcher Lookout (U), 1× Thornline Archer (R), 3× Acorn Tender (C), 1× Dewkeeper (U), 1× Frost Bolt (C), 1× Fireball (C), 1× Frost Shards (C), 1× Arc Lightning (U), 1× Frost Wave (U), 1× Web Spitter (C), 2× Bramble Duelist (U), 1× Bramble Duelist (C), 2× Fernwing Courier (C) |
+| 4-7 | 2× Call to Arms (R), 3× Tailsweep Basilisk (U), 2× Bristleback Boar (U), 2× Crag Rhino (U), 2× Cave Bear (C), 1× Glade Turnblade (R), 1× Glade Turnblade (U), 2× Canopy Skirmisher (U), 2× Rootbound Guard (C), 2× Mosspitcher Lookout (C), 1× Seedwind Shepherd (R), 1× Shield Bash (C), 1× War Drums (U), 1× Spear Throw (C), 2× Bramble Duelist (U) |
 | 4-8 | 1× Penance (R), 1× Penance (U), 2× Cave Bear (U), 1× Crag Rhino (E), 1× Crag Rhino (R), 2× Dewkeeper (U), 2× Acorn Tender (C), 2× Mosspitcher Lookout (C), 3× Rootbound Guard (C), 1× Seedwind Shepherd (R), 1× Prayer of Healing (U), 1× Smite (C), 1× Boulder Tortoise (U), 2× Bramble Duelist (C), 1× Cave Troll (U), 1× Web Spitter (C), 3× Fernwing Courier (C), 1× Sanctuary (U) |
 | 4-9 | 2× Bristleback Boar (U), 2× Crag Rhino (R), 1× Cave Bear (U), 1× Cave Troll (R), 1× Crag Lizard (C), 1× Tailsweep Basilisk (U), 1× Amberwing Dart (R), 2× Mosspitcher Lookout (C), 1× Rootbound Guard (C), 1× Canopy Skirmisher (U), 1× Glade Turnblade (U), 1× Dewkeeper (U), 1× Pinning Shot (C), 1× Quick Shot (C), 1× Harrying Shot (C), 1× Warning Shot (C), 1× Web Spitter (C), 3× Bramble Duelist (C), 1× Thornline Archer (U), 2× Fernwing Courier (C) |
-| 4-10 | 1× Mountain Colossus (L), 1× Crag Rhino (U), 1× Frostfang Lynx (C), 1× Shield Bash (C), 3× Bristleback Boar (C), 2× Cave Bear (C), 1× Boulder Tortoise (U), 1× Mosspitcher Lookout (C), 2× Crag Lizard (C), 1× Mosspitcher Lookout (C), 1× Frostfang Lynx (C), 1× Thornline Archer (U), 1× Rootbound Guard (C), 3× Bramble Duelist (C), 1× Fernwing Courier (C), 1× Cleave (U), 1× Call to Arms (R), 1× Frostfang Lynx (C), 1× Shield Wall (C), 1× Shield Bash (C), 2× Acorn Tender (C) |
+| 4-10 | 1× Mountain Colossus (L), 1× Amberwing Dart (R), 1× Frostfang Lynx (C), 1× Shield Bash (C), 1× Bristleback Boar (R), 2× Bristleback Boar (U), 2× Cave Bear (C), 1× Boulder Tortoise (R), 1× Mosspitcher Lookout (C), 2× Crag Lizard (C), 1× Mosspitcher Lookout (C), 1× Frostfang Lynx (C), 1× Thornline Archer (U), 1× Rootbound Guard (C), 1× Bramble Duelist (U), 2× Bramble Duelist (C), 1× Fernwing Courier (C), 1× Cleave (U), 1× Call to Arms (R), 1× Frostfang Lynx (C), 1× Shield Wall (C), 1× Shield Bash (C), 2× Acorn Tender (C) |
 
 ## 6. Region 5: The Hollow Marches
 
@@ -510,16 +527,21 @@ The columns are the same as in 2.2.
 
 | Stage | Hero HP | Gear | Deck size | Closed Lanes | Start Units | First-win card | Recommended level | Win rate (Vanguard / Raiders) | Expected Gear | Win rate at Expected Gear (Vanguard / Raiders) | Star Turn | 3★ share (no Gear / Expected Gear) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5-1 | 60 | 0 / 0 / 0 / 0 | 28 | — | — | Rattleknife (Common) | 20 | 67% / 70% | 10 / 10 / 10 / 10 | 76% / 76% | 26 | 35% / 41% |
-| 5-2 | 56 | 0 / 0 / 0 / 0 | 28 | — | — | Grave Bell Tender (Common) | 20 | 66% / 70% | 10 / 10 / 10 / 10 | 76% / 77% | 26 | 38% / 42% |
-| 5-3 | 58 | 0 / 0 / 2 / 0 | 29 | — | — | Frostfang Lynx (Common) | 20 | 71% / 71% | 11 / 10 / 10 / 10 | 79% / 75% | 25 | 37% / 42% |
-| 5-4 | 52 | 0 / 0 / 0 / 0 | 29 | — | — | Coffin-Lid Skater (Common) | 21 | 63% / 67% | 11 / 11 / 11 / 10 | 72% / 76% | 23 | 36% / 40% |
+| 5-1 | 62 | 0 / 0 / 0 / 0 | 28 | — | — | Rattleknife (Common) | 20 | 70% / 71% | 10 / 10 / 10 / 10 | 79% / 78% | 26 | 36% / 40% |
+| 5-2 | 56 | 0 / 0 / 0 / 0 | 28 | — | — | Grave Bell Tender (Common) | 20 | 67% / 71% | 10 / 10 / 10 / 10 | 78% / 77% | 26 | 39% / 42% |
+| 5-3 | 62 | 0 / 0 / 2 / 0 | 29 | — | — | Frostfang Lynx (Common) | 20 | 71% / 71% | 11 / 10 / 10 / 10 | 79% / 79% | 25 | 35% / 39% |
+| 5-4 | 52 | 0 / 0 / 0 / 0 | 29 | — | — | Coffin-Lid Skater (Common) | 21 | 66% / 70% | 11 / 11 / 11 / 10 | 77% / 78% | 23 | 38% / 42% |
 | 5-5 | 60 | 0 / 0 / 0 / 0 | 29 | — | — | Coffin Lancer (Rare) | 21 | 60% / 64% | 11 / 11 / 11 / 11 | 70% / 75% | 29 | 32% / 37% |
 | 5-6 | 34 | 0 / 0 / 0 / 0 | 29 | — | — | Rime-Eye Reaper (Uncommon) | 21 | 62% / 65% | 12 / 12 / 12 / 11 | 74% / 74% | 22 | 38% / 42% |
 | 5-7 | 35 | 0 / 0 / 0 / 0 | 29 | — | — | Lantern Widow (Rare) | 21 | 69% / 67% | 12 / 12 / 12 / 12 | 79% / 79% | 22 | 36% / 40% |
 | 5-8 | 26 | 0 / 0 / 0 / 0 | 29 | — | — | Frost Elk Matriarch (Uncommon) | 22 | 61% / 69% | 13 / 12 / 12 / 12 | 71% / 76% | 17 | 37% / 39% |
 | 5-9 | 27 | 0 / 0 / 0 / 0 | 29 | — | — | Ossuary Piper (Uncommon) | 22 | 61% / 61% | 13 / 13 / 12 / 12 | 73% / 75% | 21 | 37% / 40% |
 | 5-10 | 64 | 0 / 0 / 0 / 4 | 30 | — | Bone Rampart (Epic), Lane 2, Column 10 · Hushbow (Common), Lane 2, Column 11 | Bone Rampart (Epic) | 22 | 30% / 32% | 13 / 13 / 13 / 12 | 42% / 47% | 29 | 29% / 29% |
+
+**Retune of 2026-11-10.** Bristleback Boar (3/3, 5 HP at Rare) and Bramble Duelist (5/4) have Countdown 1 (they had Countdown 2, at 3/6 and 5/5) ([10 — Card Concepts, 4.2 and 7.1](./10-card-concepts.md)). With the new cards and no retune, `bun rules:sim:check` (1000 Battles) had 42 misses: most enemy Decks with these cards became too easy. A run after the retune had all rows on their target. Vanguard and Raiders with no Gear, then with the Expected Gear:
+
+- **5-1:** both Bristleback Boars are Rare (they were Uncommon), and Hero HP 62 (it was 60). Before: 72% / 72%, then 80% / 79%. Now: 70% / 71%, then 79% / 78%.
+- **5-3:** both Bristleback Boars are Rare (they were Uncommon), and Hero HP 62 (it was 58). Before: 73% / 72%, then 81% / 80%. Now: 71% / 71%, then 79% / 79%.
 
 **Retune of 2026-11-03.** A run of `bun rules:sim:check` on 2026-11-03 (1000 Battles) had all rows on their target. This is the full Base Rank rebalance of issue [#189](https://github.com/rifandani/heynbord/issues/189): each card uses the fitted Power Budget of [ADR-0055](../adr/0055-a-higher-base-rank-gives-a-power-budget-bonus.md), and the Main Archetypes, the Starter Decks and the campaign Decks are retuned to it. Hero HP changed on 7 Stages, the enemy Rank on 8 Decks, and the Star Turn on all 10 Stages. 5-6: a third Frost Bolt (C) replaces the Winter Maw (R). 5-7: a Harrying Shot (C) replaces 1 of the 2 Rimebreath Drakes (R). 5-8: a second War Drums (U) and a Boulder Tortoise (U) replace 1 Woolly Mammoth (R) and 1 Avalanche Yeti (R). 5-9: a Warning Shot (C) replaces 1 of the 2 Winter Maws (R). 5-10: a third Frost Bolt (C) and a Cave Bear (C) replace the Blizzard (E) and 1 of the 2 Winter Maws (R). No Stage of this Region changed its first-win card, Deck size, Start Units or Closed Lanes.
 
@@ -558,9 +580,9 @@ Notes from the first tuning:
 
 | Stage | Deck |
 | --- | --- |
-| 5-1 | 3× Rattleknife (R), 3× Graveyard Drudge (R), 2× Chattering Cohort (R), 2× Bristleback Boar (U), 2× Crag Rhino (R), 2× Cave Bear (U), 2× Crag Lizard (U), 2× Backwatch Bailiff (R), 2× Rime-Eye Reaper (R), 1× Tailsweep Basilisk (R), 2× Spear Throw (U), 2× Shield Bash (U), 1× War Drums (R), 1× Shield Wall (U), 1× Shoulder Charge (U) |
+| 5-1 | 3× Rattleknife (R), 3× Graveyard Drudge (R), 2× Chattering Cohort (R), 2× Bristleback Boar (R), 2× Crag Rhino (R), 2× Cave Bear (U), 2× Crag Lizard (U), 2× Backwatch Bailiff (R), 2× Rime-Eye Reaper (R), 1× Tailsweep Basilisk (R), 2× Spear Throw (U), 2× Shield Bash (U), 1× War Drums (R), 1× Shield Wall (U), 1× Shoulder Charge (U) |
 | 5-2 | 2× Grave Bell Tender (R), 1× Grave Bell Tender (U), 3× Hushbow (U), 2× Rattleknife (U), 2× Graveyard Drudge (U), 2× Cave Bear (U), 2× Cave Troll (R), 2× Crag Lizard (U), 1× Bristleback Boar (U), 2× Backwatch Bailiff (R), 2× Rime-Eye Reaper (R), 2× Mend (U), 2× Smite (U), 1× Blessing of Light (U), 1× Radiant Strike (U), 1× Prayer of Healing (R) |
-| 5-3 | 3× Frostfang Lynx (U), 2× Barbed Arrow (R), 2× Cave Troll (R), 2× Crag Rhino (R), 2× Bristleback Boar (U), 3× Graveyard Drudge (U), 1× Web Spitter (U), 2× Rattleknife (C), 2× Chattering Cohort (U), 2× Hushbow (C), 1× Grave Bell Tender (C), 2× Quick Shot (C), 2× Harrying Shot (C), 1× Pinning Shot (C), 2× Warning Shot (C) |
+| 5-3 | 3× Frostfang Lynx (U), 2× Barbed Arrow (R), 2× Cave Troll (R), 2× Crag Rhino (R), 2× Bristleback Boar (R), 3× Graveyard Drudge (U), 1× Web Spitter (U), 2× Rattleknife (C), 2× Chattering Cohort (U), 2× Hushbow (C), 1× Grave Bell Tender (C), 2× Quick Shot (C), 2× Harrying Shot (C), 1× Pinning Shot (C), 2× Warning Shot (C) |
 | 5-4 | 2× Ground Slam (R), 3× Pale Galloper (R), 3× Coffin-Lid Skater (U), 2× Bristleback Boar (U), 2× Crag Rhino (U), 2× Frostfang Lynx (C), 2× Rattleknife (C), 2× Graveyard Drudge (C), 2× Backwatch Bailiff (U), 2× Chattering Cohort (U), 1× Ossuary Piper (U), 2× Rime-Eye Reaper (U), 2× Spear Throw (C), 1× War Drums (U), 1× Shield Bash (C) |
 | 5-5 | 2× Coffin Lancer (L), 1× Coffin Lancer (E), 2× Unbroken Vow (E), 3× Graveyard Drudge (U), 2× Grave Bell Tender (U), 2× Hushbow (U), 2× Rattleknife (U), 2× Backwatch Bailiff (R), 2× Chattering Cohort (R), 2× Rime-Eye Reaper (R), 2× Cave Bear (U), 1× Cave Troll (R), 2× Mend (U), 2× Smite (U), 1× Sanctuary (R), 1× Penance (R) |
 | 5-6 | 2× Wildfire (R), 2× Thunderstorm (R), 1× Chattering Cohort (U), 1× Frost Bolt (C), 3× Rime-Eye Reaper (U), 1× Rimebreath Drake (R), 1× Frostfang Lynx (C), 3× Backwatch Bailiff (U), 3× Graveyard Drudge (C), 2× Rattleknife (C), 2× Hushbow (C), 2× Chattering Cohort (U), 2× Frost Bolt (C), 2× Fireball (C), 2× Frost Shards (C) |
@@ -584,6 +606,8 @@ A Dungeon is not a Stage of the Campaign ([GDD 8.4](./03-game-design.md#84-dunge
 ### 7.2 Simulation
 
 `bun run sim dungeon` in `packages/rules` plays each Dungeon with each Starter Deck at its unlock level (its Recommended level). The Deck is typical at that level: the Starter Deck, then the first-win cards of all Stages below that level, in Stage order, at the Deck limits of that level (as the expected Deck of 1.1). For Dungeons 1 and 2, it is the expected Deck at the first Stage with that Recommended level. Dungeon 3 unlocks at level 30, above all Stages, so its Deck has the first-win cards of all Stages that it can hold. The second row of each Deck plays the Expected Gear at the unlock level (ADR-0033). After the Campaign, the First-try Path wins the Floors and then Dungeons until level 30, so the Expected Gear at level 30 is 16 / 16 / 16 / 16. `defeated` is the average number of Bosses that the Player Defeated in a Battle, also in a loss. With `--check`, the sim fails when a row is not on its target. CI runs it with the Stages.
+
+**Retune of 2026-11-10.** Bramble Duelist has Countdown 1 (see 4.2). In Dungeon 3, the Old Bramble has a Crag Lizard (C) in place of its Cave Bear (C). Before: 22% / 21%, then 40% / 36%. Now: 30% / 30%, then 49% / 43%. Other tests: lower Hero HP on any of the 3 Bosses moved the rows with no Gear by less than 1 point.
 
 **Retune of 2026-11-03.** The win rates in the table come from a run of `bun rules:sim:check` on 2026-11-03 (1000 Battles). All rows are on their target. This is the full Base Rank rebalance of issue [#189](https://github.com/rifandani/heynbord/issues/189): each card uses the fitted Power Budget of [ADR-0055](../adr/0055-a-higher-base-rank-gives-a-power-budget-bonus.md), and the Main Archetypes, the Starter Decks and the campaign Decks are retuned to it. Dungeon 1: each Boss has 30 Hero HP (it had 24). Dungeon 2 does not change. Dungeon 3: each Boss has Gear 19 / 0 / 19 / 19 (it was 25 / 0 / 25 / 25). Gear 19 is still above the Campaign Gear, and it keeps the 2 rows of each Dungeon in its target window. The Dungeons are 46% / 43% and 53% / 51% for Dungeon 1, 37% / 39% and 51% / 53% for Dungeon 2, and 28% / 27% and 42% / 42% for Dungeon 3.
 
@@ -655,11 +679,11 @@ An old Lanekeeper vault under the hills, where 3 Bosses of the Campaign join to 
 | Boss | Deck |
 | --- | --- |
 | Baron Brassbelly | 2× Crossbow Guard (C), 1× Militia Recruit (C), 1× Pinning Shot (C) |
-| The Old Bramble | 1× Canopy Vinewarden (E), 1× Cave Bear (C), 1× Bramble Duelist (C), 1× Cleave (U) |
+| The Old Bramble | 1× Canopy Vinewarden (E), 1× Crag Lizard (C), 1× Bramble Duelist (C), 1× Cleave (U) |
 | Queen Marrow | 1× Sir Odo, the Last Taxman (E), 2× Rattleknife (C), 1× Graveyard Drudge (C) |
 
 - **Higher power than in the Campaign.** Each Boss Deck is only its start Hand of 4 cards, because 3 Hands fill the Board fast. The power comes from Gear 19 on Weapon, Trinket and Banner, the Epic bodyguards and the Epic Boss Rule Summons. The first draft had Boss Decks of 10 cards at Uncommon and Rare, with Gear 10, and it won 0%.
-- **The Gear gap.** The Expected Gear at level 30 (16) adds about 14 points to the win rate, and the target is 20 points wide. With 4 cards in each Boss Deck, all 4 rows fit: 28% / 27% with no Gear, then 42% / 42% with the Expected Gear. The Pinning Shot of Baron Brassbelly makes the gap smaller in the sim.
+- **The Gear gap.** The Expected Gear at level 30 (16) adds about 14 points to the win rate, and the target is 20 points wide. With 4 cards in each Boss Deck, all 4 rows fit: 30% / 30% with no Gear, then 49% / 43% with the Expected Gear. The Pinning Shot of Baron Brassbelly makes the gap smaller in the sim.
 - **The Ranger card of the Baron.** The Warrior draft of the Baron had a Spear Throw (U). In the sim, each other Ranger card made the Raiders row with no Gear go below 30%: Quick Shot (U and C), Harrying Shot, Warning Shot, Long Shot and Barbed Arrow. Hunter's Focus made the Vanguard row with Expected Gear go above 50%. A lower Hero HP (18) did not help, because the Player loses when its Hero falls, not when the Baron lives. Pinning Shot (C) keeps all 4 rows on target.
 - **The Bramble Nest holds Lane 2.** A Wall in front of the enemy Summon Zone stops the Units of its own Boss in that Lane, and a Heavy Unit cannot pass a Wall, because a Wall never moves. A Bramble Nest in both center Lanes made the Battle much easier, so only Lane 2 has one. The Mountain Colossus comes in Lane 3, next to the Wall, so it can move.
 - **First-win card:** Sir Odo, the Last Taxman (Epic), the Undead Epic. No Stage gives it. Canopy Vinewarden is in the Deck of the Old Bramble, but it is not a reward.
@@ -667,8 +691,8 @@ An old Lanekeeper vault under the hills, where 3 Bosses of the Campaign join to 
 
 | Gear | Win rate (Vanguard / Raiders) | Average Turn (Vanguard / Raiders) | Bosses Defeated (Vanguard / Raiders) |
 | --- | --- | --- | --- |
-| 0 / 0 / 0 / 0 | 28% / 27% | 17.4 / 16.7 | 0.84 / 0.81 |
-| 16 / 16 / 16 / 16 (Expected Gear at level 30) | 42% / 42% | 19.4 / 18.8 | 1.28 / 1.27 |
+| 0 / 0 / 0 / 0 | 30% / 30% | 17.2 / 16.4 | 0.93 / 0.89 |
+| 16 / 16 / 16 / 16 (Expected Gear at level 30) | 49% / 43% | 19.5 / 18.2 | 1.49 / 1.31 |
 
 The Deck at level 30 has 29 cards: the Countdown Limit (75) stops it before 30. Most of its cards are the first-win cards of Regions 1 and 2, because the Deck is full before the later Stages. A real Player at level 30 has better cards, so the Dungeon is easier for that Player than the target. That is the same floor as for the Stages (1.1).
 
@@ -714,7 +738,7 @@ A template can also carry a small correction to the curve: `strength.heroHpOffse
 | 2 | Emberchief Razka | −28 | −2 | 22 | 10 |
 | 3 | Trapmaster Krink | −12 | −8 | 38 | 4 |
 | 4 | Grove Sister Myrra | −36 | +2 | 14 | 14 |
-| 5 | Beastmaster Brokk | 0 | +7 | 50 | 19 |
+| 5 | Beastmaster Brokk | +14 | +7 | 64 | 19 |
 | 6 | Bonecaptain Rusk | −8 | −2 | 42 | 10 |
 | 7 | Lightbearer Anselm | −32 | +2 | 18 | 14 |
 | 8 | Warboss Gnash | +14 | −10 | 64 | 2 |
@@ -791,54 +815,56 @@ The Deck of each template is in its order. The copies in **bold** get 1 Rank ste
 | 1 | Spire Warden Holt | 23 | 24 | 68% / 68% | 13 / 13 / 13 / 13 | 77% / 77% |
 | 2 | Emberchief Razka | 23 | 22 | 65% / 67% | 13 / 13 / 13 / 13 | 79% / 78% |
 | 3 | Trapmaster Krink | 23 | 38 | 68% / 64% | 13 / 13 / 13 / 13 | 78% / 78% |
-| 4 | Grove Sister Myrra | 23 | 14 | 68% / 67% | 13 / 13 / 13 / 13 | 76% / 76% |
-| 5 | Beastmaster Brokk | 23 | 50 | 64% / 62% | 13 / 13 / 13 / 13 | 75% / 76% |
+| 4 | Grove Sister Myrra | 23 | 14 | 68% / 69% | 13 / 13 / 13 / 13 | 77% / 77% |
+| 5 | Beastmaster Brokk | 23 | 64 | 64% / 66% | 13 / 13 / 13 / 13 | 78% / 77% |
 | 6 | Bonecaptain Rusk | 23 | 42 | 63% / 63% | 13 / 13 / 13 / 13 | 75% / 77% |
-| 7 | Lightbearer Anselm | 23 | 18 | 66% / 66% | 13 / 13 / 13 / 13 | 79% / 76% |
+| 7 | Lightbearer Anselm | 23 | 18 | 67% / 71% | 13 / 13 / 13 / 13 | 78% / 79% |
 | 8 | Warboss Gnash | 23 | 64 | 65% / 61% | 13 / 13 / 13 / 13 | 78% / 75% |
-| 9 | Rimecaller Isolde | 23 | 29 | 62% / 69% | 13 / 13 / 13 / 13 | 74% / 78% |
+| 9 | Rimecaller Isolde | 23 | 29 | 63% / 68% | 13 / 13 / 13 / 13 | 73% / 77% |
 | 10 | Baron Brassbelly (Boss) | 23 | 60 | 34% / 35% | 13 / 13 / 13 / 13 | 48% / 48% |
 | 11 | Spire Warden Holt | 23 | 26 | 68% / 68% | 13 / 13 / 13 / 13 | 76% / 76% |
 | 12 | Emberchief Razka | 23 | 24 | 64% / 66% | 13 / 13 / 13 / 13 | 79% / 77% |
 | 13 | Trapmaster Krink | 23 | 40 | 68% / 64% | 13 / 13 / 13 / 13 | 78% / 77% |
-| 14 | Grove Sister Myrra | 23 | 16 | 66% / 65% | 13 / 13 / 13 / 13 | 75% / 74% |
-| 15 | Beastmaster Brokk | 23 | 52 | 64% / 62% | 13 / 13 / 13 / 13 | 74% / 76% |
+| 14 | Grove Sister Myrra | 23 | 16 | 67% / 67% | 13 / 13 / 13 / 13 | 76% / 76% |
+| 15 | Beastmaster Brokk | 23 | 66 | 64% / 66% | 13 / 13 / 13 / 13 | 78% / 76% |
 | 16 | Bonecaptain Rusk | 24 | 44 | 63% / 63% | 14 / 13 / 13 / 13 | 75% / 77% |
-| 17 | Lightbearer Anselm | 24 | 20 | 65% / 65% | 14 / 13 / 13 / 13 | 78% / 76% |
+| 17 | Lightbearer Anselm | 24 | 20 | 67% / 70% | 14 / 13 / 13 / 13 | 78% / 78% |
 | 18 | Warboss Gnash | 24 | 66 | 65% / 61% | 14 / 14 / 13 / 13 | 78% / 75% |
-| 19 | Rimecaller Isolde | 24 | 31 | 62% / 67% | 14 / 14 / 13 / 13 | 74% / 78% |
+| 19 | Rimecaller Isolde | 24 | 31 | 61% / 67% | 14 / 14 / 13 / 13 | 73% / 77% |
 | 20 | Boss Snikkit (Boss) | 24 | 24 | 28% / 26% | 14 / 14 / 14 / 13 | 43% / 40% |
 | 21 | Spire Warden Holt | 24 | 28 | 67% / 67% | 14 / 14 / 14 / 13 | 76% / 76% |
 | 22 | Emberchief Razka | 24 | 26 | 63% / 65% | 14 / 14 / 14 / 13 | 79% / 77% |
 | 23 | Trapmaster Krink | 24 | 42 | 68% / 64% | 14 / 14 / 14 / 13 | 78% / 78% |
-| 24 | Grove Sister Myrra | 24 | 18 | 65% / 64% | 14 / 14 / 14 / 14 | 74% / 75% |
-| 25 | Beastmaster Brokk | 24 | 54 | 63% / 61% | 14 / 14 / 14 / 14 | 75% / 76% |
+| 24 | Grove Sister Myrra | 24 | 18 | 66% / 65% | 14 / 14 / 14 / 14 | 76% / 76% |
+| 25 | Beastmaster Brokk | 24 | 68 | 64% / 66% | 14 / 14 / 14 / 14 | 78% / 77% |
 | 26 | Bonecaptain Rusk | 24 | 46 | 63% / 63% | 15 / 14 / 14 / 14 | 76% / 78% |
-| 27 | Lightbearer Anselm | 25 | 22 | 63% / 64% | 15 / 14 / 14 / 14 | 78% / 75% |
+| 27 | Lightbearer Anselm | 25 | 22 | 66% / 68% | 15 / 14 / 14 / 14 | 78% / 77% |
 | 28 | Warboss Gnash | 25 | 68 | 65% / 61% | 15 / 15 / 14 / 14 | 79% / 77% |
-| 29 | Rimecaller Isolde | 25 | 33 | 61% / 66% | 15 / 15 / 14 / 14 | 74% / 78% |
-| 30 | Lady Glimmerbough (Boss) | 25 | 5 | 31% / 33% | 15 / 15 / 14 / 14 | 43% / 47% |
+| 29 | Rimecaller Isolde | 25 | 33 | 62% / 66% | 15 / 15 / 14 / 14 | 74% / 77% |
+| 30 | Lady Glimmerbough (Boss) | 25 | 5 | 32% / 35% | 15 / 15 / 14 / 14 | 47% / 50% |
 | 31 | Spire Warden Holt | 25 | 30 | 67% / 67% | 15 / 15 / 14 / 14 | 77% / 77% |
 | 32 | Emberchief Razka | 25 | 28 | 63% / 65% | 15 / 15 / 14 / 14 | 79% / 78% |
 | 33 | Trapmaster Krink | 25 | 44 | 67% / 64% | 15 / 15 / 14 / 14 | 79% / 79% |
-| 34 | Grove Sister Myrra | 25 | 20 | 63% / 63% | 15 / 15 / 14 / 14 | 74% / 74% |
-| 35 | Beastmaster Brokk | 26 | 56 | 63% / 61% | 15 / 15 / 14 / 14 | 76% / 77% |
+| 34 | Grove Sister Myrra | 25 | 20 | 64% / 65% | 15 / 15 / 14 / 14 | 75% / 76% |
+| 35 | Beastmaster Brokk | 26 | 70 | 64% / 65% | 15 / 15 / 14 / 14 | 79% / 78% |
 | 36 | Bonecaptain Rusk | 26 | 48 | 63% / 63% | 15 / 15 / 14 / 14 | 76% / 79% |
-| 37 | Lightbearer Anselm | 26 | 24 | 63% / 63% | 15 / 15 / 14 / 14 | 77% / 75% |
+| 37 | Lightbearer Anselm | 26 | 24 | 65% / 67% | 15 / 15 / 14 / 14 | 77% / 78% |
 | 38 | Warboss Gnash | 26 | 70 | 65% / 61% | 15 / 15 / 14 / 14 | 78% / 77% |
-| 39 | Rimecaller Isolde | 26 | 35 | 60% / 66% | 15 / 15 / 14 / 14 | 73% / 77% |
-| 40 | The Old Bramble (Boss) | 26 | 10 | 32% / 32% | 15 / 15 / 14 / 14 | 44% / 47% |
+| 39 | Rimecaller Isolde | 26 | 35 | 61% / 66% | 15 / 15 / 14 / 14 | 74% / 77% |
+| 40 | The Old Bramble (Boss) | 26 | 10 | 33% / 36% | 15 / 15 / 14 / 14 | 49% / 50% |
 | 41 | Spire Warden Holt | 26 | 32 | 66% / 66% | 15 / 15 / 15 / 14 | 77% / 77% |
 | 42 | Emberchief Razka | 26 | 30 | 62% / 64% | 15 / 15 / 15 / 14 | 78% / 78% |
 | 43 | Trapmaster Krink | 27 | 46 | 67% / 64% | 15 / 15 / 15 / 14 | 79% / 79% |
-| 44 | Grove Sister Myrra | 27 | 22 | 62% / 61% | 15 / 15 / 15 / 15 | 73% / 73% |
-| 45 | Beastmaster Brokk | 27 | 58 | 62% / 61% | 15 / 15 / 15 / 15 | 75% / 76% |
+| 44 | Grove Sister Myrra | 27 | 22 | 63% / 64% | 15 / 15 / 15 / 15 | 75% / 75% |
+| 45 | Beastmaster Brokk | 27 | 72 | 64% / 65% | 15 / 15 / 15 / 15 | 79% / 79% |
 | 46 | Bonecaptain Rusk | 27 | 50 | 63% / 63% | 15 / 15 / 15 / 15 | 77% / 79% |
-| 47 | Lightbearer Anselm | 27 | 26 | 61% / 62% | 16 / 15 / 15 / 15 | 77% / 74% |
+| 47 | Lightbearer Anselm | 27 | 26 | 65% / 66% | 16 / 15 / 15 / 15 | 77% / 77% |
 | 48 | Warboss Gnash | 27 | 72 | 64% / 61% | 16 / 15 / 15 / 15 | 80% / 77% |
-| 49 | Rimecaller Isolde | 27 | 37 | 60% / 65% | 16 / 15 / 15 / 15 | 73% / 77% |
+| 49 | Rimecaller Isolde | 27 | 37 | 61% / 65% | 16 / 15 / 15 / 15 | 73% / 77% |
 | 50 | Queen Marrow (Boss) | 27 | 16 | 26% / 30% | 16 / 16 / 15 / 15 | 42% / 44% |
 
+
+**Retune of 2026-11-10.** Bristleback Boar and Bramble Duelist have Countdown 1 (see 4.2). Template 5 (Beastmaster Brokk) has a Hero HP offset of +14 (it was 0). Before, the Expected Gear rows of Floors 5, 15, 25, 35 and 45 were 80.1% to 81.8%. Now they are 76% to 79%. A Stepped copies offset of +8 put the rows with no Gear below 60%. The other Floors changed by a few points, because the Deck of the Player changed, and all rows are on their target.
 
 **Retune of 2026-11-03.** A run of `bun rules:sim:check` on 2026-11-03 (1000 Battles) had all 200 rows on their target. This is the full Base Rank rebalance of issue [#189](https://github.com/rifandani/heynbord/issues/189): each card uses the fitted Power Budget of [ADR-0055](../adr/0055-a-higher-base-rank-gives-a-power-budget-bonus.md), and the Main Archetypes, the Starter Decks and the campaign Decks are retuned to it. Each of the 9 templates and the 5 Boss Floors has a Hero HP offset and a stepped-copy offset (8.3), so the curve stays the same. Floor 30: the Canopy Vinewarden Start Unit is Epic and stands on her own (the Bramble Nest Start Unit is gone), and 5 cards of its Deck became Common (Elderreed Dartmaster → Acorn Tender, Amberwing Dart → Fernwing Courier, Seedwind Shepherd → Rootbound Guard, Cleanse → Mend, Junk Walker → Ankle Snatcher) for Hero HP 5.
 

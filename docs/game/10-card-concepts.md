@@ -631,11 +631,11 @@ Purpose: an Elf Lane anchor. Power 18, budget 19, deviation −5.3%.
 
 ### 4.2 Bramble Duelist
 
-`elf.brambleDuelist` · Common · Countdown 2 · Attack 5 · HP 5 · Physical
+`elf.brambleDuelist` · Common · Countdown 1 · Attack 5 · HP 4 · Physical
 
 > One cut for honor. Two because the hedge was rude.
 
-Purpose: a simple Elf attacker. Power 15, budget 16, deviation −6.3%.
+Purpose: a simple, cheap Elf attacker. Power 14, budget 13, deviation +7.7%.
 
 | Field | Brief |
 | --- | --- |
@@ -1493,15 +1493,15 @@ Purpose: the Goblin Specialist. Hero's Bane puts 1 Physical damage on the enemy 
 
 Identity: wild creatures of the peaks and the deep caves. They serve no people. Under the Accord, a wild creature that comes onto a marked lane field fights for the Hero who called it, for that one Battle. They are few, huge and slow: high Countdown, high Attack and HP. They Trample, regenerate and bring the cold. All values in this section are **provisional**. The 7 cards of the Wild Hunt Archetype got their values in issue #80 ([08 — Archetypes, 3.1](./08-archetypes.md#31-balance-changes)).
 
-Feral cards have no Countdown 1. Commons are Countdown 2 to 3, Uncommons 3 to 4, Rares 4 to 5 and Epics 6. A Feral figure wears no armor and carries no tools of a people. The art can show the lure that called it: bait, a horn or a torch.
+Bristleback Boar is the only Feral card with Countdown 1. The other Commons are Countdown 2 to 3, Uncommons 3 to 4, Rares 4 to 5 and Epics 6. A Feral figure wears no armor and carries no tools of a people. The art can show the lure that called it: bait, a horn or a torch.
 
 ### 7.1 Bristleback Boar
 
-`feral.bristlebackBoar` · Common · Countdown 2 · Attack 3 · HP 6 · Physical · Swift · Trample
+`feral.bristlebackBoar` · Common · Countdown 1 · Attack 3 · HP 3 · Physical · Swift · Trample
 
 > It does not go around things.
 
-Purpose: the only fast Feral Unit. Trample lets a kill also hit the Unit behind. Power 17, budget 16, deviation +6.3%.
+Purpose: the only fast Feral Unit, and the only Feral card for Turn 1. Trample lets a kill also hit the Unit behind. Power 14, budget 13, deviation +7.7%. The Rare HP is 5, not 4, so that the Combine from Uncommon to Rare raises a value (ADR-0058).
 
 | Field | Brief |
 | --- | --- |

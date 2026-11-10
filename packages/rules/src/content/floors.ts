@@ -224,7 +224,7 @@ export const FLOOR_TEMPLATES: readonly FloorTemplate[] = [
     id: "houndmasterBrokk",
     race: "feral",
     classId: "ranger",
-    strength: { heroHpOffset: 0, extraStepCopiesOffset: 7 },
+    strength: { heroHpOffset: 14, extraStepCopiesOffset: 7 },
     deck: [
       ...cards(1, "ranger.barbedArrow"),
       ...cards(2, "feral.bristlebackBoar"),

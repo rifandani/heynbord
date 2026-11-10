@@ -22,8 +22,8 @@ A Specialist appears only in its own **Specialist Deck**: one diagnostic Archety
 | Raiders | Mage | Orc: rush the enemy Hero. Charge, Flying and high attack, with Mage Fire and Frost spells. The style of the Raiders Starter Deck. | 1× Badland Runt (C), 1× Pack Stalker (U), 2× Cinderhorn Breaker (U), 1× Scrap Raider (C), 2× Ember Shaman (C), 1× Howling Charger (U), 1× Skyreaver (U), 1× Tusk Brute (C), 1× Frost Bolt (C), 1× Fireball (C), 1× Frost Shards (C). 13 cards, Countdown 34. |
 | Deathless Host | Priest | Undead: many cheap Units that grow stronger together, come back and bring more, with the Priest Skill Cards. 3 copies with Swarm, 3 with Summon, 2 with Rebirth and 2 Frost Units. | 1× Hushbow (C), 2× Grave Bell Tender (C), 3× Chattering Cohort (U), 1× Ossuary Piper (U), 1× Coffin Lancer (R), 1× Winter Maw (R), 1× Graveyard Drudge (C), 1× Bone Rampart (E), 1× Sanctuary (U), 1× Smite (C), 1× Blessing of Light (C). 14 cards, Countdown 29. |
 | Tunnel Rats | Ranger | Goblin: make the enemy plan slower. Many copies with Sabotage and Hobble, with the Ranger Skill Cards that stop and ground a Unit. | 2× Ankle Snatcher (C), 2× Grease Trapper (U), 1× Junk Slinger (C), 1× Tunnel Saboteur (C), 2× Junk Barricade (U), 1× Sidestep Shiv (U), 1× Junk Walker (R), 1× Grand Gearjammer (E), 1× Hunter's Focus (R), 1× Pinning Shot (C), 1× Barbed Arrow (U). 14 cards, Countdown 35. |
-| Thornwatch | Ranger | Elf: control from range. Long-range copies, Regenerate and Poison, with the Ranger Skill Cards that stop and push a Unit. | 1× Amberwing Dart (R), 1× Rootbound Guard (C), 2× Bramble Duelist (C), 2× Fernwing Courier (C), 1× Mosspitcher Lookout (C), 1× Thornline Archer (U), 1× Glade Turnblade (U), 1× Dewkeeper (U), 1× Quick Shot (C), 1× Warning Shot (C), 1× Skybreaker (U). 13 cards, Countdown 33. |
-| Wild Hunt | Priest | Feral: few and huge, kept alive with Priest healing. Trample and Regenerate, with Tailsweep Basilisk, Mountain Colossus and the Priest Skill Cards that heal, Ward and bless. | 2× Bristleback Boar (C), 2× Frostfang Lynx (C), 1× Web Spitter (C), 1× Cave Troll (U), 1× Crag Rhino (U), 1× Mountain Colossus (E), 1× Tailsweep Basilisk (U), 1× Mend (C), 1× Sanctuary (U), 1× Blessing of Light (C). 12 cards, Countdown 32. |
+| Thornwatch | Ranger | Elf: control from range. Long-range copies, Regenerate and Poison, with Ranger Skill Cards that hit a Unit and give it more Range. | 1× Amberwing Dart (R), 3× Bramble Duelist (C), 2× Fernwing Courier (C), 2× Mosspitcher Lookout (C), 1× Thornline Archer (U), 1× Glade Turnblade (U), 1× Dewkeeper (U), 1× Quick Shot (C), 1× Hunter's Focus (R), 1× Skybreaker (U). 14 cards, Countdown 33. |
+| Wild Hunt | Priest | Feral: few and huge, kept alive with Priest healing. Trample and Regenerate, with Tailsweep Basilisk, Mountain Colossus and the Priest Skill Cards that heal and Ward. | 3× Bristleback Boar (C), 3× Frostfang Lynx (C), 1× Web Spitter (C), 1× Cave Troll (U), 1× Crag Rhino (U), 1× Mountain Colossus (E), 1× Tailsweep Basilisk (U), 1× Mend (C), 1× Sanctuary (U). 13 cards, Countdown 32. |
 
 ### 2.1 Full-set plan
 
@@ -83,7 +83,7 @@ The power budget checks one card. It does not see these risks. Test each one in 
 | Risk | Matchup that shows it | What to look at |
 | --- | --- | --- |
 | **Sabotage lock.** Many Sabotage Units in a row keep the enemy's next card late for many Turns. Grand Gearjammer has Sabotage 2. | Tunnel Rats against each other main Archetype | The number of Turns in which the enemy has no Ready card. If a lock occurs, add a rule, for example a maximum extra Countdown for one card. Do not make Sabotage N grow with Rank (ADR-0017). |
-| **Feral slow start.** Feral has no Countdown 1 card, so it plays nothing in Turn 1. | Wild Hunt against Raiders | Raiders wins above 55%, or Wild Hunt is Routed early. |
+| **Feral slow start.** Feral has only 1 Countdown 1 card (Bristleback Boar), so it often plays nothing in Turn 1. | Wild Hunt against Raiders | Raiders wins above 55%, or Wild Hunt is Routed early. |
 | **Trample against cheap Units.** Trample is strongest against a Lane full of small Units. | Wild Hunt against Deathless Host | Deathless Host wins below 45%. |
 | **Hobble and Sabotage against slow Units.** Feral Units already have Speed 1. Hobble does almost nothing to them, but Sabotage delays their big cards. | Tunnel Rats against Wild Hunt | One side wins above 55%. |
 
@@ -283,108 +283,108 @@ Player level 5 and no Gear on both Sides. 2000 Battles for each Matchup (1000 se
 
 | Archetype | Opponent | Win rate | First-Side win rate | Average Turn | No Ready | Target |
 | --- | --- | --- | --- | --- | --- | --- |
-| Vanguard | Vanguard | 50.0% | 44.9% | 19.1 | 9.2 | Mirror |
-| Vanguard | Raiders | 53.3% | 52.6% | 15.0 | 5.1 | 45%–55% |
-| Vanguard | Tunnel Rats | 48.9% | 45.9% | 18.7 | 9.2 | 45%–55% |
-| Vanguard | Wild Hunt | 47.9% | 53.8% | 17.6 | 7.8 | 45%–55% |
-| Vanguard | Thornwatch | 51.4% | 45.1% | 19.4 | 9.4 | 45%–55% |
-| Vanguard | Deathless Host | 47.6% | 52.9% | 20.7 | 10.9 | 45%–55% |
-| Vanguard | Breakneck Company | 33.6% | 54.9% | 17.2 | 7.1 | Review |
-| Vanguard | Vanguard Full | 76.8% | 47.3% | 19.6 | 10.0 | Review |
-| Vanguard | Raiders Full | 56.0% | 51.1% | 15.8 | 5.7 | Review |
-| Vanguard | Human Heavy | 33.8% | 48.0% | 17.1 | 7.0 | Review |
-| Vanguard | Human Light | 50.5% | 48.7% | 20.3 | 10.4 | 45%–55% |
-| Raiders | Raiders | 50.0% | 42.6% | 13.9 | 4.4 | Mirror |
-| Raiders | Tunnel Rats | 49.5% | 44.5% | 15.6 | 6.7 | 45%–55% |
-| Raiders | Wild Hunt | 54.1% | 54.9% | 14.1 | 4.9 | 45%–55% |
-| Raiders | Thornwatch | 53.4% | 47.8% | 15.7 | 6.3 | 45%–55% |
-| Raiders | Deathless Host | 46.0% | 55.8% | 16.0 | 7.1 | 45%–55% |
-| Raiders | Breakneck Company | 30.8% | 50.4% | 14.3 | 4.9 | Review |
-| Raiders | Vanguard Full | 78.8% | 51.8% | 15.5 | 6.5 | Review |
-| Raiders | Raiders Full | 59.2% | 45.6% | 14.0 | 4.4 | Review |
-| Raiders | Human Heavy | 26.4% | 56.3% | 13.4 | 4.3 | Review |
-| Raiders | Human Light | 50.6% | 55.8% | 15.9 | 7.0 | 45%–55% |
-| Tunnel Rats | Tunnel Rats | 50.0% | 43.7% | 18.7 | 9.4 | Mirror |
-| Tunnel Rats | Wild Hunt | 53.1% | 52.4% | 17.1 | 7.4 | 45%–55% |
-| Tunnel Rats | Thornwatch | 48.6% | 46.9% | 19.6 | 9.7 | 45%–55% |
-| Tunnel Rats | Deathless Host | 53.5% | 49.8% | 20.3 | 10.7 | 45%–55% |
-| Tunnel Rats | Breakneck Company | 34.0% | 44.5% | 17.2 | 7.5 | Review |
-| Tunnel Rats | Vanguard Full | 85.4% | 47.5% | 19.4 | 9.8 | Review |
-| Tunnel Rats | Raiders Full | 59.0% | 46.3% | 16.2 | 6.5 | Review |
-| Tunnel Rats | Human Heavy | 28.7% | 56.0% | 16.0 | 6.1 | Review |
-| Tunnel Rats | Human Light | 50.2% | 47.4% | 20.1 | 10.4 | 45%–55% |
-| Wild Hunt | Wild Hunt | 50.0% | 54.4% | 16.9 | 8.4 | Mirror |
-| Wild Hunt | Thornwatch | 52.8% | 49.8% | 17.8 | 9.1 | 45%–55% |
-| Wild Hunt | Deathless Host | 49.9% | 56.9% | 20.1 | 11.5 | 45%–55% |
-| Wild Hunt | Breakneck Company | 36.2% | 57.0% | 17.5 | 9.0 | Review |
-| Wild Hunt | Vanguard Full | 74.8% | 52.1% | 18.4 | 9.7 | Review |
-| Wild Hunt | Raiders Full | 57.5% | 56.1% | 14.8 | 6.1 | Review |
-| Wild Hunt | Human Heavy | 39.0% | 51.9% | 16.0 | 7.3 | Review |
-| Wild Hunt | Human Light | 46.8% | 53.6% | 18.8 | 10.1 | 45%–55% |
-| Thornwatch | Thornwatch | 50.0% | 47.6% | 21.0 | 12.0 | Mirror |
-| Thornwatch | Deathless Host | 50.0% | 54.6% | 21.0 | 12.1 | 45%–55% |
-| Thornwatch | Breakneck Company | 45.4% | 49.4% | 18.5 | 9.3 | 45%–55% |
-| Thornwatch | Vanguard Full | 87.6% | 49.7% | 19.8 | 11.1 | Review |
-| Thornwatch | Raiders Full | 57.6% | 46.7% | 16.1 | 7.2 | Review |
-| Thornwatch | Human Heavy | 27.3% | 46.7% | 16.7 | 7.5 | Review |
-| Thornwatch | Human Light | 58.4% | 50.6% | 21.2 | 12.4 | Review |
-| Deathless Host | Deathless Host | 50.0% | 56.8% | 22.2 | 11.0 | Mirror |
-| Deathless Host | Breakneck Company | 39.7% | 54.6% | 19.1 | 8.7 | Review |
-| Deathless Host | Vanguard Full | 77.3% | 49.3% | 21.4 | 9.7 | Review |
-| Deathless Host | Raiders Full | 62.7% | 54.0% | 17.0 | 6.6 | Review |
-| Deathless Host | Human Heavy | 36.9% | 51.7% | 19.2 | 8.1 | Review |
-| Deathless Host | Human Light | 49.4% | 52.0% | 21.7 | 10.5 | 45%–55% |
-| Breakneck Company | Breakneck Company | 50.0% | 54.6% | 16.6 | 6.8 | Mirror |
-| Breakneck Company | Vanguard Full | 87.3% | 50.5% | 17.4 | 7.9 | Review |
-| Breakneck Company | Raiders Full | 74.5% | 53.0% | 14.5 | 4.7 | Review |
-| Breakneck Company | Human Heavy | 52.4% | 56.5% | 15.7 | 6.0 | 45%–55% |
-| Breakneck Company | Human Light | 62.8% | 51.9% | 18.7 | 9.2 | Review |
-| Vanguard Full | Vanguard Full | 50.0% | 45.7% | 22.4 | 12.7 | Mirror |
-| Vanguard Full | Raiders Full | 26.8% | 49.8% | 16.6 | 7.3 | Review |
-| Vanguard Full | Human Heavy | 13.5% | 49.8% | 17.0 | 7.4 | Review |
-| Vanguard Full | Human Light | 23.5% | 49.5% | 21.2 | 11.4 | Review |
-| Raiders Full | Raiders Full | 50.0% | 49.9% | 14.5 | 5.3 | Mirror |
-| Raiders Full | Human Heavy | 22.9% | 56.0% | 13.6 | 5.0 | Review |
-| Raiders Full | Human Light | 46.8% | 51.6% | 16.7 | 8.3 | 45%–55% |
-| Human Heavy | Human Heavy | 50.0% | 46.9% | 15.5 | 9.2 | Mirror |
-| Human Heavy | Human Light | 64.3% | 53.1% | 18.2 | 11.9 | Review |
-| Human Light | Human Light | 50.0% | 51.0% | 22.0 | 12.7 | Mirror |
-| Ser Aldric Stonewall | Vanguard | 54.4% | 46.4% | 17.7 | 9.3 | 45%–55% |
-| Ser Aldric Stonewall | Raiders | 48.0% | 51.5% | 14.6 | 5.9 | 45%–55% |
-| Ser Aldric Stonewall | Tunnel Rats | 48.3% | 48.6% | 17.2 | 9.0 | 45%–55% |
-| Ser Aldric Stonewall | Wild Hunt | 51.2% | 53.4% | 16.4 | 8.0 | 45%–55% |
-| Ser Aldric Stonewall | Thornwatch | 54.0% | 47.0% | 17.9 | 9.2 | 45%–55% |
-| Ser Aldric Stonewall | Deathless Host | 44.4% | 54.3% | 19.6 | 11.3 | Review |
-| Ashcaller Grosh | Vanguard | 51.3% | 51.2% | 14.8 | 6.4 | 45%–55% |
-| Ashcaller Grosh | Raiders | 48.3% | 45.4% | 14.2 | 5.2 | 45%–55% |
-| Ashcaller Grosh | Tunnel Rats | 48.3% | 45.0% | 15.1 | 6.9 | 45%–55% |
-| Ashcaller Grosh | Wild Hunt | 55.3% | 54.6% | 14.1 | 5.6 | Review |
-| Ashcaller Grosh | Thornwatch | 56.0% | 46.9% | 15.3 | 6.7 | Review |
-| Ashcaller Grosh | Deathless Host | 52.0% | 56.1% | 15.6 | 7.4 | 45%–55% |
-| Grix Ratwhistle | Vanguard | 54.7% | 46.1% | 16.4 | 8.0 | 45%–55% |
-| Grix Ratwhistle | Raiders | 47.2% | 43.3% | 14.7 | 6.3 | 45%–55% |
-| Grix Ratwhistle | Tunnel Rats | 49.2% | 43.3% | 16.4 | 8.3 | 45%–55% |
-| Grix Ratwhistle | Wild Hunt | 53.5% | 49.8% | 15.4 | 7.0 | 45%–55% |
-| Grix Ratwhistle | Thornwatch | 53.0% | 42.9% | 16.8 | 8.3 | 45%–55% |
-| Grix Ratwhistle | Deathless Host | 56.5% | 48.5% | 18.9 | 10.6 | Review |
-| Gorehorn Red Maw | Vanguard | 57.0% | 52.1% | 17.8 | 9.6 | Review |
-| Gorehorn Red Maw | Raiders | 43.4% | 56.0% | 14.1 | 6.1 | Review |
-| Gorehorn Red Maw | Tunnel Rats | 45.5% | 55.4% | 17.3 | 9.3 | 45%–55% |
-| Gorehorn Red Maw | Wild Hunt | 50.0% | 57.6% | 16.9 | 9.0 | 45%–55% |
-| Gorehorn Red Maw | Thornwatch | 48.4% | 52.6% | 17.8 | 9.6 | 45%–55% |
-| Gorehorn Red Maw | Deathless Host | 48.3% | 58.7% | 20.0 | 11.9 | 45%–55% |
-| Warden Saelith | Vanguard | 54.6% | 47.8% | 18.5 | 10.2 | 45%–55% |
-| Warden Saelith | Raiders | 50.1% | 49.3% | 14.9 | 6.5 | 45%–55% |
-| Warden Saelith | Tunnel Rats | 53.9% | 47.8% | 18.2 | 10.2 | 45%–55% |
-| Warden Saelith | Wild Hunt | 53.4% | 52.0% | 16.6 | 8.4 | 45%–55% |
-| Warden Saelith | Thornwatch | 50.5% | 47.4% | 19.7 | 11.2 | 45%–55% |
-| Warden Saelith | Deathless Host | 48.9% | 56.3% | 19.5 | 11.2 | 45%–55% |
-| Pale Cantor Ysolde | Vanguard | 56.9% | 51.7% | 19.4 | 8.9 | Review |
-| Pale Cantor Ysolde | Raiders | 48.3% | 55.2% | 15.3 | 5.6 | 45%–55% |
-| Pale Cantor Ysolde | Tunnel Rats | 49.3% | 49.8% | 19.1 | 9.1 | 45%–55% |
-| Pale Cantor Ysolde | Wild Hunt | 44.3% | 54.9% | 19.2 | 8.9 | Review |
-| Pale Cantor Ysolde | Thornwatch | 48.3% | 57.4% | 19.3 | 8.7 | 45%–55% |
-| Pale Cantor Ysolde | Deathless Host | 43.0% | 53.8% | 21.7 | 11.4 | Review |
+| Vanguard | Vanguard | 50.0% | 52.3% | 15.1 | 5.3 | Mirror |
+| Vanguard | Raiders | 49.8% | 55.7% | 13.9 | 4.1 | 45%–55% |
+| Vanguard | Tunnel Rats | 46.1% | 53.3% | 17.2 | 7.6 | 45%–55% |
+| Vanguard | Wild Hunt | 45.3% | 57.9% | 16.2 | 6.3 | 45%–55% |
+| Vanguard | Thornwatch | 50.2% | 56.1% | 14.2 | 4.4 | 45%–55% |
+| Vanguard | Deathless Host | 50.8% | 55.1% | 17.7 | 7.8 | 45%–55% |
+| Vanguard | Breakneck Company | 28.0% | 56.3% | 15.8 | 5.4 | Review |
+| Vanguard | Vanguard Full | 81.0% | 50.0% | 15.7 | 6.1 | Review |
+| Vanguard | Raiders Full | 35.1% | 52.2% | 14.2 | 4.1 | Review |
+| Vanguard | Human Heavy | 4.8% | 51.3% | 12.5 | 3.1 | Review |
+| Vanguard | Human Light | 89.3% | 50.4% | 15.7 | 6.2 | 45%–55% |
+| Raiders | Raiders | 50.0% | 45.1% | 14.3 | 4.9 | Mirror |
+| Raiders | Tunnel Rats | 51.8% | 48.9% | 16.4 | 7.8 | 45%–55% |
+| Raiders | Wild Hunt | 53.5% | 53.1% | 14.7 | 5.5 | 45%–55% |
+| Raiders | Thornwatch | 49.2% | 49.2% | 14.3 | 4.8 | 45%–55% |
+| Raiders | Deathless Host | 46.2% | 56.0% | 16.3 | 7.3 | 45%–55% |
+| Raiders | Breakneck Company | 24.2% | 51.7% | 14.6 | 5.2 | Review |
+| Raiders | Vanguard Full | 80.8% | 49.4% | 15.3 | 6.3 | Review |
+| Raiders | Raiders Full | 44.0% | 46.4% | 14.1 | 4.5 | Review |
+| Raiders | Human Heavy | 6.2% | 53.8% | 11.5 | 3.0 | Review |
+| Raiders | Human Light | 84.3% | 51.1% | 15.1 | 6.4 | 45%–55% |
+| Tunnel Rats | Tunnel Rats | 50.0% | 46.7% | 20.6 | 11.2 | Mirror |
+| Tunnel Rats | Wild Hunt | 47.6% | 50.1% | 19.1 | 9.1 | 45%–55% |
+| Tunnel Rats | Thornwatch | 45.7% | 50.7% | 17.1 | 7.3 | 45%–55% |
+| Tunnel Rats | Deathless Host | 50.3% | 49.0% | 20.8 | 11.0 | 45%–55% |
+| Tunnel Rats | Breakneck Company | 36.5% | 48.0% | 17.9 | 7.9 | Review |
+| Tunnel Rats | Vanguard Full | 79.1% | 48.6% | 19.5 | 9.8 | Review |
+| Tunnel Rats | Raiders Full | 40.5% | 47.6% | 16.0 | 6.2 | Review |
+| Tunnel Rats | Human Heavy | 16.4% | 56.0% | 13.8 | 4.4 | Review |
+| Tunnel Rats | Human Light | 72.7% | 48.5% | 19.5 | 10.0 | 45%–55% |
+| Wild Hunt | Wild Hunt | 50.0% | 48.8% | 18.9 | 9.0 | Mirror |
+| Wild Hunt | Thornwatch | 47.0% | 54.3% | 15.5 | 5.3 | 45%–55% |
+| Wild Hunt | Deathless Host | 47.3% | 54.0% | 20.7 | 10.4 | 45%–55% |
+| Wild Hunt | Breakneck Company | 25.8% | 53.1% | 18.3 | 8.5 | Review |
+| Wild Hunt | Vanguard Full | 82.3% | 51.0% | 18.7 | 8.5 | Review |
+| Wild Hunt | Raiders Full | 28.7% | 50.8% | 14.6 | 4.8 | Review |
+| Wild Hunt | Human Heavy | 18.8% | 62.2% | 12.9 | 3.7 | Review |
+| Wild Hunt | Human Light | 83.2% | 53.7% | 18.3 | 8.5 | 45%–55% |
+| Thornwatch | Thornwatch | 50.0% | 49.4% | 14.6 | 4.9 | Mirror |
+| Thornwatch | Deathless Host | 51.1% | 54.9% | 17.2 | 7.3 | 45%–55% |
+| Thornwatch | Breakneck Company | 29.1% | 49.8% | 15.3 | 5.4 | 45%–55% |
+| Thornwatch | Vanguard Full | 84.8% | 50.4% | 15.7 | 6.0 | Review |
+| Thornwatch | Raiders Full | 52.5% | 49.5% | 14.4 | 4.6 | Review |
+| Thornwatch | Human Heavy | 3.4% | 52.0% | 11.5 | 2.6 | Review |
+| Thornwatch | Human Light | 90.0% | 50.1% | 15.9 | 6.3 | Review |
+| Deathless Host | Deathless Host | 50.0% | 54.9% | 22.0 | 12.1 | Mirror |
+| Deathless Host | Breakneck Company | 32.2% | 52.6% | 19.6 | 9.2 | Review |
+| Deathless Host | Vanguard Full | 81.2% | 49.3% | 20.0 | 9.9 | Review |
+| Deathless Host | Raiders Full | 40.6% | 58.1% | 15.8 | 5.8 | Review |
+| Deathless Host | Human Heavy | 7.2% | 51.7% | 15.3 | 5.1 | Review |
+| Deathless Host | Human Light | 82.4% | 51.9% | 19.4 | 9.5 | 45%–55% |
+| Breakneck Company | Breakneck Company | 50.0% | 53.8% | 17.1 | 7.5 | Mirror |
+| Breakneck Company | Vanguard Full | 92.8% | 50.5% | 16.5 | 7.0 | Review |
+| Breakneck Company | Raiders Full | 67.1% | 53.3% | 14.6 | 4.9 | Review |
+| Breakneck Company | Human Heavy | 19.4% | 54.1% | 13.8 | 4.5 | 45%–55% |
+| Breakneck Company | Human Light | 95.2% | 50.3% | 15.8 | 6.5 | Review |
+| Vanguard Full | Vanguard Full | 50.0% | 43.8% | 19.4 | 9.1 | Mirror |
+| Vanguard Full | Raiders Full | 11.8% | 51.2% | 14.6 | 5.3 | Review |
+| Vanguard Full | Human Heavy | 1.0% | 49.8% | 12.7 | 4.0 | Review |
+| Vanguard Full | Human Light | 47.9% | 46.2% | 20.1 | 9.7 | Review |
+| Raiders Full | Raiders Full | 50.0% | 46.9% | 14.1 | 5.1 | Mirror |
+| Raiders Full | Human Heavy | 14.6% | 54.3% | 11.7 | 3.6 | Review |
+| Raiders Full | Human Light | 92.8% | 51.6% | 14.4 | 6.3 | 45%–55% |
+| Human Heavy | Human Heavy | 50.0% | 47.7% | 13.0 | 6.7 | Mirror |
+| Human Heavy | Human Light | 100.0% | 50.0% | 12.3 | 6.3 | Review |
+| Human Light | Human Light | 50.0% | 45.5% | 20.9 | 11.6 | Mirror |
+| Ser Aldric Stonewall | Vanguard | 59.7% | 54.4% | 15.3 | 7.1 | 45%–55% |
+| Ser Aldric Stonewall | Raiders | 52.3% | 55.3% | 13.9 | 5.5 | 45%–55% |
+| Ser Aldric Stonewall | Tunnel Rats | 72.0% | 50.9% | 17.0 | 9.2 | 45%–55% |
+| Ser Aldric Stonewall | Wild Hunt | 54.5% | 56.5% | 17.2 | 8.9 | 45%–55% |
+| Ser Aldric Stonewall | Thornwatch | 60.2% | 51.7% | 14.8 | 6.3 | 45%–55% |
+| Ser Aldric Stonewall | Deathless Host | 52.6% | 57.1% | 18.0 | 9.7 | Review |
+| Ashcaller Grosh | Vanguard | 64.9% | 55.2% | 13.6 | 5.4 | 45%–55% |
+| Ashcaller Grosh | Raiders | 70.8% | 52.5% | 13.7 | 5.0 | 45%–55% |
+| Ashcaller Grosh | Tunnel Rats | 74.1% | 52.7% | 15.8 | 7.9 | 45%–55% |
+| Ashcaller Grosh | Wild Hunt | 68.8% | 54.2% | 14.3 | 5.9 | Review |
+| Ashcaller Grosh | Thornwatch | 63.8% | 49.6% | 14.0 | 5.3 | Review |
+| Ashcaller Grosh | Deathless Host | 60.2% | 59.6% | 15.4 | 7.3 | 45%–55% |
+| Grix Ratwhistle | Vanguard | 67.5% | 50.0% | 15.1 | 6.9 | 45%–55% |
+| Grix Ratwhistle | Raiders | 67.8% | 47.0% | 14.4 | 6.1 | 45%–55% |
+| Grix Ratwhistle | Tunnel Rats | 70.7% | 45.8% | 16.7 | 8.8 | 45%–55% |
+| Grix Ratwhistle | Wild Hunt | 61.3% | 46.5% | 15.9 | 7.6 | 45%–55% |
+| Grix Ratwhistle | Thornwatch | 62.4% | 46.5% | 14.7 | 6.5 | 45%–55% |
+| Grix Ratwhistle | Deathless Host | 66.1% | 52.1% | 17.9 | 9.7 | Review |
+| Gorehorn Red Maw | Vanguard | 41.9% | 53.8% | 14.3 | 5.5 | Review |
+| Gorehorn Red Maw | Raiders | 35.5% | 53.5% | 13.5 | 4.8 | Review |
+| Gorehorn Red Maw | Tunnel Rats | 35.4% | 54.4% | 16.2 | 7.4 | 45%–55% |
+| Gorehorn Red Maw | Wild Hunt | 34.3% | 55.1% | 16.3 | 6.9 | 45%–55% |
+| Gorehorn Red Maw | Thornwatch | 34.8% | 56.5% | 13.8 | 5.0 | 45%–55% |
+| Gorehorn Red Maw | Deathless Host | 27.9% | 54.2% | 17.5 | 7.8 | 45%–55% |
+| Warden Saelith | Vanguard | 53.7% | 53.2% | 15.2 | 6.8 | 45%–55% |
+| Warden Saelith | Raiders | 64.0% | 52.1% | 14.4 | 6.0 | 45%–55% |
+| Warden Saelith | Tunnel Rats | 58.0% | 48.8% | 17.9 | 9.9 | 45%–55% |
+| Warden Saelith | Wild Hunt | 56.3% | 51.0% | 17.4 | 8.9 | 45%–55% |
+| Warden Saelith | Thornwatch | 55.8% | 50.5% | 14.9 | 6.5 | 45%–55% |
+| Warden Saelith | Deathless Host | 51.0% | 53.0% | 18.8 | 10.3 | 45%–55% |
+| Pale Cantor Ysolde | Vanguard | 82.2% | 53.0% | 16.7 | 7.3 | Review |
+| Pale Cantor Ysolde | Raiders | 75.4% | 54.4% | 14.8 | 5.7 | 45%–55% |
+| Pale Cantor Ysolde | Tunnel Rats | 84.3% | 51.0% | 18.9 | 9.7 | 45%–55% |
+| Pale Cantor Ysolde | Wild Hunt | 69.8% | 55.1% | 19.9 | 10.4 | Review |
+| Pale Cantor Ysolde | Thornwatch | 73.4% | 53.6% | 15.9 | 6.6 | 45%–55% |
+| Pale Cantor Ysolde | Deathless Host | 72.2% | 55.9% | 20.7 | 11.2 | Review |
 
 The table shows each pair one time. The reverse row has the other win rate (100% minus this one) and the No Ready value of the other Archetype. The 36 rows at the end are the Specialist Decks of issue [#110](https://github.com/rifandani/heynbord/issues/110) (2.4): each Specialist Deck plays the 6 Main Archetypes, and its row gives the win rate of the Specialist Deck, so these pairs are shown from the Specialist Deck side. They are a separate run at 1000 seeds. The table rounds each win rate to 0.1%. Thus a reverse win rate can be 0.1 percentage points different from 100% minus this one. The results come from `bun scripts/simulate.ts 1000 --check` in `packages/rules` on 2026-10-15, after the rule for Ranged Unit Movement and the Raiders and Tunnel Rats lists of issue [#96](https://github.com/rifandani/heynbord/issues/96) (2.3). Each of the 15 pairs of the 6 Main Archetypes is in 45% to 55%, and the check passes. Before, the results came from the run after the enemy AI started to give a value to Sabotage, Hobble and Last Breath (issue [#84](https://github.com/rifandani/heynbord/issues/84), GDD 9). The rest of this paragraph is about that run. Each of the 15 pairs of the 6 Main Archetypes is in 45% to 55%, and the check passes. The Main pairs without Tunnel Rats did not change. Tunnel Rats now wins 51.0% against Vanguard (50.5% before #84), 50.0% against Raiders (48.7%), 53.3% against Wild Hunt (54.0%), 51.8% against Thornwatch (49.7%) and 54.0% against Deathless Host (54.7%). Some rows of the diagnostic Decks also changed. Those rows were already out of date before #84: the AI change does not change them. 3 Main pairs are within 1 point of an edge: Wild Hunt against Vanguard and against Raiders, and Tunnel Rats against Deathless Host. The text that follows in this paragraph is from 2026-10-14, after the Feral Creature Card tuning of issue [#80](https://github.com/rifandani/heynbord/issues/80) (3.1). Then the rows without Wild Hunt did not change, and 4 pairs were within 1 point of an edge. With 3000 seeds: Wild Hunt wins 52.5% against Vanguard (54.4% with 1000 seeds), 43.7% against Raiders (45.5%) and 45.4% against Tunnel Rats (46.0%). Tunnel Rats wins 54.8% against Deathless Host (54.7%). The 3000-seed result does not decide the gate. Before #80, Wild Hunt was a diagnostic Deck, and it won 64.7% against Vanguard, 42.6% against Raiders, 59.6% against Tunnel Rats, 62.6% against Thornwatch and 46.9% against Deathless Host. The other results of this table came from the promotion of Deathless Host, Tunnel Rats and Thornwatch (issue #68, 2.3). After the re-fit of Vanguard and Raiders (issue #67), and before #68, Vanguard also won 50.0% against Raiders. With the old Skill Cards, after the Power Budget of Skill Cards (#50), Vanguard won 54.3%. Before #50, after the balance pass of [ADR-0029](../adr/0029-keywords-set-speed-and-range-and-there-are-no-roles.md), it won 56.5%. Before #68, with their old Skill Cards: Thornwatch won 57.9% against Vanguard and 49.3% against Raiders. Deathless Host won 57.3% and 52.5%. Tunnel Rats won 47.4% and 44.9%. Wild Hunt won 61.7% and 50.5%. The findings below this paragraph are from before 2026-10-14, unless they give another date. Before, the results came from `bun run sim matchup 1000` on 2026-10-11, after the re-tune of the Skill Cards with the swap rule (issue #56, 3.1 and 3.3). Then Vanguard won 48.9% against Raiders.
 
@@ -471,6 +471,7 @@ Wild Hunt and Tunnel Rats are almost the same as before the change. Before it, W
 | 2026-11-01 | The fitted table replaces the first fit in `BASE_RANK_BUDGET_BONUS` (ADR-0055): Common ×1.0, Uncommon ×1.25, Rare ×1.4463, Epic ×1.6529 and Legendary ×1.7. The fit script proves it is the smallest table that lets every Creature Card meet the ±10% band and the pairwise rule. The full card rebalance was tried and reverted: it moves the 15 Main pairs out of 45%–55% and hundreds of campaign rows, because single cards such as Warchief Grukka in Stage 2-10 become unbounded. No card, Archetype, Stage, Dungeon or Floor changes. The 100 old lines stay as written exceptions. | The simulation gate wins over the content test (GDD 13). The fitted table is the correct target for the next tuning pass. The first fit is lower than the fitted table for Uncommon, Rare and Epic; the fitted table is the smallest one that the pairwise rule allows. The existing `rules:sim:check` result is unchanged, and the exceptions are in [ADR-0055](../adr/0055-a-higher-base-rank-gives-a-power-budget-bonus.md) and `POWER_BUDGET_EXCEPTIONS`. |
 | 2026-11-03 | The full Base Rank rebalance of issue [#189](https://github.com/rifandani/heynbord/issues/189) applies the fitted table of [ADR-0055](../adr/0055-a-higher-base-rank-gives-a-power-budget-bonus.md) to every card: all 136 Creature Cards and Skill Cards use the Power Budget of their Base Rank, and `POWER_BUDGET_EXCEPTIONS` is empty. The 6 Main Archetype Decks get new lists at their Base Rank: Vanguard 14 cards / Countdown 34, Raiders 13 / 34, Deathless Host 14 / 29, Tunnel Rats 14 / 35, Thornwatch 13 / 33 and Wild Hunt 12 / 32 (2). The Raiders Starter Deck changes to 1 Badland Runt and 2 Howling Chargers, Countdown 25, so the 2 Starter Decks gain the same from the rebalance. The Stages, the Dungeons and the Floors are retuned in [14 — Campaign Stages](./14-campaign-stages.md). | The 2026-11-01 rows deferred the rebalance, because the new card lines move the Matchups and the campaign. This pass keeps the simulation gate first: the 15 Main pairs are in 45% to 55% at 1000 seeds, and each Stage, Dungeon and Floor row is on target. The nearest rows to an edge are Tunnel Rats against Vanguard (53.8%) and Vanguard against Tunnel Rats (46.3%). The Specialist Decks and the diagnostic Decks do not gate release (1, 2.4). |
 | 2026-11-05 | Fireball changes to 3/4/5/6/7, Frost Bolt to 5/6/7/8/10, Frost Shards to 2/3/4/5/6 and Spark to 2/3/4/5/6 (issue [#192](https://github.com/rifandani/heynbord/issues/192), [ADR-0057](../adr/0057-each-combine-of-a-skill-card-changes-its-effect.md)). `POWER_BUDGET_EXCEPTIONS` contains only `mage.fireball`, and Frost Shards is a nearest-step card. Stages 1-9, 2-10, 3-3 and 3-4 change ([14 — Campaign Stages](./14-campaign-stages.md)). No Archetype or Starter Deck changes. | Each Combine of a Skill Card must change its effect. A higher Fireball line fails the pairwise rule of ADR-0055, so Fireball goes down at Common. `sim:check` has 0 misses at 1000 seeds. The swap report has the same pass and fail lists as before. Fireball still fails it: −6.7 / −9.8 before, −10.0 / −9.6 now. |
+| 2026-11-10 | Bristleback Boar 3/6 → 3/3 with Countdown 2 → 1, and 5 HP at Rare (power 14, budget 13, +7.7%). Bramble Duelist 5/5 → 5/4 with Countdown 2 → 1 (power 14, budget 13, +7.7%). Wild Hunt: a third Bristleback Boar (C) replaces Blessing of Light (C), and a third Frostfang Lynx (C) comes in. 13 cards, Countdown 32. Thornwatch: a second Mosspitcher Lookout (C) replaces Warning Shot (C), Hunter's Focus (R) replaces Rootbound Guard (C), and a third Bramble Duelist (C) comes in. 14 cards, Countdown 33. The enemy Decks of 13 Stages, Dungeon 3 and Floor template 5 change too ([14 — Campaign Stages](./14-campaign-stages.md)). | The designer asked for both cards at Countdown 1. A Countdown 1 Common has a budget of 13, so both cards lost power. With no Deck change, Wild Hunt won 42% to 45% against 4 Main Archetypes, and Thornwatch won 37% against Vanguard. A search of each single-card change (300 seeds, then 1000) selected the two Decks. Thornwatch with Duelist 4/6 was also near the target, but 5/4 keeps the card concept: high Attack and low HP. `bun rules:sim:check` passes: Wild Hunt 54.7% / 46.5% / 52.3% / 47.0% / 47.3% against Vanguard, Raiders, Tunnel Rats, Thornwatch and Deathless Host; Thornwatch 49.8% / 50.8% / 54.3% / 52.9% / 51.1% against Vanguard, Raiders, Tunnel Rats, Wild Hunt and Deathless Host. |
 
 **2026-10-21 Class change.** Gorehorn Red Maw is now a Warrior Specialist. Its Deck keeps the Wild Hunt creatures and uses Shield Wall, War Drums and Call to Arms. The 2.4 matchup results use this Deck.
 

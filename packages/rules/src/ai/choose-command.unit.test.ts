@@ -1379,7 +1379,7 @@ const hobbleChoice = (
 describe("chooseCommand: Goblin Keywords (GDD 9, issue #84)", () => {
   it("gives Sabotage more value when the enemy Hand has a card that is Ready now or in the next Turn", () => {
     const cards = [
-      ["elf.brambleDuelist", 0, "uncommon"],
+      ["elf.brambleDuelist", 0, "rare"],
       ["goblin.tunnelSaboteur", 0],
     ] as const;
     // No enemy card: Sabotage does nothing, and the Bramble Duelist has more value.
