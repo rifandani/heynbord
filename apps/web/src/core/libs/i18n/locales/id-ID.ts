@@ -2428,7 +2428,7 @@ export default {
   },
   keywordRules: {
     bleed:
-      "Unit musuh yang diserangnya mendapat setengah dari tiap penyembuhan, dibulatkan ke bawah, selama {value} Giliran. Balas tidak menerapkan Pendarahan.",
+      "Unit musuh yang diserangnya mendapat setengah dari tiap penyembuhan, dibulatkan ke bawah, selama {turns}. Balas tidak menerapkan Pendarahan.",
     bolt: "Pada tiap Fase Awal-mu, Unit ini memberi {value} damage sesuai Tipe Damage-nya ke Unit musuh acak atau Pahlawan musuh.",
     bulwark: "Mengurangi damage Fisik ke Unit ini sebesar {value}.",
     charge: "+{value} Kecepatan pada Giliran saat Unit ini dipanggil.",
@@ -2455,9 +2455,9 @@ export default {
     heroic:
       "Setelah Unit ini menyerang Unit musuh, ia mendapat +{value} Serangan.",
     hobble:
-      "Unit musuh yang diserangnya punya Kecepatan maksimum 1 selama {value} Giliran. Balas tidak menerapkan Pincang.",
+      "Unit musuh yang diserangnya punya Kecepatan maksimum 1 selama {turns}. Balas tidak menerapkan Pincang.",
     knockback:
-      "Mendorong Unit musuh yang diserangnya {value} Petak ke belakang. Balas tidak menerapkan Hentakan.",
+      "Mendorong Unit musuh yang diserangnya {squares} ke belakang. Balas tidak menerapkan Hentakan.",
     lastBreath:
       "Saat Unit ini meninggalkan Papan, ia memberi {value} damage ke Unit musuh terdekat di depannya.",
     pivot:

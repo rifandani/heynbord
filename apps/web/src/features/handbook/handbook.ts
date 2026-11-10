@@ -56,6 +56,7 @@ import {
 import type { Keyword, TextRef } from "@/features/battle/card-text";
 import {
   FLAG_KEYWORDS,
+  keywordRuleArgs,
   STATUS_TEXT,
   TOKEN_KEYWORDS,
   tokenNameKey,
@@ -439,14 +440,19 @@ const keywordEntry = (keyword: Keyword): Entry => {
       seeAlso: [],
     };
   }
-  const valued = VALUE_KEYWORDS.some((name) => name === keyword);
-  const args = valued ? { value: N } : undefined;
+  const valueKeyword = VALUE_KEYWORDS.find((name) => name === keyword);
   return {
     id: keywordEntryId(keyword),
     chapter: "keywords",
-    name: { key: `keywords.${keyword}`, args },
-    body: [{ key: `keywordRules.${keyword}`, args }, ...plateLine(keyword)],
-    value: valued
+    name: { key: `keywords.${keyword}`, args: valueKeyword && { value: N } },
+    body: [
+      {
+        key: `keywordRules.${keyword}`,
+        args: valueKeyword && keywordRuleArgs(valueKeyword, N),
+      },
+      ...plateLine(keyword),
+    ],
+    value: valueKeyword
       ? RANK_TABLE_KEYWORDS.has(keyword)
         ? "rankTable"
         : "card"

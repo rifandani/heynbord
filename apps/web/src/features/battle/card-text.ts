@@ -111,6 +111,41 @@ export const KEYWORDS: readonly Keyword[] = [
   ...FLAG_KEYWORDS,
 ];
 
+/**
+ * A number with its noun, in the singular for 1: "1 Square", "3 Squares". A
+ * placeholder such as the Handbook N is not 1, so it gets the plural.
+ */
+const counted = (
+  noun: "square" | "enemyTurn" | "turn",
+  value: number | TextRef
+): TextRef => ({
+  key: `effects.counts.${noun}${value === 1 ? "One" : "Other"}`,
+  args: { value },
+});
+
+/**
+ * The values of the rule of a value Keyword. Bleed and Hobble count Turns and
+ * Knockback counts Squares, so their rule gets the counted noun. The Handbook
+ * gives a placeholder for the value.
+ */
+export const keywordRuleArgs = (
+  keyword: (typeof VALUE_KEYWORDS)[number],
+  value: number | TextRef
+): NonNullable<TextRef["args"]> => {
+  switch (keyword) {
+    case "bleed":
+    case "hobble": {
+      return { turns: counted("turn", value) };
+    }
+    case "knockback": {
+      return { squares: counted("square", value) };
+    }
+    default: {
+      return { value };
+    }
+  }
+};
+
 /** The text of one flag Keyword (GDD 5.4). */
 const flagKeywordText = (
   name: (typeof FLAG_KEYWORDS)[number]
@@ -136,7 +171,10 @@ const unitKeywords = (keywords: Keywords, rank: RankId): KeywordText[] => {
       refs.push({
         keyword: name,
         name: { key: `keywords.${name}`, args: { value } },
-        rule: { key: `keywordRules.${name}`, args: { value } },
+        rule: {
+          key: `keywordRules.${name}`,
+          args: keywordRuleArgs(name, value),
+        },
       });
     }
   }
@@ -155,15 +193,6 @@ const unitKeywords = (keywords: Keywords, rank: RankId): KeywordText[] => {
   }
   return refs;
 };
-
-/** A number with its noun, in the singular for 1: "1 Square", "3 Squares". */
-const counted = (
-  noun: "square" | "enemyTurn" | "turn",
-  value: number
-): TextRef => ({
-  key: `effects.counts.${noun}${value === 1 ? "One" : "Other"}`,
-  args: { value },
-});
 
 /**
  * The first sentence of a Skill Card that hits one enemy Unit, with the Holy

@@ -2382,7 +2382,7 @@ export default {
   },
   keywordRules: {
     bleed:
-      "The enemy Unit it hits gets half of each heal, rounded down, for {value} Turns. Retaliate does not apply Bleed.",
+      "The enemy Unit it hits gets half of each heal, rounded down, for {turns}. Retaliate does not apply Bleed.",
     bolt: "In each of your Start Phases, this Unit deals {value} damage of its Damage Type to a random enemy Unit or Hero.",
     bulwark: "Reduces Physical damage to this Unit by {value}.",
     charge: "+{value} Speed in the Turn when you summon this Unit.",
@@ -2408,9 +2408,9 @@ export default {
       "Moves over all Units except enemy Flying Unit. It stops in an empty Square.",
     heroic: "After this Unit attacks an enemy Unit, it gets +{value} Attack.",
     hobble:
-      "The enemy Unit it hits has a maximum Speed of 1 for {value} Turns. Retaliate does not apply Hobble.",
+      "The enemy Unit it hits has a maximum Speed of 1 for {turns}. Retaliate does not apply Hobble.",
     knockback:
-      "Pushes the enemy Unit it hits {value} Squares back. Retaliate does not apply Knockback.",
+      "Pushes the enemy Unit it hits {squares} back. Retaliate does not apply Knockback.",
     lastBreath:
       "When this Unit leaves the Board, it deals {value} damage to the nearest enemy Unit ahead.",
     pivot:
