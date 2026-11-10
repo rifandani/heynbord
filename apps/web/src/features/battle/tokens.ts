@@ -489,3 +489,34 @@ export const VICTORY_SCRIM =
 /** The ring of light behind "Victory" when it stamps onto the result panel. */
 export const VICTORY_TITLE_BURST =
   "radial-gradient(circle, rgba(255, 215, 90, 0) 30%, rgba(255, 215, 90, 0.42) 48%, rgba(255, 236, 170, 0.18) 58%, rgba(255, 215, 90, 0) 70%)";
+
+// ------------------------------------------------------------ The draw flight
+
+/** The light on a card face while it turns face up: warm, like a candle on the gilt. */
+export const DRAW_TURN_LIGHT =
+  "linear-gradient(120deg, rgba(255, 244, 214, 0.1) 10%, rgba(255, 248, 228, 0.7) 48%, rgba(255, 244, 214, 0.12) 90%)";
+
+/**
+ * The shine that sweeps a card with Base Rank Epic or Legendary: a narrow
+ * white band with a rim of the Rank color (art direction 4.2).
+ */
+export const DRAW_SHINE = {
+  shine:
+    "linear-gradient(115deg, rgba(196, 140, 255, 0) 34%, rgba(205, 160, 255, 0.5) 43%, rgba(255, 252, 255, 0.95) 50%, rgba(205, 160, 255, 0.5) 57%, rgba(196, 140, 255, 0) 66%)",
+  radiant:
+    "linear-gradient(115deg, rgba(255, 196, 92, 0) 34%, rgba(255, 210, 120, 0.55) 43%, rgba(255, 253, 240, 0.97) 50%, rgba(255, 210, 120, 0.55) 57%, rgba(255, 196, 92, 0) 66%)",
+} as const;
+
+/** The light rays behind a Legendary card: 16 gold rays that fade out at the ends. */
+export const DRAW_RAYS =
+  "repeating-conic-gradient(from 0deg, rgba(255, 214, 128, 0.75) 0deg 4deg, rgba(255, 190, 90, 0.28) 7deg, rgba(255, 190, 90, 0) 11deg 22.5deg)";
+
+/** The soft gold heart of the Legendary rays, under the card. */
+export const DRAW_RAYS_CORE =
+  "radial-gradient(circle, rgba(255, 226, 150, 0.6) 0%, rgba(255, 180, 70, 0.25) 30%, rgba(255, 180, 70, 0) 62%)";
+
+/** A Legendary sparkle: the four-point star of the emblem, white with a gold glow. */
+export const DRAW_SPARKLE = {
+  fill: "#fffaf0",
+  glow: "drop-shadow(0 0 0.25em rgba(255, 196, 92, 0.95)) drop-shadow(0 0 0.6em rgba(255, 150, 40, 0.6))",
+} as const;

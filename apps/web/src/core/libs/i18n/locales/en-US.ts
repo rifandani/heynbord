@@ -92,6 +92,7 @@ export default {
     graveyardCount: "Graveyard: {count} cards",
     graveyardTop: "Graveyard: {count} cards. Last card: {name}",
     hand: "Hand",
+    handFull: "Hand full. No card drawn.",
     enemyHand: "Enemy Hand",
     ready: "Ready",
     countdown: "Countdown {value}",

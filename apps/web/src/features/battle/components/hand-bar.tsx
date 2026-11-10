@@ -9,6 +9,7 @@ import {
   GameButton,
   gameButtonStyles,
 } from "@/core/components/game/game-button";
+import { RANK_COLORS } from "@/core/components/game/tokens";
 import type { PlayingEvent } from "@/features/battle/battle-session";
 import type { BattleSpeed } from "@/features/battle/battle-timeline";
 import type {
@@ -30,6 +31,22 @@ import { BRONZE, CardFrame } from "@/features/battle/components/card-frame";
 import { GlyphIcon } from "@/features/battle/components/glyph-icon";
 import { GraveyardIcon } from "@/features/battle/components/graveyard-icon";
 import { HandCard } from "@/features/battle/components/hand-card";
+import type {
+  DrawFlair,
+  DrawTimeline,
+  MissTimeline,
+} from "@/features/battle/components/hand-draw";
+import {
+  cardFlair,
+  drawTimeline,
+  drawVars,
+  missesDraw,
+  missNudgeVars,
+  missTimeline,
+  missVars,
+  SPARKLES,
+  sparkDelay,
+} from "@/features/battle/components/hand-draw";
 import type { Drag } from "@/features/battle/components/hand-input";
 import {
   activeDragIndex,
@@ -42,6 +59,11 @@ import {
 import { scenePicker } from "@/features/battle/scene/scene-picker";
 import {
   DARK_PLATE,
+  DRAW_RAYS,
+  DRAW_RAYS_CORE,
+  DRAW_SHINE,
+  DRAW_SPARKLE,
+  DRAW_TURN_LIGHT,
   DROP_ICON_1_SOFT,
   HAND_BAR_GRAIN,
   HAND_BAR_RULE,
@@ -124,6 +146,9 @@ const SLOT_PITCH_EM = 9.6;
 /** At speed ×1, a card drops onto the Graveyard Pile this long. */
 const DROP_MS = 360;
 
+/** At speed ×1, the Deck Pile sinks this long when it gives a card. */
+const DECK_GIVE_MS = 260;
+
 /**
  * The count of a pile: a round dark plate with a bronze rim. It sits on the
  * gap between the pile and the Hand Slots.
@@ -131,13 +156,17 @@ const DROP_MS = 360;
 const PileBadge = ({
   count,
   side,
+  raised = false,
 }: {
   readonly count: number;
   readonly side: "left" | "right";
+  /** The badge stays above a card that moves over the pile. */
+  readonly raised?: boolean;
 }) => (
   <span
     className={cn(
-      "border-bronze-rim text-cream absolute top-1/2 z-10 flex size-[2.6em] -translate-y-1/2 items-center justify-center rounded-full border-[0.18em]",
+      "border-bronze-rim text-cream absolute top-1/2 flex size-[2.6em] -translate-y-1/2 items-center justify-center rounded-full border-[0.18em]",
+      raised ? "z-30" : "z-10",
       side === "right" ? "-right-[1.3em]" : "-left-[1.3em]"
     )}
     style={{ background: DARK_PLATE, boxShadow: SHADOW_PILE }}
@@ -167,8 +196,78 @@ const PileEdges = ({ count }: { readonly count: number }) => (
   </>
 );
 
+/** A missed draw while it plays (`hand-draw.ts`). `id` is new for each one. */
+interface DrawMiss {
+  readonly id: number;
+  readonly timeline: MissTimeline;
+}
+
+/**
+ * The missed draw. It starts in the same render as the `CountdownsTicked`
+ * event before the draw that does not occur. Like the draw flight, it has
+ * its own clock: it can play on after the event.
+ */
+const useDrawMiss = (
+  playing: PlayingEvent | null,
+  handSize: number,
+  deck: number,
+  speed: BattleSpeed
+) => {
+  const [miss, setMiss] = useState<DrawMiss | null>(null);
+  // The event, not `playing`: a speed change makes a new `playing`.
+  const event = playing?.event ?? null;
+  const [seenEvent, setSeenEvent] = useState(event);
+  if (event !== seenEvent) {
+    setSeenEvent(event);
+    if (event && missesDraw(event, handSize, deck)) {
+      setMiss({ id: (miss?.id ?? 0) + 1, timeline: missTimeline(speed) });
+    }
+  }
+  useEffect(() => {
+    if (!miss) {
+      return;
+    }
+    const timer = window.setTimeout(() => setMiss(null), miss.timeline.total);
+    return () => window.clearTimeout(timer);
+  }, [miss]);
+  return miss;
+};
+
+/**
+ * The plate of the missed draw, above the Deck Pile. The paragraph is always
+ * there, so a screen reader also reads the text when it comes.
+ */
+const MissPlate = ({ miss }: { readonly miss: DrawMiss | null }) => {
+  const { tr } = useGameText();
+  return (
+    <p
+      className="pointer-events-none absolute bottom-full left-0 z-30 mb-[2.8em]"
+      aria-live="polite"
+      data-testid="hand-full"
+    >
+      {miss ? (
+        <span
+          key={miss.id}
+          className="hand-miss-plate bg-night-plate/90 border-bronze-rim text-cream block origin-bottom-left rounded border px-2 py-0.5 text-xs font-bold whitespace-nowrap"
+        >
+          {tr("battle.handFull")}
+        </span>
+      ) : null}
+    </p>
+  );
+};
+
 /** The Deck Pile: Card Backs and the number of cards. It never shows which cards they are. */
-const DeckPile = ({ count }: { readonly count: number }) => {
+const DeckPile = ({
+  count,
+  speed,
+  miss,
+}: {
+  readonly count: number;
+  readonly speed: BattleSpeed;
+  /** The missed draw: the top card goes to the full Hand and comes back. */
+  readonly miss: DrawMiss | null;
+}) => {
   const { tr } = useGameText();
   const label = tr("battle.deckCount", { count });
   return (
@@ -184,10 +283,34 @@ const DeckPile = ({ count }: { readonly count: number }) => {
       ) : (
         <>
           <PileEdges count={count} />
-          <CardBack className="relative" />
+          {/* A new key for each draw replays the sink. */}
+          <span
+            key={count}
+            className="hand-draw-deck relative block"
+            // SAFETY: a CSS custom property for the keyframes. React's
+            // `CSSProperties` does not model custom properties.
+            style={
+              { "--deck-give": `${DECK_GIVE_MS / speed}ms` } as CSSProperties
+            }
+          >
+            {/* The next card of the Deck shows while the top card is away. */}
+            {miss && count > 1 ? (
+              <span className="absolute inset-0">
+                <CardBack />
+              </span>
+            ) : null}
+            {/* A new key for each missed draw replays the refusal. */}
+            <span
+              key={miss?.id ?? 0}
+              className={cn("block", miss && "hand-miss-card")}
+            >
+              <CardBack />
+            </span>
+          </span>
         </>
       )}
-      <PileBadge count={count} side="right" />
+      <PileBadge count={count} side="right" raised={miss !== null} />
+      <MissPlate miss={miss} />
     </div>
   );
 };
@@ -322,11 +445,7 @@ const HandHint = ({
   );
 };
 
-/**
- * One Hand Slot with a card. A card that the player cannot see shows nothing.
- * While its `CardDrawn` event plays, the card flies in from the Deck Pile. The
- * flight takes the time of the event, so it ends before the class goes away.
- */
+/** One Hand Slot with a card. A card that the player cannot see shows nothing. */
 const shownCard = (
   card: HandCardView
 ): card is HandCardView & {
@@ -334,32 +453,131 @@ const shownCard = (
   readonly rank: NonNullable<HandCardView["rank"]>;
 } => Boolean(card.cardId && card.rank);
 
-const DRAW_CLASS =
-  "animate-[hand-draw_var(--draw-ms)_cubic-bezier(0.2,0.8,0.2,1)_both] motion-reduce:animate-none";
+/** The distance from the Deck Pile to Hand Slot `index`, in `em` (a negative X). */
+const drawFrom = (index: number) => -(index * SLOT_PITCH_EM + 9 + PILE_GAP_EM);
 
-const drawMotion = (drawMs: number | null) => drawMs !== null && DRAW_CLASS;
+interface Flight {
+  readonly flair: DrawFlair;
+  readonly timeline: DrawTimeline;
+}
 
-const drawStyle = (
-  index: number,
-  drawMs: number | null
-): CSSProperties | undefined => {
-  if (drawMs === null) {
-    return undefined;
+const startFlight = (
+  cardId: string | null | undefined,
+  speed: BattleSpeed
+): Flight | null => {
+  if (!cardId) {
+    return null;
   }
-  // SAFETY: CSS custom properties for the keyframes. React's
-  // `CSSProperties` does not model custom properties.
-  return {
-    "--draw-from": `${-(index * SLOT_PITCH_EM + 9 + PILE_GAP_EM)}em`,
-    "--draw-ms": `${drawMs}ms`,
-  } as CSSProperties;
+  const flair = cardFlair(cardId);
+  return { flair, timeline: drawTimeline(flair, speed) };
 };
 
+/**
+ * The draw flight of a Hand Card (`hand-draw.ts`). It starts in the same
+ * render as the `CardDrawn` event, so the card never shows in its Hand Slot
+ * before it flies. It has its own clock: it can play on after the event.
+ */
+const useDrawFlight = (
+  drawMs: number | null,
+  cardId: string | null | undefined,
+  speed: BattleSpeed
+) => {
+  const [flight, setFlight] = useState(() =>
+    drawMs === null ? null : startFlight(cardId, speed)
+  );
+  const [seenDraw, setSeenDraw] = useState(drawMs);
+  if (drawMs !== seenDraw) {
+    setSeenDraw(drawMs);
+    if (drawMs !== null) {
+      setFlight(startFlight(cardId, speed));
+    }
+  }
+  useEffect(() => {
+    if (!flight) {
+      return;
+    }
+    const timer = window.setTimeout(
+      () => setFlight(null),
+      flight.timeline.total
+    );
+    return () => window.clearTimeout(timer);
+  }, [flight]);
+  return flight;
+};
+
+/** The four-point star of the Heynbord emblem, made even, in a 20 × 20 box. */
+const SPARKLE_PATH =
+  "M0 -10 Q1.4 -1.4 10 0 Q1.4 1.4 0 10 Q-1.4 1.4 -10 0 Q-1.4 -1.4 0 -10 Z";
+
+/** Base Rank Legendary: the gold rays behind the card. */
+const DrawRays = () => (
+  <span
+    className="hand-draw-rays"
+    style={{ background: `${DRAW_RAYS_CORE}, ${DRAW_RAYS}` }}
+    aria-hidden
+  />
+);
+
+/** Base Rank Legendary: the sparkles round the card. */
+const DrawSparkles = ({ timeline }: { readonly timeline: DrawTimeline }) =>
+  SPARKLES.map((sparkle, index) => (
+    <svg
+      key={`${sparkle.x}:${sparkle.y}`}
+      viewBox="-10 -10 20 20"
+      className="hand-draw-spark"
+      // SAFETY: a CSS custom property for the keyframes. React's
+      // `CSSProperties` does not model custom properties.
+      style={
+        {
+          left: `${sparkle.x - sparkle.size / 2}em`,
+          top: `${sparkle.y - sparkle.size / 2}em`,
+          width: `${sparkle.size}em`,
+          height: `${sparkle.size}em`,
+          filter: DRAW_SPARKLE.glow,
+          "--spark-delay": sparkDelay(timeline, index),
+        } as CSSProperties
+      }
+      aria-hidden
+    >
+      <path d={SPARKLE_PATH} fill={DRAW_SPARKLE.fill} />
+    </svg>
+  ));
+
+/**
+ * The parts of the turn other than the face: the light on the face as it
+ * comes up, the shine of Base Rank Epic and Legendary, and the Card Back on
+ * the rear.
+ */
+const DrawTurnParts = ({ flair }: { readonly flair: DrawFlair }) => (
+  <>
+    <span
+      className="hand-draw-light"
+      style={{ background: DRAW_TURN_LIGHT }}
+      aria-hidden
+    />
+    {flair === "plain" ? null : (
+      <span className="hand-draw-shine" aria-hidden>
+        <span
+          className="hand-draw-shine-band"
+          style={{ background: DRAW_SHINE[flair] }}
+        />
+      </span>
+    )}
+    <CardBack className="hand-draw-back" />
+  </>
+);
+
 const dimmedCard = (dimmed: boolean) => dimmed && "saturate-0";
+
+const nudgeVars = (miss: DrawMiss | null, index: number) =>
+  miss ? missNudgeVars(miss.timeline, index) : undefined;
 
 const HandSlot = ({
   card,
   index,
   drawMs,
+  miss,
+  speed,
   selected,
   dimmed,
   battle,
@@ -373,6 +591,9 @@ const HandSlot = ({
   readonly index: number;
   /** The time of the `CardDrawn` event of this card, while it plays. */
   readonly drawMs: number | null;
+  /** The missed draw: the card moves a little when the Deck card hits the Hand. */
+  readonly miss: DrawMiss | null;
+  readonly speed: BattleSpeed;
   readonly selected: boolean;
   readonly dimmed: boolean;
   readonly battle: Battle;
@@ -382,48 +603,66 @@ const HandSlot = ({
   readonly cancelHold: () => void;
   readonly onDragStart: (drag: Drag) => void;
 }) => {
+  const flight = useDrawFlight(drawMs, card.cardId, speed);
   if (!shownCard(card)) {
     return null;
   }
   const forget = () =>
     setInspected((current) => (current === index ? null : current));
+  const radiant = flight?.flair === "radiant";
+  const nudge = flight ? null : miss;
   return (
     <li
-      className={cn("shrink-0", drawMotion(drawMs))}
-      // SAFETY: CSS custom properties for the keyframes. React's
-      // `CSSProperties` does not model custom properties.
-      style={drawStyle(index, drawMs)}
+      className={cn(
+        "shrink-0",
+        flight && "hand-draw",
+        nudge && "hand-miss-nudge"
+      )}
+      style={
+        flight
+          ? drawVars(flight.timeline, drawFrom(index), RANK_COLORS[card.rank])
+          : nudgeVars(nudge, index)
+      }
+      data-drawing={flight ? flight.flair : undefined}
     >
-      <HandCard
-        cardId={card.cardId}
-        rank={card.rank}
-        countdown={card.countdown}
-        selected={selected}
-        blocked={card.blocked}
-        data-testid={`hand-card-${index}`}
-        className={cn(dimmedCard(dimmed))}
-        onClick={(event) => onPress(index, event.detail === 0)}
-        onPointerDown={(event) => {
-          if (event.pointerType === "touch") {
-            holdToInspect(() => setInspected(index));
-          }
-          if (card.countdown === 0 && !card.blocked && battle.canAct) {
-            onDragStart(startDrag(index, event.clientX, event.clientY));
-          }
-        }}
-        onPointerUp={cancelHold}
-        onPointerEnter={(event) => {
-          if (event.pointerType === "mouse") {
-            setInspected(index);
-          }
-        }}
-        onPointerLeave={() => {
-          cancelHold();
-          forget();
-        }}
-        onFocus={() => setInspected(index)}
-        onBlur={forget}
-      />
+      {flight ? <span className="hand-draw-land" aria-hidden /> : null}
+      {radiant ? <DrawRays /> : null}
+      <div className={cn(flight && "hand-draw-lift")}>
+        <div className={cn(flight && "hand-draw-turn")}>
+          <HandCard
+            cardId={card.cardId}
+            rank={card.rank}
+            countdown={card.countdown}
+            selected={selected}
+            blocked={card.blocked}
+            data-testid={`hand-card-${index}`}
+            className={cn(dimmedCard(dimmed), flight && "hand-draw-face")}
+            onClick={(event) => onPress(index, event.detail === 0)}
+            onPointerDown={(event) => {
+              if (event.pointerType === "touch") {
+                holdToInspect(() => setInspected(index));
+              }
+              if (card.countdown === 0 && !card.blocked && battle.canAct) {
+                onDragStart(startDrag(index, event.clientX, event.clientY));
+              }
+            }}
+            onPointerUp={cancelHold}
+            onPointerEnter={(event) => {
+              if (event.pointerType === "mouse") {
+                setInspected(index);
+              }
+            }}
+            onPointerLeave={() => {
+              cancelHold();
+              forget();
+            }}
+            onFocus={() => setInspected(index)}
+            onBlur={forget}
+          />
+          {flight ? <DrawTurnParts flair={flight.flair} /> : null}
+        </div>
+      </div>
+      {flight && radiant ? <DrawSparkles timeline={flight.timeline} /> : null}
     </li>
   );
 };
@@ -521,9 +760,12 @@ const DragGhost = ({
 };
 
 /** A bronze line between a pile and the Hand Slots. */
-const PileDivider = () => (
+const PileDivider = ({ flash }: { readonly flash?: number }) => (
   <span
-    className="w-[0.16em] shrink-0 self-stretch rounded-full"
+    className={cn(
+      "w-[0.16em] shrink-0 self-stretch rounded-full",
+      flash && "hand-miss-rule"
+    )}
     style={{
       marginInline: `${(PILE_GAP_EM - 0.16) / 2}em`,
       background: HAND_BAR_RULE,
@@ -573,10 +815,16 @@ export const HandBar = ({ battle }: { readonly battle: Battle }) => {
   // Only one Card Details shows at a time: those of a Unit come first.
   const unitInspected = useAtomValue(detailsUnitAtom) !== null;
   const { session, selected, targets } = battle;
-  if (!session) {
+  const player = session ? heroOf(session.view, "player") : null;
+  const miss = useDrawMiss(
+    session?.current ?? null,
+    player?.hand.length ?? 0,
+    player?.deck ?? 0,
+    battle.speed
+  );
+  if (!session || !player) {
     return null;
   }
-  const player = heroOf(session.view, "player");
   const { hand } = player;
   const dragIndex = activeDragIndex(drag);
   const playing = session.current;
@@ -622,11 +870,14 @@ export const HandBar = ({ battle }: { readonly battle: Battle }) => {
           borderColor: TRAY_EDGE,
           borderTopColor: "var(--color-bronze)",
           boxShadow: HAND_BAR_SHADOW,
+          ...(miss ? missVars(miss.timeline) : null),
         }}
+        data-draw-missed={miss ? "" : undefined}
         data-testid="hand-bar"
       >
-        <DeckPile count={player.deck} />
-        <PileDivider />
+        <DeckPile count={player.deck} speed={battle.speed} miss={miss} />
+        {/* A new key for each missed draw replays the flash. */}
+        <PileDivider key={miss?.id ?? 0} flash={miss?.id} />
 
         <div className="relative flex flex-col items-center">
           <div className="pointer-events-none absolute bottom-full left-1/2 mb-[2em] flex -translate-x-1/2 flex-col items-center gap-3">
@@ -658,6 +909,8 @@ export const HandBar = ({ battle }: { readonly battle: Battle }) => {
                 card={card}
                 index={index}
                 drawMs={slotDrawMs(playing, card, drawingId)}
+                miss={miss}
+                speed={battle.speed}
                 selected={selected === index}
                 dimmed={dragIndex === index}
                 battle={battle}

@@ -290,15 +290,368 @@ html[data-reduced-motion="true"] {
   --radius-card-window: 0.55em;
 }
 
-/* The Hand Bar motion: a drawn card flies from the Deck Pile to its Hand Slot. */
-@keyframes hand-draw {
+/* The Hand Bar motion: the draw flight (`hand-draw.ts`). A drawn card leaves
+   the Deck Pile face down, arcs over the Hand, turns face up at the top of the
+   arc and lands in its Hand Slot. The Hand Slot moves along the bar
+   (`hand-draw`), the lift makes the arc (`hand-draw-lift`), and the turn shows
+   the face (`hand-draw-turn`). */
+.hand-draw {
+  position: relative;
+  z-index: 10;
+  animation: hand-draw-x var(--draw-flight) cubic-bezier(0.35, 0, 0.15, 1) both;
+}
+
+.hand-draw-lift {
+  perspective: 60em;
+  animation: hand-draw-lift var(--draw-flight) linear both;
+}
+
+.hand-draw-turn {
+  position: relative;
+  transform-style: preserve-3d;
+  animation: hand-draw-turn var(--draw-flip) cubic-bezier(0.5, 0, 0.25, 1)
+    var(--draw-flip-at) both;
+}
+
+/* The face and its lights are on the front of the turn; the Card Back is on
+   its rear. */
+.hand-draw-face {
+  backface-visibility: hidden;
+}
+
+.hand-draw-back {
+  position: absolute;
+  inset: 0 auto auto 0;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+}
+
+.hand-draw-light {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-card);
+  pointer-events: none;
+  backface-visibility: hidden;
+  animation: hand-draw-light var(--draw-flip) linear var(--draw-flip-at) both;
+}
+
+/* Base Rank Epic and Legendary: one band of light sweeps the face. */
+.hand-draw-shine {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  pointer-events: none;
+  backface-visibility: hidden;
+}
+
+.hand-draw-shine-band {
+  position: absolute;
+  inset: -10% -60%;
+  animation: hand-draw-shine var(--draw-shine) cubic-bezier(0.45, 0, 0.25, 1)
+    var(--draw-shine-at) both;
+}
+
+/* The light of the Rank color on the tray, when the card lands. */
+.hand-draw-land {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-card);
+  pointer-events: none;
+  box-shadow:
+    0 0.6em 1.8em 0.2em var(--draw-rank),
+    0 0 0 0.16em var(--draw-rank);
+  animation: hand-draw-land var(--draw-land) cubic-bezier(0.16, 1, 0.3, 1)
+    var(--draw-land-at) both;
+}
+
+/* Base Rank Legendary: gold rays that turn behind the card. */
+.hand-draw-rays {
+  position: absolute;
+  top: calc(50% - 13em);
+  left: calc(50% - 13em);
+  width: 26em;
+  height: 26em;
+  border-radius: 50%;
+  pointer-events: none;
+  mask-image: radial-gradient(circle, #000 12%, transparent 64%);
+  animation: hand-draw-rays var(--draw-rays) cubic-bezier(0.16, 1, 0.3, 1)
+    var(--draw-rays-at) both;
+}
+
+/* Base Rank Legendary: four-point stars that flash round the card. */
+.hand-draw-spark {
+  position: absolute;
+  pointer-events: none;
+  animation: hand-draw-spark var(--draw-spark) cubic-bezier(0.2, 0.8, 0.2, 1)
+    var(--spark-delay) both;
+}
+
+/* The Deck Pile sinks a little as it gives the top card. */
+.hand-draw-deck {
+  animation: hand-draw-deck var(--deck-give) cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes hand-draw-x {
   from {
-    transform: translateX(var(--draw-from, -100%)) scale(0.82);
-    opacity: 0.3;
+    transform: translateX(var(--draw-from, -100%));
   }
   to {
     transform: none;
+  }
+}
+
+@keyframes hand-draw-lift {
+  0% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  45% {
+    transform: translateY(-4.6em) scale(1.14) rotate(-4deg);
+    animation-timing-function: cubic-bezier(0.55, 0, 0.75, 0.45);
+  }
+  88% {
+    transform: translateY(0.25em) scale(0.985) rotate(0.6deg);
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes hand-draw-turn {
+  from {
+    transform: rotateY(-180deg);
+  }
+  to {
+    transform: none;
+  }
+}
+
+/* The face shows at the middle of the turn: it starts bright and cools. */
+@keyframes hand-draw-light {
+  0%,
+  49% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.9;
+  }
+  72% {
+    opacity: 0.12;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* The band starts just off the left edge and ends just off the right edge,
+   so the sweep takes the full time on the face. */
+@keyframes hand-draw-shine {
+  from {
+    transform: translateX(-44%);
+  }
+  to {
+    transform: translateX(44%);
+  }
+}
+
+@keyframes hand-draw-land {
+  0% {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  25% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes hand-draw-rays {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+  28% {
     opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.12) rotate(50deg);
+  }
+}
+
+@keyframes hand-draw-spark {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(-60deg);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.2) rotate(50deg);
+  }
+}
+
+@keyframes hand-draw-deck {
+  30% {
+    transform: translateY(0.3em) scale(0.98);
+  }
+}
+
+@keyframes hand-draw-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Reduced motion: the card does not fly or turn. It fades in at its Hand
+   Slot, and the light of its Rank color still shows on the tray. */
+@media (prefers-reduced-motion: reduce) {
+  .hand-draw {
+    animation: hand-draw-fade 200ms ease-out both;
+  }
+
+  .hand-draw-lift,
+  .hand-draw-turn,
+  .hand-draw-deck {
+    animation: none;
+  }
+
+  .hand-draw-back,
+  .hand-draw-light,
+  .hand-draw-shine,
+  .hand-draw-rays,
+  .hand-draw-spark {
+    display: none;
+  }
+}
+
+/* The Hand Bar motion: the missed draw (`hand-draw.ts`). The Hand is full, so
+   the top card of the Deck Pile goes to the Hand, hits it, and comes back.
+   The bronze rule flashes at the hit, the Hand Cards move a little one after
+   the other, and a plate tells the reason. */
+.hand-miss-card {
+  position: relative;
+  z-index: 20;
+  display: block;
+  transform-origin: 50% 85%;
+  animation: hand-miss-card var(--miss-refuse) linear both;
+}
+
+.hand-miss-rule {
+  animation: hand-miss-rule var(--miss-nudge) cubic-bezier(0.16, 1, 0.3, 1)
+    var(--miss-impact-at) both;
+}
+
+.hand-miss-nudge {
+  animation: hand-miss-nudge var(--miss-nudge) cubic-bezier(0.16, 1, 0.3, 1)
+    var(--miss-nudge-at) both;
+}
+
+.hand-miss-plate {
+  animation: hand-miss-plate var(--miss-plate) linear var(--miss-impact-at) both;
+}
+
+/* The hit is at 38%: `IMPACT_AT_MS` in `hand-draw.ts`. */
+@keyframes hand-miss-card {
+  0% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+  }
+  38% {
+    transform: translate(3.3em, -1.5em) rotate(8deg) scale(1.05);
+    animation-timing-function: cubic-bezier(0.1, 0.8, 0.3, 1);
+  }
+  52% {
+    transform: translate(2.1em, -1.9em) rotate(-4deg) scale(1.05);
+    animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1);
+  }
+  64% {
+    transform: translate(1.5em, -1.5em) rotate(2.5deg) scale(1.04);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.2, 1);
+  }
+  92% {
+    transform: translateY(0.2em) scale(0.985);
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes hand-miss-rule {
+  0% {
+    filter: brightness(3.2);
+    transform: scaleX(3.5);
+  }
+  100% {
+    filter: none;
+    transform: none;
+  }
+}
+
+@keyframes hand-miss-nudge {
+  0% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  28% {
+    transform: translateX(var(--miss-nudge-by, 0.4em));
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes hand-miss-plate {
+  0% {
+    opacity: 0;
+    transform: translateY(0.5em) scale(0.92);
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  12% {
+    opacity: 1;
+    transform: none;
+  }
+  86% {
+    opacity: 1;
+    transform: none;
+    animation-timing-function: ease-in;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-0.3em);
+  }
+}
+
+@keyframes hand-miss-plate-fade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  12%,
+  86% {
+    opacity: 1;
+  }
+}
+
+/* Reduced motion: no card moves. The rule still flashes and the plate fades
+   in and out, so the Player still knows about the missed draw. */
+@media (prefers-reduced-motion: reduce) {
+  .hand-miss-card,
+  .hand-miss-nudge {
+    animation: none;
+  }
+
+  .hand-miss-plate {
+    animation-name: hand-miss-plate-fade;
   }
 }
 

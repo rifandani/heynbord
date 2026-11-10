@@ -92,6 +92,7 @@ export default {
     graveyardCount: "Kuburan: {count} kartu",
     graveyardTop: "Kuburan: {count} kartu. Kartu terakhir: {name}",
     hand: "Tangan",
+    handFull: "Tangan penuh. Tidak ada kartu yang diambil.",
     enemyHand: "Tangan Musuh",
     ready: "Siap",
     countdown: "Hitung mundur {value}",
