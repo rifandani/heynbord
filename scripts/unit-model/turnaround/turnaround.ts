@@ -14,8 +14,13 @@ export const REFERENCE_DIR = path.join(ROOT, "apps/web/art/units/reference");
 /** The prompts and the source PNG files. Git ignores this folder. */
 export const RAW_DIR = path.join(ROOT, "apps/web/art/units/raw/turnaround");
 
-/** The size of a card WebP, so that 98 Turnarounds stay small in the repository. */
-export const VIEW_SIZE = { width: 600, height: 800 } as const;
+/**
+ * A square view, because a T-pose is as wide as it is tall (ADR-0023). It is
+ * the Real-ESRGAN upscale of the largest square generation (1254 × 1254 on
+ * 2026-11-16), scaled to this size. No runtime code reads a reference file, so
+ * its size is not a cost to the player.
+ */
+export const VIEW_SIZE = { width: 2048, height: 2048 } as const;
 
 /** The detail sheet is the fifth view: the glossary makes it part of a Turnaround. */
 export const VIEWS = [
@@ -28,9 +33,56 @@ export const VIEWS = [
 
 export type View = (typeof VIEWS)[number];
 
+/** The file of the Illustration Cutout, in the same folder as the record. */
+export const CUTOUT_FILE = "cutout.webp";
+
+/** A Prop Sheet has 3 orthographic views: enough for a hard object. */
+export const PROP_VIEWS = ["front", "side", "back"] as const;
+
+export type PropView = (typeof PROP_VIEWS)[number];
+
+/** An item that the card painting shows in a hand. The Turnaround leaves it out. */
+export interface HeldItem {
+  /** The words of the Props row of the card. */
+  readonly item: string;
+  /** The size of the item against the character, for a later 3D build. */
+  readonly scale: string;
+}
+
+/**
+ * The held items of each unit (ADR-0023): a weapon, a shield, a banner, a
+ * staff, a wand or a bow. Worn items and body parts are not held items. A unit
+ * that is not in this table holds nothing.
+ */
+const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
+  [
+    "shieldbearer",
+    [
+      {
+        item: "short sword",
+        scale:
+          "About one third of her height from the pommel to the tip. The grip fits one gloved fist.",
+      },
+      {
+        item: "large round shield",
+        scale:
+          "The diameter is about half of her height: from her shoulder to her knee.",
+      },
+    ],
+  ],
+]);
+
 const APPROVAL_STATUSES = ["pending", "approved", "rejected"] as const;
 
 type ApprovalStatus = (typeof APPROVAL_STATUSES)[number];
+
+/** The 3 views of one held item, in the same folder as the record. */
+export interface PropSheet {
+  /** The words of the Props row of the card. */
+  readonly item: string;
+  readonly views: Readonly<Record<PropView, string>>;
+  readonly scale: string;
+}
 
 /** The record of one Turnaround, in `<name>/turnaround.json`. */
 export interface TurnaroundRecord {
@@ -41,6 +93,10 @@ export interface TurnaroundRecord {
   readonly views: Readonly<Record<View, string>>;
   /** The person who approves lists the props, with the words of the Props row. */
   readonly props: readonly string[];
+  /** One Prop Sheet for each held item. */
+  readonly propSheets: readonly PropSheet[];
+  /** The Illustration Cutout: the front figure on transparent pixels. */
+  readonly cutout: string;
   readonly approval: {
     readonly status: ApprovalStatus;
     readonly by: string;
@@ -88,6 +144,14 @@ export const sourceOf = (unit: TurnaroundUnit): string =>
 export const propsRowOf = (unit: TurnaroundUnit): string =>
   unit.concept.brief.find(([field]) => field === "Props")?.[1] ?? "";
 
+/** The held items of a unit, in the order of the prompt file. */
+export const heldItemsOf = (unit: TurnaroundUnit): readonly HeldItem[] =>
+  HELD_ITEMS.get(unit.name) ?? [];
+
+/** The file of one Prop Sheet view, with no extension: `prop-short-sword-front`. */
+export const propFileOf = (item: string, view: PropView): string =>
+  `prop-${item.toLowerCase().replaceAll(/[^a-z0-9]+/gu, "-")}-${view}`;
+
 /** The record of a Turnaround that no person has approved. */
 export const pendingRecordOf = (unit: TurnaroundUnit): TurnaroundRecord => ({
   id: unit.name,
@@ -100,12 +164,24 @@ export const pendingRecordOf = (unit: TurnaroundUnit): TurnaroundRecord => ({
     details: "details.webp",
   },
   props: [],
+  propSheets: heldItemsOf(unit).map(({ item, scale }) => ({
+    item,
+    views: {
+      front: `${propFileOf(item, "front")}.webp`,
+      side: `${propFileOf(item, "side")}.webp`,
+      back: `${propFileOf(item, "back")}.webp`,
+    },
+    scale,
+  })),
+  cutout: CUTOUT_FILE,
   approval: { status: "pending", by: "", date: "", notes: "" },
 });
 
 const isComplete = (record: Partial<TurnaroundRecord>): boolean =>
   record.views !== undefined &&
   Array.isArray(record.props) &&
+  Array.isArray(record.propSheets) &&
+  Boolean(record.cutout) &&
   APPROVAL_STATUSES.some((status) => status === record.approval?.status);
 
 /** The record in a file. A missing or an incomplete record gives `undefined`. */

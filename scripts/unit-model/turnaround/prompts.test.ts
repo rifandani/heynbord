@@ -5,7 +5,14 @@ import path from "node:path";
 import { ROOT } from "../../creature-art/concepts.ts";
 import contracts from "../source-contracts.json";
 import { promptFileOf, setupPromptOf, viewPromptOf } from "./prompts.ts";
-import { sourceOf, unitsOf, VIEWS } from "./turnaround.ts";
+import {
+  heldItemsOf,
+  PROP_VIEWS,
+  propFileOf,
+  sourceOf,
+  unitsOf,
+  VIEWS,
+} from "./turnaround.ts";
 
 const units = unitsOf();
 const unit = (name: string) => {
@@ -35,14 +42,14 @@ describe("the Turnaround prompts", () => {
     expect(file).toContain(sourceOf(unit("warden-saelith")));
   });
 
-  test("advance to the right only in the three-quarter view", () => {
-    const advancing = VIEWS.filter((view) =>
-      viewPromptOf(view).includes("advances to the right")
+  test("turn to the right only in the three-quarter view", () => {
+    const turning = VIEWS.filter((view) =>
+      viewPromptOf(view).includes("turns to the right")
     );
 
-    expect(advancing).toEqual(["three-quarter"]);
+    expect(turning).toEqual(["three-quarter"]);
     expect(setupPromptOf(unit("warden-saelith"))).not.toContain(
-      "advances to the right"
+      "turns to the right"
     );
   });
 
@@ -73,5 +80,53 @@ describe("the Turnaround prompts", () => {
     );
 
     expect(withSheet && setupPromptOf(withSheet)).toContain("Character sheet:");
+  });
+
+  test.each(VIEWS.filter((view) => view !== "details"))(
+    "ask for a T-pose with empty hands in the %s view",
+    (view) => {
+      const prompt = viewPromptOf(view);
+
+      expect(prompt).toContain("T-pose");
+      expect(prompt).toContain("palms down");
+      expect(prompt).toContain("feet at shoulder width");
+      expect(prompt).toContain("empty hands");
+    }
+  );
+
+  test("keep worn items and take held items out of the hands", () => {
+    const setup = setupPromptOf(unit("shieldbearer"));
+
+    expect(setup).toContain(
+      "Do not show these held items: short sword, large round shield."
+    );
+    expect(setup).toContain(
+      "Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure."
+    );
+  });
+
+  test("give one Prop Sheet section for each held item, with 3 views", () => {
+    const file = promptFileOf(unit("shieldbearer"));
+
+    for (const { item } of heldItemsOf(unit("shieldbearer"))) {
+      expect(file).toContain(`## Prop Sheet: ${item}`);
+      for (const view of PROP_VIEWS) {
+        expect(file).toContain(`save as \`${propFileOf(item, view)}.png\``);
+      }
+    }
+    expect(file.match(/## Prop Sheet: /gu)).toHaveLength(2);
+  });
+
+  test("give an Illustration Cutout section: the front figure on alpha", () => {
+    const file = promptFileOf(unit("shieldbearer"));
+
+    expect(file).toContain("## Illustration Cutout → save as `cutout.png`");
+    expect(file).toContain("transparent pixels");
+    expect(file).toContain("Do not paint the figure again");
+  });
+
+  test("give no Prop Sheet section to a unit with no held item", () => {
+    expect(heldItemsOf(unit("bone-rampart"))).toEqual([]);
+    expect(promptFileOf(unit("bone-rampart"))).not.toContain("## Prop Sheet");
   });
 });

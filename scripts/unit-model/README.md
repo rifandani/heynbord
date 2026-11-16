@@ -73,24 +73,25 @@ bun unit-model:clips:check --all
 
 ## Turnarounds
 
-A Turnaround is the target for every side of a Unit Model: front, three-quarter, side and back views, and a detail sheet. The card painting shows one side only.
+A Turnaround is the target for every side of a Unit Model: front, three-quarter, side and back views, and a detail sheet. The card painting shows one side only. Under [ADR-0023](../../apps/web/docs/adr/0023-turnarounds-are-t-posed-with-props-on-separate-sheets.md), the figure stands in a T-pose with empty hands. Each held item has a Prop Sheet (front, side and back), and the Illustration Cutout is the front figure on transparent pixels. The held items of each unit are in `HELD_ITEMS` of `turnaround/turnaround.ts`.
 
 ```sh
-rtk bun unit-model:turnaround:prompts            # 98 prompt files, or give the names
-rtk bun unit-model:turnaround:export crag-rhino  # 5 PNG files to 5 WebP files
-rtk bun unit-model:turnaround:check              # the reference admission gate
+rtk bun unit-model:turnaround:prompts             # 98 prompt files, or give the names
+rtk bun unit-model:turnaround:export shieldbearer  # a pending turnaround.json
+rtk bun unit-model:turnaround:check               # the reference admission gate
 rtk bun test scripts/unit-model/turnaround
 ```
 
-1. Run the prompt command. Each file is in `apps/web/art/units/raw/turnaround/<name>/prompts.md`. Git ignores this folder.
-2. Attach the card painting and send the prompts. Save each image next to its prompt file, with the name in the heading of its prompt.
-3. Run the export command. It writes 600 × 800 WebP files to `apps/web/art/units/reference/<name>/`, and it adds a pending `turnaround.json`. Git keeps this folder. A new export does not change an existing record.
-4. A person looks at the 5 views against the card painting, then edits `turnaround.json`:
+1. Run the prompt command. Each file is in `apps/web/art/units/raw/turnaround/<name>/prompts.md`. Git ignores this folder. The file has the 5 view prompts, one Prop Sheet section for each held item, and the Illustration Cutout section.
+2. Attach the card painting and send the prompts. Generate each image at the largest square size. Save each PNG next to its prompt file, with the name in the heading of its prompt.
+3. Upscale each PNG with Real-ESRGAN, as [ADR-0022](../../apps/web/docs/adr/0022-published-paintings-are-neural-upscaled-and-checked-at-100-percent.md) says, to 2048 × 2048. Save a view and a Prop Sheet view as WebP at quality 90, and the cutout as lossless WebP with alpha. Put them in `apps/web/art/units/reference/<name>/`. Git keeps this folder. The raw PNG files stay next to the prompt file, where Git ignores them.
+4. Run the export command. It adds a pending `turnaround.json` with the files of the Prop Sheets and the cutout. It does not change an existing record.
+5. A person looks at all images against the card painting, then edits `turnaround.json`:
    - Set `approval.status` to `approved` or `rejected`, and set `by`, `date` and `notes`.
-   - List in `props` each prop that the views show. Use the words of the Props row of that card in `docs/game/10-card-concepts.md`.
-5. Run the gate. It writes `admission.json` in the folder and exits 1 on a failure. A unit with no folder passes until its Migration issue.
+   - List in `props` each worn prop that the views show. Use the words of the Props row of that card in `docs/game/10-card-concepts.md`.
+6. Run the gate. It writes `admission.json` in the folder and exits 1 on a failure. A unit with no folder passes until its Migration issue.
 
-The gate fails on a missing view, a view that is not 600 × 800, a background that is not flat, a palette outside the card painting, a figure that does not fill the frame, an approval that is not complete, an empty `props` list, and a prop that is not in the Props row. A pixel check cannot find a prop, so the gate checks the list of the person who approves. The palette check measures the full figure, so it finds a large color change and not one small wrong detail. It also cannot separate two muted palettes: the Crag Rhino views pass against the Bone Rampart painting. The person who approves must find these errors.
+The gate fails on a missing view, a view that is not 2048 × 2048, a background that is not flat, a palette outside the card painting, a figure that does not fill the frame, a missing Prop Sheet view, a missing cutout or a cutout with no transparent pixels, an approval that is not complete, an empty `props` list, and a prop or a Prop Sheet item that is not in the Props row. A Prop Sheet and the detail sheet have no fill check. A pixel check cannot find a prop, so the gate checks the list of the person who approves. The palette check measures the full figure, so it finds a large color change and not one small wrong detail. It also cannot separate two muted palettes: the Crag Rhino views pass against the Bone Rampart painting. The person who approves must find these errors.
 
 ## Review Scene
 

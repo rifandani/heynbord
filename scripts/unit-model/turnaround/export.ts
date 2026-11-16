@@ -1,61 +1,26 @@
 /**
- * Changes the 5 PNG files of one unit into the WebP files that Git keeps:
+ * Adds a pending `turnaround.json` to the reference folder of one unit:
  *
- *   bun unit-model:turnaround:export warden-saelith
+ *   bun unit-model:turnaround:export shieldbearer
  *
- * It adds a pending `turnaround.json` if the folder has none. It does not change
- * an existing record, so a new export keeps the words of the person who approves.
+ * The WebP files come from the Real-ESRGAN upscale of ADR-0022 and ADR-0023, not
+ * from this script: a plain enlargement is not allowed. This script does not
+ * change an existing record, so it keeps the words of the person who approves.
  */
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
-import sharp from "sharp";
-
-import type { TurnaroundUnit, View } from "./turnaround.ts";
+import type { TurnaroundUnit } from "./turnaround.ts";
 import {
   pendingRecordOf,
-  RAW_DIR,
   readRecord,
   REFERENCE_DIR,
   unitsOf,
-  VIEW_SIZE,
-  VIEWS,
 } from "./turnaround.ts";
 
-const WEBP_QUALITY = 85;
-
-/** Scale with no crop. The new edges take the color of the first pixel. */
-const exportView = async (from: string, to: string) => {
-  const { data } = await sharp(from)
-    .removeAlpha()
-    .extract({ left: 0, top: 0, width: 1, height: 1 })
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-  await sharp(from)
-    .removeAlpha()
-    .resize({
-      ...VIEW_SIZE,
-      fit: "contain",
-      background: { r: data[0] ?? 0, g: data[1] ?? 0, b: data[2] ?? 0 },
-    })
-    .webp({ quality: WEBP_QUALITY })
-    .toFile(to);
-};
-
-const exportUnit = async (unit: TurnaroundUnit) => {
-  const raw = path.join(RAW_DIR, unit.name);
-  const fileOf = (view: View) => path.join(raw, `${view}.png`);
-  const missing = VIEWS.filter((view) => !existsSync(fileOf(view)));
-  if (missing.length > 0) {
-    throw new Error(`${unit.name}: no PNG for ${missing.join(", ")}`);
-  }
+const exportUnit = (unit: TurnaroundUnit) => {
   const folder = path.join(REFERENCE_DIR, unit.name);
   mkdirSync(folder, { recursive: true });
-  await Promise.all(
-    VIEWS.map((view) =>
-      exportView(fileOf(view), path.join(folder, `${view}.webp`))
-    )
-  );
   const record = path.join(folder, "turnaround.json");
   // The `wx` flag keeps an existing record: one call checks and creates it.
   try {
@@ -71,7 +36,7 @@ const exportUnit = async (unit: TurnaroundUnit) => {
     }
   }
   console.log(
-    `${unit.name}: 5 views, approval ${readRecord(record)?.approval.status ?? "not valid"}`
+    `${unit.name}: approval ${readRecord(record)?.approval.status ?? "not valid"}`
   );
 };
 
@@ -86,6 +51,6 @@ const unknown = names.filter(
 if (unknown.length > 0) {
   throw new Error(`No Unit Model has the name: ${unknown.join(", ")}`);
 }
-await Promise.all(
-  units.filter((unit) => names.includes(unit.name)).map(exportUnit)
-);
+for (const unit of units.filter((each) => names.includes(each.name))) {
+  exportUnit(unit);
+}

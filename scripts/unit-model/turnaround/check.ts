@@ -18,8 +18,16 @@ import path from "node:path";
 import sharp from "sharp";
 
 import { ROOT } from "../../creature-art/concepts.ts";
-import type { TurnaroundRecord, TurnaroundUnit, View } from "./turnaround.ts";
+import type {
+  PropSheet,
+  PropView,
+  TurnaroundRecord,
+  TurnaroundUnit,
+  View,
+} from "./turnaround.ts";
 import {
+  CUTOUT_FILE,
+  PROP_VIEWS,
   propsRowOf,
   readRecord,
   REFERENCE_DIR,
@@ -46,6 +54,13 @@ export interface LoadedView {
   readonly size: Size;
 }
 
+/** What the gate reads from an Illustration Cutout file. */
+export interface CutoutFile {
+  readonly size: Size;
+  readonly hasAlpha: boolean;
+  readonly isOpaque: boolean;
+}
+
 type ProblemCode =
   | "alpha"
   | "approval"
@@ -58,7 +73,8 @@ type ProblemCode =
   | "size";
 
 interface Problem {
-  readonly view?: View;
+  /** A Turnaround view, a Prop Sheet view such as `short sword side`, or `cutout`. */
+  readonly view?: string;
   readonly code: ProblemCode;
   readonly detail: string;
 }
@@ -76,11 +92,11 @@ interface Admission {
   readonly id: string;
   readonly passed: boolean;
   readonly problems: readonly Problem[];
-  readonly measures: Partial<Record<View, ViewMeasure>>;
+  readonly measures: Readonly<Record<string, ViewMeasure>>;
 }
 
 /** The size that the gate measures. It is enough for colors and it stays fast. */
-const MEASURE_SIZE = { width: 150, height: 200 } as const;
+const MEASURE_SIZE = { width: 200, height: 200 } as const;
 
 /** A pixel further than this delta-E from the background is part of the figure. */
 const FOREGROUND_DELTA = 12;
@@ -261,7 +277,12 @@ const measureOf = (image: Raster, palette: readonly Lab[]): ViewMeasure => {
   };
 };
 
-const viewProblems = (view: View, measure: ViewMeasure): readonly Problem[] => [
+/** A detail sheet and a Prop Sheet do not show one full figure, so they have no fill check. */
+const viewProblems = (
+  view: string,
+  measure: ViewMeasure,
+  { fill }: { readonly fill: boolean }
+): readonly Problem[] => [
   ...(measure.backgroundEdge < MIN_BACKGROUND_EDGE
     ? [
         {
@@ -280,7 +301,7 @@ const viewProblems = (view: View, measure: ViewMeasure): readonly Problem[] => [
         },
       ]
     : []),
-  ...(view !== "details" && measure.fill < MIN_FILL
+  ...(fill && measure.fill < MIN_FILL
     ? [
         {
           view,
@@ -311,7 +332,7 @@ export const sizeProblemsOf = (
  * too, so that a change to the views applies to Units and Bosses.
  */
 export const viewFileProblemsOf = (
-  view: View,
+  view: string,
   loaded: { readonly size: Size } | undefined
 ): readonly Problem[] => {
   if (!loaded) {
@@ -340,6 +361,19 @@ export const cutoutProblemsOf = ({
         },
       ];
 
+/** The problems of an Illustration Cutout file: missing, wrong size or opaque. */
+const cutoutFileProblemsOf = (cutout: CutoutFile | undefined): Problem[] => {
+  if (!cutout) {
+    return [
+      { view: "cutout", code: "missing", detail: "No Illustration Cutout." },
+    ];
+  }
+  return [
+    ...sizeProblemsOf(cutout.size, VIEW_SIZE),
+    ...cutoutProblemsOf(cutout),
+  ].map((problem) => ({ view: "cutout", ...problem }));
+};
+
 const recordProblems = (
   id: string,
   record: TurnaroundRecord | undefined,
@@ -355,9 +389,10 @@ const recordProblems = (
   }
   const { status, by, date } = record.approval;
   const row = propsRow.toLowerCase();
-  const unknown = record.props.filter(
-    (prop) => !row.includes(prop.trim().toLowerCase())
-  );
+  const unknown = [
+    ...record.props,
+    ...record.propSheets.map(({ item }) => item),
+  ].filter((prop) => !row.includes(prop.trim().toLowerCase()));
   return [
     ...(status === "approved" && by !== "" && date !== ""
       ? []
@@ -391,30 +426,51 @@ export const admissionOf = ({
   id,
   record,
   views,
+  propSheets,
+  cutout,
   painting,
   propsRow,
 }: {
   readonly id: string;
   readonly record: TurnaroundRecord | undefined;
   readonly views: ReadonlyMap<View, LoadedView>;
+  /** The loaded views of each Prop Sheet, by the item name of the record. */
+  readonly propSheets: ReadonlyMap<string, ReadonlyMap<PropView, LoadedView>>;
+  readonly cutout: CutoutFile | undefined;
   readonly painting: Raster;
   readonly propsRow: string;
 }): Admission => {
   const palette = paletteOf(painting);
-  const measures: Partial<Record<View, ViewMeasure>> = {};
+  const measures: Record<string, ViewMeasure> = {};
   const problems: Problem[] = [];
-  for (const view of VIEWS) {
-    const loaded = views.get(view);
-    const fileProblems = viewFileProblemsOf(view, loaded);
+  const check = (
+    label: string,
+    loaded: LoadedView | undefined,
+    options: { readonly fill: boolean }
+  ) => {
+    const fileProblems = viewFileProblemsOf(label, loaded);
     if (!loaded || fileProblems.length > 0) {
       problems.push(...fileProblems);
-    } else {
-      const measure = measureOf(loaded.image, palette);
-      measures[view] = measure;
-      problems.push(...viewProblems(view, measure));
+      return;
+    }
+    const measure = measureOf(loaded.image, palette);
+    measures[label] = measure;
+    problems.push(...viewProblems(label, measure, options));
+  };
+  for (const view of VIEWS) {
+    check(view, views.get(view), { fill: view !== "details" });
+  }
+  for (const { item } of record?.propSheets ?? []) {
+    for (const view of PROP_VIEWS) {
+      check(`${item} ${view}`, propSheets.get(item)?.get(view), {
+        fill: false,
+      });
     }
   }
-  problems.push(...recordProblems(id, record, propsRow));
+  problems.push(
+    ...cutoutFileProblemsOf(cutout),
+    ...recordProblems(id, record, propsRow)
+  );
   return { id, passed: problems.length === 0, problems, measures };
 };
 
@@ -431,6 +487,32 @@ const rasterOf = async (file: string): Promise<LoadedView> => {
   };
 };
 
+const propSheetOf = async (
+  folder: string,
+  sheet: PropSheet
+): Promise<ReadonlyMap<PropView, LoadedView>> => {
+  const loaded = await Promise.all(
+    PROP_VIEWS.map(async (view) => {
+      const file = path.join(folder, sheet.views[view]);
+      return existsSync(file) ? ([view, await rasterOf(file)] as const) : null;
+    })
+  );
+  return new Map(loaded.filter((entry) => entry !== null));
+};
+
+const cutoutOf = async (file: string): Promise<CutoutFile | undefined> => {
+  if (!existsSync(file)) {
+    return;
+  }
+  const {
+    width = 0,
+    height = 0,
+    hasAlpha = false,
+  } = await sharp(file).metadata();
+  const { isOpaque } = await sharp(file).stats();
+  return { size: { width, height }, hasAlpha, isOpaque };
+};
+
 const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
   const folder = path.join(REFERENCE_DIR, unit.name);
   const record = readRecord(path.join(folder, "turnaround.json"));
@@ -441,11 +523,23 @@ const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
     })
   );
   const views = new Map(loaded.filter((entry) => entry !== null));
+  const propSheets = new Map(
+    await Promise.all(
+      (record?.propSheets ?? []).map(
+        async (sheet) => [sheet.item, await propSheetOf(folder, sheet)] as const
+      )
+    )
+  );
+  const cutout = await cutoutOf(
+    path.join(folder, record?.cutout ?? CUTOUT_FILE)
+  );
   const painting = await rasterOf(path.join(ROOT, sourceOf(unit)));
   const admission = admissionOf({
     id: unit.name,
     record,
     views,
+    propSheets,
+    cutout,
     painting: painting.image,
     propsRow: propsRowOf(unit),
   });

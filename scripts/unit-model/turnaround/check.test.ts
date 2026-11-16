@@ -1,9 +1,9 @@
 import { describe, expect, test } from "bun:test";
 
-import type { LoadedView, Raster } from "./check.ts";
+import type { CutoutFile, LoadedView, Raster } from "./check.ts";
 import { admissionOf } from "./check.ts";
-import type { TurnaroundRecord, View } from "./turnaround.ts";
-import { VIEW_SIZE, VIEWS } from "./turnaround.ts";
+import type { PropView, TurnaroundRecord, View } from "./turnaround.ts";
+import { PROP_VIEWS, VIEW_SIZE, VIEWS } from "./turnaround.ts";
 
 type Color = readonly [number, number, number];
 
@@ -13,9 +13,9 @@ const RED: Color = [170, 40, 30];
 const BLUE: Color = [30, 60, 160];
 const YELLOW: Color = [240, 230, 20];
 
-/** A small image, so the tests stay fast. The gate scales each image first. */
+/** A small square image, so the tests stay fast. The gate scales each image first. */
 const raster = (paint: (x: number, y: number) => Color): Raster => {
-  const width = 60;
+  const width = 80;
   const height = 80;
   const data = new Uint8Array(width * height * 3);
   for (let y = 0; y < height; y += 1) {
@@ -33,12 +33,23 @@ const figure = (
 ): Raster => {
   const margin = (80 * (1 - share)) / 2;
   return raster((x, y) => {
-    if (x < 20 || x >= 40 || y < margin || y >= 80 - margin) {
+    if (x < 30 || x >= 50 || y < margin || y >= 80 - margin) {
       return background;
     }
     return y < 40 ? top : bottom;
   });
 };
+
+/** A T-pose: the arms go out to the sides, so the figure is as wide as it is tall. */
+const tPose = (background: Color): Raster =>
+  raster((x, y) => {
+    const arms = y >= 18 && y < 26 && x >= 6 && x < 74;
+    const body = x >= 32 && x < 48 && y >= 6 && y < 74;
+    if (arms) {
+      return RED;
+    }
+    return body ? BLUE : background;
+  });
 
 const painting = figure(FOREST);
 
@@ -53,6 +64,18 @@ const good: TurnaroundRecord = {
     details: "details.webp",
   },
   props: ["broken shield"],
+  propSheets: [
+    {
+      item: "broken shield",
+      views: {
+        front: "prop-broken-shield-front.webp",
+        side: "prop-broken-shield-side.webp",
+        back: "prop-broken-shield-back.webp",
+      },
+      scale: "As wide as the shoulders of the rhino.",
+    },
+  ],
+  cutout: "cutout.webp",
   approval: {
     status: "approved",
     by: "rifandani",
@@ -71,14 +94,45 @@ const viewsWith = (
     })
   );
 
+const sheetWith = (
+  changes: Partial<Record<PropView, Raster | undefined>> = {}
+): ReadonlyMap<string, ReadonlyMap<PropView, LoadedView>> =>
+  new Map([
+    [
+      "broken shield",
+      new Map(
+        PROP_VIEWS.flatMap((view) => {
+          const image = view in changes ? changes[view] : figure(GREY);
+          return image ? [[view, { image, size: VIEW_SIZE }] as const] : [];
+        })
+      ),
+    ],
+  ]);
+
+const goodCutout: CutoutFile = {
+  size: VIEW_SIZE,
+  hasAlpha: true,
+  isOpaque: false,
+};
+
 const admit = (
   record: TurnaroundRecord | undefined = good,
-  views = viewsWith()
+  views = viewsWith(),
+  files: {
+    readonly propSheets?: ReadonlyMap<
+      string,
+      ReadonlyMap<PropView, LoadedView>
+    >;
+    readonly cutout?: CutoutFile | undefined;
+  } = {}
 ) =>
   admissionOf({
     id: "crag-rhino",
     record,
     views,
+    propSheets: files.propSheets ?? sheetWith(),
+    // `undefined` is a missing cutout, so a default parameter does not work here.
+    cutout: "cutout" in files ? files.cutout : goodCutout,
     painting,
     propsRow: "One broken shield on its horn, and a second shield that flies.",
   });
@@ -106,11 +160,15 @@ describe("the reference admission gate", () => {
     ]);
   });
 
-  test("fails on a view of the wrong size", () => {
+  test("passes a square T-pose figure", () => {
+    expect(codesOf(admit(good, viewsWith({ front: tPose(GREY) })))).toEqual([]);
+  });
+
+  test("fails on a portrait view, the size of the old Turnaround", () => {
     const views = new Map(viewsWith());
     views.set("side", {
       image: figure(GREY),
-      size: { width: 800, height: 800 },
+      size: { width: 600, height: 800 },
     });
 
     expect(codesOf(admit(good, views))).toEqual(["side:size"]);
@@ -160,6 +218,8 @@ describe("the reference admission gate", () => {
         id: "crag-rhino",
         record: undefined,
         views: viewsWith(),
+        propSheets: new Map(),
+        cutout: goodCutout,
         painting,
         propsRow: "",
       }).problems.map(({ code }) => code)
@@ -209,5 +269,94 @@ describe("the reference admission gate", () => {
         admit({ ...good, props: [] }, viewsWith({ back: undefined }))
       ).toSorted()
     ).toEqual(["back:missing", "props"]);
+  });
+
+  test.each(PROP_VIEWS)(
+    "fails on a missing %s view of a Prop Sheet",
+    (view) => {
+      expect(
+        codesOf(
+          admit(good, viewsWith(), {
+            propSheets: sheetWith({ [view]: undefined }),
+          })
+        )
+      ).toEqual([`broken shield ${view}:missing`]);
+    }
+  );
+
+  test("fails on a Prop Sheet that has no files", () => {
+    expect(
+      codesOf(admit(good, viewsWith(), { propSheets: new Map() })).toSorted()
+    ).toEqual([
+      "broken shield back:missing",
+      "broken shield front:missing",
+      "broken shield side:missing",
+    ]);
+  });
+
+  test("does not ask a Prop Sheet to fill the frame", () => {
+    const small = figure(GREY, { share: 0.3 });
+
+    expect(
+      codesOf(
+        admit(good, viewsWith(), {
+          propSheets: sheetWith({ front: small, side: small, back: small }),
+        })
+      )
+    ).toEqual([]);
+  });
+
+  test("fails on a Prop Sheet with a painted background", () => {
+    const scene = raster((x, y) => [(x * 4) % 256, (y * 3) % 256, 90]);
+
+    expect(
+      codesOf(
+        admit(good, viewsWith(), { propSheets: sheetWith({ side: scene }) })
+      )
+    ).toContain("broken shield side:background");
+  });
+
+  test("fails on a Prop Sheet of an item that is not in the Props row", () => {
+    const record = {
+      ...good,
+      propSheets: good.propSheets.map((sheet) => ({
+        ...sheet,
+        item: "war banner",
+      })),
+    };
+    const result = admit(record, viewsWith(), {
+      propSheets: new Map([
+        ["war banner", sheetWith().get("broken shield") ?? new Map()],
+      ]),
+    });
+
+    expect(codesOf(result)).toEqual(["props"]);
+    expect(result.problems[0]?.detail).toContain("war banner");
+  });
+
+  test("fails on a missing Illustration Cutout", () => {
+    expect(codesOf(admit(good, viewsWith(), { cutout: undefined }))).toEqual([
+      "cutout:missing",
+    ]);
+  });
+
+  test("fails on an Illustration Cutout with no transparent pixels", () => {
+    expect(
+      codesOf(
+        admit(good, viewsWith(), {
+          cutout: { size: VIEW_SIZE, hasAlpha: true, isOpaque: true },
+        })
+      )
+    ).toEqual(["cutout:alpha"]);
+  });
+
+  test("fails on an Illustration Cutout of the wrong size", () => {
+    expect(
+      codesOf(
+        admit(good, viewsWith(), {
+          cutout: { ...goodCutout, size: { width: 600, height: 800 } },
+        })
+      )
+    ).toEqual(["cutout:size"]);
   });
 });
