@@ -47,6 +47,7 @@ export interface LoadedView {
 }
 
 type ProblemCode =
+  | "alpha"
   | "approval"
   | "background"
   | "fill"
@@ -290,6 +291,55 @@ const viewProblems = (view: View, measure: ViewMeasure): readonly Problem[] => [
     : []),
 ];
 
+/** An image of a size other than the required size is a problem. */
+export const sizeProblemsOf = (
+  size: Size,
+  required: Size
+): readonly Problem[] =>
+  size.width === required.width && size.height === required.height
+    ? []
+    : [
+        {
+          code: "size",
+          detail: `${size.width} × ${size.height}. Required: ${required.width} × ${required.height}.`,
+        },
+      ];
+
+/**
+ * The problems of one view file that the gate finds before it measures pixels:
+ * no file, or a file of the wrong size. The boss art checker uses this rule
+ * too, so that a change to the views applies to Units and Bosses.
+ */
+export const viewFileProblemsOf = (
+  view: View,
+  loaded: { readonly size: Size } | undefined
+): readonly Problem[] => {
+  if (!loaded) {
+    return [{ view, code: "missing", detail: `No ${view} view.` }];
+  }
+  return sizeProblemsOf(loaded.size, VIEW_SIZE).map((problem) => ({
+    view,
+    ...problem,
+  }));
+};
+
+/** An Illustration Cutout must show the figure on transparent pixels. */
+export const cutoutProblemsOf = ({
+  hasAlpha,
+  isOpaque,
+}: {
+  readonly hasAlpha: boolean;
+  readonly isOpaque: boolean;
+}): readonly Problem[] =>
+  hasAlpha && !isOpaque
+    ? []
+    : [
+        {
+          code: "alpha",
+          detail: "The Illustration Cutout has no transparent pixels.",
+        },
+      ];
+
 const recordProblems = (
   id: string,
   record: TurnaroundRecord | undefined,
@@ -355,17 +405,9 @@ export const admissionOf = ({
   const problems: Problem[] = [];
   for (const view of VIEWS) {
     const loaded = views.get(view);
-    if (!loaded) {
-      problems.push({ view, code: "missing", detail: `No ${view} view.` });
-    } else if (
-      loaded.size.width !== VIEW_SIZE.width ||
-      loaded.size.height !== VIEW_SIZE.height
-    ) {
-      problems.push({
-        view,
-        code: "size",
-        detail: `${loaded.size.width} × ${loaded.size.height}. Required: ${VIEW_SIZE.width} × ${VIEW_SIZE.height}.`,
-      });
+    const fileProblems = viewFileProblemsOf(view, loaded);
+    if (!loaded || fileProblems.length > 0) {
+      problems.push(...fileProblems);
     } else {
       const measure = measureOf(loaded.image, palette);
       measures[view] = measure;
