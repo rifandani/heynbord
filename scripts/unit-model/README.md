@@ -73,7 +73,7 @@ bun unit-model:clips:check --all
 
 ## Turnarounds
 
-A Turnaround is the target for every side of a Unit Model: front, three-quarter, side and back views, and a detail sheet. The card painting shows one side only. Under [ADR-0023](../../apps/web/docs/adr/0023-turnarounds-are-t-posed-with-props-on-separate-sheets.md), the figure stands in a T-pose with empty hands. Each held item has a Prop Sheet (front, side and back), and the Illustration Cutout is the front figure on transparent pixels. The held items of each unit are in `HELD_ITEMS` of `turnaround/turnaround.ts`.
+A Turnaround is the target for every side of a Unit Model: front, three-quarter, side and back views, and a detail sheet. The card painting shows one side only. Under [ADR-0023](../../apps/web/docs/adr/0023-turnarounds-are-t-posed-with-props-on-separate-sheets.md), the figure takes the pose of its Body Plan and holds nothing: a biped stands in a T-pose, a quadruped in a neutral stance on four straight legs, and a flyer spreads its wings. A machine or a structure keeps the pose of its card and its built-in weapons. The prompt writer reads the Body Plan from the Unit Spec; a unit with no Unit Spec is a biped. Each held item has a Prop Sheet (front, side and back), and the Illustration Cutout is the front figure on transparent pixels. The held items of each unit are in `HELD_ITEMS` of `turnaround/turnaround.ts`.
 
 ```sh
 rtk bun unit-model:turnaround:prompts             # 98 prompt files, or give the names

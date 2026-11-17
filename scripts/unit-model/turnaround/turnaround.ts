@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 import type {
@@ -70,7 +70,81 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
       },
     ],
   ],
+  [
+    "banner-chaplain",
+    [
+      {
+        item: "sun-disc banner",
+        scale:
+          "The staff is about one and a third of his height, from the spike at its foot to the top of the sun disc. The sun disc is about as wide as his shoulders. The grip fits one fist.",
+      },
+    ],
+  ],
+  [
+    // The wings and the vines are body parts, so they stay on the figure.
+    "amberwing-dart",
+    [
+      {
+        item: "thorn lance",
+        scale:
+          "About half of its body length, from the head to the tail tip. The base is about as wide as its head.",
+      },
+    ],
+  ],
 ]);
+
+/** The pose group of a Turnaround (ADR-0023). The 3 biped sizes share one pose group. */
+export type PoseGroup =
+  | "biped"
+  | "quadruped"
+  | "flyer"
+  | "machine"
+  | "structure";
+
+const POSE_GROUPS = new Map<string, PoseGroup>([
+  ["biped-small", "biped"],
+  ["biped-medium", "biped"],
+  ["biped-large", "biped"],
+  ["quadruped", "quadruped"],
+  ["flyer", "flyer"],
+  ["machine", "machine"],
+  ["structure", "structure"],
+]);
+
+const SPEC_DIR = path.join(ROOT, "scripts/unit-model/specs");
+
+/** The Body Plan in the Unit Spec of a unit, or `undefined` if it has no Unit Spec. */
+const bodyPlanOf = (name: string): string | undefined => {
+  const file = path.join(SPEC_DIR, `${name}.json`);
+  if (!existsSync(file)) {
+    return undefined;
+  }
+  // SAFETY: the Unit Spec schema requires `bodyPlan`. `poseGroupOf` rejects a
+  // value that is not a Body Plan name.
+  const spec = JSON.parse(readFileSync(file, "utf-8")) as {
+    readonly bodyPlan?: string;
+  };
+  return spec.bodyPlan;
+};
+
+/**
+ * The pose group from the Body Plan of the Unit Spec. A unit
+ * with no Unit Spec is a biped, because most cards are bipeds; its Migration
+ * gives it a Body Plan. A Body Plan with no pose group is an error.
+ */
+export const poseGroupOf = (unit: { readonly name: string }): PoseGroup => {
+  const bodyPlan = bodyPlanOf(unit.name);
+  if (bodyPlan === undefined) {
+    return "biped";
+  }
+  const group = POSE_GROUPS.get(bodyPlan);
+  if (!group) {
+    throw new Error(
+      `${unit.name}: the Body Plan ${bodyPlan} has no pose group`
+    );
+  }
+  return group;
+};
 
 const APPROVAL_STATUSES = ["pending", "approved", "rejected"] as const;
 

@@ -1,0 +1,52 @@
+{
+  "id": "banner-chaplain",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.937,
+      "offPalette": 0.022,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.932,
+      "offPalette": 0.05,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.046,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.937,
+      "offPalette": 0.067,
+      "fill": 0.975
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.018,
+      "fill": 0.765
+    },
+    "sun-disc banner front": {
+      "backgroundEdge": 0.966,
+      "offPalette": 0.015,
+      "fill": 0.97
+    },
+    "sun-disc banner side": {
+      "backgroundEdge": 0.99,
+      "offPalette": 0.012,
+      "fill": 0.98
+    },
+    "sun-disc banner back": {
+      "backgroundEdge": 0.963,
+      "offPalette": 0.007,
+      "fill": 0.975
+    }
+  }
+}

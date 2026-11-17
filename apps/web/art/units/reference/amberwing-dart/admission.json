@@ -1,32 +1,52 @@
 {
   "id": "amberwing-dart",
-  "passed": true,
-  "problems": [],
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.955,
-      "offPalette": 0.028,
-      "fill": 0.973
+      "backgroundEdge": 0.974,
+      "offPalette": 0.041,
+      "fill": 0.97
     },
     "three-quarter": {
-      "backgroundEdge": 0.979,
-      "offPalette": 0.018,
-      "fill": 0.96
+      "backgroundEdge": 0.978,
+      "offPalette": 0.025,
+      "fill": 0.97
     },
     "side": {
-      "backgroundEdge": 0.989,
-      "offPalette": 0.048,
-      "fill": 0.975
+      "backgroundEdge": 0.988,
+      "offPalette": 0.03,
+      "fill": 0.935
     },
     "back": {
-      "backgroundEdge": 0.957,
-      "offPalette": 0.04,
-      "fill": 0.973
+      "backgroundEdge": 0.973,
+      "offPalette": 0.005,
+      "fill": 0.98
     },
     "details": {
-      "backgroundEdge": 0.869,
-      "offPalette": 0.028,
-      "fill": 0.965
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.87
+    },
+    "thorn lance front": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.025,
+      "fill": 0.91
+    },
+    "thorn lance side": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.008,
+      "fill": 0.89
+    },
+    "thorn lance back": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.012,
+      "fill": 0.92
     }
   }
 }

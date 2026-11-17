@@ -10,7 +10,9 @@
  * The rules come from `scripts/creature-art/prompts.ts`, with these changes.
  * The card painting is the subject as well as the style. Only the three-quarter
  * view advances to the right: an orthographic view has its own camera. The
- * figure stands in a T-pose with empty hands, each held item gets a Prop Sheet,
+ * figure takes the pose of its Body Plan with empty hands: a T-pose for a biped,
+ * a neutral stance for a quadruped, spread wings for a flyer, and the card pose
+ * for a machine or a structure. Each held item gets a Prop Sheet,
  * and the Illustration Cutout is the front figure on transparent pixels
  * (ADR-0023).
  */
@@ -19,9 +21,16 @@ import path from "node:path";
 
 import { promptBlock } from "../../art-helpers.ts";
 import { rowsOf } from "../../creature-art/prompts.ts";
-import type { HeldItem, PropView, TurnaroundUnit, View } from "./turnaround.ts";
+import type {
+  HeldItem,
+  PoseGroup,
+  PropView,
+  TurnaroundUnit,
+  View,
+} from "./turnaround.ts";
 import {
   heldItemsOf,
+  poseGroupOf,
   PROP_VIEWS,
   propFileOf,
   RAW_DIR,
@@ -30,30 +39,85 @@ import {
   VIEWS,
 } from "./turnaround.ts";
 
-const IMAGE_RULES = [
-  "Rules for each image:",
-  "- A square image with a 1:1 aspect.",
-  "- Light from the upper left.",
-  "- A flat, plain, pale grey background of one color. No floor, no scene, no shadow on the background and no gradient.",
-  "- One subject with a clean silhouette. It fills at least three quarters of the height or the width of the image.",
-  "- No text, no letters, no arrows, no logo, no signature, no frame, no border and no gore.",
-  "- The same palette, the same costume and the same proportions in every image. Do not add a prop.",
-  "- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.",
-  "- A tabletop miniature with a large head. A humanoid is about 4 to 6 heads tall.",
-].join("\n");
+/** What a Turnaround keeps on the figure and what it leaves out, by pose group. */
+const KEEP_RULES: Readonly<Record<PoseGroup, string>> = {
+  biped:
+    "- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.",
+  quadruped:
+    "- The figure holds nothing in its paws and stands on nothing. Body parts (horns, tails, manes) and worn items stay on the figure. An item that the Props row puts in its mouth stays.",
+  flyer:
+    "- The figure holds nothing and stands on nothing. Body parts (wings, horns, tails, vines) stay on the figure.",
+  machine:
+    "- The machine stands on nothing. A weapon or a tool that is built into the machine is part of it and stays.",
+  structure:
+    "- The structure stands on nothing. A weapon or a part that is built into the structure is part of it and stays.",
+};
 
-/** The pose of a biped Turnaround (ADR-0023), for a clean mesh and rig. */
-const T_POSE =
-  "Pose: a T-pose. The arms go straight out to the sides at shoulder height, palms down, with empty hands and open fingers. The legs are straight, with the feet at shoulder width, flat on the ground.";
+const imageRulesOf = (unit: TurnaroundUnit): string =>
+  [
+    "Rules for each image:",
+    "- A square image with a 1:1 aspect.",
+    "- Light from the upper left.",
+    "- A flat, plain, pale grey background of one color. No floor, no scene, no shadow on the background and no gradient.",
+    "- One subject with a clean silhouette. It fills at least three quarters of the height or the width of the image.",
+    "- No text, no letters, no arrows, no logo, no signature, no frame, no border and no gore.",
+    "- The same palette, the same costume and the same proportions in every image. Do not add a prop.",
+    KEEP_RULES[poseGroupOf(unit)],
+    "- A tabletop miniature with a large head. A humanoid is about 4 to 6 heads tall.",
+  ].join("\n");
+
+/** The pose of a Turnaround by pose group (ADR-0023), for a clean mesh and rig. */
+const POSES: Readonly<
+  Record<
+    PoseGroup,
+    { readonly pose: string; readonly side: string; readonly hold: string }
+  >
+> = {
+  biped: {
+    pose: "Pose: a T-pose. The arms go straight out to the sides at shoulder height, palms down, with empty hands and open fingers. The legs are straight, with the feet at shoulder width, flat on the ground.",
+    side: "The near arm hides the far arm.",
+    hold: "empty hands",
+  },
+  quadruped: {
+    pose: "Pose: a neutral stance on four straight legs. The legs are apart, with the feet flat on the ground. The back is level, and the head points forward.",
+    side: "The near legs hide the far legs.",
+    hold: "nothing in the paws",
+  },
+  flyer: {
+    pose: "Pose: the wings fully spread out to the sides, flat and open, with no fold. The body is level, the head points forward and the legs hang down.",
+    side: "The spread wings point toward the viewer and away from the viewer: show them short and foreshortened above the body. The near wings hide the far wings.",
+    hold: "nothing held",
+  },
+  machine: {
+    pose: "Pose: the pose of the card painting, at rest, with each part where the card painting shows it. Each built-in weapon or tool stays on the machine.",
+    side: "",
+    hold: "built-in parts kept",
+  },
+  structure: {
+    pose: "Pose: the pose of the card painting, at rest, with each part where the card painting shows it. Each built-in weapon or part stays on the structure.",
+    side: "",
+    hold: "built-in parts kept",
+  },
+};
+
+const DETAILS_BRIEF =
+  "View: detail sheet. One close-up for each identity feature of the card painting, in a clean grid. Show the close-ups on the same flat background, with space between them. Show one feature in each close-up. Do not show a held item: each held item has its own Prop Sheet. Do not use words or arrows.";
 
 /** The camera of each view. Only the three-quarter view uses the card camera. */
-const VIEW_BRIEFS: Readonly<Record<View, string>> = {
-  front: `View: front. An orthographic view: no perspective. The subject faces the viewer. ${T_POSE} A fortification shows its blocking face to the viewer, and its base is on the ground.`,
-  "three-quarter": `View: three-quarter. The same camera angle as the card painting. The subject turns to the right of the image: the chest points right. ${T_POSE} A fortification shows its blocking face to the right.`,
-  side: `View: side. An orthographic view: no perspective. The subject faces the right of the image. ${T_POSE} The near arm hides the far arm.`,
-  back: `View: back. An orthographic view: no perspective. The viewer sees the back of the subject. ${T_POSE}`,
-  details:
-    "View: detail sheet. One close-up for each identity feature of the card painting, in a clean grid. Show the close-ups on the same flat background, with space between them. Show one feature in each close-up. Do not show a held item: each held item has its own Prop Sheet. Do not use words or arrows.",
+const viewBriefOf = (group: PoseGroup, view: View): string => {
+  const { pose, side } = POSES[group];
+  return {
+    front: `View: front. An orthographic view: no perspective. The subject faces the viewer. ${pose} A fortification shows its blocking face to the viewer, and its base is on the ground.`,
+    "three-quarter": `View: three-quarter. The same camera angle as the card painting. The subject turns to the right of the image: the chest points right. ${pose} A fortification shows its blocking face to the right.`,
+    side: [
+      `View: side. An orthographic view: no perspective. The subject faces the right of the image. ${pose}`,
+      side,
+    ]
+      .filter(Boolean)
+      .join(" "),
+    back: `View: back. An orthographic view: no perspective. The viewer sees the back of the subject. ${pose}`,
+    details: DETAILS_BRIEF,
+  }[view];
 };
 
 /** The camera of each Prop Sheet view. The item stands upright, with no hand. */
@@ -97,18 +161,20 @@ export const setupPromptOf = (unit: TurnaroundUnit): string =>
     characterSheetOf(unit),
     "The brief can name items of the scene. Show only what the subject wears or is built from.",
     heldItemsNoteOf(unit),
-    IMAGE_RULES,
+    imageRulesOf(unit),
     'Reply to this message with "Ready" only. Do not make an image yet.',
   ]
     .filter(Boolean)
     .join("\n\n");
 
 /** The message for one view, after the setup message. */
-export const viewPromptOf = (view: View): string =>
-  [
-    VIEW_BRIEFS[view],
-    "Keep the rules of this conversation: the same subject as the card painting, no new prop, empty hands, a flat pale grey background, a square 1:1 image, no text.",
+export const viewPromptOf = (unit: TurnaroundUnit, view: View): string => {
+  const group = poseGroupOf(unit);
+  return [
+    viewBriefOf(group, view),
+    `Keep the rules of this conversation: the same subject as the card painting, no new prop, ${POSES[group].hold}, a flat pale grey background, a square 1:1 image, no text.`,
   ].join("\n\n");
+};
 
 /** The message for one view of the Prop Sheet of a held item. */
 export const propViewPromptOf = (
@@ -126,7 +192,7 @@ export const propViewPromptOf = (
 /** The message for the Illustration Cutout: the front figure on transparent pixels. */
 export const cutoutPromptOf = (): string =>
   [
-    "Illustration Cutout: the image of the front view, with only the background removed. Do not paint the figure again: the figure, the T-pose, the empty hands and the camera stay the same, pixel for pixel.",
+    "Illustration Cutout: the image of the front view, with only the background removed. Do not paint the figure again: the figure, the pose, the hands and the camera stay the same, pixel for pixel.",
     "Put the figure on transparent pixels: no background color, no floor, no shadow. Keep a clean edge on the hair and the cloth.",
     "Keep the rules of this conversation: the same subject as the card painting, no new prop, a square 1:1 image, no text.",
   ].join("\n\n");
@@ -147,7 +213,7 @@ export const promptFileOf = (unit: TurnaroundUnit): string =>
       "",
       `## ${view} → save as \`${view}.png\``,
       "",
-      promptBlock(viewPromptOf(view)),
+      promptBlock(viewPromptOf(unit, view)),
     ]),
     ...heldItemsOf(unit).flatMap((held) => [
       "",

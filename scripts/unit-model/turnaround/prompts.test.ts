@@ -6,6 +6,7 @@ import { ROOT } from "../../creature-art/concepts.ts";
 import contracts from "../source-contracts.json";
 import { promptFileOf, setupPromptOf, viewPromptOf } from "./prompts.ts";
 import {
+  poseGroupOf,
   heldItemsOf,
   PROP_VIEWS,
   propFileOf,
@@ -44,7 +45,7 @@ describe("the Turnaround prompts", () => {
 
   test("turn to the right only in the three-quarter view", () => {
     const turning = VIEWS.filter((view) =>
-      viewPromptOf(view).includes("turns to the right")
+      viewPromptOf(unit("warden-saelith"), view).includes("turns to the right")
     );
 
     expect(turning).toEqual(["three-quarter"]);
@@ -60,7 +61,7 @@ describe("the Turnaround prompts", () => {
   });
 
   test("define the front of a fortification", () => {
-    expect(viewPromptOf("front")).toContain(
+    expect(viewPromptOf(unit("bone-rampart"), "front")).toContain(
       "A fortification shows its blocking face to the viewer, and its base is on the ground."
     );
   });
@@ -83,9 +84,9 @@ describe("the Turnaround prompts", () => {
   });
 
   test.each(VIEWS.filter((view) => view !== "details"))(
-    "ask for a T-pose with empty hands in the %s view",
+    "ask a biped for a T-pose with empty hands in the %s view",
     (view) => {
-      const prompt = viewPromptOf(view);
+      const prompt = viewPromptOf(unit("shieldbearer"), view);
 
       expect(prompt).toContain("T-pose");
       expect(prompt).toContain("palms down");
@@ -128,5 +129,99 @@ describe("the Turnaround prompts", () => {
   test("give no Prop Sheet section to a unit with no held item", () => {
     expect(heldItemsOf(unit("bone-rampart"))).toEqual([]);
     expect(promptFileOf(unit("bone-rampart"))).not.toContain("## Prop Sheet");
+  });
+
+  test("take the pose group from the Body Plan of the Unit Spec", () => {
+    expect(poseGroupOf(unit("shieldbearer"))).toBe("biped");
+    expect(poseGroupOf(unit("cave-bear"))).toBe("quadruped");
+    expect(poseGroupOf(unit("amberwing-dart"))).toBe("flyer");
+    expect(poseGroupOf(unit("junk-walker"))).toBe("machine");
+    expect(poseGroupOf(unit("bone-rampart"))).toBe("structure");
+  });
+
+  test("treat a unit with no Unit Spec as a biped", () => {
+    expect(poseGroupOf({ name: "no-unit-spec" })).toBe("biped");
+    expect(viewPromptOf(unit("banner-chaplain"), "front")).toContain("T-pose");
+  });
+
+  test.each(VIEWS.filter((view) => view !== "details"))(
+    "ask a quadruped for a neutral stance in the %s view",
+    (view) => {
+      const prompt = viewPromptOf(unit("cave-bear"), view);
+
+      expect(prompt).toContain("neutral stance");
+      expect(prompt).toContain("four straight legs");
+      expect(prompt).toContain("the head points forward");
+      expect(prompt).not.toContain("T-pose");
+    }
+  );
+
+  test.each(VIEWS.filter((view) => view !== "details"))(
+    "ask a flyer for spread wings and legs down in the %s view",
+    (view) => {
+      const prompt = viewPromptOf(unit("amberwing-dart"), view);
+
+      expect(prompt).toContain("wings fully spread");
+      expect(prompt).toContain("the legs hang down");
+      expect(prompt).not.toContain("T-pose");
+    }
+  );
+
+  test("keep the body parts of a flyer and make a Prop Sheet of its lance", () => {
+    const flyer = unit("amberwing-dart");
+    const setup = setupPromptOf(flyer);
+
+    expect(heldItemsOf(flyer).map(({ item }) => item)).toEqual(["thorn lance"]);
+    expect(setup).toContain("Do not show these held items: thorn lance.");
+    expect(setup).toContain(
+      "Body parts (wings, horns, tails, vines) stay on the figure."
+    );
+    expect(promptFileOf(flyer).match(/## Prop Sheet: /gu)).toHaveLength(1);
+  });
+
+  test("give the banner of the Banner Chaplain a Prop Sheet", () => {
+    const file = promptFileOf(unit("banner-chaplain"));
+
+    expect(file).toContain("## Prop Sheet: sun-disc banner");
+    expect(file.match(/## Prop Sheet: /gu)).toHaveLength(1);
+  });
+
+  test("keep the pose and the built-in weapon of a machine, with no Prop Sheet", () => {
+    const machine = unit("junk-walker");
+    const setup = setupPromptOf(machine);
+
+    expect(heldItemsOf(machine)).toEqual([]);
+    expect(setup).toContain(
+      "A weapon or a tool that is built into the machine is part of it and stays."
+    );
+    expect(setup).not.toContain("Empty hands");
+    for (const view of VIEWS.filter((each) => each !== "details")) {
+      const prompt = viewPromptOf(machine, view);
+      expect(prompt).toContain("the pose of the card painting, at rest");
+      expect(prompt).not.toContain("T-pose");
+      expect(prompt).not.toContain("empty hands");
+    }
+    expect(promptFileOf(machine)).not.toContain("## Prop Sheet");
+  });
+
+  test("keep the pose and the built-in parts of a structure, with no Prop Sheet", () => {
+    const structure = unit("bone-rampart");
+
+    expect(setupPromptOf(structure)).toContain(
+      "A weapon or a part that is built into the structure is part of it and stays."
+    );
+    for (const view of VIEWS.filter((each) => each !== "details")) {
+      expect(viewPromptOf(structure, view)).toContain(
+        "the pose of the card painting, at rest"
+      );
+      expect(viewPromptOf(structure, view)).not.toContain("T-pose");
+    }
+    expect(promptFileOf(structure)).not.toContain("## Prop Sheet");
+  });
+
+  test("show the spread wings of a flyer in the side view", () => {
+    expect(viewPromptOf(unit("amberwing-dart"), "side")).toContain(
+      "show them short and foreshortened above the body"
+    );
   });
 });
