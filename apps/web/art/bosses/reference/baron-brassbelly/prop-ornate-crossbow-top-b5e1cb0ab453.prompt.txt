@@ -1,0 +1,15 @@
+Prop Sheet: the ornate crossbow of Baron Brassbelly, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The bow bends back toward the shooter: its center is at the front, and the string pulls both tips back toward the latch. The tips are behind the center of the bow, never in front of it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.
+
+Copy the crossbow of the Boss Illustration. The stock is long, dark red-brown wood, with gold scroll inlay along its sides and a flat steel rail along its top. The bow limbs are dark brown-bronze, with gold scroll inlay, gold edges and small gold knobs at the tips. The bow is a deep recurve: from the center at the front, the limbs sweep back, and the tips are about one third of the stock length behind the center. The string is tan twisted cord. The latch on top of the stock is steel. The trigger is a large steel loop under the stock, below the latch. The nose of the stock goes a little in front of the bow, with a gold end fitting and a gold ring that hangs under it. The crossbow is loaded, as he carries it to collect a toll: one bolt with a brass head and red and cream fletching lies on the steel rail.
+
+View: top. The camera looks from directly above. The front of the item points to the top of the image. The viewer sees the full curve of both bow limbs, with the center of the bow at the front and both tips swept back toward the latch, the string drawn back in a V to the latch, the bolt in its groove and the full length of the stock.
+
+Scale: From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.

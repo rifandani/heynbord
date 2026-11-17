@@ -60,7 +60,7 @@ const SQUARE_FRAME =
 
 /** A square frame for a Prop Sheet view: only the item, and all of it. */
 const PROP_FRAME =
-  "One square image with a 1:1 aspect. Show the whole item with clear space around it. The item fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.";
+  "One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.";
 
 const BACKGROUND =
   "A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.";

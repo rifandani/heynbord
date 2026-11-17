@@ -153,6 +153,9 @@ describe("the Turnaround prompts", () => {
     }
     expect(new Set(briefs).size).toBe(3);
     expect(briefs[0]).toContain("does not rise above the stock");
+    for (const brief of briefs) {
+      expect(brief).toContain("The tips are behind the center of the bow");
+    }
     expect(briefs[1]).toContain("from directly above");
     expect(briefs[2]).toContain("along the line of the bolt");
   });

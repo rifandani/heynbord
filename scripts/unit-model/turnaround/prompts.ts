@@ -140,7 +140,7 @@ const MOUNT_VIEW_BRIEFS: Readonly<Record<View, string>> = {
 const PROP_LAYOUTS: Readonly<Record<PropStance, string>> = {
   upright: "The item stands upright in the center.",
   level:
-    "The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.",
+    "The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The bow bends back toward the shooter: its center is at the front, and the string pulls both tips back toward the latch. The tips are behind the center of the bow, never in front of it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.",
 };
 
 /** The camera of each Prop Sheet view, by the stance of the item. */
@@ -154,10 +154,10 @@ const PROP_CAMERAS: Readonly<
     back: "View: back. The item turns 180 degrees: the viewer sees its back, such as the straps and the handle of a shield.",
   },
   level: {
-    side: "View: side. A profile from the right side. The front of the item points to the right of the image. The viewer sees the full length of the stock, the bolt on top of it and the trigger under it. The bow lies flat, level with the stock, so the viewer sees it end-on: its limbs point toward and away from the viewer. It shows only as a short, thick block at the front end of the stock, at the height of the stock. The bow does not rise above the stock or hang below it. The bolt rests in its groove and touches the top of the stock along its length. From the side, the string lies flat on top of the stock, behind the bolt, so do not paint a separate string line.",
-    top: "View: top. The camera looks from directly above. The front of the item points to the top of the image. The viewer sees the full curve of both bow limbs with both tips, the string drawn back in a V to the latch, the bolt in its groove and the full length of the stock.",
+    side: "View: side. A profile from the right side. The front of the item points to the right of the image. The viewer sees the full length of the stock, the bolt on top of it and the trigger under it. The bow lies flat, level with the stock, so the viewer sees it end-on. The near limb is a band at the height of the stock, in front of the stock: it runs back from the front of the stock to its tip and hides that part of the stock. The far limb is behind the stock and does not show. The bow does not rise above the stock or hang below it. The bolt rests in its groove and touches the top of the stock along its length. From the side, the string lies flat on top of the stock, behind the bolt, so do not paint a separate string line.",
+    top: "View: top. The camera looks from directly above. The front of the item points to the top of the image. The viewer sees the full curve of both bow limbs, with the center of the bow at the front and both tips swept back toward the latch, the string drawn back in a V to the latch, the bolt in its groove and the full length of the stock.",
     front:
-      "View: front. The camera looks at the front of the item, along the line of the bolt. The bow limbs make one horizontal bar across the image. The head of the bolt points at the viewer, at the center of the bar. The end of the stock is a short block under the bolt, with the trigger below it. The length of the stock does not show.",
+      "View: front. The camera looks at the front of the item, along the line of the bolt. The bow limbs make one horizontal bar across the image. The head of the bolt points at the viewer: a small round head with its point at the center, resting on the rail at the top of the stock, not standing up from it. The end of the stock is a short block under the bolt, with the trigger below it. The length of the stock does not show.",
   },
 };
 

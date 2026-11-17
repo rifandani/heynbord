@@ -144,7 +144,7 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
             "From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist.",
           stance: "level",
           detail:
-            "The crossbow is loaded, as he carries it to collect a toll: one bolt with a brass head and red and cream fletching lies in the groove. The bow has bronze limbs with gold scrollwork, the stock is carved wood with gold inlay, and the string is tan cord.",
+            "Copy the crossbow of the Boss Illustration. The stock is long, dark red-brown wood, with gold scroll inlay along its sides and a flat steel rail along its top. The bow limbs are dark brown-bronze, with gold scroll inlay, gold edges and small gold knobs at the tips. The bow is a deep recurve: from the center at the front, the limbs sweep back, and the tips are about one third of the stock length behind the center. The string is tan twisted cord. The latch on top of the stock is steel. The trigger is a large steel loop under the stock, below the latch. The nose of the stock goes a little in front of the bow, with a gold end fitting and a gold ring that hangs under it. The crossbow is loaded, as he carries it to collect a toll: one bolt with a brass head and red and cream fletching lies on the steel rail.",
         },
       ],
       palette: {
