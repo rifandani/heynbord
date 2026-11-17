@@ -8,45 +8,64 @@
   "assets": {
     "illustration": {
       "status": "generated",
-      "approval": "approved",
-      "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.png",
-      "sha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
-      "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.webp",
-      "exportSha256": "9b000967ebd296b1864ed5f0a4d186c1e02bd4d951705f1737f913a77b1fc026",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.png",
+      "sha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.webp",
+      "exportSha256": "b04ec324ba358815529fd1348783476feb4e96a06eb712f3ac7c60cc332e07ab",
       "width": 1086,
       "height": 1448,
-      "generator": "built-in image_gen",
-      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.prompt.txt",
-      "promptSha256": "add930c876abc8c6d69482a27f9764d535a7fdacec888bed2992503eeb944209",
+      "generator": "Codex gpt-6.1-sol built-in image tool, masked edit composited on the approved illustration",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.prompt.txt",
+      "promptSha256": "05572152ac28f7f7b9de19882a78f164cc2e1eb4197140857a59fe92b0fe9cd7",
       "illustrationSha256": null,
-      "inputSource": "apps/web/art/bosses/reference/baron-brassbelly/illustration-dc50b16bb513.png",
-      "inputSha256": "dc50b16bb513de2147d0ecda51a726d9b5022ca3c6537170f6bcd87c3b76d98e",
-      "visualReview": {
-        "date": "2026-11-11",
-        "reviewer": "implementation agent",
-        "status": "ready-for-maintainer-review",
-        "humanApproval": "approved",
-        "method": "Viewed the full PNG and a native-resolution crossbow crop after the final thin-cord removal.",
-        "inspectionCrop": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b-crossbow.png",
-        "limbs": "Both complete curved bronze limbs and their tips are visible, joined to the front of the wooden body.",
-        "strings": "Exactly two main tan cord segments form one clear V at the small common gold rear fitting. Both outer ends connect to their respective limb tips. The stray thin cord inside the upper curved limb is removed.",
-        "identityAndScene": "Overall identity, face, pose, red coat, feathered hat, brass armor and toll-gate scene remain. Small painted details changed between edits; pixel identity is not claimed."
-      },
-      "reviewNotes": "Maintainer accepted the corrected pilot and authorized production on 2026-11-11.",
-      "approvedBy": "maintainer",
-      "approvedDate": "2026-11-11",
-      "approvalNote": "Maintainer accepted the corrected sample and said: cool, continue.",
-      "slopAudit": {
+      "inputSource": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.png",
+      "inputSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "edit": {
         "date": "2026-11-17",
-        "reviewer": "orchestrator (Claude)",
         "ticket": "#211",
-        "result": "kept",
+        "reason": "The maintainer asked for a loaded crossbow: one bolt on the rail.",
+        "mask": "x 558-894, y 646-742",
+        "outsideMaskMaxDifference": 0
+      },
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+        "method": "Compared the crossbow region with the approved illustration at 100% and 200%. Pixels outside the mask are identical to the approved illustration.",
+        "inspectionCrop": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed-bolt.png",
+        "notes": "One bolt on the steel rail: the nock at the latch where the two string segments meet, red and cream fletching, a brass head pointing to the bow. Strings, hands, bow and trigger unchanged. No seam at the mask edge. The face, so the face crop, is unchanged in pixels.",
+        "humanApproval": "pending"
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+        "by": "orchestrator (Claude)",
+        "date": "2026-11-17",
+        "note": "Selected as the reference for the dependent images and for publication. Human approval is separate and pending."
+      },
+      "previousApproval": {
         "sha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
-        "method": "100% crops of the face, the hands and the crossbow, the belt and the coin purse, and the boots, against the slop rubric of #206.",
-        "notes": "No rubric fault. Five digits on each visible hand. Both crossbow limbs and tips complete; the two string segments meet at one point on the stock. No melted buckles or rivets. Identity agrees with the brief. No text or marks. The warm painted look matches the approved pilot style. The face crop and the boss art manifest do not change."
+        "approvedBy": "maintainer",
+        "approvedDate": "2026-11-11"
       }
     },
     "cutout": {
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "d09d3f56ca0881cc2b5b54b097c940f3eebe4118f07436654265a6fe9b8360d5",
+        "method": "Compared with the front view, and viewed 100% crops of the feathers and of a sleeve and hand on a dark background.",
+        "notes": "The front view figure on genuine alpha, 2048 x 2048 lossless WebP. Edge checked on a dark background: clean on the feathers and the fur, a faint pale fringe on the sleeve edge.",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.png",
@@ -58,18 +77,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.prompt.txt",
       "promptSha256": "27a98acfbf4f16658b6644ee096d82aa4421e27a9a255b326960b42ac9d0f77f",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "front": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "d09d3f56ca0881cc2b5b54b097c940f3eebe4118f07436654265a6fe9b8360d5",
-        "method": "Compared with the front view, and viewed 100% crops of the feathers and of a sleeve and hand on a dark background.",
-        "notes": "The front view figure on genuine alpha, 2048 x 2048 lossless WebP. Edge checked on a dark background: clean on the feathers and the fur, a faint pale fringe on the sleeve edge.",
-        "humanApproval": "pending"
-      }
-    },
-    "front": {
+        "sha256": "a76b6bb1dc6782dad18397adc095e97bceb8deb15c08438275c4e2b39b637924",
+        "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
+        "notes": "T-pose, palms down, five digits on each hand, nothing held. Face, hat, feathers, breastplate, coat, belt and coin purse agree with the main illustration.",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.png",
@@ -81,18 +105,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.prompt.txt",
       "promptSha256": "aab95f11b2472c0f89b22b8f780fa06e32a8d575cf6dde4111382a37ed9eb22a",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "three-quarter": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "a76b6bb1dc6782dad18397adc095e97bceb8deb15c08438275c4e2b39b637924",
+        "sha256": "5daf073d527026168b3f1018c4949c4a923a50f50639f77580347ee848ac7c1c",
         "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
-        "notes": "T-pose, palms down, five digits on each hand, nothing held. Face, hat, feathers, breastplate, coat, belt and coin purse agree with the main illustration.",
-        "humanApproval": "pending"
-      }
-    },
-    "three-quarter": {
+        "notes": "T-pose turned to the right. Hands correct and empty. Costume agrees with the front view.",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.png",
@@ -104,18 +133,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.prompt.txt",
       "promptSha256": "a05b2bceea09c0521819f6592fec0a8a0992e3952084702a26d84ca23041369d",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "side": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "5daf073d527026168b3f1018c4949c4a923a50f50639f77580347ee848ac7c1c",
+        "sha256": "584be3b815e5e4a8b77ce07630515208d0cbd63f7e058e534f820c7cbffc2238",
         "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
-        "notes": "T-pose turned to the right. Hands correct and empty. Costume agrees with the front view.",
-        "humanApproval": "pending"
-      }
-    },
-    "side": {
+        "notes": "T-pose from the right side. The near hand points to the viewer, palm down, five digits (round 1 regenerated by the child for a sixth digit). Far arm hidden.",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.png",
@@ -127,18 +161,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.prompt.txt",
       "promptSha256": "61cb2d1af6bcc7ae6e7bc89c42e7d7de390f2eac3e7dfa43719e225564c2ca9e",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "back": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "584be3b815e5e4a8b77ce07630515208d0cbd63f7e058e534f820c7cbffc2238",
+        "sha256": "6103a25b78c49d5483a8d662ec075fa34cbdacc36653ba5803d1f23d838433ca",
         "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
-        "notes": "T-pose from the right side. The near hand points to the viewer, palm down, five digits (round 1 regenerated by the child for a sixth digit). Far arm hidden.",
-        "humanApproval": "pending"
-      }
-    },
-    "back": {
+        "notes": "T-pose from the back. Back of the coat, the strap, the belt and the coin purse on the correct side. One extra waist-belt buckle at the back, accepted as a worn detail.",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.png",
@@ -150,18 +189,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.prompt.txt",
       "promptSha256": "aeafa5c2601528ddafd09fb540e99135cd947c9f8fc18a26e8860e43ecd3d04d",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "details": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "6103a25b78c49d5483a8d662ec075fa34cbdacc36653ba5803d1f23d838433ca",
-        "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
-        "notes": "T-pose from the back. Back of the coat, the strap, the belt and the coin purse on the correct side. One extra waist-belt buckle at the back, accepted as a worn detail.",
-        "humanApproval": "pending"
-      }
-    },
-    "details": {
+        "sha256": "579c028d3cff0b36721e8c17131038e92b6e1ae01856883ba14175823a1a377b",
+        "method": "Viewed the full image and 100% crops of the face and of the belt and coin purse against bicubic. Slop rubric of #206.",
+        "notes": "Round 2. Round 1 was rejected: its close-ups touched the image edge (flat background on 0.011 of the edge). Round 2 has four isolated close-ups (face, hat with feathers, breastplate with straps, belt with coin purse and breeches) with a grey margin. No held item.",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.png",
@@ -173,18 +217,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.prompt.txt",
       "promptSha256": "e03cc343d7a0f80f37ac14887d2883bb432d321af1ab09711ced7334d454455e",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "prop-ornate-crossbow-front": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "579c028d3cff0b36721e8c17131038e92b6e1ae01856883ba14175823a1a377b",
-        "method": "Viewed the full image and 100% crops of the face and of the belt and coin purse against bicubic. Slop rubric of #206.",
-        "notes": "Round 2. Round 1 was rejected: its close-ups touched the image edge (flat background on 0.011 of the edge). Round 2 has four isolated close-ups (face, hat with feathers, breastplate with straps, belt with coin purse and breeches) with a grey margin. No held item.",
-        "humanApproval": "pending"
-      }
-    },
-    "prop-ornate-crossbow-front": {
+        "sha256": "184db621a6a0bed32b7b715673c6c4fb9f85b79baf8233812b0937206718f6f3",
+        "method": "Placed each view beside a crop of the crossbow of the Boss Illustration and checked 7 facts: bow center at the front with the tips swept back; dark brown-bronze limbs with gold scroll and knob tips; red-brown stock with gold scroll and a steel rail; a steel loop trigger under the latch; a gold nose fitting with a hanging ring; a tan cord from each tip to one steel latch; one loaded bolt (maintainer request). Then 100% crops of the latch, the trigger, the nose and the bolt head, and the scale across views (stock 1,101 and bow span 784 source px). Slop rubric of #206.",
+        "notes": "Round 7, a masked edit of round 6: the bolt head faces the viewer, resting on the rail (round 6 had a pyramid standing up from the block). Earlier rounds rejected: round 1 (front and back the same plan view, side not a profile, no bolt; maintainer), round 3 (bow as a tall post in the side view), round 4 (bow reversed with the tips forward, bright bronze limbs, gold hook trigger, no steel rail; maintainer), round 5 side (floating bolt, stray string).",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-184db621a6a0.png",
@@ -196,18 +245,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-184db621a6a0.prompt.txt",
       "promptSha256": "fcd8979df1a17a13c89f99467e874e87a0870483d4fd34191742fbb3fddffbfd",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "prop-ornate-crossbow-side": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "184db621a6a0bed32b7b715673c6c4fb9f85b79baf8233812b0937206718f6f3",
+        "sha256": "a4e23851085dd9ce6acf0f48388f99ad083b813f2d475313cc05c590732dedbf",
         "method": "Placed each view beside a crop of the crossbow of the Boss Illustration and checked 7 facts: bow center at the front with the tips swept back; dark brown-bronze limbs with gold scroll and knob tips; red-brown stock with gold scroll and a steel rail; a steel loop trigger under the latch; a gold nose fitting with a hanging ring; a tan cord from each tip to one steel latch; one loaded bolt (maintainer request). Then 100% crops of the latch, the trigger, the nose and the bolt head, and the scale across views (stock 1,101 and bow span 784 source px). Slop rubric of #206.",
-        "notes": "Round 7, a masked edit of round 6: the bolt head faces the viewer, resting on the rail (round 6 had a pyramid standing up from the block). Earlier rounds rejected: round 1 (front and back the same plan view, side not a profile, no bolt; maintainer), round 3 (bow as a tall post in the side view), round 4 (bow reversed with the tips forward, bright bronze limbs, gold hook trigger, no steel rail; maintainer), round 5 side (floating bolt, stray string).",
-        "humanApproval": "pending"
-      }
-    },
-    "prop-ornate-crossbow-side": {
+        "notes": "Round 6. The near limb shows as a band over the front third of the stock; the string lies on the stock and is not painted, as the maintainer chose. Earlier rounds rejected: round 1 (front and back the same plan view, side not a profile, no bolt; maintainer), round 3 (bow as a tall post in the side view), round 4 (bow reversed with the tips forward, bright bronze limbs, gold hook trigger, no steel rail; maintainer), round 5 side (floating bolt, stray string).",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-a4e23851085d.png",
@@ -219,18 +273,23 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-a4e23851085d.prompt.txt",
       "promptSha256": "04468445c26d0afad7813dd95047561e6bb925671daa3d14053963166efa3d77",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+    },
+    "prop-ornate-crossbow-top": {
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "a4e23851085dd9ce6acf0f48388f99ad083b813f2d475313cc05c590732dedbf",
+        "sha256": "b5e1cb0ab4533b9a4a3e0dca45d83d5d0ce3448cd389fff6db0a9fee76a4ee7e",
         "method": "Placed each view beside a crop of the crossbow of the Boss Illustration and checked 7 facts: bow center at the front with the tips swept back; dark brown-bronze limbs with gold scroll and knob tips; red-brown stock with gold scroll and a steel rail; a steel loop trigger under the latch; a gold nose fitting with a hanging ring; a tan cord from each tip to one steel latch; one loaded bolt (maintainer request). Then 100% crops of the latch, the trigger, the nose and the bolt head, and the scale across views (stock 1,101 and bow span 784 source px). Slop rubric of #206.",
-        "notes": "Round 6. The near limb shows as a band over the front third of the stock; the string lies on the stock and is not painted, as the maintainer chose. Earlier rounds rejected: round 1 (front and back the same plan view, side not a profile, no bolt; maintainer), round 3 (bow as a tall post in the side view), round 4 (bow reversed with the tips forward, bright bronze limbs, gold hook trigger, no steel rail; maintainer), round 5 side (floating bolt, stray string).",
-        "humanApproval": "pending"
-      }
-    },
-    "prop-ornate-crossbow-top": {
+        "notes": "Round 6. Earlier rounds rejected: round 1 (front and back the same plan view, side not a profile, no bolt; maintainer), round 3 (bow as a tall post in the side view), round 4 (bow reversed with the tips forward, bright bronze limbs, gold hook trigger, no steel rail; maintainer), round 5 side (floating bolt, stray string).",
+        "humanApproval": "pending",
+        "relinked": {
+          "date": "2026-11-17",
+          "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "note": "The new Boss Illustration differs only by the loaded bolt. This image shows no crossbow in the hands, or shows the same loaded crossbow, so it still agrees."
+        }
+      },
       "status": "generated",
       "approval": "pending",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-b5e1cb0ab453.png",
@@ -242,16 +301,7 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-b5e1cb0ab453.prompt.txt",
       "promptSha256": "1930d41251f0cab559d08b3288feef0082f7ff5f9a026289d2870d42708bb1cc",
-      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
-      "visualReview": {
-        "date": "2026-11-17",
-        "reviewer": "orchestrator (Claude), not the generating child",
-        "status": "accepted-by-orchestrator",
-        "sha256": "b5e1cb0ab4533b9a4a3e0dca45d83d5d0ce3448cd389fff6db0a9fee76a4ee7e",
-        "method": "Placed each view beside a crop of the crossbow of the Boss Illustration and checked 7 facts: bow center at the front with the tips swept back; dark brown-bronze limbs with gold scroll and knob tips; red-brown stock with gold scroll and a steel rail; a steel loop trigger under the latch; a gold nose fitting with a hanging ring; a tan cord from each tip to one steel latch; one loaded bolt (maintainer request). Then 100% crops of the latch, the trigger, the nose and the bolt head, and the scale across views (stock 1,101 and bow span 784 source px). Slop rubric of #206.",
-        "notes": "Round 6. Earlier rounds rejected: round 1 (front and back the same plan view, side not a profile, no bolt; maintainer), round 3 (bow as a tall post in the side view), round 4 (bow reversed with the tips forward, bright bronze limbs, gold hook trigger, no steel rail; maintainer), round 5 side (floating bolt, stray string).",
-        "humanApproval": "pending"
-      }
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
     }
   },
   "turnaround": "ADR-0023",

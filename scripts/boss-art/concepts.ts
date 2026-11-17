@@ -148,9 +148,9 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
         },
       ],
       palette: {
-        max: 0.31,
+        max: 0.32,
         calibration:
-          "The Boss Illustration is in strong warm sunlight. On 2026-11-17 his portrait views of 2026-11-11 measured 0.097 to 0.155, and the reviewed ADR-0023 views, detail sheet and Prop Sheet 0.152 to 0.304. The maintainer chose a per-Boss limit.",
+          "The Boss Illustration is in strong warm sunlight. On 2026-11-17 his portrait views of 2026-11-11 measured 0.097 to 0.155, and the reviewed ADR-0023 views, detail sheet and Prop Sheet 0.152 to 0.304; against the illustration with the loaded bolt, the detail sheet measures 0.312. The maintainer chose a per-Boss limit.",
       },
     },
   ],

@@ -123,6 +123,11 @@ record.assets[asset] = {
   illustrationSha256:
     asset === "illustration" ? null : record.assets.illustration.sha256,
 };
+// The same image keeps its review, for example after a new Boss Illustration
+// that a reviewer has compared with it.
+if (same && previous.visualReview) {
+  record.assets[asset].visualReview = previous.visualReview;
+}
 if (turnaround) {
   record.turnaround = "ADR-0023";
   record.pose = turnaround.pose;

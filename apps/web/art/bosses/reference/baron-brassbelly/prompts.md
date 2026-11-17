@@ -18,7 +18,7 @@ The separate identity reference is apps/web/art/bosses/reference/legacy/stop-3.w
 Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
 Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
 Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
-Props: An ornate crossbow held low in both hands, a leather belt and a small coin purse.
+Props: An ornate crossbow, loaded with one bolt, held low in both hands, a leather belt and a small coin purse.
 Palette: Warm brass, red, plum, cream and worn brown leather.
 Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
 
@@ -48,7 +48,7 @@ The attached approved main illustration of Baron Brassbelly is the identity and 
 Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
 Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
 Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
-Props: An ornate crossbow held low in both hands, a leather belt and a small coin purse.
+Props: An ornate crossbow, loaded with one bolt, held low in both hands, a leather belt and a small coin purse.
 Palette: Warm brass, red, plum, cream and worn brown leather.
 Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
 
@@ -75,7 +75,7 @@ The attached approved main illustration of Baron Brassbelly is the identity and 
 Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
 Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
 Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
-Props: An ornate crossbow held low in both hands, a leather belt and a small coin purse.
+Props: An ornate crossbow, loaded with one bolt, held low in both hands, a leather belt and a small coin purse.
 Palette: Warm brass, red, plum, cream and worn brown leather.
 Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
 
@@ -102,7 +102,7 @@ The attached approved main illustration of Baron Brassbelly is the identity and 
 Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
 Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
 Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
-Props: An ornate crossbow held low in both hands, a leather belt and a small coin purse.
+Props: An ornate crossbow, loaded with one bolt, held low in both hands, a leather belt and a small coin purse.
 Palette: Warm brass, red, plum, cream and worn brown leather.
 Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
 
@@ -129,7 +129,7 @@ The attached approved main illustration of Baron Brassbelly is the identity and 
 Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
 Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
 Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
-Props: An ornate crossbow held low in both hands, a leather belt and a small coin purse.
+Props: An ornate crossbow, loaded with one bolt, held low in both hands, a leather belt and a small coin purse.
 Palette: Warm brass, red, plum, cream and worn brown leather.
 Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
 
@@ -156,7 +156,7 @@ The attached approved main illustration of Baron Brassbelly is the identity and 
 Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
 Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
 Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
-Props: An ornate crossbow held low in both hands, a leather belt and a small coin purse.
+Props: An ornate crossbow, loaded with one bolt, held low in both hands, a leather belt and a small coin purse.
 Palette: Warm brass, red, plum, cream and worn brown leather.
 Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
 
