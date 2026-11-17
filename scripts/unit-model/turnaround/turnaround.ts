@@ -93,6 +93,22 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
   ],
 ]);
 
+/**
+ * The mount of each mounted unit (ADR-0023). The mount gets its own Turnaround
+ * in a neutral pose, and its rider gets a standing Turnaround. A unit that is
+ * not in this table rides nothing.
+ */
+const MOUNTS = new Map<string, HeldItem>([
+  [
+    "rocket-barrel-rider",
+    {
+      item: "powder barrel",
+      scale:
+        "The barrel and its rocket are about one and a half times as long as she is tall. The barrel diameter is about two thirds of her height.",
+    },
+  ],
+]);
+
 /** The pose group of a Turnaround (ADR-0023). The 3 biped sizes share one pose group. */
 export type PoseGroup =
   | "biped"
@@ -128,13 +144,14 @@ const bodyPlanOf = (name: string): string | undefined => {
 };
 
 /**
- * The pose group from the Body Plan of the Unit Spec. A unit
+ * The pose group from the Body Plan of the Unit Spec. The rider of a mounted
+ * unit stands as a biped: the Body Plan describes the rider on the mount. A unit
  * with no Unit Spec is a biped, because most cards are bipeds; its Migration
  * gives it a Body Plan. A Body Plan with no pose group is an error.
  */
 export const poseGroupOf = (unit: { readonly name: string }): PoseGroup => {
   const bodyPlan = bodyPlanOf(unit.name);
-  if (bodyPlan === undefined) {
+  if (MOUNTS.has(unit.name) || bodyPlan === undefined) {
     return "biped";
   }
   const group = POSE_GROUPS.get(bodyPlan);
@@ -158,6 +175,14 @@ export interface PropSheet {
   readonly scale: string;
 }
 
+/** The Turnaround of the mount of a mounted unit, in the same folder as the record. */
+export interface MountTurnaround {
+  /** The words of the Props row of the card. */
+  readonly item: string;
+  readonly views: Readonly<Record<View, string>>;
+  readonly scale: string;
+}
+
 /** The record of one Turnaround, in `<name>/turnaround.json`. */
 export interface TurnaroundRecord {
   readonly id: string;
@@ -169,6 +194,8 @@ export interface TurnaroundRecord {
   readonly props: readonly string[];
   /** One Prop Sheet for each held item. */
   readonly propSheets: readonly PropSheet[];
+  /** The mount Turnaround of a mounted unit. The views above show the rider. */
+  readonly mount?: MountTurnaround;
   /** The Illustration Cutout: the front figure on transparent pixels. */
   readonly cutout: string;
   readonly approval: {
@@ -222,9 +249,34 @@ export const propsRowOf = (unit: TurnaroundUnit): string =>
 export const heldItemsOf = (unit: TurnaroundUnit): readonly HeldItem[] =>
   HELD_ITEMS.get(unit.name) ?? [];
 
+/** The mount of a unit, or `undefined` for a unit that rides nothing. */
+export const mountOf = (unit: TurnaroundUnit): HeldItem | undefined =>
+  MOUNTS.get(unit.name);
+
+/** The file of one mount Turnaround view, with no extension: `mount-front`. */
+export const mountFileOf = (view: View): string => `mount-${view}`;
+
 /** The file of one Prop Sheet view, with no extension: `prop-short-sword-front`. */
 export const propFileOf = (item: string, view: PropView): string =>
   `prop-${item.toLowerCase().replaceAll(/[^a-z0-9]+/gu, "-")}-${view}`;
+
+const mountRecordOf = (unit: TurnaroundUnit) => {
+  const mount = mountOf(unit);
+  return mount
+    ? {
+        mount: {
+          ...mount,
+          views: {
+            front: `${mountFileOf("front")}.webp`,
+            "three-quarter": `${mountFileOf("three-quarter")}.webp`,
+            side: `${mountFileOf("side")}.webp`,
+            back: `${mountFileOf("back")}.webp`,
+            details: `${mountFileOf("details")}.webp`,
+          },
+        },
+      }
+    : {};
+};
 
 /** The record of a Turnaround that no person has approved. */
 export const pendingRecordOf = (unit: TurnaroundUnit): TurnaroundRecord => ({
@@ -247,14 +299,20 @@ export const pendingRecordOf = (unit: TurnaroundUnit): TurnaroundRecord => ({
     },
     scale,
   })),
+  ...mountRecordOf(unit),
   cutout: CUTOUT_FILE,
   approval: { status: "pending", by: "", date: "", notes: "" },
 });
+
+/** A record with no mount is complete. A mount must name its item and its views. */
+const isMountComplete = (mount: Partial<MountTurnaround> | undefined) =>
+  mount === undefined || (Boolean(mount.item) && mount.views !== undefined);
 
 const isComplete = (record: Partial<TurnaroundRecord>): boolean =>
   record.views !== undefined &&
   Array.isArray(record.props) &&
   Array.isArray(record.propSheets) &&
+  isMountComplete(record.mount) &&
   Boolean(record.cutout) &&
   APPROVAL_STATUSES.some((status) => status === record.approval?.status);
 

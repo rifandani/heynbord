@@ -2,7 +2,12 @@ import { describe, expect, test } from "bun:test";
 
 import type { CutoutFile, LoadedView, Raster } from "./check.ts";
 import { admissionOf } from "./check.ts";
-import type { PropView, TurnaroundRecord, View } from "./turnaround.ts";
+import type {
+  MountTurnaround,
+  PropView,
+  TurnaroundRecord,
+  View,
+} from "./turnaround.ts";
 import { PROP_VIEWS, VIEW_SIZE, VIEWS } from "./turnaround.ts";
 
 type Color = readonly [number, number, number];
@@ -124,6 +129,8 @@ const admit = (
       ReadonlyMap<PropView, LoadedView>
     >;
     readonly cutout?: CutoutFile | undefined;
+    readonly mounted?: boolean;
+    readonly mount?: ReadonlyMap<View, LoadedView>;
   } = {}
 ) =>
   admissionOf({
@@ -133,9 +140,26 @@ const admit = (
     propSheets: files.propSheets ?? sheetWith(),
     // `undefined` is a missing cutout, so a default parameter does not work here.
     cutout: "cutout" in files ? files.cutout : goodCutout,
+    mounted: files.mounted ?? false,
+    mount: files.mount ?? new Map(),
     painting,
-    propsRow: "One broken shield on its horn, and a second shield that flies.",
+    propsRow:
+      "One broken shield on its horn, a second shield that flies, and a war cart.",
   });
+
+const warCart: MountTurnaround = {
+  item: "war cart",
+  views: {
+    front: "mount-front.webp",
+    "three-quarter": "mount-three-quarter.webp",
+    side: "mount-side.webp",
+    back: "mount-back.webp",
+    details: "mount-details.webp",
+  },
+  scale: "As long as the rhino.",
+};
+
+const mounted: TurnaroundRecord = { ...good, mount: warCart };
 
 const codesOf = (result: ReturnType<typeof admit>) =>
   result.problems.map(({ view, code }) => (view ? `${view}:${code}` : code));
@@ -220,6 +244,8 @@ describe("the reference admission gate", () => {
         views: viewsWith(),
         propSheets: new Map(),
         cutout: goodCutout,
+        mounted: false,
+        mount: new Map(),
         painting,
         propsRow: "",
       }).problems.map(({ code }) => code)
@@ -358,5 +384,58 @@ describe("the reference admission gate", () => {
         })
       )
     ).toEqual(["cutout:size"]);
+  });
+
+  test("passes a mounted unit with a mount Turnaround", () => {
+    expect(
+      codesOf(
+        admit(mounted, viewsWith(), { mounted: true, mount: viewsWith() })
+      )
+    ).toEqual([]);
+  });
+
+  test("fails on a mounted unit with no mount Turnaround", () => {
+    expect(
+      codesOf(admit(good, viewsWith(), { mounted: true, mount: viewsWith() }))
+    ).toEqual(["mount:missing"]);
+  });
+
+  test("fails on a missing view of a mount Turnaround", () => {
+    expect(
+      codesOf(
+        admit(mounted, viewsWith(), {
+          mounted: true,
+          mount: viewsWith({ side: undefined }),
+        })
+      )
+    ).toEqual(["mount side:missing"]);
+  });
+
+  test("asks the mount views to fill the frame, but not its detail sheet", () => {
+    const small = figure(GREY, { share: 0.4 });
+
+    expect(
+      codesOf(
+        admit(mounted, viewsWith(), {
+          mounted: true,
+          mount: viewsWith({ front: small, details: small }),
+        })
+      )
+    ).toEqual(["mount front:fill"]);
+  });
+
+  test("fails on a mount that is not in the Props row", () => {
+    const result = admit(
+      { ...mounted, mount: { ...warCart, item: "flying carpet" } },
+      viewsWith(),
+      { mounted: true, mount: viewsWith() }
+    );
+
+    expect(codesOf(result)).toEqual(["props"]);
+    expect(result.problems[0]?.detail).toContain("flying carpet");
+  });
+
+  test("does not ask a unit with no mount for a mount Turnaround", () => {
+    expect(codesOf(admit(good, viewsWith(), { mounted: false }))).toEqual([]);
   });
 });

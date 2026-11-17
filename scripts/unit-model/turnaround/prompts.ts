@@ -14,7 +14,8 @@
  * a neutral stance for a quadruped, spread wings for a flyer, and the card pose
  * for a machine or a structure. Each held item gets a Prop Sheet,
  * and the Illustration Cutout is the front figure on transparent pixels
- * (ADR-0023).
+ * (ADR-0023). The rider of a mounted unit stands on the ground, and the mount
+ * gets its own Turnaround in a neutral pose.
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -30,6 +31,8 @@ import type {
 } from "./turnaround.ts";
 import {
   heldItemsOf,
+  mountFileOf,
+  mountOf,
   poseGroupOf,
   PROP_VIEWS,
   propFileOf,
@@ -120,6 +123,18 @@ const viewBriefOf = (group: PoseGroup, view: View): string => {
   }[view];
 };
 
+/** The camera of each mount Turnaround view. The front of a mount is where its rider faces. */
+const MOUNT_VIEW_BRIEFS: Readonly<Record<View, string>> = {
+  front:
+    "View: front. An orthographic view: no perspective. The front of the mount faces the viewer.",
+  "three-quarter":
+    "View: three-quarter. The same camera angle as the card painting. The front of the mount turns to the right of the image.",
+  side: "View: side. An orthographic view: no perspective. The front of the mount points to the right of the image.",
+  back: "View: back. An orthographic view: no perspective. The viewer sees the back of the mount.",
+  details:
+    "View: detail sheet. One close-up for each identity feature of the mount in the card painting, in a clean grid. Show the close-ups on the same flat background, with space between them. Show one feature in each close-up. Do not use words or arrows.",
+};
+
 /** The camera of each Prop Sheet view. The item stands upright, with no hand. */
 const PROP_VIEW_BRIEFS: Readonly<Record<PropView, string>> = {
   front:
@@ -142,6 +157,14 @@ const heldItemsNoteOf = (unit: TurnaroundUnit): string => {
     : "";
 };
 
+/** The rider of a mounted unit stands on the ground. The mount has its own Turnaround. */
+const mountNoteOf = (unit: TurnaroundUnit): string => {
+  const mount = mountOf(unit);
+  return mount
+    ? `The rider stands on the ground in a T-pose, with no mount under her or him. The ${mount.item} has its own mount Turnaround later in this conversation.`
+    : "";
+};
+
 const characterSheetOf = (unit: TurnaroundUnit): string =>
   "characterSheet" in unit.concept && unit.concept.characterSheet.length > 0
     ? `Character sheet:\n${rowsOf(unit.concept.characterSheet)}`
@@ -150,7 +173,7 @@ const characterSheetOf = (unit: TurnaroundUnit): string =>
 /** The first message of the conversation, with the card painting attached. */
 export const setupPromptOf = (unit: TurnaroundUnit): string =>
   [
-    `In this conversation, you will paint the Turnaround of ${unit.concept.name}, a figure of a fantasy card battle game: four views and one detail sheet, then a Prop Sheet for each held item and an Illustration Cutout, one image in each message. A 3D model will use these images as its target, so every image must show the same subject.`,
+    `In this conversation, you will paint the Turnaround of ${unit.concept.name}, a figure of a fantasy card battle game: four views and one detail sheet, then ${mountOf(unit) ? "a mount Turnaround, " : ""}a Prop Sheet for each held item and an Illustration Cutout, one image in each message. A 3D model will use these images as its target, so every image must show the same subject.`,
     "The attached card painting is the subject reference and the style reference. Keep its hand-painted fantasy look, and use the same subject, palette, costume and proportions. Do not copy its background, its scene, its other figures or its pose.",
     [
       `Race: ${unit.race.name}.`,
@@ -161,6 +184,7 @@ export const setupPromptOf = (unit: TurnaroundUnit): string =>
     characterSheetOf(unit),
     "The brief can name items of the scene. Show only what the subject wears or is built from.",
     heldItemsNoteOf(unit),
+    mountNoteOf(unit),
     imageRulesOf(unit),
     'Reply to this message with "Ready" only. Do not make an image yet.',
   ]
@@ -175,6 +199,19 @@ export const viewPromptOf = (unit: TurnaroundUnit, view: View): string => {
     `Keep the rules of this conversation: the same subject as the card painting, no new prop, ${POSES[group].hold}, a flat pale grey background, a square 1:1 image, no text.`,
   ].join("\n\n");
 };
+
+/** The message for one view of the mount Turnaround of a mounted unit. */
+export const mountViewPromptOf = (
+  unit: TurnaroundUnit,
+  { item, scale }: HeldItem,
+  view: View
+): string =>
+  [
+    `Mount Turnaround: the ${item} of ${unit.concept.name}, as the card painting shows it, with no rider. A neutral pose: the mount rests level and still. Keep each part that is built into the mount, as the card painting shows it.`,
+    MOUNT_VIEW_BRIEFS[view],
+    `Scale: ${scale} Keep the same scale in the 5 views of the mount.`,
+    "Keep the rules of this conversation: the same palette and wear as the card painting, no new prop, a flat pale grey background, a square 1:1 image, no text.",
+  ].join("\n\n");
 
 /** The message for one view of the Prop Sheet of a held item. */
 export const propViewPromptOf = (
@@ -197,6 +234,22 @@ export const cutoutPromptOf = (): string =>
     "Keep the rules of this conversation: the same subject as the card painting, no new prop, a square 1:1 image, no text.",
   ].join("\n\n");
 
+const mountSectionOf = (unit: TurnaroundUnit): readonly string[] => {
+  const mount = mountOf(unit);
+  return mount
+    ? [
+        "",
+        `## Mount Turnaround: ${mount.item}`,
+        ...VIEWS.flatMap((view) => [
+          "",
+          `### ${view} → save as \`${mountFileOf(view)}.png\``,
+          "",
+          promptBlock(mountViewPromptOf(unit, mount, view)),
+        ]),
+      ]
+    : [];
+};
+
 export const promptFileOf = (unit: TurnaroundUnit): string =>
   [
     `# ${unit.concept.name} Turnaround prompts`,
@@ -215,6 +268,7 @@ export const promptFileOf = (unit: TurnaroundUnit): string =>
       "",
       promptBlock(viewPromptOf(unit, view)),
     ]),
+    ...mountSectionOf(unit),
     ...heldItemsOf(unit).flatMap((held) => [
       "",
       `## Prop Sheet: ${held.item}`,

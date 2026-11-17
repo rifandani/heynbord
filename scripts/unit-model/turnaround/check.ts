@@ -9,6 +9,8 @@
  * folder passes until its Migration issue. The gate writes `admission.json` in
  * each folder, with no timestamp, so that the same input gives the same file.
  *
+ * A mounted unit has a second Turnaround for its mount, with the same 5 views.
+ *
  * A pixel check cannot find a prop. The person who approves lists the props, and
  * the gate checks that list against the Props row of the card.
  */
@@ -27,6 +29,7 @@ import type {
 } from "./turnaround.ts";
 import {
   CUTOUT_FILE,
+  mountOf,
   PROP_VIEWS,
   propsRowOf,
   readRecord,
@@ -392,6 +395,7 @@ const recordProblems = (
   const unknown = [
     ...record.props,
     ...record.propSheets.map(({ item }) => item),
+    ...(record.mount ? [record.mount.item] : []),
   ].filter((prop) => !row.includes(prop.trim().toLowerCase()));
   return [
     ...(status === "approved" && by !== "" && date !== ""
@@ -428,6 +432,8 @@ export const admissionOf = ({
   views,
   propSheets,
   cutout,
+  mounted,
+  mount,
   painting,
   propsRow,
 }: {
@@ -437,6 +443,10 @@ export const admissionOf = ({
   /** The loaded views of each Prop Sheet, by the item name of the record. */
   readonly propSheets: ReadonlyMap<string, ReadonlyMap<PropView, LoadedView>>;
   readonly cutout: CutoutFile | undefined;
+  /** True when the unit table gives the unit a mount (ADR-0023). */
+  readonly mounted: boolean;
+  /** The loaded views of the mount Turnaround. */
+  readonly mount: ReadonlyMap<View, LoadedView>;
   readonly painting: Raster;
   readonly propsRow: string;
 }): Admission => {
@@ -466,6 +476,17 @@ export const admissionOf = ({
         fill: false,
       });
     }
+  }
+  if (record?.mount) {
+    for (const view of VIEWS) {
+      check(`mount ${view}`, mount.get(view), { fill: view !== "details" });
+    }
+  } else if (mounted) {
+    problems.push({
+      view: "mount",
+      code: "missing",
+      detail: "No mount Turnaround. A mounted unit needs one.",
+    });
   }
   problems.push(
     ...cutoutFileProblemsOf(cutout),
@@ -530,6 +551,16 @@ const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
       )
     )
   );
+  const mountLoaded = await Promise.all(
+    VIEWS.map(async (view) => {
+      const name = record?.mount?.views[view];
+      const file = name ? path.join(folder, name) : undefined;
+      return file && existsSync(file)
+        ? ([view, await rasterOf(file)] as const)
+        : null;
+    })
+  );
+  const mount = new Map(mountLoaded.filter((entry) => entry !== null));
   const cutout = await cutoutOf(
     path.join(folder, record?.cutout ?? CUTOUT_FILE)
   );
@@ -540,6 +571,8 @@ const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
     views,
     propSheets,
     cutout,
+    mounted: mountOf(unit) !== undefined,
+    mount,
     painting: painting.image,
     propsRow: propsRowOf(unit),
   });

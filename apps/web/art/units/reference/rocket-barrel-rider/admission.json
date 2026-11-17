@@ -1,32 +1,62 @@
 {
   "id": "rocket-barrel-rider",
-  "passed": true,
-  "problems": [],
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.989,
-      "offPalette": 0.098,
-      "fill": 0.93
+      "backgroundEdge": 0.897,
+      "offPalette": 0.055,
+      "fill": 0.98
     },
     "three-quarter": {
-      "backgroundEdge": 0.948,
-      "offPalette": 0.104,
-      "fill": 0.973
+      "backgroundEdge": 0.889,
+      "offPalette": 0.047,
+      "fill": 0.98
     },
     "side": {
-      "backgroundEdge": 1,
-      "offPalette": 0.087,
-      "fill": 0.847
+      "backgroundEdge": 0.921,
+      "offPalette": 0.056,
+      "fill": 0.975
     },
     "back": {
-      "backgroundEdge": 0.983,
-      "offPalette": 0.082,
-      "fill": 0.935
+      "backgroundEdge": 0.9,
+      "offPalette": 0.029,
+      "fill": 0.98
     },
     "details": {
-      "backgroundEdge": 0.908,
-      "offPalette": 0.091,
-      "fill": 0.915
+      "backgroundEdge": 1,
+      "offPalette": 0.079,
+      "fill": 0.79
+    },
+    "mount front": {
+      "backgroundEdge": 0.966,
+      "offPalette": 0.076,
+      "fill": 0.905
+    },
+    "mount three-quarter": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.09,
+      "fill": 0.965
+    },
+    "mount side": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.103,
+      "fill": 0.95
+    },
+    "mount back": {
+      "backgroundEdge": 0.963,
+      "offPalette": 0.042,
+      "fill": 0.935
+    },
+    "mount details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.108,
+      "fill": 0.72
     }
   }
 }

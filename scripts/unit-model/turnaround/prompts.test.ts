@@ -4,10 +4,17 @@ import path from "node:path";
 
 import { ROOT } from "../../creature-art/concepts.ts";
 import contracts from "../source-contracts.json";
-import { promptFileOf, setupPromptOf, viewPromptOf } from "./prompts.ts";
+import {
+  mountViewPromptOf,
+  promptFileOf,
+  setupPromptOf,
+  viewPromptOf,
+} from "./prompts.ts";
 import {
   poseGroupOf,
   heldItemsOf,
+  mountFileOf,
+  mountOf,
   PROP_VIEWS,
   propFileOf,
   sourceOf,
@@ -129,6 +136,53 @@ describe("the Turnaround prompts", () => {
   test("give no Prop Sheet section to a unit with no held item", () => {
     expect(heldItemsOf(unit("bone-rampart"))).toEqual([]);
     expect(promptFileOf(unit("bone-rampart"))).not.toContain("## Prop Sheet");
+  });
+
+  test("give a mounted unit a mount Turnaround section, with 5 views", () => {
+    const rider = unit("rocket-barrel-rider");
+    const file = promptFileOf(rider);
+
+    expect(mountOf(rider)?.item).toBe("powder barrel");
+    expect(file).toContain("## Mount Turnaround: powder barrel");
+    for (const view of VIEWS) {
+      expect(file).toContain(`save as \`${mountFileOf(view)}.png\``);
+    }
+    expect(file.match(/## Mount Turnaround: /gu)).toHaveLength(1);
+  });
+
+  test("ask the rider of a mounted unit to stand in a T-pose, off the mount", () => {
+    const rider = unit("rocket-barrel-rider");
+    const setup = setupPromptOf(rider);
+
+    expect(setup).toContain(
+      "The rider stands on the ground in a T-pose, with no mount under her or him. The powder barrel has its own mount Turnaround later in this conversation."
+    );
+    for (const view of VIEWS.filter((each) => each !== "details")) {
+      const prompt = viewPromptOf(rider, view);
+
+      expect(prompt).toContain("T-pose");
+      expect(prompt).toContain("flat on the ground");
+    }
+  });
+
+  test.each(VIEWS)(
+    "show the mount alone, with no rider and no T-pose, in the %s view",
+    (view) => {
+      const rider = unit("rocket-barrel-rider");
+      const mount = mountOf(rider);
+      const prompt = mount ? mountViewPromptOf(rider, mount, view) : "";
+
+      expect(prompt).toContain("Mount Turnaround: the powder barrel");
+      expect(prompt).toContain("no rider");
+      expect(prompt).not.toContain("T-pose");
+    }
+  );
+
+  test("give no mount Turnaround section to a unit with no mount", () => {
+    expect(mountOf(unit("shieldbearer"))).toBeUndefined();
+    expect(promptFileOf(unit("shieldbearer"))).not.toContain(
+      "## Mount Turnaround"
+    );
   });
 
   test("take the pose group from the Body Plan of the Unit Spec", () => {
