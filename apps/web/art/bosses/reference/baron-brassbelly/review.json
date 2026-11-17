@@ -8,7 +8,7 @@
   "assets": {
     "illustration": {
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.png",
       "sha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.webp",
@@ -49,7 +49,10 @@
         "sha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
         "approvedBy": "maintainer",
         "approvedDate": "2026-11-11"
-      }
+      },
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "cutout": {
       "visualReview": {
@@ -67,7 +70,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.png",
       "sha256": "d09d3f56ca0881cc2b5b54b097c940f3eebe4118f07436654265a6fe9b8360d5",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.webp",
@@ -77,7 +80,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.prompt.txt",
       "promptSha256": "27a98acfbf4f16658b6644ee096d82aa4421e27a9a255b326960b42ac9d0f77f",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "front": {
       "visualReview": {
@@ -95,7 +101,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.png",
       "sha256": "a76b6bb1dc6782dad18397adc095e97bceb8deb15c08438275c4e2b39b637924",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.webp",
@@ -105,7 +111,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.prompt.txt",
       "promptSha256": "aab95f11b2472c0f89b22b8f780fa06e32a8d575cf6dde4111382a37ed9eb22a",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "three-quarter": {
       "visualReview": {
@@ -123,7 +132,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.png",
       "sha256": "5daf073d527026168b3f1018c4949c4a923a50f50639f77580347ee848ac7c1c",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.webp",
@@ -133,7 +142,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.prompt.txt",
       "promptSha256": "a05b2bceea09c0521819f6592fec0a8a0992e3952084702a26d84ca23041369d",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "side": {
       "visualReview": {
@@ -151,7 +163,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.png",
       "sha256": "584be3b815e5e4a8b77ce07630515208d0cbd63f7e058e534f820c7cbffc2238",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.webp",
@@ -161,7 +173,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.prompt.txt",
       "promptSha256": "61cb2d1af6bcc7ae6e7bc89c42e7d7de390f2eac3e7dfa43719e225564c2ca9e",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "back": {
       "visualReview": {
@@ -179,7 +194,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.png",
       "sha256": "6103a25b78c49d5483a8d662ec075fa34cbdacc36653ba5803d1f23d838433ca",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.webp",
@@ -189,7 +204,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.prompt.txt",
       "promptSha256": "aeafa5c2601528ddafd09fb540e99135cd947c9f8fc18a26e8860e43ecd3d04d",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "details": {
       "visualReview": {
@@ -207,7 +225,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.png",
       "sha256": "579c028d3cff0b36721e8c17131038e92b6e1ae01856883ba14175823a1a377b",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.webp",
@@ -217,7 +235,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.prompt.txt",
       "promptSha256": "e03cc343d7a0f80f37ac14887d2883bb432d321af1ab09711ced7334d454455e",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "prop-ornate-crossbow-front": {
       "visualReview": {
@@ -235,7 +256,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-184db621a6a0.png",
       "sha256": "184db621a6a0bed32b7b715673c6c4fb9f85b79baf8233812b0937206718f6f3",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-184db621a6a0.webp",
@@ -245,7 +266,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-184db621a6a0.prompt.txt",
       "promptSha256": "fcd8979df1a17a13c89f99467e874e87a0870483d4fd34191742fbb3fddffbfd",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "prop-ornate-crossbow-side": {
       "visualReview": {
@@ -263,7 +287,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-a4e23851085d.png",
       "sha256": "a4e23851085dd9ce6acf0f48388f99ad083b813f2d475313cc05c590732dedbf",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-a4e23851085d.webp",
@@ -273,7 +297,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-a4e23851085d.prompt.txt",
       "promptSha256": "04468445c26d0afad7813dd95047561e6bb925671daa3d14053963166efa3d77",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     },
     "prop-ornate-crossbow-top": {
       "visualReview": {
@@ -291,7 +318,7 @@
         }
       },
       "status": "generated",
-      "approval": "pending",
+      "approval": "approved",
       "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-b5e1cb0ab453.png",
       "sha256": "b5e1cb0ab4533b9a4a3e0dca45d83d5d0ce3448cd389fff6db0a9fee76a4ee7e",
       "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-b5e1cb0ab453.webp",
@@ -301,7 +328,10 @@
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
       "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-b5e1cb0ab453.prompt.txt",
       "promptSha256": "1930d41251f0cab559d08b3288feef0082f7ff5f9a026289d2870d42708bb1cc",
-      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39"
+      "illustrationSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-11-17",
+      "approvalNote": "Approved by the maintainer from the pilot contact sheet (#212)."
     }
   },
   "turnaround": "ADR-0023",
