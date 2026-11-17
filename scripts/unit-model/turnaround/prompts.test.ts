@@ -7,6 +7,7 @@ import contracts from "../source-contracts.json";
 import {
   mountViewPromptOf,
   promptFileOf,
+  propSheetBriefOf,
   setupPromptOf,
   viewPromptOf,
 } from "./prompts.ts";
@@ -17,6 +18,7 @@ import {
   mountOf,
   PROP_VIEWS,
   propFileOf,
+  propViewsOf,
   sourceOf,
   unitsOf,
   VIEWS,
@@ -123,6 +125,36 @@ describe("the Turnaround prompts", () => {
       }
     }
     expect(file.match(/## Prop Sheet: /gu)).toHaveLength(2);
+  });
+
+  test("give an upright item a front, a side and a back view", () => {
+    const sword = { item: "short sword", scale: "" };
+
+    expect(propViewsOf(sword)).toEqual(["front", "side", "back"]);
+    expect(propSheetBriefOf(sword, "front")).toContain("stands upright");
+  });
+
+  test("give a level item, such as a crossbow, a side, a top and a front view", () => {
+    const crossbow = {
+      item: "crossbow",
+      scale: "",
+      stance: "level" as const,
+      detail: "It is loaded with one bolt.",
+    };
+    const briefs = propViewsOf(crossbow).map((view) =>
+      propSheetBriefOf(crossbow, view)
+    );
+
+    expect(propViewsOf(crossbow)).toEqual(["side", "top", "front"]);
+    for (const brief of briefs) {
+      expect(brief).toContain("lies level");
+      expect(brief).not.toContain("stands upright");
+      expect(brief).toContain("It is loaded with one bolt.");
+    }
+    expect(new Set(briefs).size).toBe(3);
+    expect(briefs[0]).toContain("does not rise above the stock");
+    expect(briefs[1]).toContain("from directly above");
+    expect(briefs[2]).toContain("along the line of the bolt");
   });
 
   test("give an Illustration Cutout section: the front figure on alpha", () => {

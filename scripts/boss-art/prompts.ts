@@ -2,13 +2,16 @@ import { promptBlock } from "../art-helpers.ts";
 import {
   KEEP_RULES,
   POSES,
-  PROP_VIEW_BRIEFS,
+  propSheetBriefOf,
 } from "../unit-model/turnaround/prompts.ts";
 import type {
   HeldItem,
   PropView,
 } from "../unit-model/turnaround/turnaround.ts";
-import { PROP_VIEWS, propFileOf } from "../unit-model/turnaround/turnaround.ts";
+import {
+  propFileOf,
+  propViewsOf,
+} from "../unit-model/turnaround/turnaround.ts";
 import type { BossConcept, BossTurnaround, View } from "./concepts.ts";
 import { fieldOf, turnaroundOf, VIEWS } from "./concepts.ts";
 
@@ -54,6 +57,10 @@ export const illustrationPromptOf = (boss: BossConcept): string =>
 /** A square frame, because a T-pose is as wide as it is tall (ADR-0023). */
 const SQUARE_FRAME =
   "One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.";
+
+/** A square frame for a Prop Sheet view: only the item, and all of it. */
+const PROP_FRAME =
+  "One square image with a 1:1 aspect. Show the whole item with clear space around it. The item fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.";
 
 const BACKGROUND =
   "A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.";
@@ -122,17 +129,16 @@ export const turnaroundPromptOf = (boss: BossConcept, view: View): string => {
 /** One view of the Prop Sheet of a held item of a Boss. */
 export const propPromptOf = (
   boss: BossConcept,
-  { item, scale }: HeldItem,
+  held: HeldItem,
   view: PropView
 ): string =>
   [
-    `Prop Sheet: the ${item} of ${boss.name}, as the attached approved main illustration shows it. Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.`,
-    PROP_VIEW_BRIEFS[view],
-    `Scale: ${scale} Keep the same scale in the 3 views of this Prop Sheet.`,
-    propRulesOf(boss),
+    `Prop Sheet: the ${held.item} of ${boss.name}, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.`,
+    propSheetBriefOf(held, view),
+    `Scale: ${held.scale} Keep the same scale in the 3 views of this Prop Sheet.`,
     BACKGROUND,
     STYLE,
-    SQUARE_FRAME,
+    PROP_FRAME,
   ]
     .filter(Boolean)
     .join("\n\n");
@@ -166,7 +172,7 @@ const turnaroundSectionsOf = (boss: BossConcept): readonly string[] => {
     ...turnaround.heldItems.flatMap((held) => [
       `## Prop Sheet: ${held.item}`,
       "",
-      ...PROP_VIEWS.flatMap((view) => [
+      ...propViewsOf(held).flatMap((view) => [
         `### ${view} → ${propFileOf(held.item, view)}.png`,
         "",
         promptBlock(propPromptOf(boss, held, view)),

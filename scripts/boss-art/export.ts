@@ -5,8 +5,8 @@ import path from "node:path";
 import sharp from "sharp";
 
 import {
-  PROP_VIEWS,
   propFileOf,
+  propViewsOf,
   VIEW_SIZE,
 } from "../unit-model/turnaround/turnaround.ts";
 import {
@@ -126,11 +126,12 @@ record.assets[asset] = {
 if (turnaround) {
   record.turnaround = "ADR-0023";
   record.pose = turnaround.pose;
-  record.propSheets = turnaround.heldItems.map(({ item, scale }) => ({
-    item,
-    scale,
+  record.propSheets = turnaround.heldItems.map((held) => ({
+    item: held.item,
+    stance: held.stance ?? "upright",
+    scale: held.scale,
     views: Object.fromEntries(
-      PROP_VIEWS.map((view) => [view, propFileOf(item, view)])
+      propViewsOf(held).map((view) => [view, propFileOf(held.item, view)])
     ),
   }));
 }

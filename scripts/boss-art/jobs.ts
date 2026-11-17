@@ -1,7 +1,10 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 
-import { PROP_VIEWS, propFileOf } from "../unit-model/turnaround/turnaround.ts";
+import {
+  propFileOf,
+  propViewsOf,
+} from "../unit-model/turnaround/turnaround.ts";
 import {
   assetKeysOf,
   fieldOf,
@@ -50,7 +53,7 @@ const jobs = readBosses().flatMap((boss) => {
       const identity = fieldOf(boss, "Identity reference");
       const main = asset === "illustration";
       const held = turnaround?.heldItems.flatMap((item) =>
-        PROP_VIEWS.flatMap((view) =>
+        propViewsOf(item).flatMap((view) =>
           propFileOf(item.item, view) === asset ? [{ item, view }] : []
         )
       )[0];

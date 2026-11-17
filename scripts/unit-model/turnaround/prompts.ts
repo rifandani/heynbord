@@ -25,6 +25,7 @@ import { rowsOf } from "../../creature-art/prompts.ts";
 import type {
   HeldItem,
   PoseGroup,
+  PropStance,
   PropView,
   TurnaroundUnit,
   View,
@@ -34,8 +35,8 @@ import {
   mountFileOf,
   mountOf,
   poseGroupOf,
-  PROP_VIEWS,
   propFileOf,
+  propViewsOf,
   RAW_DIR,
   sourceOf,
   unitsOf,
@@ -135,12 +136,50 @@ const MOUNT_VIEW_BRIEFS: Readonly<Record<View, string>> = {
     "View: detail sheet. One close-up for each identity feature of the mount in the card painting, in a clean grid. Show the close-ups on the same flat background, with space between them. Show one feature in each close-up. Do not use words or arrows.",
 };
 
-/** The camera of each Prop Sheet view. The item stands upright, with no hand. */
-export const PROP_VIEW_BRIEFS: Readonly<Record<PropView, string>> = {
-  front:
-    "View: front. The viewer sees the face of the item: the blade face of a weapon, the painted face of a shield.",
-  side: "View: side. The item turns 90 degrees to the right: the viewer sees its edge and its depth.",
-  back: "View: back. The item turns 180 degrees: the viewer sees its back, such as the straps and the handle of a shield.",
+/** How the item lies on its Prop Sheet, with no hand and no figure. */
+const PROP_LAYOUTS: Readonly<Record<PropStance, string>> = {
+  upright: "The item stands upright in the center.",
+  level:
+    "The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.",
+};
+
+/** The camera of each Prop Sheet view, by the stance of the item. */
+const PROP_CAMERAS: Readonly<
+  Record<PropStance, Readonly<Partial<Record<PropView, string>>>>
+> = {
+  upright: {
+    front:
+      "View: front. The viewer sees the face of the item: the blade face of a weapon, the painted face of a shield.",
+    side: "View: side. The item turns 90 degrees to the right: the viewer sees its edge and its depth.",
+    back: "View: back. The item turns 180 degrees: the viewer sees its back, such as the straps and the handle of a shield.",
+  },
+  level: {
+    side: "View: side. A profile from the right side. The front of the item points to the right of the image. The viewer sees the full length of the stock, the bolt on top of it and the trigger under it. The bow lies flat, level with the stock, so the viewer sees it end-on: its limbs point toward and away from the viewer. It shows only as a short, thick block at the front end of the stock, at the height of the stock. The bow does not rise above the stock or hang below it. The bolt rests in its groove and touches the top of the stock along its length. From the side, the string lies flat on top of the stock, behind the bolt, so do not paint a separate string line.",
+    top: "View: top. The camera looks from directly above. The front of the item points to the top of the image. The viewer sees the full curve of both bow limbs with both tips, the string drawn back in a V to the latch, the bolt in its groove and the full length of the stock.",
+    front:
+      "View: front. The camera looks at the front of the item, along the line of the bolt. The bow limbs make one horizontal bar across the image. The head of the bolt points at the viewer, at the center of the bar. The end of the stock is a short block under the bolt, with the trigger below it. The length of the stock does not show.",
+  },
+};
+
+/**
+ * The layout and the camera of one Prop Sheet view. The unit and the Boss
+ * prompt writers use it, so that a Prop Sheet has one rule.
+ */
+export const propSheetBriefOf = (
+  { stance = "upright", detail }: HeldItem,
+  view: PropView
+): string => {
+  const camera = PROP_CAMERAS[stance][view];
+  if (!camera) {
+    throw new Error(`A ${stance} Prop Sheet has no ${view} view`);
+  }
+  return [
+    `Show only the item: no hand, no figure. An orthographic view: no perspective. ${PROP_LAYOUTS[stance]}`,
+    detail ?? "",
+    camera,
+  ]
+    .filter(Boolean)
+    .join("\n\n");
 };
 
 /** The rows that describe a scene or an action have no use in a Turnaround. */
@@ -216,13 +255,13 @@ export const mountViewPromptOf = (
 /** The message for one view of the Prop Sheet of a held item. */
 export const propViewPromptOf = (
   unit: TurnaroundUnit,
-  { item, scale }: HeldItem,
+  held: HeldItem,
   view: PropView
 ): string =>
   [
-    `Prop Sheet: the ${item} of ${unit.concept.name}, as the card painting shows it. Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.`,
-    PROP_VIEW_BRIEFS[view],
-    `Scale: ${scale} Keep the same scale in the 3 views of this Prop Sheet.`,
+    `Prop Sheet: the ${held.item} of ${unit.concept.name}, as the card painting shows it.`,
+    propSheetBriefOf(held, view),
+    `Scale: ${held.scale} Keep the same scale in the 3 views of this Prop Sheet.`,
     "Keep the rules of this conversation: the same palette and wear as the card painting, a flat pale grey background, a square 1:1 image, no text.",
   ].join("\n\n");
 
@@ -272,7 +311,7 @@ export const promptFileOf = (unit: TurnaroundUnit): string =>
     ...heldItemsOf(unit).flatMap((held) => [
       "",
       `## Prop Sheet: ${held.item}`,
-      ...PROP_VIEWS.flatMap((view) => [
+      ...propViewsOf(held).flatMap((view) => [
         "",
         `### ${view} → save as \`${propFileOf(held.item, view)}.png\``,
         "",

@@ -175,61 +175,64 @@ One square image with a 1:1 aspect. Show the whole subject, including the feet a
 
 ## Prop Sheet: ornate crossbow
 
-### front → prop-ornate-crossbow-front.png
-
-```text
-Prop Sheet: the ornate crossbow of Baron Brassbelly, as the attached approved main illustration shows it. Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
-
-View: front. The viewer sees the face of the item: the blade face of a weapon, the painted face of a shield.
-
-Scale: From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist. Keep the same scale in the 3 views of this Prop Sheet.
-
-Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
-Crossbow illustration: show both curved sides of the bow, with two complete tips, and both tan string lines forming a visible V toward the same point on the wooden body. The near curved side and near string must be present, not hidden or omitted. Keep the painted parts aligned in perspective and the hands clear. The detail sheet must show both curved tips and the complete V-shaped string.
-
-A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
-
-Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
-
-One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
-```
-
 ### side → prop-ornate-crossbow-side.png
 
 ```text
-Prop Sheet: the ornate crossbow of Baron Brassbelly, as the attached approved main illustration shows it. Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+Prop Sheet: the ornate crossbow of Baron Brassbelly, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
 
-View: side. The item turns 90 degrees to the right: the viewer sees its edge and its depth.
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.
+
+The crossbow is loaded, as he carries it to collect a toll: one bolt with a brass head and red and cream fletching lies in the groove. The bow has bronze limbs with gold scrollwork, the stock is carved wood with gold inlay, and the string is tan cord.
+
+View: side. A profile from the right side. The front of the item points to the right of the image. The viewer sees the full length of the stock, the bolt on top of it and the trigger under it. The bow lies flat, level with the stock, so the viewer sees it end-on: its limbs point toward and away from the viewer. It shows only as a short, thick block at the front end of the stock, at the height of the stock. The bow does not rise above the stock or hang below it. The bolt rests in its groove and touches the top of the stock along its length. From the side, the string lies flat on top of the stock, behind the bolt, so do not paint a separate string line.
 
 Scale: From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist. Keep the same scale in the 3 views of this Prop Sheet.
-
-Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
-Crossbow illustration: show both curved sides of the bow, with two complete tips, and both tan string lines forming a visible V toward the same point on the wooden body. The near curved side and near string must be present, not hidden or omitted. Keep the painted parts aligned in perspective and the hands clear. The detail sheet must show both curved tips and the complete V-shaped string.
 
 A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
 
 Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
 
-One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+One square image with a 1:1 aspect. Show the whole item with clear space around it. The item fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.
 ```
 
-### back → prop-ornate-crossbow-back.png
+### top → prop-ornate-crossbow-top.png
 
 ```text
-Prop Sheet: the ornate crossbow of Baron Brassbelly, as the attached approved main illustration shows it. Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+Prop Sheet: the ornate crossbow of Baron Brassbelly, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
 
-View: back. The item turns 180 degrees: the viewer sees its back, such as the straps and the handle of a shield.
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.
+
+The crossbow is loaded, as he carries it to collect a toll: one bolt with a brass head and red and cream fletching lies in the groove. The bow has bronze limbs with gold scrollwork, the stock is carved wood with gold inlay, and the string is tan cord.
+
+View: top. The camera looks from directly above. The front of the item points to the top of the image. The viewer sees the full curve of both bow limbs with both tips, the string drawn back in a V to the latch, the bolt in its groove and the full length of the stock.
 
 Scale: From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist. Keep the same scale in the 3 views of this Prop Sheet.
-
-Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
-Crossbow illustration: show both curved sides of the bow, with two complete tips, and both tan string lines forming a visible V toward the same point on the wooden body. The near curved side and near string must be present, not hidden or omitted. Keep the painted parts aligned in perspective and the hands clear. The detail sheet must show both curved tips and the complete V-shaped string.
 
 A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
 
 Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
 
-One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+One square image with a 1:1 aspect. Show the whole item with clear space around it. The item fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.
+```
+
+### front → prop-ornate-crossbow-front.png
+
+```text
+Prop Sheet: the ornate crossbow of Baron Brassbelly, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.
+
+The crossbow is loaded, as he carries it to collect a toll: one bolt with a brass head and red and cream fletching lies in the groove. The bow has bronze limbs with gold scrollwork, the stock is carved wood with gold inlay, and the string is tan cord.
+
+View: front. The camera looks at the front of the item, along the line of the bolt. The bow limbs make one horizontal bar across the image. The head of the bolt points at the viewer, at the center of the bar. The end of the stock is a short block under the bolt, with the trigger below it. The length of the stock does not show.
+
+Scale: From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. The item fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.
 ```
 
 ## Illustration Cutout → cutout.png

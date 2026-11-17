@@ -30,7 +30,6 @@ import type {
 import {
   CUTOUT_FILE,
   mountOf,
-  PROP_VIEWS,
   propsRowOf,
   readRecord,
   REFERENCE_DIR,
@@ -428,6 +427,12 @@ const recordProblems = (
   ];
 };
 
+const PROP_VIEW_ORDER: readonly PropView[] = ["front", "side", "back", "top"];
+
+/** The views that a Prop Sheet record names: its stance gave them when the record was made. */
+const propViewsOfRecord = (sheet: PropSheet): readonly PropView[] =>
+  PROP_VIEW_ORDER.filter((view) => sheet.views[view] !== undefined);
+
 /**
  * The problems of the reference images of one character: the views, the Prop
  * Sheets, the mount Turnaround and the Illustration Cutout. It reads no record,
@@ -435,8 +440,8 @@ const recordProblems = (
  */
 export const referenceAdmissionOf = ({
   views,
-  propItems,
   propSheets,
+  loadedPropSheets,
   cutout,
   mounted,
   mount,
@@ -444,10 +449,16 @@ export const referenceAdmissionOf = ({
   maxOffPalette = MAX_OFF_PALETTE,
 }: {
   readonly views: ReadonlyMap<View, LoadedView>;
-  /** The held items that must have a Prop Sheet. */
-  readonly propItems: readonly string[];
+  /** Each held item and the views that its Prop Sheet must have. */
+  readonly propSheets: readonly {
+    readonly item: string;
+    readonly views: readonly PropView[];
+  }[];
   /** The loaded views of each Prop Sheet, by its item name. */
-  readonly propSheets: ReadonlyMap<string, ReadonlyMap<PropView, LoadedView>>;
+  readonly loadedPropSheets: ReadonlyMap<
+    string,
+    ReadonlyMap<PropView, LoadedView>
+  >;
   readonly cutout: CutoutFile | undefined;
   /** True when the character has a mount (ADR-0023). */
   readonly mounted: boolean;
@@ -483,9 +494,9 @@ export const referenceAdmissionOf = ({
   for (const view of VIEWS) {
     check(view, views.get(view), { fill: view !== "details" });
   }
-  for (const item of propItems) {
-    for (const view of PROP_VIEWS) {
-      check(`${item} ${view}`, propSheets.get(item)?.get(view), {
+  for (const { item, views: sheetViews } of propSheets) {
+    for (const view of sheetViews) {
+      check(`${item} ${view}`, loadedPropSheets.get(item)?.get(view), {
         fill: false,
       });
     }
@@ -532,8 +543,11 @@ export const admissionOf = ({
 }): Admission => {
   const images = referenceAdmissionOf({
     views,
-    propItems: (record?.propSheets ?? []).map(({ item }) => item),
-    propSheets,
+    propSheets: (record?.propSheets ?? []).map((sheet) => ({
+      item: sheet.item,
+      views: propViewsOfRecord(sheet),
+    })),
+    loadedPropSheets: propSheets,
     cutout,
     mounted,
     mount: record?.mount ? mount : undefined,
@@ -570,8 +584,8 @@ const propSheetOf = async (
   sheet: PropSheet
 ): Promise<ReadonlyMap<PropView, LoadedView>> => {
   const loaded = await Promise.all(
-    PROP_VIEWS.map(async (view) => {
-      const file = path.join(folder, sheet.views[view]);
+    propViewsOfRecord(sheet).map(async (view) => {
+      const file = path.join(folder, sheet.views[view] ?? "");
       return existsSync(file) ? ([view, await rasterOf(file)] as const) : null;
     })
   );

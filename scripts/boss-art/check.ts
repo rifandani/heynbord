@@ -13,7 +13,10 @@ import {
   sizeProblemsOf,
 } from "../unit-model/turnaround/check.ts";
 import type { PropView, View } from "../unit-model/turnaround/turnaround.ts";
-import { PROP_VIEWS, propFileOf } from "../unit-model/turnaround/turnaround.ts";
+import {
+  propFileOf,
+  propViewsOf,
+} from "../unit-model/turnaround/turnaround.ts";
 import type { BossConcept } from "./concepts.ts";
 import {
   assetKeysOf,
@@ -101,16 +104,16 @@ const referenceProblemsOf = async (
   const propSheets = new Map(
     await Promise.all(
       heldItems.map(
-        async ({ item }) =>
+        async (held) =>
           [
-            item,
+            held.item,
             presentOf<PropView, LoadedView>(
               await Promise.all(
-                PROP_VIEWS.map(
+                propViewsOf(held).map(
                   async (view) =>
                     [
                       view,
-                      await loadedOf(assets[propFileOf(item, view)]),
+                      await loadedOf(assets[propFileOf(held.item, view)]),
                     ] as const
                 )
               )
@@ -125,8 +128,11 @@ const referenceProblemsOf = async (
   const painting = await rasterOf(full(assets.illustration?.source));
   return referenceAdmissionOf({
     views,
-    propItems: heldItems.map(({ item }) => item),
-    propSheets,
+    propSheets: heldItems.map((held) => ({
+      item: held.item,
+      views: propViewsOf(held),
+    })),
+    loadedPropSheets: propSheets,
     cutout,
     mounted: false,
     mount: undefined,

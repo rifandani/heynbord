@@ -454,13 +454,34 @@ const images = (
   referenceAdmissionOf({
     maxOffPalette: changes.maxOffPalette,
     views: changes.views ?? viewsWith(),
-    propItems: ["broken shield"],
-    propSheets: changes.propSheets ?? sheetWith(),
+    propSheets: [{ item: "broken shield", views: PROP_VIEWS }],
+    loadedPropSheets: changes.propSheets ?? sheetWith(),
     cutout: "cutout" in changes ? changes.cutout : goodCutout,
     mounted: false,
     mount: undefined,
     painting,
   }).problems.map(({ view, code }) => (view ? `${view}:${code}` : code));
+
+/** A crossbow Prop Sheet with the given loaded views. */
+const levelSheet = (views: readonly PropView[]) =>
+  referenceAdmissionOf({
+    views: viewsWith(),
+    propSheets: [{ item: "crossbow", views: ["side", "top", "front"] }],
+    loadedPropSheets: new Map([
+      [
+        "crossbow",
+        new Map(
+          views.map(
+            (view) => [view, { image: figure(GREY), size: VIEW_SIZE }] as const
+          )
+        ),
+      ],
+    ]),
+    cutout: goodCutout,
+    mounted: false,
+    mount: undefined,
+    painting,
+  }).problems.map(({ view, code }) => `${view}:${code}`);
 
 /** The image part of the admission, with no record: the Boss checker uses it. */
 describe("the reference images of the admission", () => {
@@ -476,6 +497,13 @@ describe("the reference images of the admission", () => {
 
     expect(images({ views })).toEqual(["side:palette"]);
     expect(images({ views, maxOffPalette: 0.6 })).toEqual([]);
+  });
+
+  test("checks the views of a level Prop Sheet: side, top and front", () => {
+    expect(levelSheet(["side", "top", "front"])).toEqual([]);
+    expect(levelSheet(["front", "side", "back"])).toEqual([
+      "crossbow top:missing",
+    ]);
   });
 
   test("fails on a missing view of a named Prop Sheet", () => {
@@ -505,8 +533,8 @@ describe("the reference images of the admission", () => {
     expect(
       referenceAdmissionOf({
         views,
-        propItems: ["broken shield"],
-        propSheets: sheetWith(),
+        propSheets: [{ item: "broken shield", views: PROP_VIEWS }],
+        loadedPropSheets: sheetWith(),
         cutout: goodCutout,
         mounted: false,
         mount: undefined,

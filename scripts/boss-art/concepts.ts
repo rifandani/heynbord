@@ -8,8 +8,8 @@ import type {
   View,
 } from "../unit-model/turnaround/turnaround.ts";
 import {
-  PROP_VIEWS,
   propFileOf,
+  propViewsOf,
   VIEWS,
 } from "../unit-model/turnaround/turnaround.ts";
 
@@ -142,6 +142,9 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
           item: "ornate crossbow",
           scale:
             "From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist.",
+          stance: "level",
+          detail:
+            "The crossbow is loaded, as he carries it to collect a toll: one bolt with a brass head and red and cream fletching lies in the groove. The bow has bronze limbs with gold scrollwork, the stock is carved wood with gold inlay, and the string is tan cord.",
         },
       ],
       palette: {
@@ -160,8 +163,8 @@ export const turnaroundOf = (boss: {
 
 /** The asset keys of the Prop Sheets of a Boss: `prop-ornate-crossbow-front`. */
 const propKeysOf = (boss: { readonly file: string }): string[] =>
-  (turnaroundOf(boss)?.heldItems ?? []).flatMap(({ item }) =>
-    PROP_VIEWS.map((view) => propFileOf(item, view))
+  (turnaroundOf(boss)?.heldItems ?? []).flatMap((held) =>
+    propViewsOf(held).map((view) => propFileOf(held.item, view))
   );
 
 /** Every asset of the review record of a Boss, in the order of the contact sheet. */

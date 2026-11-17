@@ -187,69 +187,69 @@
     "prop-ornate-crossbow-front": {
       "status": "generated",
       "approval": "pending",
-      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-8942341e98c8.png",
-      "sha256": "8942341e98c8a80787cde24f4140e314a9852c5682000b31064b0acd377f7521",
-      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-8942341e98c8.webp",
-      "exportSha256": "309b6d83c56e30bd70076714725d27404eac28ee59a0b769212f1f8e72109c19",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-e75460da7099.png",
+      "sha256": "e75460da7099debf26bf82de2991d9f62858889f5a5bb7d76935bf11732cbb96",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-e75460da7099.webp",
+      "exportSha256": "ac80343d5f92d1346a8d42b98a3c09841319c5985e4c2318a444f8e767303174",
       "width": 1254,
       "height": 1254,
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
-      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-8942341e98c8.prompt.txt",
-      "promptSha256": "c950973b216f989ad31f658ad5342b076a0f0b6355c5984077add74e8c34bc9b",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-e75460da7099.prompt.txt",
+      "promptSha256": "8037d70f2ee619e292f602ae1eaf9dc5aa3c1ecc4823d4bcdec7c5aa82cd3681",
       "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "8942341e98c8a80787cde24f4140e314a9852c5682000b31064b0acd377f7521",
-        "method": "Viewed the full image and 100% crops of the latch where the two string segments meet, the limb tips and the stock, and compared the three Prop Sheet views. Slop rubric of #206.",
-        "notes": "Both bronze limbs and both tips complete. Both string segments go from the tips to one point on the stock. Stock, trigger and ring agree with the illustration. The stock is more symmetric and the string thicker than in the illustration.",
+        "sha256": "e75460da7099debf26bf82de2991d9f62858889f5a5bb7d76935bf11732cbb96",
+        "method": "Viewed the full image and 100% crops of the latch, a bow tip and the trigger, and compared the side, top and front views for the same object and scale. Slop rubric of #206.",
+        "notes": "Round 4. Looking along the bolt: the bronze limbs as one bar, the bolt head at the center, the stock end and the ring below. Agrees with the top view in span.",
         "humanApproval": "pending"
       }
     },
     "prop-ornate-crossbow-side": {
       "status": "generated",
       "approval": "pending",
-      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-d0aa8975030b.png",
-      "sha256": "d0aa8975030b3a79d6553e39ae7aa6bb0c2598e90017e9de6fcb8be904ab8617",
-      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-d0aa8975030b.webp",
-      "exportSha256": "015a106ae7bfa32926cecbd7917d99b428efa63da616261a62a33b7ec9c08f07",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-cdb9f9df8830.png",
+      "sha256": "cdb9f9df88304d242bde2ee3897c10c733424e4c6cf742848638ccd7a44f7577",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-cdb9f9df8830.webp",
+      "exportSha256": "9d8ec236774801a587f9dd921540373402052512a467a09e89e9df3938f2a800",
       "width": 1254,
       "height": 1254,
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
-      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-d0aa8975030b.prompt.txt",
-      "promptSha256": "dfcc7c20b9feca74a90516b30cb397e96bdfbf1e728c0653d7a9c294d4e00949",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-cdb9f9df8830.prompt.txt",
+      "promptSha256": "92367f0445c38f339b01583b7bb067a7f508b74b3df7343e0c133cc604041639",
       "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "d0aa8975030b3a79d6553e39ae7aa6bb0c2598e90017e9de6fcb8be904ab8617",
-        "method": "Viewed the full image and 100% crops of the latch where the two string segments meet, the limb tips and the stock, and compared the three Prop Sheet views. Slop rubric of #206.",
-        "notes": "Edge view of the same crossbow at the same scale.",
+        "sha256": "cdb9f9df88304d242bde2ee3897c10c733424e4c6cf742848638ccd7a44f7577",
+        "method": "Viewed the full image and 100% crops of the bolt, the bow block with the ring, the trigger and the butt, and compared it with the top view for the same stock and length. Slop rubric of #206.",
+        "notes": "Round 5, an edit of round 4. Round 1 (curled limb, hanging string), round 3 (bow as a tall post above the stock) and round 4 (floating bolt, stray string line) were rejected. The bow is end-on, a bronze block at stock height; the bolt rests in its groove; the string lies on top of the stock and is not painted, as the maintainer chose.",
         "humanApproval": "pending"
       }
     },
-    "prop-ornate-crossbow-back": {
+    "prop-ornate-crossbow-top": {
       "status": "generated",
       "approval": "pending",
-      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-back-e8e818fa2fd7.png",
-      "sha256": "e8e818fa2fd7833a0c4781f3d4d9315ee0a731974c487153ff443a976f7c938d",
-      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-back-e8e818fa2fd7.webp",
-      "exportSha256": "cd8ce75f16b93a78e0494d755efedc9dfa5c4c2ae4556db5e6ebe32103054a7f",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-c6223b966858.png",
+      "sha256": "c6223b966858e3767e9c2f235467d320ea5d47f1da3c773e4bf252767540bfb0",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-c6223b966858.webp",
+      "exportSha256": "2e725ffab1b72cb6b76545ddf66e60002670a01c4e8b29873ecc48521774706c",
       "width": 1254,
       "height": 1254,
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
-      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-back-e8e818fa2fd7.prompt.txt",
-      "promptSha256": "525e0a4e15d451b014dab767891a73f7b10eee34aee1b27e0764911509ef0f8c",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-c6223b966858.prompt.txt",
+      "promptSha256": "b3de65fc73e2a16f901a493afab878600a83b31aec4c229380026db94b95642f",
       "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
       "visualReview": {
         "date": "2026-11-17",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "e8e818fa2fd7833a0c4781f3d4d9315ee0a731974c487153ff443a976f7c938d",
-        "method": "Viewed the full image and 100% crops of the latch where the two string segments meet, the limb tips and the stock, and compared the three Prop Sheet views. Slop rubric of #206.",
-        "notes": "Back of the same crossbow; both limbs, both tips and the V-string complete.",
+        "sha256": "c6223b966858e3767e9c2f235467d320ea5d47f1da3c773e4bf252767540bfb0",
+        "method": "Viewed the full image and 100% crops of the latch, a bow tip and the trigger, and compared the side, top and front views for the same object and scale. Slop rubric of #206.",
+        "notes": "Round 4. Rounds 1 and 2 rejected: round 1 showed the same plan view as front and back and had no bolt (maintainer); round 2 had wooden limbs. Bronze limbs with gold scroll across the front of the stock, the V-string from both tips to one latch, the loaded bolt in its groove, the carved butt.",
         "humanApproval": "pending"
       }
     }
@@ -259,11 +259,12 @@
   "propSheets": [
     {
       "item": "ornate crossbow",
+      "stance": "level",
       "scale": "From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist.",
       "views": {
-        "front": "prop-ornate-crossbow-front",
         "side": "prop-ornate-crossbow-side",
-        "back": "prop-ornate-crossbow-back"
+        "top": "prop-ornate-crossbow-top",
+        "front": "prop-ornate-crossbow-front"
       }
     }
   ]

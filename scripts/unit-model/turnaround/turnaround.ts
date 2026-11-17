@@ -36,10 +36,24 @@ export type View = (typeof VIEWS)[number];
 /** The file of the Illustration Cutout, in the same folder as the record. */
 export const CUTOUT_FILE = "cutout.webp";
 
-/** A Prop Sheet has 3 orthographic views: enough for a hard object. */
+/** A camera of a Prop Sheet. A Prop Sheet has 3 orthographic views: enough for a hard object. */
+export type PropView = "front" | "side" | "back" | "top";
+
+/**
+ * The stance of a held item: how it rests on its Prop Sheet. An upright item (a sword, a shield,
+ * a banner, a lance) stands on its end. A level item (a crossbow) is built
+ * along a level line that points forward: its front and back views show the
+ * same outline, so its third view is from the top.
+ */
+export type PropStance = "upright" | "level";
+
+/** The 3 views of an upright item. */
 export const PROP_VIEWS = ["front", "side", "back"] as const;
 
-export type PropView = (typeof PROP_VIEWS)[number];
+const STANCE_VIEWS: Readonly<Record<PropStance, readonly PropView[]>> = {
+  upright: PROP_VIEWS,
+  level: ["side", "top", "front"],
+};
 
 /** An item that the card painting shows in a hand. The Turnaround leaves it out. */
 export interface HeldItem {
@@ -47,7 +61,16 @@ export interface HeldItem {
   readonly item: string;
   /** The size of the item against the character, for a later 3D build. */
   readonly scale: string;
+  /** How the item lies on its Prop Sheet. The default is `upright`. */
+  readonly stance?: PropStance;
+  /** A fact of the item that its Prop Sheet must show, such as a loaded bolt. */
+  readonly detail?: string;
 }
+
+/** The views of the Prop Sheet of a held item, in the order of the prompt file. */
+export const propViewsOf = (held: {
+  readonly stance?: PropStance | undefined;
+}): readonly PropView[] => STANCE_VIEWS[held.stance ?? "upright"];
 
 /**
  * The held items of each unit (ADR-0023): a weapon, a shield, a banner, a
@@ -171,7 +194,8 @@ type ApprovalStatus = (typeof APPROVAL_STATUSES)[number];
 export interface PropSheet {
   /** The words of the Props row of the card. */
   readonly item: string;
-  readonly views: Readonly<Record<PropView, string>>;
+  /** The file of each view. The stance of the item gives the views. */
+  readonly views: Readonly<Partial<Record<PropView, string>>>;
   readonly scale: string;
 }
 
@@ -290,14 +314,15 @@ export const pendingRecordOf = (unit: TurnaroundUnit): TurnaroundRecord => ({
     details: "details.webp",
   },
   props: [],
-  propSheets: heldItemsOf(unit).map(({ item, scale }) => ({
-    item,
-    views: {
-      front: `${propFileOf(item, "front")}.webp`,
-      side: `${propFileOf(item, "side")}.webp`,
-      back: `${propFileOf(item, "back")}.webp`,
-    },
-    scale,
+  propSheets: heldItemsOf(unit).map((held) => ({
+    item: held.item,
+    views: Object.fromEntries(
+      propViewsOf(held).map((view) => [
+        view,
+        `${propFileOf(held.item, view)}.webp`,
+      ])
+    ),
+    scale: held.scale,
   })),
   ...mountRecordOf(unit),
   cutout: CUTOUT_FILE,

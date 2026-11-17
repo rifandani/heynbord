@@ -1,6 +1,9 @@
 import { describe, expect, test } from "bun:test";
 
-import { PROP_VIEWS, propFileOf } from "../unit-model/turnaround/turnaround.ts";
+import {
+  propFileOf,
+  propViewsOf,
+} from "../unit-model/turnaround/turnaround.ts";
 import { assetKeysOf, readBosses, turnaroundOf, VIEWS } from "./concepts.ts";
 import {
   cutoutPromptOf,
@@ -51,10 +54,10 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
     const held = turnaroundOf(brassbelly)?.heldItems ?? [];
 
     expect(held.map(({ item }) => item)).toEqual(["ornate crossbow"]);
-    for (const { item } of held) {
-      expect(file).toContain(`## Prop Sheet: ${item}`);
-      for (const view of PROP_VIEWS) {
-        expect(file).toContain(`${propFileOf(item, view)}.png`);
+    for (const each of held) {
+      expect(file).toContain(`## Prop Sheet: ${each.item}`);
+      for (const view of propViewsOf(each)) {
+        expect(file).toContain(`${propFileOf(each.item, view)}.png`);
       }
     }
   });
@@ -69,7 +72,15 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
     expect(prompt).toContain("no hand, no figure");
     expect(prompt).toContain(crossbow.scale);
     expect(prompt).toContain("square image with a 1:1 aspect");
-    expect(prompt).toContain("both curved sides of the bow");
+    expect(prompt).toContain("lies level");
+    expect(prompt).toContain("bolt");
+    expect(prompt).not.toContain("stands upright");
+  });
+
+  test("show the crossbow as a level item, from the side, the top and the front", () => {
+    const [crossbow] = turnaroundOf(brassbelly)?.heldItems ?? [];
+
+    expect(crossbow && propViewsOf(crossbow)).toEqual(["side", "top", "front"]);
   });
 
   test("make the Illustration Cutout from the front view, not from the Boss Illustration", () => {
@@ -90,14 +101,14 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
 });
 
 describe("the assets of a Boss record", () => {
-  test("add 3 Prop Sheet views for each held item of an ADR-0023 Boss", () => {
+  test("add the Prop Sheet views of each held item of an ADR-0023 Boss", () => {
     expect(assetKeysOf(brassbelly)).toEqual([
       "illustration",
       "cutout",
       ...VIEWS,
-      "prop-ornate-crossbow-front",
       "prop-ornate-crossbow-side",
-      "prop-ornate-crossbow-back",
+      "prop-ornate-crossbow-top",
+      "prop-ornate-crossbow-front",
     ]);
   });
 

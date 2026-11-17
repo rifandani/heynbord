@@ -2,7 +2,10 @@ import { copyFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 import { writeImageGrid } from "../art-helpers.ts";
-import { PROP_VIEWS, propFileOf } from "../unit-model/turnaround/turnaround.ts";
+import {
+  propFileOf,
+  propViewsOf,
+} from "../unit-model/turnaround/turnaround.ts";
 import {
   assetKeysOf,
   CONCEPTS,
@@ -93,7 +96,7 @@ for (const boss of bosses) {
       );
     }
     for (const held of turnaround.heldItems) {
-      for (const view of PROP_VIEWS) {
+      for (const view of propViewsOf(held)) {
         writeFileSync(
           path.join(raw, `${propFileOf(held.item, view)}-prompt.txt`),
           `${propPromptOf(boss, held, view)}\n`
