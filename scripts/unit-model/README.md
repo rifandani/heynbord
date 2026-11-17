@@ -81,6 +81,7 @@ A mounted unit has two Turnarounds. The rider stands on the ground in a T-pose, 
 rtk bun unit-model:turnaround:prompts             # 98 prompt files, or give the names
 rtk bun unit-model:turnaround:export shieldbearer  # a pending turnaround.json
 rtk bun unit-model:turnaround:check               # the reference admission gate
+rtk bun scripts/unit-model/turnaround/contact-sheet.ts --out artifacts/turnaround-review/<batch>.webp shieldbearer boss:baron-brassbelly
 rtk bun test scripts/unit-model/turnaround
 ```
 
@@ -88,10 +89,11 @@ rtk bun test scripts/unit-model/turnaround
 2. Attach the card painting and send the prompts. Generate each image at the largest square size. Save each PNG next to its prompt file, with the name in the heading of its prompt.
 3. Upscale each PNG with Real-ESRGAN, as [ADR-0022](../../apps/web/docs/adr/0022-published-paintings-are-neural-upscaled-and-checked-at-100-percent.md) says, to 2048 × 2048. Save a view and a Prop Sheet view as WebP at quality 90, and the cutout as lossless WebP with alpha. Put them in `apps/web/art/units/reference/<name>/`. Git keeps this folder. The raw PNG files stay next to the prompt file, where Git ignores them.
 4. Run the export command. It adds a pending `turnaround.json` with the files of the Prop Sheets, the mount Turnaround and the cutout. It does not change an existing record.
-5. A person looks at all images against the card painting, then edits `turnaround.json`:
+5. Make the contact sheet of the batch with the contact sheet command. Each character gets one row. The row shows the card painting or the Boss Illustration, the cutout, the views, the Prop Sheets and the mount views. A `boss:` name reads the review record of that Boss.
+6. A person looks at all images against the card painting, then edits `turnaround.json`:
    - Set `approval.status` to `approved` or `rejected`, and set `by`, `date` and `notes`.
    - List in `props` each worn prop that the views show. Use the words of the Props row of that card in `docs/game/10-card-concepts.md`.
-6. Run the gate. It writes `admission.json` in the folder and exits 1 on a failure. A unit with no folder passes until its Migration issue.
+7. Run the gate. It writes `admission.json` in the folder and exits 1 on a failure. A unit with no folder passes until its Migration issue.
 
 The gate fails on a missing view, a view that is not 2048 × 2048, a background that is not flat, a palette outside the card painting, a figure that does not fill the frame, a missing Prop Sheet view, a mounted unit with no mount Turnaround or with a missing mount view, a missing cutout or a cutout with no transparent pixels, an approval that is not complete, an empty `props` list, and a prop, a Prop Sheet item or a mount that is not in the Props row. A Prop Sheet and the two detail sheets have no fill check. A pixel check cannot find a prop, so the gate checks the list of the person who approves. The palette check measures the full figure, so it finds a large color change and not one small wrong detail. It also cannot separate two muted palettes: the Crag Rhino views pass against the Bone Rampart painting. The person who approves must find these errors.
 
