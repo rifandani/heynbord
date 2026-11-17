@@ -1,0 +1,270 @@
+{
+  "bossId": "baronBrassbelly",
+  "name": "Baron Brassbelly",
+  "role": "Region Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/art/bosses/reference/legacy/stop-3.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/human.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "approved",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.png",
+      "sha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.webp",
+      "exportSha256": "9b000967ebd296b1864ed5f0a4d186c1e02bd4d951705f1737f913a77b1fc026",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.prompt.txt",
+      "promptSha256": "add930c876abc8c6d69482a27f9764d535a7fdacec888bed2992503eeb944209",
+      "illustrationSha256": null,
+      "inputSource": "apps/web/art/bosses/reference/baron-brassbelly/illustration-dc50b16bb513.png",
+      "inputSha256": "dc50b16bb513de2147d0ecda51a726d9b5022ca3c6537170f6bcd87c3b76d98e",
+      "visualReview": {
+        "date": "2026-11-11",
+        "reviewer": "implementation agent",
+        "status": "ready-for-maintainer-review",
+        "humanApproval": "approved",
+        "method": "Viewed the full PNG and a native-resolution crossbow crop after the final thin-cord removal.",
+        "inspectionCrop": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b-crossbow.png",
+        "limbs": "Both complete curved bronze limbs and their tips are visible, joined to the front of the wooden body.",
+        "strings": "Exactly two main tan cord segments form one clear V at the small common gold rear fitting. Both outer ends connect to their respective limb tips. The stray thin cord inside the upper curved limb is removed.",
+        "identityAndScene": "Overall identity, face, pose, red coat, feathered hat, brass armor and toll-gate scene remain. Small painted details changed between edits; pixel identity is not claimed."
+      },
+      "reviewNotes": "Maintainer accepted the corrected pilot and authorized production on 2026-11-11.",
+      "approvedBy": "maintainer",
+      "approvedDate": "2026-11-11",
+      "approvalNote": "Maintainer accepted the corrected sample and said: cool, continue.",
+      "slopAudit": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude)",
+        "ticket": "#211",
+        "result": "kept",
+        "sha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+        "method": "100% crops of the face, the hands and the crossbow, the belt and the coin purse, and the boots, against the slop rubric of #206.",
+        "notes": "No rubric fault. Five digits on each visible hand. Both crossbow limbs and tips complete; the two string segments meet at one point on the stock. No melted buckles or rivets. Identity agrees with the brief. No text or marks. The warm painted look matches the approved pilot style. The face crop and the boss art manifest do not change."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.png",
+      "sha256": "d09d3f56ca0881cc2b5b54b097c940f3eebe4118f07436654265a6fe9b8360d5",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.webp",
+      "exportSha256": "9deb53f3a9dbc161e9e8e27c2b911bdf7564c15587fda4bba9f12398253e3df2",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.prompt.txt",
+      "promptSha256": "27a98acfbf4f16658b6644ee096d82aa4421e27a9a255b326960b42ac9d0f77f",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "d09d3f56ca0881cc2b5b54b097c940f3eebe4118f07436654265a6fe9b8360d5",
+        "method": "Compared with the front view, and viewed 100% crops of the feathers and of a sleeve and hand on a dark background.",
+        "notes": "The front view figure on genuine alpha, 2048 x 2048 lossless WebP. Edge checked on a dark background: clean on the feathers and the fur, a faint pale fringe on the sleeve edge.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.png",
+      "sha256": "a76b6bb1dc6782dad18397adc095e97bceb8deb15c08438275c4e2b39b637924",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.webp",
+      "exportSha256": "5f999190cbf18eefe1649923bd92e09fff74ae9c615e9848f3ab606f19aa69d5",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.prompt.txt",
+      "promptSha256": "aab95f11b2472c0f89b22b8f780fa06e32a8d575cf6dde4111382a37ed9eb22a",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "a76b6bb1dc6782dad18397adc095e97bceb8deb15c08438275c4e2b39b637924",
+        "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
+        "notes": "T-pose, palms down, five digits on each hand, nothing held. Face, hat, feathers, breastplate, coat, belt and coin purse agree with the main illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.png",
+      "sha256": "5daf073d527026168b3f1018c4949c4a923a50f50639f77580347ee848ac7c1c",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.webp",
+      "exportSha256": "b6188b14c77a252328c1fa22cb626308a42c226812dbb00b295bff56cf22f809",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.prompt.txt",
+      "promptSha256": "a05b2bceea09c0521819f6592fec0a8a0992e3952084702a26d84ca23041369d",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "5daf073d527026168b3f1018c4949c4a923a50f50639f77580347ee848ac7c1c",
+        "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
+        "notes": "T-pose turned to the right. Hands correct and empty. Costume agrees with the front view.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.png",
+      "sha256": "584be3b815e5e4a8b77ce07630515208d0cbd63f7e058e534f820c7cbffc2238",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.webp",
+      "exportSha256": "b85381d3363535fca4066f241c3d7b61e167ba339db5767aabb84dbdfcd396b9",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.prompt.txt",
+      "promptSha256": "61cb2d1af6bcc7ae6e7bc89c42e7d7de390f2eac3e7dfa43719e225564c2ca9e",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "584be3b815e5e4a8b77ce07630515208d0cbd63f7e058e534f820c7cbffc2238",
+        "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
+        "notes": "T-pose from the right side. The near hand points to the viewer, palm down, five digits (round 1 regenerated by the child for a sixth digit). Far arm hidden.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.png",
+      "sha256": "6103a25b78c49d5483a8d662ec075fa34cbdacc36653ba5803d1f23d838433ca",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.webp",
+      "exportSha256": "d3c882bfc2cdee2b30dd8b61c141af8550979688746bf5df8c6ff925384b8a8b",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.prompt.txt",
+      "promptSha256": "aeafa5c2601528ddafd09fb540e99135cd947c9f8fc18a26e8860e43ecd3d04d",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "6103a25b78c49d5483a8d662ec075fa34cbdacc36653ba5803d1f23d838433ca",
+        "method": "Viewed the full image and 100% crops of both hands, the face and the belt with the coin purse, and compared the costume with the other views. Slop rubric of #206.",
+        "notes": "T-pose from the back. Back of the coat, the strap, the belt and the coin purse on the correct side. One extra waist-belt buckle at the back, accepted as a worn detail.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.png",
+      "sha256": "579c028d3cff0b36721e8c17131038e92b6e1ae01856883ba14175823a1a377b",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.webp",
+      "exportSha256": "dbb130eea8a99e017d0502a844fbcd068eb89dd549ed6dcf08276226ac31bee1",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.prompt.txt",
+      "promptSha256": "e03cc343d7a0f80f37ac14887d2883bb432d321af1ab09711ced7334d454455e",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "579c028d3cff0b36721e8c17131038e92b6e1ae01856883ba14175823a1a377b",
+        "method": "Viewed the full image and 100% crops of the face and of the belt and coin purse against bicubic. Slop rubric of #206.",
+        "notes": "Round 2. Round 1 was rejected: its close-ups touched the image edge (flat background on 0.011 of the edge). Round 2 has four isolated close-ups (face, hat with feathers, breastplate with straps, belt with coin purse and breeches) with a grey margin. No held item.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-ornate-crossbow-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-8942341e98c8.png",
+      "sha256": "8942341e98c8a80787cde24f4140e314a9852c5682000b31064b0acd377f7521",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-8942341e98c8.webp",
+      "exportSha256": "309b6d83c56e30bd70076714725d27404eac28ee59a0b769212f1f8e72109c19",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-8942341e98c8.prompt.txt",
+      "promptSha256": "c950973b216f989ad31f658ad5342b076a0f0b6355c5984077add74e8c34bc9b",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "8942341e98c8a80787cde24f4140e314a9852c5682000b31064b0acd377f7521",
+        "method": "Viewed the full image and 100% crops of the latch where the two string segments meet, the limb tips and the stock, and compared the three Prop Sheet views. Slop rubric of #206.",
+        "notes": "Both bronze limbs and both tips complete. Both string segments go from the tips to one point on the stock. Stock, trigger and ring agree with the illustration. The stock is more symmetric and the string thicker than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-ornate-crossbow-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-d0aa8975030b.png",
+      "sha256": "d0aa8975030b3a79d6553e39ae7aa6bb0c2598e90017e9de6fcb8be904ab8617",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-d0aa8975030b.webp",
+      "exportSha256": "015a106ae7bfa32926cecbd7917d99b428efa63da616261a62a33b7ec9c08f07",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-d0aa8975030b.prompt.txt",
+      "promptSha256": "dfcc7c20b9feca74a90516b30cb397e96bdfbf1e728c0653d7a9c294d4e00949",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "d0aa8975030b3a79d6553e39ae7aa6bb0c2598e90017e9de6fcb8be904ab8617",
+        "method": "Viewed the full image and 100% crops of the latch where the two string segments meet, the limb tips and the stock, and compared the three Prop Sheet views. Slop rubric of #206.",
+        "notes": "Edge view of the same crossbow at the same scale.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-ornate-crossbow-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-back-e8e818fa2fd7.png",
+      "sha256": "e8e818fa2fd7833a0c4781f3d4d9315ee0a731974c487153ff443a976f7c938d",
+      "export": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-back-e8e818fa2fd7.webp",
+      "exportSha256": "cd8ce75f16b93a78e0494d755efedc9dfa5c4c2ae4556db5e6ebe32103054a7f",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-back-e8e818fa2fd7.prompt.txt",
+      "promptSha256": "525e0a4e15d451b014dab767891a73f7b10eee34aee1b27e0764911509ef0f8c",
+      "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+      "visualReview": {
+        "date": "2026-11-17",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "e8e818fa2fd7833a0c4781f3d4d9315ee0a731974c487153ff443a976f7c938d",
+        "method": "Viewed the full image and 100% crops of the latch where the two string segments meet, the limb tips and the stock, and compared the three Prop Sheet views. Slop rubric of #206.",
+        "notes": "Back of the same crossbow; both limbs, both tips and the V-string complete.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "ornate crossbow",
+      "scale": "From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist.",
+      "views": {
+        "front": "prop-ornate-crossbow-front",
+        "side": "prop-ornate-crossbow-side",
+        "back": "prop-ornate-crossbow-back"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Prop Sheet: the ornate crossbow of Baron Brassbelly, as the attached approved main illustration shows it. Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+
+View: back. The item turns 180 degrees: the viewer sees its back, such as the straps and the handle of a shield.
+
+Scale: From the butt of the stock to the front tip, it is about half of his height, with his hat. The bow is about as wide as his shoulders. The grip fits one gloved fist. Keep the same scale in the 3 views of this Prop Sheet.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+Crossbow illustration: show both curved sides of the bow, with two complete tips, and both tan string lines forming a visible V toward the same point on the wooden body. The near curved side and near string must be present, not hidden or omitted. Keep the painted parts aligned in perspective and the hands clear. The detail sheet must show both curved tips and the complete V-shaped string.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

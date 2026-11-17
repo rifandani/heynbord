@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 
 import type { CutoutFile, LoadedView, Raster } from "./check.ts";
-import { admissionOf } from "./check.ts";
+import { admissionOf, referenceAdmissionOf } from "./check.ts";
 import type {
   MountTurnaround,
   PropView,
@@ -437,5 +437,81 @@ describe("the reference admission gate", () => {
 
   test("does not ask a unit with no mount for a mount Turnaround", () => {
     expect(codesOf(admit(good, viewsWith(), { mounted: false }))).toEqual([]);
+  });
+});
+
+const images = (
+  changes: {
+    readonly views?: ReadonlyMap<View, LoadedView>;
+    readonly propSheets?: ReadonlyMap<
+      string,
+      ReadonlyMap<PropView, LoadedView>
+    >;
+    readonly cutout?: CutoutFile | undefined;
+    readonly maxOffPalette?: number;
+  } = {}
+) =>
+  referenceAdmissionOf({
+    maxOffPalette: changes.maxOffPalette,
+    views: changes.views ?? viewsWith(),
+    propItems: ["broken shield"],
+    propSheets: changes.propSheets ?? sheetWith(),
+    cutout: "cutout" in changes ? changes.cutout : goodCutout,
+    mounted: false,
+    mount: undefined,
+    painting,
+  }).problems.map(({ view, code }) => (view ? `${view}:${code}` : code));
+
+/** The image part of the admission, with no record: the Boss checker uses it. */
+describe("the reference images of the admission", () => {
+  test("passes square T-pose views, a Prop Sheet and a cutout with no record", () => {
+    expect(
+      images({ views: viewsWith({ front: tPose(GREY), back: tPose(GREY) }) })
+    ).toEqual([]);
+  });
+
+  test("takes a higher palette limit for a painting in a different light", () => {
+    const half = figure(GREY, { top: YELLOW });
+    const views = viewsWith({ side: half });
+
+    expect(images({ views })).toEqual(["side:palette"]);
+    expect(images({ views, maxOffPalette: 0.6 })).toEqual([]);
+  });
+
+  test("fails on a missing view of a named Prop Sheet", () => {
+    expect(images({ propSheets: sheetWith({ back: undefined }) })).toEqual([
+      "broken shield back:missing",
+    ]);
+  });
+
+  test("fails on a portrait view and an opaque cutout", () => {
+    expect(
+      images({
+        views: new Map([
+          ...viewsWith(),
+          ["side", { image: figure(GREY), size: { width: 600, height: 800 } }],
+        ]),
+        cutout: { ...goodCutout, isOpaque: true },
+      })
+    ).toEqual(["side:size", "cutout:alpha"]);
+  });
+
+  test("gives the image problems of the full admission", () => {
+    const views = viewsWith({ side: undefined });
+    const full = admit(good, views).problems.filter(
+      ({ code }) => code !== "approval" && code !== "props" && code !== "record"
+    );
+
+    expect(
+      referenceAdmissionOf({
+        views,
+        propItems: ["broken shield"],
+        propSheets: sheetWith(),
+        cutout: goodCutout,
+        mounted: false,
+        mount: undefined,
+        painting,
+      }).problems
+    ).toEqual(full);
   });
 });

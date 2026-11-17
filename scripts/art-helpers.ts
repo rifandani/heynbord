@@ -54,17 +54,20 @@ export const writeImageGrid = async ({
   output,
   tile,
   columns = images.length,
+  fit = "cover",
 }: {
   readonly root: string;
   readonly images: readonly string[];
   readonly output: string;
   readonly tile: { readonly width: number; readonly height: number };
   readonly columns?: number;
+  /** `contain` shows the whole image, for a set of portrait and square images. */
+  readonly fit?: "cover" | "contain";
 }) => {
   const tiles = await Promise.all(
     images.map((image) =>
       sharp(path.join(root, image))
-        .resize(tile.width, tile.height, { fit: "cover" })
+        .resize(tile.width, tile.height, { fit })
         .png()
         .toBuffer()
     )

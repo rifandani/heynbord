@@ -42,8 +42,8 @@ import {
   VIEWS,
 } from "./turnaround.ts";
 
-/** What a Turnaround keeps on the figure and what it leaves out, by pose group. */
-const KEEP_RULES: Readonly<Record<PoseGroup, string>> = {
+/** What a Turnaround keeps on the figure and what it leaves out, by pose group. The Boss prompts use it too. */
+export const KEEP_RULES: Readonly<Record<PoseGroup, string>> = {
   biped:
     "- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.",
   quadruped:
@@ -70,7 +70,7 @@ const imageRulesOf = (unit: TurnaroundUnit): string =>
   ].join("\n");
 
 /** The pose of a Turnaround by pose group (ADR-0023), for a clean mesh and rig. */
-const POSES: Readonly<
+export const POSES: Readonly<
   Record<
     PoseGroup,
     { readonly pose: string; readonly side: string; readonly hold: string }
@@ -136,7 +136,7 @@ const MOUNT_VIEW_BRIEFS: Readonly<Record<View, string>> = {
 };
 
 /** The camera of each Prop Sheet view. The item stands upright, with no hand. */
-const PROP_VIEW_BRIEFS: Readonly<Record<PropView, string>> = {
+export const PROP_VIEW_BRIEFS: Readonly<Record<PropView, string>> = {
   front:
     "View: front. The viewer sees the face of the item: the blade face of a weapon, the painted face of a shield.",
   side: "View: side. The item turns 90 degrees to the right: the viewer sees its edge and its depth.",

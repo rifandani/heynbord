@@ -284,7 +284,10 @@ const measureOf = (image: Raster, palette: readonly Lab[]): ViewMeasure => {
 const viewProblems = (
   view: string,
   measure: ViewMeasure,
-  { fill }: { readonly fill: boolean }
+  {
+    fill,
+    maxOffPalette,
+  }: { readonly fill: boolean; readonly maxOffPalette: number }
 ): readonly Problem[] => [
   ...(measure.backgroundEdge < MIN_BACKGROUND_EDGE
     ? [
@@ -295,12 +298,12 @@ const viewProblems = (
         },
       ]
     : []),
-  ...(measure.offPalette > MAX_OFF_PALETTE
+  ...(measure.offPalette > maxOffPalette
     ? [
         {
           view,
           code: "palette" as const,
-          detail: `${measure.offPalette} of the figure is outside the card painting. Maximum: ${MAX_OFF_PALETTE}.`,
+          detail: `${measure.offPalette} of the figure is outside the card painting. Maximum: ${maxOffPalette}.`,
         },
       ]
     : []),
@@ -425,6 +428,83 @@ const recordProblems = (
   ];
 };
 
+/**
+ * The problems of the reference images of one character: the views, the Prop
+ * Sheets, the mount Turnaround and the Illustration Cutout. It reads no record,
+ * so that the Boss art checker uses the same rule (ADR-0023).
+ */
+export const referenceAdmissionOf = ({
+  views,
+  propItems,
+  propSheets,
+  cutout,
+  mounted,
+  mount,
+  painting,
+  maxOffPalette = MAX_OFF_PALETTE,
+}: {
+  readonly views: ReadonlyMap<View, LoadedView>;
+  /** The held items that must have a Prop Sheet. */
+  readonly propItems: readonly string[];
+  /** The loaded views of each Prop Sheet, by its item name. */
+  readonly propSheets: ReadonlyMap<string, ReadonlyMap<PropView, LoadedView>>;
+  readonly cutout: CutoutFile | undefined;
+  /** True when the character has a mount (ADR-0023). */
+  readonly mounted: boolean;
+  /** The loaded views of the mount Turnaround, or `undefined` when no record names one. */
+  readonly mount: ReadonlyMap<View, LoadedView> | undefined;
+  /** The card painting or the Boss Illustration: the palette reference. */
+  readonly painting: Raster;
+  /**
+   * The palette limit. A Boss Illustration in a strong colored light needs a
+   * higher limit than a card painting, with its calibration in the Boss table.
+   */
+  readonly maxOffPalette?: number | undefined;
+}) => {
+  const palette = paletteOf(painting);
+  const measures: Record<string, ViewMeasure> = {};
+  const problems: Problem[] = [];
+  const check = (
+    label: string,
+    loaded: LoadedView | undefined,
+    options: { readonly fill: boolean }
+  ) => {
+    const fileProblems = viewFileProblemsOf(label, loaded);
+    if (!loaded || fileProblems.length > 0) {
+      problems.push(...fileProblems);
+      return;
+    }
+    const measure = measureOf(loaded.image, palette);
+    measures[label] = measure;
+    problems.push(
+      ...viewProblems(label, measure, { ...options, maxOffPalette })
+    );
+  };
+  for (const view of VIEWS) {
+    check(view, views.get(view), { fill: view !== "details" });
+  }
+  for (const item of propItems) {
+    for (const view of PROP_VIEWS) {
+      check(`${item} ${view}`, propSheets.get(item)?.get(view), {
+        fill: false,
+      });
+    }
+  }
+  if (mount) {
+    for (const view of VIEWS) {
+      check(`mount ${view}`, mount.get(view), { fill: view !== "details" });
+    }
+  } else if (mounted) {
+    problems.push({
+      view: "mount",
+      code: "missing",
+      detail: "No mount Turnaround. A mounted unit needs one.",
+    });
+  }
+  problems.push(...cutoutFileProblemsOf(cutout));
+  return { problems, measures };
+};
+
 /** All failures of one Turnaround. It reads no file, so that a test can use it. */
 export const admissionOf = ({
   id,
@@ -450,52 +530,29 @@ export const admissionOf = ({
   readonly painting: Raster;
   readonly propsRow: string;
 }): Admission => {
-  const palette = paletteOf(painting);
-  const measures: Record<string, ViewMeasure> = {};
-  const problems: Problem[] = [];
-  const check = (
-    label: string,
-    loaded: LoadedView | undefined,
-    options: { readonly fill: boolean }
-  ) => {
-    const fileProblems = viewFileProblemsOf(label, loaded);
-    if (!loaded || fileProblems.length > 0) {
-      problems.push(...fileProblems);
-      return;
-    }
-    const measure = measureOf(loaded.image, palette);
-    measures[label] = measure;
-    problems.push(...viewProblems(label, measure, options));
+  const images = referenceAdmissionOf({
+    views,
+    propItems: (record?.propSheets ?? []).map(({ item }) => item),
+    propSheets,
+    cutout,
+    mounted,
+    mount: record?.mount ? mount : undefined,
+    painting,
+  });
+  const problems = [
+    ...images.problems,
+    ...recordProblems(id, record, propsRow),
+  ];
+  return {
+    id,
+    passed: problems.length === 0,
+    problems,
+    measures: images.measures,
   };
-  for (const view of VIEWS) {
-    check(view, views.get(view), { fill: view !== "details" });
-  }
-  for (const { item } of record?.propSheets ?? []) {
-    for (const view of PROP_VIEWS) {
-      check(`${item} ${view}`, propSheets.get(item)?.get(view), {
-        fill: false,
-      });
-    }
-  }
-  if (record?.mount) {
-    for (const view of VIEWS) {
-      check(`mount ${view}`, mount.get(view), { fill: view !== "details" });
-    }
-  } else if (mounted) {
-    problems.push({
-      view: "mount",
-      code: "missing",
-      detail: "No mount Turnaround. A mounted unit needs one.",
-    });
-  }
-  problems.push(
-    ...cutoutFileProblemsOf(cutout),
-    ...recordProblems(id, record, propsRow)
-  );
-  return { id, passed: problems.length === 0, problems, measures };
 };
 
-const rasterOf = async (file: string): Promise<LoadedView> => {
+/** Reads one view file at the measure size. The Boss art checker uses it too. */
+export const rasterOf = async (file: string): Promise<LoadedView> => {
   const { width = 0, height = 0 } = await sharp(file).metadata();
   const { data, info } = await sharp(file)
     .removeAlpha()
@@ -521,7 +578,10 @@ const propSheetOf = async (
   return new Map(loaded.filter((entry) => entry !== null));
 };
 
-const cutoutOf = async (file: string): Promise<CutoutFile | undefined> => {
+/** Reads what the gate needs from an Illustration Cutout file. */
+export const cutoutOf = async (
+  file: string
+): Promise<CutoutFile | undefined> => {
   if (!existsSync(file)) {
     return;
   }
