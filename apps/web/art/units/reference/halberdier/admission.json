@@ -1,0 +1,52 @@
+{
+  "id": "halberdier",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.986,
+      "offPalette": 0.036,
+      "fill": 0.905
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.966,
+      "offPalette": 0.069,
+      "fill": 0.935
+    },
+    "side": {
+      "backgroundEdge": 0.978,
+      "offPalette": 0.049,
+      "fill": 0.92
+    },
+    "back": {
+      "backgroundEdge": 0.986,
+      "offPalette": 0.036,
+      "fill": 0.91
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.078,
+      "fill": 0.76
+    },
+    "halberd front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.066,
+      "fill": 0.73
+    },
+    "halberd side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.001,
+      "fill": 0.735
+    },
+    "halberd back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.059,
+      "fill": 0.745
+    }
+  }
+}

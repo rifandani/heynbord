@@ -1,0 +1,30 @@
+{
+  "id": "kings-courier",
+  "source": "apps/web/public/creature/human/kings-courier.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["sealed scroll case", "blue riding coat", "ornate gold clasps"],
+  "propSheets": [
+    {
+      "item": "short spear",
+      "views": {
+        "front": "prop-short-spear-front.webp",
+        "side": "prop-short-spear-side.webp",
+        "back": "prop-short-spear-back.webp"
+      },
+      "scale": "About as tall as she is, from the butt to the tip. The head is about as long as her hand."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

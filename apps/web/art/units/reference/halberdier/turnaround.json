@@ -1,0 +1,30 @@
+{
+  "id": "halberdier",
+  "source": "apps/web/public/creature/human/halberdier.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["breastplate", "padded coat"],
+  "propSheets": [
+    {
+      "item": "halberd",
+      "views": {
+        "front": "prop-halberd-front.webp",
+        "side": "prop-halberd-side.webp",
+        "back": "prop-halberd-back.webp"
+      },
+      "scale": "About one and a third of his height, from the butt to the top spike. The small blue and gold banner below the blade is about as long as his forearm."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

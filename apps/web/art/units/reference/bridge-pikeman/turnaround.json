@@ -1,0 +1,30 @@
+{
+  "id": "bridge-pikeman",
+  "source": "apps/web/public/creature/human/bridge-pikeman.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["mail coat", "blue sash", "brass shoulder guards"],
+  "propSheets": [
+    {
+      "item": "long pike",
+      "views": {
+        "front": "prop-long-pike-front.webp",
+        "side": "prop-long-pike-side.webp",
+        "back": "prop-long-pike-back.webp"
+      },
+      "scale": "About twice her height, from the butt to the tip. The shaft is about as thick as her wrist."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

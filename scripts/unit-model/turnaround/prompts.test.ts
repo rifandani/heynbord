@@ -19,6 +19,7 @@ import {
   PROP_VIEWS,
   propFileOf,
   propViewsOf,
+  propsRowOf,
   sourceOf,
   unitsOf,
   VIEWS,
@@ -307,6 +308,65 @@ describe("the Turnaround prompts", () => {
     }
     expect(promptFileOf(structure)).not.toContain("## Prop Sheet");
   });
+
+  test.each([
+    ["militia-recruit", ["pitchfork"]],
+    ["crossbow-guard", ["crossbow"]],
+    ["halberdier", ["halberd"]],
+    ["dawn-cleric", ["staff"]],
+    ["river-knight", ["lance"]],
+    ["gate-warden", ["glaive"]],
+    ["iron-bulwark", ["tower shield", "heavy mace"]],
+    ["town-barricade", []],
+    ["bridge-pikeman", ["long pike"]],
+    ["kings-courier", ["short spear"]],
+    ["pavise-arbalist", ["windlass crossbow", "ornate pavise"]],
+    ["dawn-reliquary", []],
+    ["marshal-elian-voss", ["command sword", "banner"]],
+    ["ser-aldric-stonewall", ["tower shield", "short steel sword"]],
+  ])("give each held item of the Human %s a Prop Sheet", (name, items) => {
+    const human = unit(name);
+    const row = propsRowOf(human).toLowerCase();
+
+    expect(heldItemsOf(human).map(({ item }) => item)).toEqual(items);
+    for (const item of items) {
+      expect(row).toContain(item);
+    }
+    expect(promptFileOf(human).match(/## Prop Sheet: /gu) ?? []).toHaveLength(
+      items.length
+    );
+  });
+
+  test("give a loaded crossbow of a Human a level Prop Sheet", () => {
+    for (const name of ["crossbow-guard", "pavise-arbalist"]) {
+      const [crossbow] = heldItemsOf(unit(name));
+
+      expect(crossbow?.stance).toBe("level");
+      expect(crossbow?.detail).toContain("loaded");
+    }
+  });
+
+  test("put the River Knight on the ground and give the horse a mount Turnaround", () => {
+    const knight = unit("river-knight");
+
+    expect(mountOf(knight)?.item).toBe("horse");
+    expect(propsRowOf(knight).toLowerCase()).toContain("horse");
+    expect(poseGroupOf(knight)).toBe("biped");
+    expect(promptFileOf(knight)).toContain("## Mount Turnaround: horse");
+  });
+
+  test.each(["town-barricade", "dawn-reliquary"])(
+    "keep the card pose of the %s structure, which has no Unit Spec",
+    (name) => {
+      const structure = unit(name);
+
+      expect(poseGroupOf(structure)).toBe("structure");
+      expect(viewPromptOf(structure, "front")).toContain(
+        "the pose of the card painting, at rest"
+      );
+      expect(viewPromptOf(structure, "front")).not.toContain("T-pose");
+    }
+  );
 
   test("show the spread wings of a flyer in the side view", () => {
     expect(viewPromptOf(unit("amberwing-dart"), "side")).toContain(

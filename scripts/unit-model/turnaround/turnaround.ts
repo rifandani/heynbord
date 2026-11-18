@@ -104,6 +104,156 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
     ],
   ],
   [
+    "militia-recruit",
+    [
+      {
+        item: "pitchfork",
+        scale:
+          "About one and a quarter of his height, from the foot of the shaft to the tips of the tines. The grip fits one fist.",
+      },
+    ],
+  ],
+  [
+    "crossbow-guard",
+    [
+      {
+        item: "crossbow",
+        scale:
+          "The stock is about two fifths of her height. The bow is about as wide as her shoulders.",
+        stance: "level",
+        detail:
+          "The crossbow is loaded: one bolt lies in its groove, as the card painting shows it.",
+      },
+    ],
+  ],
+  [
+    // The small banner hangs from the halberd, so it is part of the item.
+    "halberdier",
+    [
+      {
+        item: "halberd",
+        scale:
+          "About one and a third of his height, from the butt to the top spike. The small blue and gold banner below the blade is about as long as his forearm.",
+      },
+    ],
+  ],
+  [
+    "dawn-cleric",
+    [
+      {
+        item: "staff",
+        scale:
+          "About one and a quarter of her height, from the foot to the top of the sun disc. The sun disc is about as wide as her head and shoulders.",
+      },
+    ],
+  ],
+  [
+    "river-knight",
+    [
+      {
+        item: "lance",
+        scale:
+          "About two and a half times his height, from the grip to the tip. The striped shaft is about as thick as his wrist, and the vamplate is about as wide as his fist.",
+      },
+    ],
+  ],
+  [
+    "gate-warden",
+    [
+      {
+        item: "glaive",
+        scale:
+          "About one and a quarter of her height, from the butt to the tip. The blade is about as long as her forearm and hand.",
+      },
+    ],
+  ],
+  [
+    // The small rain cloud is part of the scene, so no image shows it.
+    "iron-bulwark",
+    [
+      {
+        item: "tower shield",
+        scale:
+          "About as tall as he is, and about two thirds of his height wide.",
+      },
+      {
+        item: "heavy mace",
+        scale:
+          "About half of his height, from the pommel to the top of the spiked head. The head is about as wide as his helmet.",
+      },
+    ],
+  ],
+  [
+    "bridge-pikeman",
+    [
+      {
+        item: "long pike",
+        scale:
+          "About twice her height, from the butt to the tip. The shaft is about as thick as her wrist.",
+      },
+    ],
+  ],
+  [
+    "kings-courier",
+    [
+      {
+        item: "short spear",
+        scale:
+          "About as tall as she is, from the butt to the tip. The head is about as long as her hand.",
+      },
+    ],
+  ],
+  [
+    "pavise-arbalist",
+    [
+      {
+        item: "windlass crossbow",
+        scale:
+          "The stock is about half of his standing height. The bow is about as wide as his shoulders.",
+        stance: "level",
+        detail:
+          "The crossbow is loaded: one barbed bolt lies in its groove, as the card painting shows it. The windlass sits at the back end of the stock.",
+      },
+      {
+        item: "ornate pavise",
+        scale:
+          "About as tall as he is when he stands, and about half of his height wide.",
+      },
+    ],
+  ],
+  [
+    // The forked sun-banner is a held item. The six speech scrolls hang from his belt, so they stay on the figure.
+    "marshal-elian-voss",
+    [
+      {
+        item: "command sword",
+        scale:
+          "About half of his height, from the pommel to the tip. The grip fits one gauntlet.",
+      },
+      {
+        item: "banner",
+        scale:
+          "The pole is about one and a half of his height. The forked sun-banner is about as wide as his shoulders and about half of his height long.",
+      },
+    ],
+  ],
+  [
+    // The broken banner and the spent arrows are part of the scene, so no image shows them.
+    "ser-aldric-stonewall",
+    [
+      {
+        item: "tower shield",
+        scale:
+          "About as tall as his shoulders, and about half of his height wide.",
+      },
+      {
+        item: "short steel sword",
+        scale:
+          "About two fifths of his height, from the pommel to the tip. The grip fits one gauntlet.",
+      },
+    ],
+  ],
+  [
     // The wings and the vines are body parts, so they stay on the figure.
     "amberwing-dart",
     [
@@ -122,6 +272,14 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
  * not in this table rides nothing.
  */
 const MOUNTS = new Map<string, HeldItem>([
+  [
+    "river-knight",
+    {
+      item: "horse",
+      scale:
+        "The horse is about one and a half times as tall as he is at the top of its head, and about twice his height long from the nose to the tail. It wears the blue and gold horse cloth, the saddle, the stirrups and the bridle of the card painting.",
+    },
+  ],
   [
     "rocket-barrel-rider",
     {
@@ -152,11 +310,23 @@ const POSE_GROUPS = new Map<string, PoseGroup>([
 
 const SPEC_DIR = path.join(ROOT, "scripts/unit-model/specs");
 
-/** The Body Plan in the Unit Spec of a unit, or `undefined` if it has no Unit Spec. */
+/**
+ * The Body Plan of a unit that is not a biped and has no Unit Spec yet. Its
+ * Migration writes the Unit Spec, and then the Unit Spec gives the Body Plan.
+ */
+const PLANNED_BODY_PLANS = new Map<string, string>([
+  ["town-barricade", "structure"],
+  ["dawn-reliquary", "structure"],
+]);
+
+/**
+ * The Body Plan in the Unit Spec of a unit, or the planned Body Plan of a unit
+ * with no Unit Spec. `undefined` if it has neither.
+ */
 const bodyPlanOf = (name: string): string | undefined => {
   const file = path.join(SPEC_DIR, `${name}.json`);
   if (!existsSync(file)) {
-    return undefined;
+    return PLANNED_BODY_PLANS.get(name);
   }
   // SAFETY: the Unit Spec schema requires `bodyPlan`. `poseGroupOf` rejects a
   // value that is not a Body Plan name.
@@ -169,8 +339,9 @@ const bodyPlanOf = (name: string): string | undefined => {
 /**
  * The pose group from the Body Plan of the Unit Spec. The rider of a mounted
  * unit stands as a biped: the Body Plan describes the rider on the mount. A unit
- * with no Unit Spec is a biped, because most cards are bipeds; its Migration
- * gives it a Body Plan. A Body Plan with no pose group is an error.
+ * with no Unit Spec and no planned Body Plan is a biped, because most cards are
+ * bipeds; its Migration gives it a Body Plan. A Body Plan with no pose group is
+ * an error.
  */
 export const poseGroupOf = (unit: { readonly name: string }): PoseGroup => {
   const bodyPlan = bodyPlanOf(unit.name);

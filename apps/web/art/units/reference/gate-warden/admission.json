@@ -1,0 +1,52 @@
+{
+  "id": "gate-warden",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.053,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.942,
+      "offPalette": 0.059,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.04,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.032,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.059,
+      "fill": 0.765
+    },
+    "glaive front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.058,
+      "fill": 0.79
+    },
+    "glaive side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.052,
+      "fill": 0.76
+    },
+    "glaive back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.119,
+      "fill": 0.785
+    }
+  }
+}

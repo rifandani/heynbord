@@ -1,0 +1,30 @@
+{
+  "id": "dawn-cleric",
+  "source": "apps/web/public/creature/human/dawn-cleric.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["white and blue robes", "hymn book"],
+  "propSheets": [
+    {
+      "item": "staff",
+      "views": {
+        "front": "prop-staff-front.webp",
+        "side": "prop-staff-side.webp",
+        "back": "prop-staff-back.webp"
+      },
+      "scale": "About one and a quarter of her height, from the foot to the top of the sun disc. The sun disc is about as wide as her head and shoulders."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

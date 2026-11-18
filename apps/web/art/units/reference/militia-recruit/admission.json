@@ -1,0 +1,52 @@
+{
+  "id": "militia-recruit",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.975,
+      "offPalette": 0.017,
+      "fill": 0.925
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.969,
+      "offPalette": 0.02,
+      "fill": 0.94
+    },
+    "side": {
+      "backgroundEdge": 0.977,
+      "offPalette": 0.012,
+      "fill": 0.93
+    },
+    "back": {
+      "backgroundEdge": 0.973,
+      "offPalette": 0.014,
+      "fill": 0.93
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.043,
+      "fill": 0.78
+    },
+    "pitchfork front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.005,
+      "fill": 0.765
+    },
+    "pitchfork side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.002,
+      "fill": 0.76
+    },
+    "pitchfork back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.012,
+      "fill": 0.765
+    }
+  }
+}
