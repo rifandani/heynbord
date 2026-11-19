@@ -1,0 +1,39 @@
+{
+  "id": "ser-aldric-stonewall",
+  "source": "apps/web/public/creature/human/ser-aldric-stonewall.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["mended plate"],
+  "propSheets": [
+    {
+      "item": "tower shield",
+      "views": {
+        "front": "prop-tower-shield-front.webp",
+        "side": "prop-tower-shield-side.webp",
+        "back": "prop-tower-shield-back.webp"
+      },
+      "scale": "About as tall as his shoulders, and about half of his height wide."
+    },
+    {
+      "item": "short steel sword",
+      "views": {
+        "front": "prop-short-steel-sword-front.webp",
+        "side": "prop-short-steel-sword-side.webp",
+        "back": "prop-short-steel-sword-back.webp"
+      },
+      "scale": "About two fifths of his height, from the pommel to the tip. The grip fits one gauntlet."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

@@ -319,6 +319,33 @@ const PLANNED_BODY_PLANS = new Map<string, string>([
   ["dawn-reliquary", "structure"],
 ]);
 
+/** The palette limits of one unit, with the measures that set them. */
+export interface PaletteLimit {
+  /** The limit of the views, the detail sheet and the mount views. */
+  readonly max: number;
+  /** The limit of the Prop Sheets, if it is not `max`. */
+  readonly props?: number;
+  readonly calibration: string;
+}
+
+/**
+ * A palette limit above the shared limit of the admission, for a unit whose
+ * card painting has a strong colored light. The views have a neutral light, so
+ * their true colors leave the palette of the painting. Each limit records its
+ * calibration, as the Boss table does.
+ */
+const PALETTE_LIMITS = new Map<string, PaletteLimit>([
+  [
+    "ser-aldric-stonewall",
+    {
+      max: 0.2,
+      props: 0.62,
+      calibration:
+        "The card painting is in an orange sunset light, so its steel is orange. The maintainer chose grey steel for the plate and the sword, and a unit limit. On 2026-11-19 the grey steel views and the detail sheet measured 0.142 to 0.167, the tower shield 0.025 to 0.078, and the short steel sword 0.444 to 0.589: a small item gives the painting few of its steel colors. A wrong character measures 0.355 or more against a card, so the view limit stays below that.",
+    },
+  ],
+]);
+
 /**
  * The Body Plan in the Unit Spec of a unit, or the planned Body Plan of a unit
  * with no Unit Spec. `undefined` if it has neither.
@@ -443,6 +470,11 @@ export const propsRowOf = (unit: TurnaroundUnit): string =>
 /** The held items of a unit, in the order of the prompt file. */
 export const heldItemsOf = (unit: TurnaroundUnit): readonly HeldItem[] =>
   HELD_ITEMS.get(unit.name) ?? [];
+
+/** The palette limits of a unit, or `undefined` for the shared limit. */
+export const paletteLimitOf = (
+  unit: TurnaroundUnit
+): PaletteLimit | undefined => PALETTE_LIMITS.get(unit.name);
 
 /** The mount of a unit, or `undefined` for a unit that rides nothing. */
 export const mountOf = (unit: TurnaroundUnit): HeldItem | undefined =>

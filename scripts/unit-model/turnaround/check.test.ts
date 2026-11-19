@@ -131,9 +131,11 @@ const admit = (
     readonly cutout?: CutoutFile | undefined;
     readonly mounted?: boolean;
     readonly mount?: ReadonlyMap<View, LoadedView>;
+    readonly maxOffPalette?: number;
   } = {}
 ) =>
   admissionOf({
+    maxOffPalette: files.maxOffPalette,
     id: "crag-rhino",
     record,
     views,
@@ -165,6 +167,13 @@ const codesOf = (result: ReturnType<typeof admit>) =>
   result.problems.map(({ view, code }) => (view ? `${view}:${code}` : code));
 
 describe("the reference admission gate", () => {
+  test("takes the palette limit of a unit whose card painting has a strong colored light", () => {
+    const views = viewsWith({ side: figure(GREY, { top: YELLOW }) });
+
+    expect(codesOf(admit(good, views))).toEqual(["side:palette"]);
+    expect(codesOf(admit(good, views, { maxOffPalette: 0.6 }))).toEqual([]);
+  });
+
   test("passes a good Turnaround", () => {
     const result = admit();
 
@@ -449,10 +458,12 @@ const images = (
     >;
     readonly cutout?: CutoutFile | undefined;
     readonly maxOffPalette?: number;
+    readonly maxPropOffPalette?: number;
   } = {}
 ) =>
   referenceAdmissionOf({
     maxOffPalette: changes.maxOffPalette,
+    maxPropOffPalette: changes.maxPropOffPalette,
     views: changes.views ?? viewsWith(),
     propSheets: [{ item: "broken shield", views: PROP_VIEWS }],
     loadedPropSheets: changes.propSheets ?? sheetWith(),
@@ -497,6 +508,21 @@ describe("the reference images of the admission", () => {
 
     expect(images({ views })).toEqual(["side:palette"]);
     expect(images({ views, maxOffPalette: 0.6 })).toEqual([]);
+  });
+
+  test("takes a separate palette limit for the Prop Sheets", () => {
+    const half = figure(GREY, { top: YELLOW });
+    const propSheets = sheetWith({ side: half });
+
+    expect(images({ propSheets, maxOffPalette: 0.6 })).toEqual([]);
+    expect(images({ propSheets, maxPropOffPalette: 0.6 })).toEqual([]);
+    expect(
+      images({
+        views: viewsWith({ side: half }),
+        propSheets,
+        maxPropOffPalette: 0.6,
+      })
+    ).toEqual(["side:palette"]);
   });
 
   test("checks the views of a level Prop Sheet: side, top and front", () => {

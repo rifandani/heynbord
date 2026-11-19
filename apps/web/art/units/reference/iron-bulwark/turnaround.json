@@ -1,0 +1,39 @@
+{
+  "id": "iron-bulwark",
+  "source": "apps/web/public/creature/human/iron-bulwark.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["very heavy full plate with gold trim"],
+  "propSheets": [
+    {
+      "item": "tower shield",
+      "views": {
+        "front": "prop-tower-shield-front.webp",
+        "side": "prop-tower-shield-side.webp",
+        "back": "prop-tower-shield-back.webp"
+      },
+      "scale": "About as tall as he is, and about two thirds of his height wide."
+    },
+    {
+      "item": "heavy mace",
+      "views": {
+        "front": "prop-heavy-mace-front.webp",
+        "side": "prop-heavy-mace-side.webp",
+        "back": "prop-heavy-mace-back.webp"
+      },
+      "scale": "About half of his height, from the pommel to the top of the spiked head. The head is about as wide as his helmet."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ser-aldric-stonewall",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.946,
+      "offPalette": 0.142,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.945,
+      "offPalette": 0.167,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.949,
+      "offPalette": 0.167,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.946,
+      "offPalette": 0.164,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.153,
+      "fill": 0.705
+    },
+    "tower shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.025,
+      "fill": 0.76
+    },
+    "tower shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.76
+    },
+    "tower shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.078,
+      "fill": 0.76
+    },
+    "short steel sword front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.589,
+      "fill": 0.375
+    },
+    "short steel sword side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.444,
+      "fill": 0.36
+    },
+    "short steel sword back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.589,
+      "fill": 0.37
+    }
+  }
+}

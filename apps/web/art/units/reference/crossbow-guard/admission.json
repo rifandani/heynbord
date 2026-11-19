@@ -1,0 +1,52 @@
+{
+  "id": "crossbow-guard",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.06,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.945,
+      "offPalette": 0.053,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.055,
+      "fill": 0.955
+    },
+    "back": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.046,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.034,
+      "fill": 0.81
+    },
+    "crossbow front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.044,
+      "fill": 0.28
+    },
+    "crossbow side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.006,
+      "fill": 0.43
+    },
+    "crossbow top": {
+      "backgroundEdge": 1,
+      "offPalette": 0.115,
+      "fill": 0.42
+    }
+  }
+}

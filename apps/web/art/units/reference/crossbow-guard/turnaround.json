@@ -1,0 +1,30 @@
+{
+  "id": "crossbow-guard",
+  "source": "apps/web/public/creature/human/crossbow-guard.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["quiver of bolts", "blue tabard with a gold trim", "kettle hat"],
+  "propSheets": [
+    {
+      "item": "crossbow",
+      "views": {
+        "side": "prop-crossbow-side.webp",
+        "top": "prop-crossbow-top.webp",
+        "front": "prop-crossbow-front.webp"
+      },
+      "scale": "The stock is about two fifths of her height. The bow is about as wide as her shoulders."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

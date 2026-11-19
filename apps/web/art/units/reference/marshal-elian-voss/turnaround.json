@@ -1,0 +1,39 @@
+{
+  "id": "marshal-elian-voss",
+  "source": "apps/web/public/creature/human/marshal-elian-voss.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["blue officer coat", "fitted plate", "six speech scrolls"],
+  "propSheets": [
+    {
+      "item": "command sword",
+      "views": {
+        "front": "prop-command-sword-front.webp",
+        "side": "prop-command-sword-side.webp",
+        "back": "prop-command-sword-back.webp"
+      },
+      "scale": "About half of his height, from the pommel to the tip. The grip fits one gauntlet."
+    },
+    {
+      "item": "banner",
+      "views": {
+        "front": "prop-banner-front.webp",
+        "side": "prop-banner-side.webp",
+        "back": "prop-banner-back.webp"
+      },
+      "scale": "The pole is about one and a half of his height. The forked sun-banner is about as wide as his shoulders and about half of his height long."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

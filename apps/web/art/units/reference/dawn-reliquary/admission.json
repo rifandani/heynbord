@@ -1,0 +1,37 @@
+{
+  "id": "dawn-reliquary",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.935,
+      "offPalette": 0.021,
+      "fill": 0.935
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.976,
+      "offPalette": 0.053,
+      "fill": 0.94
+    },
+    "side": {
+      "backgroundEdge": 0.975,
+      "offPalette": 0.07,
+      "fill": 0.93
+    },
+    "back": {
+      "backgroundEdge": 0.94,
+      "offPalette": 0.014,
+      "fill": 0.935
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.027,
+      "fill": 0.745
+    }
+  }
+}

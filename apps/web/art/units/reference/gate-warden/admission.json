@@ -9,29 +9,29 @@
   ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.951,
-      "offPalette": 0.053,
-      "fill": 0.96
+      "backgroundEdge": 0.97,
+      "offPalette": 0.05,
+      "fill": 0.95
     },
     "three-quarter": {
-      "backgroundEdge": 0.942,
-      "offPalette": 0.059,
+      "backgroundEdge": 0.955,
+      "offPalette": 0.053,
       "fill": 0.97
     },
     "side": {
-      "backgroundEdge": 0.951,
-      "offPalette": 0.04,
-      "fill": 0.965
+      "backgroundEdge": 0.962,
+      "offPalette": 0.042,
+      "fill": 0.96
     },
     "back": {
-      "backgroundEdge": 0.956,
-      "offPalette": 0.032,
+      "backgroundEdge": 0.968,
+      "offPalette": 0.048,
       "fill": 0.96
     },
     "details": {
       "backgroundEdge": 1,
-      "offPalette": 0.059,
-      "fill": 0.765
+      "offPalette": 0.063,
+      "fill": 0.805
     },
     "glaive front": {
       "backgroundEdge": 1,

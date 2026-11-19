@@ -1,0 +1,26 @@
+{
+  "id": "town-barricade",
+  "source": "apps/web/public/creature/human/town-barricade.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": [
+    "crossed beams",
+    "sandbags",
+    "dented shield",
+    "blue cloth",
+    "cooking-pot helmet"
+  ],
+  "propSheets": [],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

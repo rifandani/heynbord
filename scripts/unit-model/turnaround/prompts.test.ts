@@ -16,6 +16,7 @@ import {
   heldItemsOf,
   mountFileOf,
   mountOf,
+  paletteLimitOf,
   PROP_VIEWS,
   propFileOf,
   propViewsOf,
@@ -367,6 +368,15 @@ describe("the Turnaround prompts", () => {
       expect(viewPromptOf(structure, "front")).not.toContain("T-pose");
     }
   );
+
+  test("give Ser Aldric Stonewall, in a sunset card painting, his own palette limits", () => {
+    const limit = paletteLimitOf(unit("ser-aldric-stonewall"));
+
+    expect(limit?.max).toBe(0.2);
+    expect(limit?.props).toBe(0.62);
+    expect(limit?.calibration).toContain("sunset");
+    expect(paletteLimitOf(unit("shieldbearer"))).toBeUndefined();
+  });
 
   test("show the spread wings of a flyer in the side view", () => {
     expect(viewPromptOf(unit("amberwing-dart"), "side")).toContain(

@@ -30,6 +30,7 @@ import type {
 import {
   CUTOUT_FILE,
   mountOf,
+  paletteLimitOf,
   propsRowOf,
   readRecord,
   REFERENCE_DIR,
@@ -447,6 +448,7 @@ export const referenceAdmissionOf = ({
   mount,
   painting,
   maxOffPalette = MAX_OFF_PALETTE,
+  maxPropOffPalette = maxOffPalette,
 }: {
   readonly views: ReadonlyMap<View, LoadedView>;
   /** Each held item and the views that its Prop Sheet must have. */
@@ -471,6 +473,12 @@ export const referenceAdmissionOf = ({
    * higher limit than a card painting, with its calibration in the Boss table.
    */
   readonly maxOffPalette?: number | undefined;
+  /**
+   * The palette limit of the Prop Sheets, if it is not the limit of the views.
+   * A small held item in a strong colored light gives the painting few of its
+   * true colors.
+   */
+  readonly maxPropOffPalette?: number | undefined;
 }) => {
   const palette = paletteOf(painting);
   const measures: Record<string, ViewMeasure> = {};
@@ -478,7 +486,7 @@ export const referenceAdmissionOf = ({
   const check = (
     label: string,
     loaded: LoadedView | undefined,
-    options: { readonly fill: boolean }
+    options: { readonly fill: boolean; readonly maxOffPalette: number }
   ) => {
     const fileProblems = viewFileProblemsOf(label, loaded);
     if (!loaded || fileProblems.length > 0) {
@@ -487,23 +495,28 @@ export const referenceAdmissionOf = ({
     }
     const measure = measureOf(loaded.image, palette);
     measures[label] = measure;
-    problems.push(
-      ...viewProblems(label, measure, { ...options, maxOffPalette })
-    );
+    problems.push(...viewProblems(label, measure, options));
   };
   for (const view of VIEWS) {
-    check(view, views.get(view), { fill: view !== "details" });
+    check(view, views.get(view), {
+      fill: view !== "details",
+      maxOffPalette,
+    });
   }
   for (const { item, views: sheetViews } of propSheets) {
     for (const view of sheetViews) {
       check(`${item} ${view}`, loadedPropSheets.get(item)?.get(view), {
         fill: false,
+        maxOffPalette: maxPropOffPalette,
       });
     }
   }
   if (mount) {
     for (const view of VIEWS) {
-      check(`mount ${view}`, mount.get(view), { fill: view !== "details" });
+      check(`mount ${view}`, mount.get(view), {
+        fill: view !== "details",
+        maxOffPalette,
+      });
     }
   } else if (mounted) {
     problems.push({
@@ -527,6 +540,8 @@ export const admissionOf = ({
   mount,
   painting,
   propsRow,
+  maxOffPalette,
+  maxPropOffPalette,
 }: {
   readonly id: string;
   readonly record: TurnaroundRecord | undefined;
@@ -540,6 +555,10 @@ export const admissionOf = ({
   readonly mount: ReadonlyMap<View, LoadedView>;
   readonly painting: Raster;
   readonly propsRow: string;
+  /** The palette limit of a unit whose card painting has a strong colored light. */
+  readonly maxOffPalette?: number | undefined;
+  /** The palette limit of its Prop Sheets, if it is not the limit of the views. */
+  readonly maxPropOffPalette?: number | undefined;
 }): Admission => {
   const images = referenceAdmissionOf({
     views,
@@ -552,6 +571,8 @@ export const admissionOf = ({
     mounted,
     mount: record?.mount ? mount : undefined,
     painting,
+    maxOffPalette,
+    maxPropOffPalette,
   });
   const problems = [
     ...images.problems,
@@ -649,6 +670,8 @@ const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
     mount,
     painting: painting.image,
     propsRow: propsRowOf(unit),
+    maxOffPalette: paletteLimitOf(unit)?.max,
+    maxPropOffPalette: paletteLimitOf(unit)?.props,
   });
   writeFileSync(
     path.join(folder, "admission.json"),

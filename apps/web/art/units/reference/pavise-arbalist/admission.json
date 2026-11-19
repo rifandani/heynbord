@@ -1,0 +1,67 @@
+{
+  "id": "pavise-arbalist",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.964,
+      "offPalette": 0.02,
+      "fill": 0.945
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.033,
+      "fill": 0.96
+    },
+    "side": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.041,
+      "fill": 0.95
+    },
+    "back": {
+      "backgroundEdge": 0.963,
+      "offPalette": 0.049,
+      "fill": 0.95
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.043,
+      "fill": 0.81
+    },
+    "windlass crossbow front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.004,
+      "fill": 0.18
+    },
+    "windlass crossbow side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.034,
+      "fill": 0.775
+    },
+    "windlass crossbow top": {
+      "backgroundEdge": 1,
+      "offPalette": 0.059,
+      "fill": 0.785
+    },
+    "ornate pavise front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.034,
+      "fill": 0.78
+    },
+    "ornate pavise side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.053,
+      "fill": 0.785
+    },
+    "ornate pavise back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.038,
+      "fill": 0.78
+    }
+  }
+}
