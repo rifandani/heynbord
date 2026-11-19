@@ -373,7 +373,7 @@ describe("the Turnaround prompts", () => {
     const limit = paletteLimitOf(unit("ser-aldric-stonewall"));
 
     expect(limit?.max).toBe(0.2);
-    expect(limit?.props).toBe(0.62);
+    expect(limit?.propMax).toBe(0.62);
     expect(limit?.calibration).toContain("sunset");
     expect(paletteLimitOf(unit("shieldbearer"))).toBeUndefined();
   });

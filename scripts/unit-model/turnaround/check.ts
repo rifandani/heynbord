@@ -660,6 +660,7 @@ const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
     path.join(folder, record?.cutout ?? CUTOUT_FILE)
   );
   const painting = await rasterOf(path.join(ROOT, sourceOf(unit)));
+  const limit = paletteLimitOf(unit);
   const admission = admissionOf({
     id: unit.name,
     record,
@@ -670,8 +671,8 @@ const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
     mount,
     painting: painting.image,
     propsRow: propsRowOf(unit),
-    maxOffPalette: paletteLimitOf(unit)?.max,
-    maxPropOffPalette: paletteLimitOf(unit)?.props,
+    maxOffPalette: limit?.max,
+    maxPropOffPalette: limit?.propMax,
   });
   writeFileSync(
     path.join(folder, "admission.json"),

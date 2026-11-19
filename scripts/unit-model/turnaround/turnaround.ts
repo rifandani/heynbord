@@ -324,7 +324,8 @@ export interface PaletteLimit {
   /** The limit of the views, the detail sheet and the mount views. */
   readonly max: number;
   /** The limit of the Prop Sheets, if it is not `max`. */
-  readonly props?: number;
+  readonly propMax?: number;
+  /** The measures that set the limits, with their date. */
   readonly calibration: string;
 }
 
@@ -339,9 +340,9 @@ const PALETTE_LIMITS = new Map<string, PaletteLimit>([
     "ser-aldric-stonewall",
     {
       max: 0.2,
-      props: 0.62,
+      propMax: 0.62,
       calibration:
-        "The card painting is in an orange sunset light, so its steel is orange. The maintainer chose grey steel for the plate and the sword, and a unit limit. On 2026-11-19 the grey steel views and the detail sheet measured 0.142 to 0.167, the tower shield 0.025 to 0.078, and the short steel sword 0.444 to 0.589: a small item gives the painting few of its steel colors. A wrong character measures 0.355 or more against a card, so the view limit stays below that.",
+        "The card painting is in an orange sunset light, so its steel is orange. The maintainer chose grey steel for the plate and the sword, and a unit limit. On 2026-11-19 the grey steel views and the detail sheet measured 0.142 to 0.167. The tower shield measured 0.025 to 0.078. The short steel sword measured 0.444 to 0.589, because the painting shows it in few pixels. A wrong character measures 0.355 or more against a card, so the view limit stays below that value.",
     },
   ],
 ]);
