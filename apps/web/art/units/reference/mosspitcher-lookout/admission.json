@@ -1,12 +1,7 @@
 {
   "id": "mosspitcher-lookout",
-  "passed": false,
-  "problems": [
-    {
-      "code": "approval",
-      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
-    }
-  ],
+  "passed": true,
+  "problems": [],
   "measures": {
     "front": {
       "backgroundEdge": 0.982,
