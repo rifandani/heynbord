@@ -8,11 +8,32 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": ["longbow", "green and amber arrow"],
+  "props": ["leaf-shaped gold mask on her belt"],
+  "propSheets": [
+    {
+      "item": "longbow",
+      "views": {
+        "front": "prop-longbow-front.webp",
+        "side": "prop-longbow-side.webp",
+        "back": "prop-longbow-back.webp"
+      },
+      "scale": "About four fifths of her height from tip to tip. The grip fits one fist. The string goes from one tip to the other tip."
+    },
+    {
+      "item": "green and amber arrow",
+      "views": {
+        "front": "prop-green-and-amber-arrow-front.webp",
+        "side": "prop-green-and-amber-arrow-side.webp",
+        "back": "prop-green-and-amber-arrow-back.webp"
+      },
+      "scale": "About as long as her arm, with a green shaft and an amber head."
+    }
+  ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-06",
-    "notes": "Approved with the known differences: the gold mask at the belt is larger than on the card, and the gold patterns differ. The side and back are inferred."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

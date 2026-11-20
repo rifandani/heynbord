@@ -8,15 +8,23 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": [
-    "Reed blowpipe longer than she is tall with gold-metal bands",
-    "a belt case of thorn darts",
-    "a layered green cloak"
+  "props": ["belt case of thorn darts", "layered green cloak"],
+  "propSheets": [
+    {
+      "item": "reed blowpipe",
+      "views": {
+        "front": "prop-reed-blowpipe-front.webp",
+        "side": "prop-reed-blowpipe-side.webp",
+        "back": "prop-reed-blowpipe-back.webp"
+      },
+      "scale": "Longer than she is tall: about one and a quarter of her standing height. It is about as thick as two fingers, with gold-metal bands along its length."
+    }
   ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: She stands with both eyes open and holds the blowpipe upright, as in the neutral model pose. The cloak is fuller and longer. The leaf layers, gold bands, braid, belt case and boot patterns differ. The rear costume is inferred. The branch, picnic and squirrels are omitted."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

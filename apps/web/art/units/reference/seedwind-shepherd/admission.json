@@ -1,0 +1,82 @@
+{
+  "id": "seedwind-shepherd",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.971,
+      "offPalette": 0.012,
+      "fill": 0.945
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.014,
+      "fill": 0.955
+    },
+    "side": {
+      "backgroundEdge": 0.97,
+      "offPalette": 0.017,
+      "fill": 0.945
+    },
+    "back": {
+      "backgroundEdge": 0.971,
+      "offPalette": 0.005,
+      "fill": 0.94
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.048,
+      "fill": 0.785
+    },
+    "seed sail front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.052,
+      "fill": 0.78
+    },
+    "seed sail side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.054,
+      "fill": 0.74
+    },
+    "seed sail back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.79
+    },
+    "ornate staff front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.054,
+      "fill": 0.8
+    },
+    "ornate staff side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.057,
+      "fill": 0.795
+    },
+    "ornate staff back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.077,
+      "fill": 0.8
+    },
+    "tiny baton front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.008,
+      "fill": 0.275
+    },
+    "tiny baton side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.018,
+      "fill": 0.275
+    },
+    "tiny baton back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.059,
+      "fill": 0.275
+    }
+  }
+}

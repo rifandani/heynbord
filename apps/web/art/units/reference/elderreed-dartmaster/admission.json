@@ -1,32 +1,52 @@
 {
   "id": "elderreed-dartmaster",
-  "passed": true,
-  "problems": [],
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.996,
-      "offPalette": 0.048,
-      "fill": 0.945
+      "backgroundEdge": 0.987,
+      "offPalette": 0.027,
+      "fill": 0.915
     },
     "three-quarter": {
-      "backgroundEdge": 0.991,
-      "offPalette": 0.033,
-      "fill": 0.95
+      "backgroundEdge": 0.983,
+      "offPalette": 0.023,
+      "fill": 0.92
     },
     "side": {
-      "backgroundEdge": 0.988,
-      "offPalette": 0.068,
-      "fill": 0.95
+      "backgroundEdge": 0.985,
+      "offPalette": 0.051,
+      "fill": 0.92
     },
     "back": {
-      "backgroundEdge": 0.984,
-      "offPalette": 0.069,
-      "fill": 0.945
+      "backgroundEdge": 0.987,
+      "offPalette": 0.047,
+      "fill": 0.915
     },
     "details": {
-      "backgroundEdge": 0.795,
-      "offPalette": 0.041,
-      "fill": 0.96
+      "backgroundEdge": 1,
+      "offPalette": 0.075,
+      "fill": 0.785
+    },
+    "reed blowpipe front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.042,
+      "fill": 0.8
+    },
+    "reed blowpipe side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.015,
+      "fill": 0.8
+    },
+    "reed blowpipe back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.045,
+      "fill": 0.8
     }
   }
 }

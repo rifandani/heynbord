@@ -1,0 +1,67 @@
+{
+  "id": "lethiel-first-gardener",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.934,
+      "offPalette": 0.042,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.933,
+      "offPalette": 0.035,
+      "fill": 0.985
+    },
+    "side": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.022,
+      "fill": 0.98
+    },
+    "back": {
+      "backgroundEdge": 0.935,
+      "offPalette": 0.027,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.015,
+      "fill": 0.78
+    },
+    "luminous staff front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.019,
+      "fill": 0.755
+    },
+    "luminous staff side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.011,
+      "fill": 0.76
+    },
+    "luminous staff back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.007,
+      "fill": 0.76
+    },
+    "tiny ruler front": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.71
+    },
+    "tiny ruler side": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.71
+    },
+    "tiny ruler back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.705
+    }
+  }
+}

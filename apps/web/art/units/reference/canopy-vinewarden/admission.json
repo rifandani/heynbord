@@ -1,0 +1,37 @@
+{
+  "id": "canopy-vinewarden",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.964,
+      "offPalette": 0.038,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.944,
+      "offPalette": 0.025,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.963,
+      "offPalette": 0.042,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.968,
+      "offPalette": 0.023,
+      "fill": 0.955
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.039,
+      "fill": 0.755
+    }
+  }
+}
