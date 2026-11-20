@@ -623,7 +623,7 @@ Purpose: an Elf Lane anchor. Power 18, budget 19, deviation −5.3%.
 | --- | --- |
 | Subject | A broad old plant guardian in bark armor. |
 | Pose | It stands rooted behind a leaf shield. |
-| Props | Leaf shield, branch spear and boot-shaped training post. |
+| Props | Leaf shield, branch spear, bark armor and boot-shaped training post. |
 | Gameplay cues | Roots in the ground show Regenerate; bark cuirass shows Bulwark. |
 | Silhouette hook | Square trunk and broad shield. |
 | Humor note | A snail uses it as a milestone. |
@@ -749,7 +749,7 @@ Purpose: reliable ranged Poison. Power 19, budget 23.8, deviation −20.0%. HP 4
 | --- | --- |
 | Subject | An elf man archer. |
 | Pose | He makes a composed standing shot. |
-| Props | Recurved thorn bow with amber trim and a poisoned arrow. |
+| Props | Recurved thorn bow with amber trim, a poisoned arrow, a leaf mantle and a quiver of arrows. |
 | Gameplay cues | Green sap on the arrow shows Poison. |
 | Silhouette hook | Hooked bow shape. |
 | Humor note | A flower on his training post has wilted. |
@@ -875,7 +875,7 @@ Purpose: the named Elf Epic and a durable healer. She has Entangle, the Elf Race
 | --- | --- |
 | Subject | An ancient elf gardener. |
 | Pose | Lethiel touches the ground with a luminous staff. |
-| Props | Leaf mantle, seed crown, silver pruning hook and tiny ruler. |
+| Props | Luminous staff, leaf mantle, seed crown, silver pruning hook and tiny ruler. |
 | Gameplay cues | Holy light closing a split in the bark shows Regenerate. For the next art pass: roots rise around her staff to show Entangle. The current art does not change. |
 | Silhouette hook | Seed crown and tall staff. |
 | Humor note | Lethiel measures a colossal tree and approves. |
@@ -893,7 +893,7 @@ Purpose: the Elf Specialist. She punishes the enemy summon: Spawnbane 2 hits eac
 | --- | --- |
 | Subject | A tall Elf warden with a braided dark braid and a leaf-shaped mask on her belt. |
 | Pose | She draws a longbow on a root bridge and aims down at a summoning circle. |
-| Props | Longbow, green and amber arrow, root bridge, a broken summoning circle below. |
+| Props | Longbow, green and amber arrow, a leaf-shaped gold mask on her belt, root bridge, a broken summoning circle below. |
 | Gameplay cues | The long shot shows Long-range. The arrow splits the circle to show Spawnbane. A green glow around a hurt ally shows Heal 2. Legendary: an orange gem and a heroic scene. |
 | Silhouette hook | The drawn longbow and the high braid. |
 | Humor note | A small sign on the bridge says "No summoning. Yes, we mean you." |

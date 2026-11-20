@@ -6,6 +6,7 @@ import { ROOT } from "../../creature-art/concepts.ts";
 import contracts from "../source-contracts.json";
 import {
   mountViewPromptOf,
+  PROPORTION_RULES,
   promptFileOf,
   propSheetBriefOf,
   setupPromptOf,
@@ -22,6 +23,7 @@ import {
   propViewsOf,
   propsRowOf,
   sourceOf,
+  spiritBodyOf,
   unitsOf,
   VIEWS,
 } from "./turnaround.ts";
@@ -65,10 +67,25 @@ describe("the Turnaround prompts", () => {
     );
   });
 
-  test("ask for the proportions of a miniature, not of a painted figure", () => {
-    expect(setupPromptOf(unit("warden-saelith"))).toContain(
-      "- A tabletop miniature with a large head. A humanoid is about 4 to 6 heads tall."
+  test("ask for heroic proportions, so no figure looks like a chibi toy", () => {
+    const rules = [
+      ["ser-aldric-stonewall", PROPORTION_RULES.heroic],
+      ["warden-saelith", PROPORTION_RULES.heroic],
+      ["fuse-runner", PROPORTION_RULES.goblin],
+      ["cave-troll", PROPORTION_RULES.card],
+      ["crag-rhino", PROPORTION_RULES.card],
+      ["bone-rampart", PROPORTION_RULES.card],
+    ] as const;
+
+    for (const [name, rule] of rules) {
+      expect(setupPromptOf(unit(name))).toContain(rule);
+    }
+    expect(setupPromptOf(unit("river-knight"))).toContain(
+      `${PROPORTION_RULES.heroic}\n- The mount keeps the body proportions of the card painting.`
     );
+    for (const each of units) {
+      expect(setupPromptOf(each)).not.toContain("with a large head. A");
+    }
   });
 
   test("define the front of a fortification", () => {
@@ -335,6 +352,63 @@ describe("the Turnaround prompts", () => {
     }
     expect(promptFileOf(human).match(/## Prop Sheet: /gu) ?? []).toHaveLength(
       items.length
+    );
+  });
+
+  test.each([
+    ["rootbound-guard", ["leaf shield", "branch spear"]],
+    ["bramble-duelist", ["thorn rapier"]],
+    ["fernwing-courier", ["official parcel"]],
+    ["mosspitcher-lookout", []],
+    ["acorn-tender", ["crooked watering can", "pruning knife"]],
+    ["glade-turnblade", ["crescent glaive"]],
+    ["canopy-skirmisher", ["short spear"]],
+    ["thornline-archer", ["recurved thorn bow", "poisoned arrow"]],
+    ["dewkeeper", ["crystal bowl", "reed staff"]],
+    ["bramble-nest", []],
+    ["elderreed-dartmaster", ["reed blowpipe"]],
+    ["seedwind-shepherd", ["seed sail", "ornate staff", "tiny baton"]],
+    ["canopy-vinewarden", []],
+    ["lethiel-first-gardener", ["luminous staff", "tiny ruler"]],
+    ["warden-saelith", ["longbow", "green and amber arrow"]],
+  ])("give each held item of the Elf %s a Prop Sheet", (name, items) => {
+    const elf = unit(name);
+    const row = propsRowOf(elf).toLowerCase();
+
+    expect(heldItemsOf(elf).map(({ item }) => item)).toEqual(items);
+    for (const item of items) {
+      expect(row).toContain(item);
+    }
+    expect(promptFileOf(elf).match(/## Prop Sheet: /gu) ?? []).toHaveLength(
+      items.length
+    );
+  });
+
+  test("keep the card pose of the Bramble Nest structure, which has no Unit Spec", () => {
+    const nest = unit("bramble-nest");
+
+    expect(poseGroupOf(nest)).toBe("structure");
+    expect(viewPromptOf(nest, "front")).not.toContain("T-pose");
+  });
+
+  test.each(["fernwing-courier", "mosspitcher-lookout"])(
+    "keep the card proportions and give the pose of the plant spirit %s",
+    (name) => {
+      const spirit = unit(name);
+      const setup = setupPromptOf(spirit);
+
+      expect(poseGroupOf(spirit)).toBe("biped");
+      expect(setup).toContain(PROPORTION_RULES.card);
+      expect(setup).not.toContain(PROPORTION_RULES.heroic);
+      expect(setup).toContain(`Body: ${spiritBodyOf(spirit)}`);
+    }
+  );
+
+  test("give a person no plant spirit body", () => {
+    expect(spiritBodyOf(unit("bramble-duelist"))).toBeUndefined();
+    expect(setupPromptOf(unit("bramble-duelist"))).not.toContain("Body: ");
+    expect(spiritBodyOf(unit("mosspitcher-lookout"))).toContain(
+      "It has no arms"
     );
   });
 

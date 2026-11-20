@@ -39,6 +39,7 @@ import {
   propViewsOf,
   RAW_DIR,
   sourceOf,
+  spiritBodyOf,
   unitsOf,
   VIEWS,
 } from "./turnaround.ts";
@@ -57,6 +58,35 @@ export const KEEP_RULES: Readonly<Record<PoseGroup, string>> = {
     "- The structure stands on nothing. A weapon or a part that is built into the structure is part of it and stays.",
 };
 
+/**
+ * The head and body proportions of a Turnaround. A "large head" rule gave
+ * chibi figures (Ser Aldric, #213), so only a goblin gets a large head.
+ */
+export const PROPORTION_RULES = {
+  heroic:
+    "- Heroic proportions, not a toy: a Human, Elf, Orc or Undead figure is about 7 heads tall, with a small head on broad shoulders. Do not make a large head, a chibi or a tabletop miniature.",
+  goblin:
+    "- Goblin proportions, not a toy: a goblin is about 5 heads tall, with a large head on a thin body and long arms and legs. Do not make a chibi or a baby.",
+  card: "- Keep the body proportions of the card painting. Do not make a large head, a chibi or a toy.",
+} as const;
+
+const proportionRuleOf = (unit: TurnaroundUnit): string => {
+  if (
+    poseGroupOf(unit) !== "biped" ||
+    unit.race.race === "feral" ||
+    spiritBodyOf(unit) !== undefined
+  ) {
+    return PROPORTION_RULES.card;
+  }
+  const rule =
+    unit.race.race === "goblin"
+      ? PROPORTION_RULES.goblin
+      : PROPORTION_RULES.heroic;
+  return mountOf(unit) === undefined
+    ? rule
+    : `${rule}\n- The mount keeps the body proportions of the card painting.`;
+};
+
 const imageRulesOf = (unit: TurnaroundUnit): string =>
   [
     "Rules for each image:",
@@ -67,7 +97,7 @@ const imageRulesOf = (unit: TurnaroundUnit): string =>
     "- No text, no letters, no arrows, no logo, no signature, no frame, no border and no gore.",
     "- The same palette, the same costume and the same proportions in every image. Do not add a prop.",
     KEEP_RULES[poseGroupOf(unit)],
-    "- A tabletop miniature with a large head. A humanoid is about 4 to 6 heads tall.",
+    proportionRuleOf(unit),
   ].join("\n");
 
 /** The pose of a Turnaround by pose group (ADR-0023), for a clean mesh and rig. */
@@ -221,6 +251,7 @@ export const setupPromptOf = (unit: TurnaroundUnit): string =>
     ].join("\n"),
     briefOf(unit),
     characterSheetOf(unit),
+    spiritBodyOf(unit) ? `Body: ${spiritBodyOf(unit)}` : "",
     "The brief can name items of the scene. Show only what the subject wears or is built from.",
     heldItemsNoteOf(unit),
     mountNoteOf(unit),

@@ -1,0 +1,52 @@
+{
+  "id": "canopy-skirmisher",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.014,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.011,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.983,
+      "offPalette": 0.024,
+      "fill": 0.955
+    },
+    "back": {
+      "backgroundEdge": 0.963,
+      "offPalette": 0.008,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.02,
+      "fill": 0.765
+    },
+    "short spear front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.012,
+      "fill": 0.595
+    },
+    "short spear side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.013,
+      "fill": 0.58
+    },
+    "short spear back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.013,
+      "fill": 0.595
+    }
+  }
+}

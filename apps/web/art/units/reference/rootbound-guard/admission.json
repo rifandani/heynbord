@@ -1,0 +1,67 @@
+{
+  "id": "rootbound-guard",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.015,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.01,
+      "fill": 0.96
+    },
+    "side": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.007,
+      "fill": 0.95
+    },
+    "back": {
+      "backgroundEdge": 0.954,
+      "offPalette": 0.005,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.01,
+      "fill": 0.795
+    },
+    "leaf shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.012,
+      "fill": 0.77
+    },
+    "leaf shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.028,
+      "fill": 0.765
+    },
+    "leaf shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.009,
+      "fill": 0.77
+    },
+    "branch spear front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.048,
+      "fill": 0.76
+    },
+    "branch spear side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.039,
+      "fill": 0.75
+    },
+    "branch spear back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.039,
+      "fill": 0.775
+    }
+  }
+}

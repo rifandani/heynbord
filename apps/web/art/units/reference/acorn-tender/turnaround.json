@@ -1,0 +1,39 @@
+{
+  "id": "acorn-tender",
+  "source": "apps/web/public/creature/elf/acorn-tender.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["plain robe"],
+  "propSheets": [
+    {
+      "item": "crooked watering can",
+      "views": {
+        "front": "prop-crooked-watering-can-front.webp",
+        "side": "prop-crooked-watering-can-side.webp",
+        "back": "prop-crooked-watering-can-back.webp"
+      },
+      "scale": "The can is about as tall as her forearm, and its long crooked spout is about as long as her arm. The handle fits one hand."
+    },
+    {
+      "item": "pruning knife",
+      "views": {
+        "front": "prop-pruning-knife-front.webp",
+        "side": "prop-pruning-knife-side.webp",
+        "back": "prop-pruning-knife-back.webp"
+      },
+      "scale": "About as long as her forearm, from the pommel to the tip of the hooked blade. The grip fits one hand."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "bramble-duelist",
+  "source": "apps/web/public/creature/elf/bramble-duelist.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["worn green coat"],
+  "propSheets": [
+    {
+      "item": "thorn rapier",
+      "views": {
+        "front": "prop-thorn-rapier-front.webp",
+        "side": "prop-thorn-rapier-side.webp",
+        "back": "prop-thorn-rapier-back.webp"
+      },
+      "scale": "About half of her height, from the pommel to the tip. The grip fits one gloved hand, and a guard of curled thorns covers the hand."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

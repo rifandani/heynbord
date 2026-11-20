@@ -1,0 +1,30 @@
+{
+  "id": "canopy-skirmisher",
+  "source": "apps/web/public/creature/elf/canopy-skirmisher.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["leaf wings", "amber-trim harness"],
+  "propSheets": [
+    {
+      "item": "short spear",
+      "views": {
+        "front": "prop-short-spear-front.webp",
+        "side": "prop-short-spear-side.webp",
+        "back": "prop-short-spear-back.webp"
+      },
+      "scale": "About two thirds of her height, from the butt to the tip. The leaf-shaped head is about as long as her hand."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

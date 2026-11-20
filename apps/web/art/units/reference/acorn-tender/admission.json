@@ -1,0 +1,67 @@
+{
+  "id": "acorn-tender",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.006,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.004,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.004,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.003,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.005,
+      "fill": 0.78
+    },
+    "crooked watering can front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.017,
+      "fill": 0.71
+    },
+    "crooked watering can side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.019,
+      "fill": 0.645
+    },
+    "crooked watering can back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.025,
+      "fill": 0.69
+    },
+    "pruning knife front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.082,
+      "fill": 0.78
+    },
+    "pruning knife side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.048,
+      "fill": 0.79
+    },
+    "pruning knife back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.081,
+      "fill": 0.78
+    }
+  }
+}

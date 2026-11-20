@@ -1,0 +1,37 @@
+{
+  "id": "mosspitcher-lookout",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.982,
+      "offPalette": 0.066,
+      "fill": 0.925
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.981,
+      "offPalette": 0.054,
+      "fill": 0.935
+    },
+    "side": {
+      "backgroundEdge": 0.981,
+      "offPalette": 0.064,
+      "fill": 0.925
+    },
+    "back": {
+      "backgroundEdge": 0.982,
+      "offPalette": 0.037,
+      "fill": 0.91
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.065,
+      "fill": 0.805
+    }
+  }
+}

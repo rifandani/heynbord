@@ -8,11 +8,32 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": ["recurved thorn bow", "poisoned arrow"],
+  "props": ["leaf mantle", "quiver of arrows"],
+  "propSheets": [
+    {
+      "item": "recurved thorn bow",
+      "views": {
+        "front": "prop-recurved-thorn-bow-front.webp",
+        "side": "prop-recurved-thorn-bow-side.webp",
+        "back": "prop-recurved-thorn-bow-back.webp"
+      },
+      "scale": "About three quarters of his height from tip to tip. The grip fits one fist. The string goes from one tip to the other tip."
+    },
+    {
+      "item": "poisoned arrow",
+      "views": {
+        "front": "prop-poisoned-arrow-front.webp",
+        "side": "prop-poisoned-arrow-side.webp",
+        "back": "prop-poisoned-arrow-back.webp"
+      },
+      "scale": "About as long as his arm. The barbed head has a green poison glow."
+    }
+  ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: the leaf mantle is much fuller, with more gold trim, the bow is at rest and not drawn, and the green sap on the arrow is weak."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

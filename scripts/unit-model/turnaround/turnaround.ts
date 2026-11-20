@@ -254,6 +254,176 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
     ],
   ],
   [
+    // The boot-shaped training post is part of the scene, so no image shows it.
+    "rootbound-guard",
+    [
+      {
+        item: "leaf shield",
+        scale:
+          "About three quarters of its height, from its shoulder to its shin, and about half of its height wide. A frame of twisted vines holds the large leaves.",
+      },
+      {
+        item: "branch spear",
+        scale:
+          "About one and a quarter of its height, from the root foot of the shaft to the sharp tip. The shaft is about as thick as its wrist.",
+      },
+    ],
+  ],
+  [
+    // The worn green coat stays on the figure.
+    "bramble-duelist",
+    [
+      {
+        item: "thorn rapier",
+        scale:
+          "About half of her height, from the pommel to the tip. The grip fits one gloved hand, and a guard of curled thorns covers the hand.",
+      },
+    ],
+  ],
+  [
+    // The fern wings are body parts and the satchel is worn, so they stay on the figure.
+    "fernwing-courier",
+    [
+      {
+        item: "official parcel",
+        scale:
+          "About as long as its forearm and hand. A paper parcel with string and a red wax seal, and a sandwich shows from its open end.",
+      },
+    ],
+  ],
+  [
+    // The glowing acorn is not in the Props row: the Turnaround hand is empty, and no image shows it.
+    "acorn-tender",
+    [
+      {
+        item: "crooked watering can",
+        scale:
+          "The can is about as tall as her forearm, and its long crooked spout is about as long as her arm. The handle fits one hand.",
+      },
+      {
+        item: "pruning knife",
+        scale:
+          "About as long as her forearm, from the pommel to the tip of the hooked blade. The grip fits one hand.",
+      },
+    ],
+  ],
+  [
+    "glade-turnblade",
+    [
+      {
+        item: "crescent glaive",
+        scale:
+          "About one and a quarter of his height, from the butt to the top of the blade. The crescent blade is about as long as his arm.",
+      },
+    ],
+  ],
+  [
+    // The leaf-glider wings are worn on the harness, so they stay on the figure.
+    "canopy-skirmisher",
+    [
+      {
+        item: "short spear",
+        scale:
+          "About two thirds of her height, from the butt to the tip. The leaf-shaped head is about as long as her hand.",
+      },
+    ],
+  ],
+  [
+    // The quiver is worn, so it stays on the figure.
+    "thornline-archer",
+    [
+      {
+        item: "recurved thorn bow",
+        scale:
+          "About three quarters of his height from tip to tip. The grip fits one fist. The string goes from one tip to the other tip.",
+      },
+      {
+        item: "poisoned arrow",
+        scale:
+          "About as long as his arm. The barbed head has a green poison glow.",
+      },
+    ],
+  ],
+  [
+    "dewkeeper",
+    [
+      {
+        item: "crystal bowl",
+        scale:
+          "About as wide as her shoulders and about as deep as her hand. A clear shallow bowl with a rim of leaves.",
+      },
+      {
+        item: "reed staff",
+        scale:
+          "About as tall as she is plus her head, from the foot to the top curl. The grip fits one fist.",
+      },
+    ],
+  ],
+  [
+    // The dart case is worn, so it stays on the figure.
+    "elderreed-dartmaster",
+    [
+      {
+        item: "reed blowpipe",
+        scale:
+          "Longer than she is tall: about one and a quarter of her standing height. It is about as thick as two fingers, with gold-metal bands along its length.",
+      },
+    ],
+  ],
+  [
+    // The gold-trim cloak is worn, so it stays on the figure.
+    "seedwind-shepherd",
+    [
+      {
+        item: "seed sail",
+        scale:
+          "About three times as wide as his shoulders, and about as tall as his torso. A broad canopy of leaf and seed fluff on a frame of thin branches, with cords that hang down from its rim.",
+      },
+      {
+        item: "ornate staff",
+        scale:
+          "About as tall as he is, from the foot to the top of the seed-pod lantern. The grip fits one fist.",
+      },
+      {
+        item: "tiny baton",
+        scale:
+          "About as long as his forearm, with a small gold leaf star at its tip. It fits between his fingers.",
+      },
+    ],
+  ],
+  [
+    // The leaf mantle, the seed crown and the silver pruning hook at the belt are worn, so they stay on the figure.
+    "lethiel-first-gardener",
+    [
+      {
+        item: "luminous staff",
+        scale:
+          "About as tall as Lethiel plus the head, from the foot to the top of the glowing seed lantern in its cage of vines. The grip fits one fist.",
+      },
+      {
+        item: "tiny ruler",
+        scale:
+          "About as long as the hand of Lethiel. A small flat wooden ruler.",
+      },
+    ],
+  ],
+  [
+    // The root bridge and the summoning circle are part of the scene, so no image shows them.
+    "warden-saelith",
+    [
+      {
+        item: "longbow",
+        scale:
+          "About four fifths of her height from tip to tip. The grip fits one fist. The string goes from one tip to the other tip.",
+      },
+      {
+        item: "green and amber arrow",
+        scale:
+          "About as long as her arm, with a green shaft and an amber head.",
+      },
+    ],
+  ],
+  [
     // The wings and the vines are body parts, so they stay on the figure.
     "amberwing-dart",
     [
@@ -317,7 +487,29 @@ const SPEC_DIR = path.join(ROOT, "scripts/unit-model/specs");
 const PLANNED_BODY_PLANS = new Map<string, string>([
   ["town-barricade", "structure"],
   ["dawn-reliquary", "structure"],
+  ["bramble-nest", "structure"],
 ]);
+
+/**
+ * The body of a plant spirit that stands as a biped. Its body is not the body
+ * of a person, so it keeps the proportions of its card painting, and the note
+ * tells how it takes the T-pose.
+ */
+const SPIRIT_BODIES = new Map<string, string>([
+  [
+    "fernwing-courier",
+    "A small leaf spirit with the slim body of the card painting. The fern wings grow from its back and stay on the figure: in each view they spread wide, up and out, above the arms of the T-pose.",
+  ],
+  [
+    "mosspitcher-lookout",
+    "It has no arms, so its T-pose has no arms: do not add arms. Its body is the pitcher, with the leaf lid as a hat, on two root legs. It stands upright on the two root legs, with the root toes spread flat at shoulder width. The curled root on its back and the two seed pods at its side stay on the figure.",
+  ],
+]);
+
+/** The body note of a plant spirit, or `undefined` for a unit with the body of a person. */
+export const spiritBodyOf = (unit: {
+  readonly name: string;
+}): string | undefined => SPIRIT_BODIES.get(unit.name);
 
 /** The palette limits of one unit, with the measures that set them. */
 export interface PaletteLimit {

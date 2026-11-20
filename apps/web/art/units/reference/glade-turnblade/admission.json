@@ -1,0 +1,52 @@
+{
+  "id": "glade-turnblade",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.051,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.059,
+      "fill": 0.965
+    },
+    "side": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.053,
+      "fill": 0.955
+    },
+    "back": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.08,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.063,
+      "fill": 0.785
+    },
+    "crescent glaive front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.78
+    },
+    "crescent glaive side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.028,
+      "fill": 0.73
+    },
+    "crescent glaive back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.023,
+      "fill": 0.78
+    }
+  }
+}
