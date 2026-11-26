@@ -1,0 +1,26 @@
+{
+  "id": "bonestake-palisade",
+  "source": "apps/web/public/creature/orc/bonestake-palisade.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": [
+    "sharpened wooden stakes",
+    "lashed hide panels",
+    "rough iron spikes",
+    "horned bone totem",
+    "sausages"
+  ],
+  "propSheets": [],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

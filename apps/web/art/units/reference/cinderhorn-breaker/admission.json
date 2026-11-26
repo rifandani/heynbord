@@ -1,0 +1,52 @@
+{
+  "id": "cinderhorn-breaker",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.097,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.95,
+      "offPalette": 0.09,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.087,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.095,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.082,
+      "fill": 0.785
+    },
+    "battering ram front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.077,
+      "fill": 0.64
+    },
+    "battering ram side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.076,
+      "fill": 0.63
+    },
+    "battering ram back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.084,
+      "fill": 0.635
+    }
+  }
+}

@@ -8,11 +8,23 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": ["ash-caked staff", "hanging iron runes", "small hourglass"],
+  "props": ["hanging iron runes", "small hourglass"],
+  "propSheets": [
+    {
+      "item": "ash-caked staff",
+      "views": {
+        "front": "prop-ash-caked-staff-front.webp",
+        "side": "prop-ash-caked-staff-side.webp",
+        "back": "prop-ash-caked-staff-back.webp"
+      },
+      "scale": "About as tall as he is plus his head, from the foot to the forked top. A charred, cracked wooden staff with glowing ember cracks. Iron runes and brass discs hang on chains from its top. The grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: the brass brazier and the two fire bolts are absent, because the prompt excludes separate scene objects."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

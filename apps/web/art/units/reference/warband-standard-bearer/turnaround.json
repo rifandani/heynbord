@@ -1,0 +1,30 @@
+{
+  "id": "warband-standard-bearer",
+  "source": "apps/web/public/creature/orc/warband-standard-bearer.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["iron armor", "fur cloak"],
+  "propSheets": [
+    {
+      "item": "hide banner",
+      "views": {
+        "front": "prop-hide-banner-front.webp",
+        "side": "prop-hide-banner-side.webp",
+        "back": "prop-hide-banner-back.webp"
+      },
+      "scale": "The pole is about one and three quarters of his height. The horned crossbar at its top is about as wide as he is tall. The ragged hide banner hangs from the crossbar, with a round trophy shield and bone trophies on it. The grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

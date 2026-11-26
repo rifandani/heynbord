@@ -1,0 +1,30 @@
+{
+  "id": "pyreaxe-ravager",
+  "source": "apps/web/public/creature/orc/pyreaxe-ravager.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["metal trim", "scorched cloak"],
+  "propSheets": [
+    {
+      "item": "ember-grooved axe",
+      "views": {
+        "front": "prop-ember-grooved-axe-front.webp",
+        "side": "prop-ember-grooved-axe-side.webp",
+        "back": "prop-ember-grooved-axe-back.webp"
+      },
+      "scale": "About as tall as her shoulders, from the pommel to the top of the blade. The broad, jagged blade is about as long as her arm, with glowing ember grooves. A spike stands up from the top of the head, with one roasted mushroom on it. The grip fits two fists."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

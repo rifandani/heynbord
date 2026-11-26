@@ -1,0 +1,52 @@
+{
+  "id": "warband-standard-bearer",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.947,
+      "offPalette": 0.075,
+      "fill": 0.99
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.933,
+      "offPalette": 0.067,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.947,
+      "offPalette": 0.063,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.945,
+      "offPalette": 0.048,
+      "fill": 0.985
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.081,
+      "fill": 0.78
+    },
+    "hide banner front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.071,
+      "fill": 0.81
+    },
+    "hide banner side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.041,
+      "fill": 0.81
+    },
+    "hide banner back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.051,
+      "fill": 0.81
+    }
+  }
+}

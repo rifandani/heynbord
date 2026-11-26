@@ -1,0 +1,37 @@
+{
+  "id": "bonestake-palisade",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.076,
+      "fill": 0.83
+    },
+    "three-quarter": {
+      "backgroundEdge": 1,
+      "offPalette": 0.061,
+      "fill": 0.75
+    },
+    "side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.058,
+      "fill": 0.765
+    },
+    "back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.083,
+      "fill": 0.79
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.057,
+      "fill": 0.8
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "warhowler-drummer",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.089,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.082,
+      "fill": 0.96
+    },
+    "side": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.08,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.954,
+      "offPalette": 0.067,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.09,
+      "fill": 0.775
+    },
+    "bone stick front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.089,
+      "fill": 0.76
+    },
+    "bone stick side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.099,
+      "fill": 0.76
+    },
+    "bone stick back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.088,
+      "fill": 0.76
+    }
+  }
+}

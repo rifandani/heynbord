@@ -1,0 +1,30 @@
+{
+  "id": "ashspit-hunter",
+  "source": "apps/web/public/creature/orc/ashspit-hunter.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["ember basket", "leather coat"],
+  "propSheets": [
+    {
+      "item": "iron fire tube",
+      "views": {
+        "front": "prop-iron-fire-tube-front.webp",
+        "side": "prop-iron-fire-tube-side.webp",
+        "back": "prop-iron-fire-tube-back.webp"
+      },
+      "scale": "About two thirds of his height, from the back end to the muzzle. Brass bands along the iron tube and a grip with a trigger under it. The grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

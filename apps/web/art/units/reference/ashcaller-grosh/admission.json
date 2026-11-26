@@ -1,32 +1,52 @@
 {
   "id": "ashcaller-grosh",
-  "passed": true,
-  "problems": [],
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.963,
-      "offPalette": 0.087,
-      "fill": 0.965
-    },
-    "three-quarter": {
-      "backgroundEdge": 0.961,
-      "offPalette": 0.09,
+      "backgroundEdge": 0.947,
+      "offPalette": 0.068,
       "fill": 0.97
     },
+    "three-quarter": {
+      "backgroundEdge": 0.941,
+      "offPalette": 0.067,
+      "fill": 0.975
+    },
     "side": {
-      "backgroundEdge": 0.955,
-      "offPalette": 0.087,
-      "fill": 0.965
+      "backgroundEdge": 0.951,
+      "offPalette": 0.064,
+      "fill": 0.97
     },
     "back": {
-      "backgroundEdge": 0.964,
-      "offPalette": 0.056,
-      "fill": 0.965
+      "backgroundEdge": 0.95,
+      "offPalette": 0.086,
+      "fill": 0.97
     },
     "details": {
-      "backgroundEdge": 0.864,
-      "offPalette": 0.101,
-      "fill": 0.96
+      "backgroundEdge": 1,
+      "offPalette": 0.072,
+      "fill": 0.775
+    },
+    "ash-caked staff front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.071,
+      "fill": 0.79
+    },
+    "ash-caked staff side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.082,
+      "fill": 0.795
+    },
+    "ash-caked staff back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.067,
+      "fill": 0.79
     }
   }
 }

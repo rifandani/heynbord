@@ -1,0 +1,52 @@
+{
+  "id": "pyreaxe-ravager",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.954,
+      "offPalette": 0.068,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.939,
+      "offPalette": 0.082,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.057,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.068,
+      "fill": 0.975
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.084,
+      "fill": 0.805
+    },
+    "ember-grooved axe front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.075,
+      "fill": 0.745
+    },
+    "ember-grooved axe side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.069,
+      "fill": 0.75
+    },
+    "ember-grooved axe back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.076,
+      "fill": 0.75
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "cinderhorn-breaker",
+  "source": "apps/web/public/creature/orc/cinderhorn-breaker.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["charred leather harness", "iron rings"],
+  "propSheets": [
+    {
+      "item": "battering ram",
+      "views": {
+        "front": "prop-battering-ram-front.webp",
+        "side": "prop-battering-ram-side.webp",
+        "back": "prop-battering-ram-back.webp"
+      },
+      "scale": "About as long as she is tall. The log of black wood is about as thick as her waist, with iron rings along it. The iron cap at its front end has two curled horns with glowing ember-red tips."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}
