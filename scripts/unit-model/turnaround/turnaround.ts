@@ -681,7 +681,7 @@ const CARD_BODIES = new Map<string, string>([
   ],
   [
     "badland-runt",
-    "A young orc boy, the smallest of the warband: the large head, the big ears, the small new tusks and the short, thin body of the card painting. The adult iron helmet is too big for him and falls over one eye. Do not make an adult.",
+    "A young orc boy, the smallest of the warband, with the big ears, the small new tusks and the short, thin body of the card painting. The adult iron helmet is too big for him and falls over one eye. Do not make an adult.",
   ],
 ]);
 

@@ -425,13 +425,13 @@ describe("the Turnaround prompts", () => {
   test.each(["fernwing-courier", "mosspitcher-lookout", "badland-runt"])(
     "keep the card proportions and give the body of %s, which is not an adult person",
     (name) => {
-      const body = unit(name);
-      const setup = setupPromptOf(body);
+      const figure = unit(name);
+      const setup = setupPromptOf(figure);
 
-      expect(poseGroupOf(body)).toBe("biped");
+      expect(poseGroupOf(figure)).toBe("biped");
       expect(setup).toContain(PROPORTION_RULES.card);
       expect(setup).not.toContain(PROPORTION_RULES.heroic);
-      expect(setup).toContain(`Body: ${cardBodyOf(body)}`);
+      expect(setup).toContain(`Body: ${cardBodyOf(figure)}`);
     }
   );
 
