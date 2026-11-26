@@ -1,0 +1,52 @@
+{
+  "id": "howling-charger",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.942,
+      "offPalette": 0.103,
+      "fill": 0.975
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.942,
+      "offPalette": 0.091,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.1,
+      "fill": 0.98
+    },
+    "back": {
+      "backgroundEdge": 0.941,
+      "offPalette": 0.094,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.088,
+      "fill": 0.73
+    },
+    "spiked round shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.046,
+      "fill": 0.75
+    },
+    "spiked round shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.085,
+      "fill": 0.75
+    },
+    "spiked round shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.75
+    }
+  }
+}

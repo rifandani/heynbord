@@ -23,7 +23,7 @@ import {
   propViewsOf,
   propsRowOf,
   sourceOf,
-  spiritBodyOf,
+  cardBodyOf,
   unitsOf,
   VIEWS,
 } from "./turnaround.ts";
@@ -384,6 +384,37 @@ describe("the Turnaround prompts", () => {
     );
   });
 
+  test.each([
+    ["badland-runt", ["short bone knife"]],
+    ["scrap-raider", ["cleaver", "sack"]],
+    ["ember-shaman", ["large wooden ladle"]],
+    ["howling-charger", ["spiked round shield"]],
+    ["skyreaver", ["glider wings", "long snatching hook"]],
+    ["pack-stalker", ["hooked hand axe"]],
+    ["tusk-brute", ["big wooden club"]],
+    ["warchief-grukka", ["big double axe", "roast leg"]],
+    ["bonestake-palisade", []],
+    ["cinderhorn-breaker", ["battering ram"]],
+    ["warhowler-drummer", ["bone stick"]],
+    ["ashspit-hunter", ["iron fire tube"]],
+    ["mesa-pit-fighter", []],
+    ["pyreaxe-ravager", ["ember-grooved axe"]],
+    ["warband-standard-bearer", ["hide banner"]],
+    ["ashcaller-grosh", ["ash-caked staff"]],
+  ])("give each held item of the Orc %s a Prop Sheet", (name, items) => {
+    const orc = unit(name);
+    const row = propsRowOf(orc).toLowerCase();
+
+    expect(heldItemsOf(orc).map(({ item }) => item)).toEqual(items);
+    for (const item of items) {
+      expect(row).toContain(item);
+    }
+    expect(promptFileOf(orc).match(/## Prop Sheet: /gu) ?? []).toHaveLength(
+      items.length
+    );
+    expect(mountOf(orc)).toBeUndefined();
+  });
+
   test("keep the card pose of the Bramble Nest structure, which has no Unit Spec", () => {
     const nest = unit("bramble-nest");
 
@@ -391,25 +422,24 @@ describe("the Turnaround prompts", () => {
     expect(viewPromptOf(nest, "front")).not.toContain("T-pose");
   });
 
-  test.each(["fernwing-courier", "mosspitcher-lookout"])(
-    "keep the card proportions and give the pose of the plant spirit %s",
+  test.each(["fernwing-courier", "mosspitcher-lookout", "badland-runt"])(
+    "keep the card proportions and give the body of %s, which is not an adult person",
     (name) => {
-      const spirit = unit(name);
-      const setup = setupPromptOf(spirit);
+      const body = unit(name);
+      const setup = setupPromptOf(body);
 
-      expect(poseGroupOf(spirit)).toBe("biped");
+      expect(poseGroupOf(body)).toBe("biped");
       expect(setup).toContain(PROPORTION_RULES.card);
       expect(setup).not.toContain(PROPORTION_RULES.heroic);
-      expect(setup).toContain(`Body: ${spiritBodyOf(spirit)}`);
+      expect(setup).toContain(`Body: ${cardBodyOf(body)}`);
     }
   );
 
-  test("give a person no plant spirit body", () => {
-    expect(spiritBodyOf(unit("bramble-duelist"))).toBeUndefined();
+  test("give an adult person no body note", () => {
+    expect(cardBodyOf(unit("bramble-duelist"))).toBeUndefined();
     expect(setupPromptOf(unit("bramble-duelist"))).not.toContain("Body: ");
-    expect(spiritBodyOf(unit("mosspitcher-lookout"))).toContain(
-      "It has no arms"
-    );
+    expect(cardBodyOf(unit("mosspitcher-lookout"))).toContain("It has no arms");
+    expect(cardBodyOf(unit("badland-runt"))).toContain("Do not make an adult");
   });
 
   test("give a loaded crossbow of a Human a level Prop Sheet", () => {
@@ -430,7 +460,7 @@ describe("the Turnaround prompts", () => {
     expect(promptFileOf(knight)).toContain("## Mount Turnaround: horse");
   });
 
-  test.each(["town-barricade", "dawn-reliquary"])(
+  test.each(["town-barricade", "dawn-reliquary", "bonestake-palisade"])(
     "keep the card pose of the %s structure, which has no Unit Spec",
     (name) => {
       const structure = unit(name);

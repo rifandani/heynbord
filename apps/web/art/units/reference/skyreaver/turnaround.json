@@ -1,0 +1,39 @@
+{
+  "id": "skyreaver",
+  "source": "apps/web/public/creature/orc/skyreaver.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["flying goggles", "fancy stolen hat with a feather"],
+  "propSheets": [
+    {
+      "item": "glider wings",
+      "views": {
+        "front": "prop-glider-wings-front.webp",
+        "side": "prop-glider-wings-side.webp",
+        "back": "prop-glider-wings-back.webp"
+      },
+      "scale": "The span is about two and a half times her height, from one wing tip to the other. Two wings of stretched pale hide with orange and red tribal paint, on a bone frame with leather lashings and claw tips. A grip bar of bone is under the center of the frame."
+    },
+    {
+      "item": "long snatching hook",
+      "views": {
+        "front": "prop-long-snatching-hook-front.webp",
+        "side": "prop-long-snatching-hook-side.webp",
+        "back": "prop-long-snatching-hook-back.webp"
+      },
+      "scale": "About as long as she is tall, from the end of the pole to the curve of the hook. A thin pole with a steel hook at its end and short chains near the hook. The grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

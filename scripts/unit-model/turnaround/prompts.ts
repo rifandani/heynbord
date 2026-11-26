@@ -39,7 +39,7 @@ import {
   propViewsOf,
   RAW_DIR,
   sourceOf,
-  spiritBodyOf,
+  cardBodyOf,
   unitsOf,
   VIEWS,
 } from "./turnaround.ts";
@@ -74,7 +74,7 @@ const proportionRuleOf = (unit: TurnaroundUnit): string => {
   if (
     poseGroupOf(unit) !== "biped" ||
     unit.race.race === "feral" ||
-    spiritBodyOf(unit) !== undefined
+    cardBodyOf(unit) !== undefined
   ) {
     return PROPORTION_RULES.card;
   }
@@ -234,9 +234,9 @@ const mountNoteOf = (unit: TurnaroundUnit): string => {
     : "";
 };
 
-/** A plant spirit takes the T-pose with its own body. A person has no body note. */
-const spiritBodyNoteOf = (unit: TurnaroundUnit): string => {
-  const body = spiritBodyOf(unit);
+/** A plant spirit or a child takes the T-pose with its own body. An adult person has no body note. */
+const cardBodyNoteOf = (unit: TurnaroundUnit): string => {
+  const body = cardBodyOf(unit);
   return body ? `Body: ${body}` : "";
 };
 
@@ -257,7 +257,7 @@ export const setupPromptOf = (unit: TurnaroundUnit): string =>
     ].join("\n"),
     briefOf(unit),
     characterSheetOf(unit),
-    spiritBodyNoteOf(unit),
+    cardBodyNoteOf(unit),
     "The brief can name items of the scene. Show only what the subject wears or is built from.",
     heldItemsNoteOf(unit),
     mountNoteOf(unit),

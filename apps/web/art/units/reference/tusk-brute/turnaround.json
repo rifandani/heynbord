@@ -8,11 +8,23 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": ["A big wooden club", "rough iron shoulder plates", "a fur belt"],
+  "props": ["rough iron shoulder plates", "fur belt"],
+  "propSheets": [
+    {
+      "item": "big wooden club",
+      "views": {
+        "front": "prop-big-wooden-club-front.webp",
+        "side": "prop-big-wooden-club-side.webp",
+        "back": "prop-big-wooden-club-back.webp"
+      },
+      "scale": "About two thirds of her height, from the grip to the top of the head. The head is a thick log with iron bands and iron spikes, about as wide as her thigh. The grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: The neutral views stand still with the free arm lowered. The tusks are larger and the hair is higher and fuller. The shoulder plates, club bands and spikes, belt, fur trim and cloth tears differ. The rear costume is inferred. The broken door and flying wood are omitted."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

@@ -1,0 +1,33 @@
+{
+  "id": "pack-stalker",
+  "source": "apps/web/public/creature/orc/pack-stalker.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": [
+    "hood of hide with orange paint stripes",
+    "leather harness with small bone charms"
+  ],
+  "propSheets": [
+    {
+      "item": "hooked hand axe",
+      "views": {
+        "front": "prop-hooked-hand-axe-front.webp",
+        "side": "prop-hooked-hand-axe-side.webp",
+        "back": "prop-hooked-hand-axe-back.webp"
+      },
+      "scale": "About as long as his forearm and hand, from the pommel to the top of the hooked blade. The grip is wrapped in red cloth and fits one fist. He holds one in each hand, and the two axes are the same."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

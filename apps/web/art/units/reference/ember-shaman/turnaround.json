@@ -1,0 +1,30 @@
+{
+  "id": "ember-shaman",
+  "source": "apps/web/public/creature/orc/ember-shaman.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["apron over fur robes", "bone beads"],
+  "propSheets": [
+    {
+      "item": "large wooden ladle",
+      "views": {
+        "front": "prop-large-wooden-ladle-front.webp",
+        "side": "prop-large-wooden-ladle-side.webp",
+        "back": "prop-large-wooden-ladle-back.webp"
+      },
+      "scale": "About as long as her arm and torso together, from the end of the handle to the bowl. The deep bowl is about as wide as her head. The grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

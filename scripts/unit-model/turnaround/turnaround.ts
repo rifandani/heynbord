@@ -434,6 +434,180 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
       },
     ],
   ],
+  [
+    // The spare knife in his boot is worn, so it stays on the figure.
+    "badland-runt",
+    [
+      {
+        item: "short bone knife",
+        scale:
+          "About as long as his forearm, from the pommel to the tip. A jagged blade of pale bone, a grip wrapped in leather and a small iron ring at the pommel. The grip fits his small fist.",
+      },
+    ],
+  ],
+  [
+    // The stolen rings and necklaces and the scrap-metal armor are worn, so they stay on the figure.
+    "scrap-raider",
+    [
+      {
+        item: "cleaver",
+        scale:
+          "About as long as his arm, from the end of the grip to the tip. The broad, chipped steel blade is about as wide as his hand is long. The grip fits one fist.",
+      },
+      {
+        item: "sack",
+        scale:
+          "A full round sack, about as tall as his torso and about as wide as his shoulders, tied shut at the neck. Spoons, pans, chains and a small brass bell show at its neck and hang from it.",
+      },
+    ],
+  ],
+  [
+    // The cooking pot and the fire are part of the scene, so no image shows them.
+    "ember-shaman",
+    [
+      {
+        item: "large wooden ladle",
+        scale:
+          "About as long as her arm and torso together, from the end of the handle to the bowl. The deep bowl is about as wide as her head. The grip fits one fist.",
+      },
+    ],
+  ],
+  [
+    // The war banner is tied to his back, so it stays on the figure.
+    "howling-charger",
+    [
+      {
+        item: "spiked round shield",
+        scale:
+          "The diameter is about half of his height. Iron spikes stand out from its face and its rim. A grip and leather straps are on its back.",
+      },
+    ],
+  ],
+  [
+    // The goggles and the hat on her head are worn, so they stay on the figure.
+    "skyreaver",
+    [
+      {
+        item: "glider wings",
+        scale:
+          "The span is about two and a half times her height, from one wing tip to the other. Two wings of stretched pale hide with orange and red tribal paint, on a bone frame with leather lashings and claw tips. A grip bar of bone is under the center of the frame.",
+        detail:
+          "The wings spread wide and flat, as the card painting shows them. The front view shows the painted top face of the hide, and the back view shows the bone frame and the grip bar.",
+      },
+      {
+        item: "long snatching hook",
+        scale:
+          "About as long as she is tall, from the end of the pole to the curve of the hook. A thin pole with a steel hook at its end and short chains near the hook. The grip fits one fist.",
+        detail:
+          "The stolen blue hat with the white feather and the gold badge hangs from the hook by its chains, as the card painting shows it.",
+      },
+    ],
+  ],
+  [
+    // The spare blade on the harness is worn, so it stays on the figure.
+    "pack-stalker",
+    [
+      {
+        item: "hooked hand axe",
+        scale:
+          "About as long as his forearm and hand, from the pommel to the top of the hooked blade. The grip is wrapped in red cloth and fits one fist. He holds one in each hand, and the two axes are the same.",
+      },
+    ],
+  ],
+  [
+    // The broken door is part of the scene, so no image shows it.
+    "tusk-brute",
+    [
+      {
+        item: "big wooden club",
+        scale:
+          "About two thirds of her height, from the grip to the top of the head. The head is a thick log with iron bands and iron spikes, about as wide as her thigh. The grip fits one fist.",
+      },
+    ],
+  ],
+  [
+    // The skull helmet, the war cloak and the trophy-tusk necklace are worn, so they stay on the figure.
+    "warchief-grukka",
+    [
+      {
+        item: "big double axe",
+        scale:
+          "About four fifths of her height, from the pommel to the top spike. The two curved steel blades with gold inlay are together about as wide as her shoulders. The grip fits one fist.",
+      },
+      {
+        item: "roast leg",
+        scale:
+          "About as long as her forearm. A big roasted meat leg with a bone end that fits in one fist.",
+      },
+    ],
+  ],
+  [
+    "cinderhorn-breaker",
+    [
+      {
+        item: "battering ram",
+        scale:
+          "About as long as she is tall. The log of black wood is about as thick as her waist, with iron rings along it. The iron cap at its front end has two curled horns with glowing ember-red tips.",
+      },
+    ],
+  ],
+  [
+    // The hide drum hangs at her hip on a strap, so it stays on the figure.
+    "warhowler-drummer",
+    [
+      {
+        item: "bone stick",
+        scale:
+          "About as long as her forearm and hand: a long bone with a round knob at its end, a wrapped grip and a tuft of red feathers. She holds one in each hand, and the two sticks are the same.",
+      },
+    ],
+  ],
+  [
+    // The ember basket is worn on his back, so it stays on the figure.
+    "ashspit-hunter",
+    [
+      {
+        item: "iron fire tube",
+        scale:
+          "About two thirds of his height, from the back end to the muzzle. Brass bands along the iron tube and a grip with a trigger under it. The grip fits one fist.",
+        detail:
+          "A black hose comes from the back end of the tube and hangs in a loose loop: it is part of the tube.",
+      },
+    ],
+  ],
+  [
+    // The roasted mushroom on the top spike is part of the axe, as the card painting shows it.
+    "pyreaxe-ravager",
+    [
+      {
+        item: "ember-grooved axe",
+        scale:
+          "About as tall as her shoulders, from the pommel to the top of the blade. The broad, jagged blade is about as long as her arm, with glowing ember grooves. A spike stands up from the top of the head, with one roasted mushroom on it. The grip fits two fists.",
+      },
+    ],
+  ],
+  [
+    // The iron armor and the fur cloak are worn, so they stay on the figure.
+    "warband-standard-bearer",
+    [
+      {
+        item: "hide banner",
+        scale:
+          "The pole is about one and three quarters of his height. The horned crossbar at its top is about as wide as he is tall. The ragged hide banner hangs from the crossbar, with a round trophy shield and bone trophies on it. The grip fits one fist.",
+      },
+    ],
+  ],
+  [
+    // The brass brazier and the fire bolts are part of the scene, so no image shows them.
+    "ashcaller-grosh",
+    [
+      {
+        item: "ash-caked staff",
+        scale:
+          "About as tall as he is plus his head, from the foot to the forked top. A charred, cracked wooden staff with glowing ember cracks. Iron runes and brass discs hang on chains from its top. The grip fits one fist.",
+      },
+    ],
+  ],
 ]);
 
 /**
@@ -488,14 +662,15 @@ const PLANNED_BODY_PLANS = new Map<string, string>([
   ["town-barricade", "structure"],
   ["dawn-reliquary", "structure"],
   ["bramble-nest", "structure"],
+  ["bonestake-palisade", "structure"],
 ]);
 
 /**
- * The body of a plant spirit that stands as a biped. Its body is not the body
- * of a person, so it keeps the proportions of its card painting, and the note
- * tells how it takes the T-pose.
+ * The body of a biped that is not an adult person: a plant spirit or a child.
+ * It keeps the proportions of its card painting, and the note tells how it
+ * takes the T-pose.
  */
-const SPIRIT_BODIES = new Map<string, string>([
+const CARD_BODIES = new Map<string, string>([
   [
     "fernwing-courier",
     "A small leaf spirit with the slim body of the card painting. The fern wings grow from its back and stay on the figure: in each view they spread wide, up and out, above the arms of the T-pose.",
@@ -504,12 +679,16 @@ const SPIRIT_BODIES = new Map<string, string>([
     "mosspitcher-lookout",
     "It has no arms, so its T-pose has no arms: do not add arms. Its body is the pitcher, with the leaf lid as a hat, on two root legs. It stands upright on the two root legs, with the root toes spread flat at shoulder width. The curled root on its back and the two seed pods at its side stay on the figure.",
   ],
+  [
+    "badland-runt",
+    "A young orc boy, the smallest of the warband: the large head, the big ears, the small new tusks and the short, thin body of the card painting. The adult iron helmet is too big for him and falls over one eye. Do not make an adult.",
+  ],
 ]);
 
-/** The body note of a plant spirit, or `undefined` for a unit with the body of a person. */
-export const spiritBodyOf = (unit: {
+/** The body note of a biped that keeps its card proportions, or `undefined` for an adult person. */
+export const cardBodyOf = (unit: {
   readonly name: string;
-}): string | undefined => SPIRIT_BODIES.get(unit.name);
+}): string | undefined => CARD_BODIES.get(unit.name);
 
 /** The palette limits of one unit, with the measures that set them. */
 export interface PaletteLimit {

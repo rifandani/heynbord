@@ -1,0 +1,34 @@
+{
+  "id": "howling-charger",
+  "source": "apps/web/public/creature/orc/howling-charger.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": [
+    "orc war banner tied to his back",
+    "leather straps",
+    "iron caps on his tusks"
+  ],
+  "propSheets": [
+    {
+      "item": "spiked round shield",
+      "views": {
+        "front": "prop-spiked-round-shield-front.webp",
+        "side": "prop-spiked-round-shield-side.webp",
+        "back": "prop-spiked-round-shield-back.webp"
+      },
+      "scale": "The diameter is about half of his height. Iron spikes stand out from its face and its rim. A grip and leather straps are on its back."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}
