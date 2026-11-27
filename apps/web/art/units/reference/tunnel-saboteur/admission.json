@@ -1,0 +1,67 @@
+{
+  "id": "tunnel-saboteur",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.922,
+      "offPalette": 0.059,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.903,
+      "offPalette": 0.076,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.923,
+      "offPalette": 0.052,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.918,
+      "offPalette": 0.022,
+      "fill": 0.975
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.065,
+      "fill": 0.81
+    },
+    "big pliers front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.105,
+      "fill": 0.79
+    },
+    "big pliers side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.11,
+      "fill": 0.79
+    },
+    "big pliers back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.1,
+      "fill": 0.79
+    },
+    "hourglass front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.009,
+      "fill": 0.74
+    },
+    "hourglass side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.019,
+      "fill": 0.735
+    },
+    "hourglass back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.054,
+      "fill": 0.74
+    }
+  }
+}

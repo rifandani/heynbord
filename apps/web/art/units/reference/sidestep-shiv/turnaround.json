@@ -1,0 +1,30 @@
+{
+  "id": "sidestep-shiv",
+  "source": "apps/web/public/creature/goblin/sidestep-shiv.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["a dark hood", "a belt with many pockets and one brass buckle"],
+  "propSheets": [
+    {
+      "item": "small knives",
+      "views": {
+        "front": "prop-small-knives-front.webp",
+        "side": "prop-small-knives-side.webp",
+        "back": "prop-small-knives-back.webp"
+      },
+      "scale": "Each knife is about as long as his forearm and hand. Show the two knives side by side, with space between them: the curved, serrated knife on the left and the straight knife with the brass guard ring on the right. Each grip fits one hand."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

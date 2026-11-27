@@ -608,6 +608,156 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
       },
     ],
   ],
+  [
+    // The coil of rope is worn on her back, so it stays on the figure.
+    "ankle-snatcher",
+    [
+      {
+        item: "hook",
+        scale:
+          "About one and a half times her height, from the grip to the top of the hook. A long hook made from a bent iron pipe, with brass bands and a wrapped grip. A stolen leather boot hangs from the hook, as the card painting shows it.",
+      },
+    ],
+  ],
+  [
+    // The long scarf is worn, so it stays on the figure.
+    "fuse-runner",
+    [
+      {
+        item: "round black bomb",
+        scale:
+          "Bigger than his head: about one third of his height across. A round black iron bomb with riveted brass bands and a short lit fuse with green sparks at its top.",
+      },
+    ],
+  ],
+  [
+    // The bag of junk and the patched apron are worn, so they stay on the figure.
+    "junk-slinger",
+    [
+      {
+        item: "sling",
+        scale:
+          "The two cords are each about as long as she is tall. A leather pouch with bent nails, bolts and small gears hangs between them, and a wrapped grip is at the end of each cord.",
+      },
+    ],
+  ],
+  [
+    // The cut rope is worn over his shoulder, so it stays on the figure.
+    "tunnel-saboteur",
+    [
+      {
+        item: "big pliers",
+        scale:
+          "About half of his height, from the ends of the red-wrapped handles to the tips of the jaws. The jaws are open.",
+      },
+      {
+        item: "hourglass",
+        scale:
+          "About as tall as his head. A brass frame with four posts and golden sand. It fits in one hand.",
+      },
+    ],
+  ],
+  [
+    // The stove door on her chest and the steaming kettle on her shoulder plate are worn, so they stay on the figure.
+    "scrap-plate-guard",
+    [
+      {
+        item: "cart-wheel shield",
+        scale:
+          "The diameter is about as tall as she is. A wooden cart wheel with iron spokes, iron bands and a hub, with a grip on its back.",
+      },
+      {
+        item: "short pick",
+        scale:
+          "About half of her height, from the foot of the handle to the top of the head. The curved iron head is about as wide as her shoulders.",
+      },
+    ],
+  ],
+  [
+    // The hood and the belt with its pockets and keys are worn, so they stay on the figure.
+    "sidestep-shiv",
+    [
+      {
+        item: "small knives",
+        scale:
+          "Each knife is about as long as his forearm and hand. Show the two knives side by side, with space between them: the curved, serrated knife on the left and the straight knife with the brass guard ring on the right. Each grip fits one hand.",
+      },
+    ],
+  ],
+  [
+    // The basket of small round bombs is worn at her hip, so it stays on the figure. The lit bomb in the air is part of the scene.
+    "bomb-lobber",
+    [
+      {
+        item: "racket",
+        scale:
+          "About as long as she is tall, from the end of the handle to the top of the hoop. The head is a barrel hoop with a net of crossed wire, about as wide as her shoulders. The wrapped grip fits one fist.",
+      },
+    ],
+  ],
+  [
+    // The spring trap on his back and the small hourglass on his belt are worn, so they stay on the figure.
+    "grease-trapper",
+    [
+      {
+        item: "mop",
+        scale:
+          "About one and a quarter of his height, from the top of the handle to the end of the mop head. The mop head is a thick bundle of cords that drips black grease.",
+      },
+      {
+        item: "bucket of black grease",
+        scale:
+          "About as tall as his thigh. An iron bucket with a wire handle, full of black grease that drips over the rim.",
+      },
+    ],
+  ],
+  [
+    // The back frame of powder kegs is worn and the lit pipe is in his mouth, so they stay on the figure.
+    "mine-sapper",
+    [
+      {
+        item: "long pick",
+        scale:
+          "About as long as he is tall, from the foot of the handle to the top of the head. The iron head has brass trim and is about as wide as his shoulders.",
+      },
+    ],
+  ],
+  [
+    // The notebook at her belt and the goggles are worn, so they stay on the figure. The small bird is part of the scene.
+    "spyglass-sniper",
+    [
+      {
+        item: "long crossbow",
+        scale:
+          "The stock is about as long as she is tall. The bow is about as wide as her shoulders.",
+        stance: "level",
+        detail:
+          "The crossbow is loaded: one bolt lies in its groove. A long brass spyglass is mounted on top of the stock, on brass brackets.",
+      },
+    ],
+  ],
+  [
+    // The whistle on its cord is worn, so it stays on the figure. The rat companions are part of the scene.
+    "grix-ratwhistle",
+    [
+      {
+        item: "long rifle",
+        scale:
+          "About one and a quarter of his height, from the butt to the muzzle. A patched wooden stock with brass bands and rope wraps, a bent brass scope on top, and a paper range chart that hangs from the barrel on a cord.",
+      },
+    ],
+  ],
+  [
+    // The bucket crown and the stolen hourglass on its chain are worn, so they stay on the figure.
+    "boss-snikkit",
+    [
+      {
+        item: "scepter",
+        scale:
+          "About two thirds of his height, from the foot to the top of the cage. A brass torch with a cage at its top and a lit flame. The grip fits one fist.",
+      },
+    ],
+  ],
 ]);
 
 /**
@@ -630,6 +780,15 @@ const MOUNTS = new Map<string, HeldItem>([
       item: "powder barrel",
       scale:
         "The barrel and its rocket are about one and a half times as long as she is tall. The barrel diameter is about two thirds of her height.",
+    },
+  ],
+  [
+    // The Unit Spec Body Plan is a machine: it describes the king in his cart.
+    "boss-snikkit",
+    {
+      item: "mine-cart throne",
+      scale:
+        "The cart is about one and a half times as long as he is tall, and its side is about as tall as his chest. A riveted iron and wood mine cart on four rail wheels, with the gold crown sign on its side, torn red banners, and the pile of black bombs with short fuses that fills it.",
     },
   ],
 ]);
@@ -663,6 +822,7 @@ const PLANNED_BODY_PLANS = new Map<string, string>([
   ["dawn-reliquary", "structure"],
   ["bramble-nest", "structure"],
   ["bonestake-palisade", "structure"],
+  ["junk-barricade", "structure"],
 ]);
 
 /**

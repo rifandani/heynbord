@@ -1,32 +1,52 @@
 {
   "id": "fuse-runner",
-  "passed": true,
-  "problems": [],
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.979,
+      "backgroundEdge": 0.928,
       "offPalette": 0.086,
-      "fill": 0.935
+      "fill": 0.97
     },
     "three-quarter": {
-      "backgroundEdge": 0.968,
-      "offPalette": 0.109,
-      "fill": 0.96
+      "backgroundEdge": 0.94,
+      "offPalette": 0.081,
+      "fill": 0.975
     },
     "side": {
-      "backgroundEdge": 0.993,
-      "offPalette": 0.091,
-      "fill": 0.927
+      "backgroundEdge": 0.952,
+      "offPalette": 0.081,
+      "fill": 0.96
     },
     "back": {
-      "backgroundEdge": 0.984,
-      "offPalette": 0.088,
-      "fill": 0.945
+      "backgroundEdge": 0.934,
+      "offPalette": 0.052,
+      "fill": 0.97
     },
     "details": {
-      "backgroundEdge": 0.877,
-      "offPalette": 0.105,
-      "fill": 0.967
+      "backgroundEdge": 1,
+      "offPalette": 0.091,
+      "fill": 0.75
+    },
+    "round black bomb front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.069,
+      "fill": 0.77
+    },
+    "round black bomb side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.087,
+      "fill": 0.77
+    },
+    "round black bomb back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.073,
+      "fill": 0.78
     }
   }
 }

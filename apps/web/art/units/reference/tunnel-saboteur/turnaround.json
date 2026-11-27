@@ -1,0 +1,39 @@
+{
+  "id": "tunnel-saboteur",
+  "source": "apps/web/public/creature/goblin/tunnel-saboteur.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["a cut rope"],
+  "propSheets": [
+    {
+      "item": "big pliers",
+      "views": {
+        "front": "prop-big-pliers-front.webp",
+        "side": "prop-big-pliers-side.webp",
+        "back": "prop-big-pliers-back.webp"
+      },
+      "scale": "About half of his height, from the ends of the red-wrapped handles to the tips of the jaws. The jaws are open."
+    },
+    {
+      "item": "hourglass",
+      "views": {
+        "front": "prop-hourglass-front.webp",
+        "side": "prop-hourglass-side.webp",
+        "back": "prop-hourglass-back.webp"
+      },
+      "scale": "About as tall as his head. A brass frame with four posts and golden sand. It fits in one hand."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

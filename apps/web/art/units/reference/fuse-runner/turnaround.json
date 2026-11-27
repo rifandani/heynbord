@@ -8,15 +8,23 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": [
-    "A round black bomb with a short lit fuse",
-    "soot on his face",
-    "a long scarf"
+  "props": ["soot on his face", "a long scarf"],
+  "propSheets": [
+    {
+      "item": "round black bomb",
+      "views": {
+        "front": "prop-round-black-bomb-front.webp",
+        "side": "prop-round-black-bomb-side.webp",
+        "back": "prop-round-black-bomb-back.webp"
+      },
+      "scale": "Bigger than his head: about one third of his height across. A round black iron bomb with riveted brass bands and a short lit fuse with green sparks at its top."
+    }
   ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: The head and eyes are rounder. The neutral views stand still. The bomb band, cloth patches, scarf tears and soot marks differ. The rear clothing and belt pockets are inferred. The mine track, debris and background lights are omitted."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

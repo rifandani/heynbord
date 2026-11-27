@@ -1,0 +1,30 @@
+{
+  "id": "junk-slinger",
+  "source": "apps/web/public/creature/goblin/junk-slinger.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["a bag of bent nails, bolts and small gears", "a patched apron"],
+  "propSheets": [
+    {
+      "item": "sling",
+      "views": {
+        "front": "prop-sling-front.webp",
+        "side": "prop-sling-side.webp",
+        "back": "prop-sling-back.webp"
+      },
+      "scale": "The two cords are each about as long as she is tall. A leather pouch with bent nails, bolts and small gears hangs between them, and a wrapped grip is at the end of each cord."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

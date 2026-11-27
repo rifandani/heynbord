@@ -415,6 +415,66 @@ describe("the Turnaround prompts", () => {
     expect(mountOf(orc)).toBeUndefined();
   });
 
+  test.each([
+    ["ankle-snatcher", ["hook"]],
+    ["fuse-runner", ["round black bomb"]],
+    ["junk-slinger", ["sling"]],
+    ["tunnel-saboteur", ["big pliers", "hourglass"]],
+    ["scrap-plate-guard", ["cart-wheel shield", "short pick"]],
+    ["sidestep-shiv", ["small knives"]],
+    ["junk-barricade", []],
+    ["bomb-lobber", ["racket"]],
+    ["grease-trapper", ["mop", "bucket of black grease"]],
+    ["mine-sapper", ["long pick"]],
+    ["spyglass-sniper", ["long crossbow"]],
+    ["junk-walker", []],
+    ["grand-gearjammer", []],
+    ["boss-snikkit", ["scepter"]],
+    ["grix-ratwhistle", ["long rifle"]],
+  ])("give each held item of the Goblin %s a Prop Sheet", (name, items) => {
+    const goblin = unit(name);
+    const row = propsRowOf(goblin).toLowerCase();
+
+    expect(heldItemsOf(goblin).map(({ item }) => item)).toEqual(items);
+    for (const item of items) {
+      expect(row).toContain(item);
+    }
+    expect(promptFileOf(goblin).match(/## Prop Sheet: /gu) ?? []).toHaveLength(
+      items.length
+    );
+  });
+
+  test("give the long crossbow of the Spyglass Sniper a level, loaded Prop Sheet", () => {
+    const [crossbow] = heldItemsOf(unit("spyglass-sniper"));
+
+    expect(crossbow?.stance).toBe("level");
+    expect(crossbow?.detail).toContain("loaded");
+    expect(crossbow?.detail).toContain("spyglass");
+  });
+
+  test("put Boss Snikkit on the ground and give the mine-cart throne a mount Turnaround", () => {
+    const snikkit = unit("boss-snikkit");
+
+    expect(mountOf(snikkit)?.item).toBe("mine-cart throne");
+    expect(propsRowOf(snikkit).toLowerCase()).toContain("mine-cart throne");
+    expect(poseGroupOf(snikkit)).toBe("biped");
+    expect(viewPromptOf(snikkit, "front")).toContain("T-pose");
+    expect(promptFileOf(snikkit)).toContain(
+      "## Mount Turnaround: mine-cart throne"
+    );
+  });
+
+  test.each(["junk-walker", "grand-gearjammer"])(
+    "keep the Goblin machine %s with its crew in the card pose, with no mount",
+    (name) => {
+      const machine = unit(name);
+
+      expect(poseGroupOf(machine)).toBe("machine");
+      expect(mountOf(machine)).toBeUndefined();
+      expect(viewPromptOf(machine, "front")).not.toContain("T-pose");
+    }
+  );
+
   test("keep the card pose of the Bramble Nest structure, which has no Unit Spec", () => {
     const nest = unit("bramble-nest");
 
@@ -460,7 +520,12 @@ describe("the Turnaround prompts", () => {
     expect(promptFileOf(knight)).toContain("## Mount Turnaround: horse");
   });
 
-  test.each(["town-barricade", "dawn-reliquary", "bonestake-palisade"])(
+  test.each([
+    "town-barricade",
+    "dawn-reliquary",
+    "bonestake-palisade",
+    "junk-barricade",
+  ])(
     "keep the card pose of the %s structure, which has no Unit Spec",
     (name) => {
       const structure = unit(name);

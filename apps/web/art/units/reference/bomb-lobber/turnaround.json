@@ -8,11 +8,23 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": ["racket", "basket of small round bombs", "smoked goggles"],
+  "props": ["a basket of small round bombs", "smoked goggles"],
+  "propSheets": [
+    {
+      "item": "racket",
+      "views": {
+        "front": "prop-racket-front.webp",
+        "side": "prop-racket-side.webp",
+        "back": "prop-racket-back.webp"
+      },
+      "scale": "About as long as she is tall, from the end of the handle to the top of the hoop. The head is a barrel hoop with a net of crossed wire, about as wide as her shoulders. The wrapped grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: both eyes are open and the card has a wink, the head is larger and rounder, the skin is greyer, and the bombs have no lit fuse."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }
