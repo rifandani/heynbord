@@ -9,16 +9,37 @@
     "details": "details.webp"
   },
   "props": [
-    "A mine-cart throne",
     "a bucket crown with glass gems",
-    "a scepter that is a lit torch",
     "a pile of bombs",
     "a stolen hourglass on a chain"
   ],
+  "propSheets": [
+    {
+      "item": "scepter",
+      "views": {
+        "front": "prop-scepter-front.webp",
+        "side": "prop-scepter-side.webp",
+        "back": "prop-scepter-back.webp"
+      },
+      "scale": "About two thirds of his height, from the foot to the top of the cage. A brass torch with a cage at its top and a lit flame. The grip fits one fist."
+    }
+  ],
+  "mount": {
+    "item": "mine-cart throne",
+    "scale": "The cart is about one and a half times as long as he is tall, and its side is about as tall as his chest. A riveted iron and wood mine cart on four rail wheels, with the gold crown sign on its side, torn red banners, and the pile of black bombs with short fuses that fills it.",
+    "views": {
+      "front": "mount-front.webp",
+      "three-quarter": "mount-three-quarter.webp",
+      "side": "mount-side.webp",
+      "back": "mount-back.webp",
+      "details": "mount-details.webp"
+    }
+  },
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: The crown is more upright and shows both eyes. The beard is fuller. The cart panels, bomb layout, cloak tears and gem shapes differ. The side and back of the cart and cloak are inferred. The cheering crowd and rails are omitted."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

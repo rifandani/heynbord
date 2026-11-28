@@ -1,0 +1,52 @@
+{
+  "id": "spyglass-sniper",
+  "passed": false,
+  "problems": [
+    {
+      "view": "long crossbow side",
+      "code": "missing",
+      "detail": "No long crossbow side view."
+    },
+    {
+      "view": "long crossbow top",
+      "code": "missing",
+      "detail": "No long crossbow top view."
+    },
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.923,
+      "offPalette": 0.062,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.923,
+      "offPalette": 0.059,
+      "fill": 0.985
+    },
+    "side": {
+      "backgroundEdge": 0.94,
+      "offPalette": 0.071,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.916,
+      "offPalette": 0.077,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.06,
+      "fill": 0.755
+    },
+    "long crossbow front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.064,
+      "fill": 0.45
+    }
+  }
+}

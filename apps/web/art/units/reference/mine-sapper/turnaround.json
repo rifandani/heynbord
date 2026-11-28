@@ -1,0 +1,30 @@
+{
+  "id": "mine-sapper",
+  "source": "apps/web/public/creature/goblin/mine-sapper.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["a back frame of small powder kegs", "a lit pipe"],
+  "propSheets": [
+    {
+      "item": "long pick",
+      "views": {
+        "front": "prop-long-pick-front.webp",
+        "side": "prop-long-pick-side.webp",
+        "back": "prop-long-pick-back.webp"
+      },
+      "scale": "About as long as he is tall, from the foot of the handle to the top of the head. The iron head has brass trim and is about as wide as his shoulders."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

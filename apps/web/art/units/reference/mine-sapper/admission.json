@@ -1,0 +1,52 @@
+{
+  "id": "mine-sapper",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.921,
+      "offPalette": 0.074,
+      "fill": 0.985
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.919,
+      "offPalette": 0.075,
+      "fill": 0.99
+    },
+    "side": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.081,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.918,
+      "offPalette": 0.055,
+      "fill": 0.985
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.064,
+      "fill": 0.77
+    },
+    "long pick front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.052,
+      "fill": 0.775
+    },
+    "long pick side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.011,
+      "fill": 0.775
+    },
+    "long pick back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.775
+    }
+  }
+}

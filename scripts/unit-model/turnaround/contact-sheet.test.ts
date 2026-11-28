@@ -24,9 +24,12 @@ const record = (more: Partial<TurnaroundRecord> = {}): TurnaroundRecord => ({
 
 const DIR = "apps/web/art/units/reference/shieldbearer";
 
+/** Every file exists, so a test of the row does not depend on the disk. */
+const all = () => true;
+
 describe("the contact sheet row of a unit", () => {
   test("shows the card painting, the cutout and the 5 views", () => {
-    expect(unitSheetRowOf(record())).toEqual({
+    expect(unitSheetRowOf(record(), all)).toEqual({
       title: "shieldbearer (pending)",
       tiles: [
         {
@@ -56,7 +59,8 @@ describe("the contact sheet row of a unit", () => {
             scale: "",
           },
         ],
-      })
+      }),
+      all
     ).tiles.slice(7);
     expect(tiles).toEqual([
       {
@@ -64,6 +68,41 @@ describe("the contact sheet row of a unit", () => {
         file: `${DIR}/prop-short-sword-front.webp`,
       },
       { label: "short sword: side", file: `${DIR}/prop-short-sword-side.webp` },
+    ]);
+  });
+
+  test("marks a missing Prop Sheet view, so that the sheet shows the gap", () => {
+    const tiles = unitSheetRowOf(
+      record({
+        propSheets: [
+          {
+            item: "long crossbow",
+            views: {
+              side: "prop-long-crossbow-side.webp",
+              top: "prop-long-crossbow-top.webp",
+              front: "prop-long-crossbow-front.webp",
+            },
+            scale: "",
+          },
+        ],
+      }),
+      (file) => file.endsWith("front.webp")
+    ).tiles.slice(7);
+    expect(tiles).toEqual([
+      {
+        label: "long crossbow: side (missing)",
+        file: `${DIR}/prop-long-crossbow-side.webp`,
+        missing: true,
+      },
+      {
+        label: "long crossbow: top (missing)",
+        file: `${DIR}/prop-long-crossbow-top.webp`,
+        missing: true,
+      },
+      {
+        label: "long crossbow: front",
+        file: `${DIR}/prop-long-crossbow-front.webp`,
+      },
     ]);
   });
 
@@ -81,7 +120,8 @@ describe("the contact sheet row of a unit", () => {
           },
           scale: "",
         },
-      })
+      }),
+      all
     ).tiles.slice(7);
     expect(tiles.map(({ label }) => label)).toEqual([
       "powder barrel: front",
@@ -103,7 +143,8 @@ describe("the contact sheet row of a unit", () => {
             date: "2026-11-17",
             notes: "",
           },
-        })
+        }),
+        all
       ).title
     ).toBe("shieldbearer (approved)");
   });

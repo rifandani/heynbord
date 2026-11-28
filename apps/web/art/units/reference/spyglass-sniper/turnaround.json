@@ -1,0 +1,33 @@
+{
+  "id": "spyglass-sniper",
+  "source": "apps/web/public/creature/goblin/spyglass-sniper.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": [
+    "a notebook full of drawings with no letters",
+    "goggles with many lenses"
+  ],
+  "propSheets": [
+    {
+      "item": "long crossbow",
+      "views": {
+        "side": "prop-long-crossbow-side.webp",
+        "top": "prop-long-crossbow-top.webp",
+        "front": "prop-long-crossbow-front.webp"
+      },
+      "scale": "The stock is about as long as she is tall. The bow is about as wide as her shoulders."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": "Open (#216): the long crossbow Prop Sheet has the front view only. The image tool blocked the side and top views (moderation: violence, illicit) in rounds 1 and 2, and the round 3 side and top were rejected (no bow limb in the side view, the telescope hides the stock in the top view, a doubled steel point). Make the side and top views by hand later."
+  }
+}

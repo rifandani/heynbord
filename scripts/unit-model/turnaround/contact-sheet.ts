@@ -5,7 +5,7 @@
  * rtk bun scripts/unit-model/turnaround/contact-sheet.ts --out <file.webp> \
  *   shieldbearer cave-bear boss:baron-brassbelly
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 import sharp from "sharp";
@@ -22,6 +22,8 @@ import { readRecord, REFERENCE_DIR, VIEWS } from "./turnaround.ts";
 export interface SheetTile {
   readonly label: string;
   readonly file: string;
+  /** The file does not exist: the sheet shows an empty tile, so the gap is visible. */
+  readonly missing?: true;
 }
 
 export interface SheetRow {
@@ -31,8 +33,24 @@ export interface SheetRow {
 
 const relative = (directory: string) => path.relative(ROOT, directory);
 
-/** The card painting, the cutout, the views, the Prop Sheets and the mount of a unit. */
-export const unitSheetRowOf = (record: TurnaroundRecord): SheetRow => {
+const existsInRoot = (file: string) => existsSync(path.join(ROOT, file));
+
+/** Marks a tile whose file does not exist, for example a Prop Sheet view that was not made. */
+const markOf =
+  (exists: (file: string) => boolean) =>
+  (tile: SheetTile): SheetTile =>
+    exists(tile.file)
+      ? tile
+      : { label: `${tile.label} (missing)`, file: tile.file, missing: true };
+
+/**
+ * The card painting, the cutout, the views, the Prop Sheets and the mount of a
+ * unit. `exists` tells if a file from the repository root exists.
+ */
+export const unitSheetRowOf = (
+  record: TurnaroundRecord,
+  exists: (file: string) => boolean = existsInRoot
+): SheetRow => {
   const directory = relative(path.join(REFERENCE_DIR, record.id));
   const at = (file: string) => `${directory}/${file}`;
   const { mount } = record;
@@ -54,7 +72,7 @@ export const unitSheetRowOf = (record: TurnaroundRecord): SheetRow => {
             file: at(mount.views[view]),
           }))
         : []),
-    ],
+    ].map(markOf(exists)),
   };
 };
 
@@ -121,12 +139,26 @@ const textOf = (text: string, width: number, height: number, size: number) =>
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><text x="8" y="${Math.round(height * 0.7)}" font-family="Helvetica, Arial, sans-serif" font-size="${size}" fill="#f2f2f2">${escape(text)}</text></svg>`
   );
 
-const tileOf = (file: string) =>
-  sharp(path.join(ROOT, file))
-    .resize(TILE, TILE, { fit: "contain", background: TILE_BACKGROUND })
-    .flatten({ background: TILE_BACKGROUND })
+const emptyTileOf = () =>
+  sharp({
+    create: {
+      width: TILE,
+      height: TILE,
+      channels: 3,
+      background: TILE_BACKGROUND,
+    },
+  })
     .png()
     .toBuffer();
+
+const tileOf = ({ file, missing }: SheetTile) =>
+  missing
+    ? emptyTileOf()
+    : sharp(path.join(ROOT, file))
+        .resize(TILE, TILE, { fit: "contain", background: TILE_BACKGROUND })
+        .flatten({ background: TILE_BACKGROUND })
+        .png()
+        .toBuffer();
 
 const writeSheet = async (rows: readonly SheetRow[], output: string) => {
   const columns = Math.max(...rows.map((row) => row.tiles.length));
@@ -141,7 +173,7 @@ const writeSheet = async (rows: readonly SheetRow[], output: string) => {
           top,
         }),
         ...row.tiles.flatMap((tile, column) => [
-          tileOf(tile.file).then((input) => ({
+          tileOf(tile).then((input) => ({
             input,
             left: column * TILE,
             top: top + TITLE,
