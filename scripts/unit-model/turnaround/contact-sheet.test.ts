@@ -25,11 +25,11 @@ const record = (more: Partial<TurnaroundRecord> = {}): TurnaroundRecord => ({
 const DIR = "apps/web/art/units/reference/shieldbearer";
 
 /** Every file exists, so a test of the row does not depend on the disk. */
-const all = () => true;
+const everyFileExists = () => true;
 
 describe("the contact sheet row of a unit", () => {
   test("shows the card painting, the cutout and the 5 views", () => {
-    expect(unitSheetRowOf(record(), all)).toEqual({
+    expect(unitSheetRowOf(record(), everyFileExists)).toEqual({
       title: "shieldbearer (pending)",
       tiles: [
         {
@@ -60,7 +60,7 @@ describe("the contact sheet row of a unit", () => {
           },
         ],
       }),
-      all
+      everyFileExists
     ).tiles.slice(7);
     expect(tiles).toEqual([
       {
@@ -121,7 +121,7 @@ describe("the contact sheet row of a unit", () => {
           scale: "",
         },
       }),
-      all
+      everyFileExists
     ).tiles.slice(7);
     expect(tiles.map(({ label }) => label)).toEqual([
       "powder barrel: front",
@@ -144,7 +144,7 @@ describe("the contact sheet row of a unit", () => {
             notes: "",
           },
         }),
-        all
+        everyFileExists
       ).title
     ).toBe("shieldbearer (approved)");
   });

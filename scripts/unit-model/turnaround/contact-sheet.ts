@@ -36,7 +36,7 @@ const relative = (directory: string) => path.relative(ROOT, directory);
 const existsInRoot = (file: string) => existsSync(path.join(ROOT, file));
 
 /** Marks a tile whose file does not exist, for example a Prop Sheet view that was not made. */
-const markOf =
+const markMissingOf =
   (exists: (file: string) => boolean) =>
   (tile: SheetTile): SheetTile =>
     exists(tile.file)
@@ -72,7 +72,7 @@ export const unitSheetRowOf = (
             file: at(mount.views[view]),
           }))
         : []),
-    ].map(markOf(exists)),
+    ].map(markMissingOf(exists)),
   };
 };
 

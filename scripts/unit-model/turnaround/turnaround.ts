@@ -658,7 +658,7 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
     ],
   ],
   [
-    // The stove door on her chest and the steaming kettle on her shoulder plate are worn, so they stay on the figure.
+    // The stove door on her chest and the kettle that steams on her shoulder plate are worn, so they stay on the figure.
     "scrap-plate-guard",
     [
       {

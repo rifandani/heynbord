@@ -15,12 +15,12 @@
     },
     "three-quarter": {
       "backgroundEdge": 0.94,
-      "offPalette": 0.081,
+      "offPalette": 0.082,
       "fill": 0.975
     },
     "side": {
       "backgroundEdge": 0.952,
-      "offPalette": 0.081,
+      "offPalette": 0.077,
       "fill": 0.96
     },
     "back": {
