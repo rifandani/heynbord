@@ -3,16 +3,6 @@
   "passed": false,
   "problems": [
     {
-      "view": "long crossbow side",
-      "code": "missing",
-      "detail": "No long crossbow side view."
-    },
-    {
-      "view": "long crossbow top",
-      "code": "missing",
-      "detail": "No long crossbow top view."
-    },
-    {
       "code": "approval",
       "detail": "The approval is pending, by \"\", on \"\". A person must approve."
     }
@@ -47,6 +37,16 @@
       "backgroundEdge": 1,
       "offPalette": 0.064,
       "fill": 0.45
+    },
+    "long crossbow side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.058,
+      "fill": 0.68
+    },
+    "long crossbow top": {
+      "backgroundEdge": 1,
+      "offPalette": 0.057,
+      "fill": 0.71
     }
   }
 }
