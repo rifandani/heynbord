@@ -495,9 +495,13 @@ describe("the Turnaround prompts", () => {
     "give the Feral %s the pose group %s and a Prop Sheet for each held item",
     (name, group, items) => {
       const beast = unit(name);
+      const row = propsRowOf(beast).toLowerCase();
 
       expect(poseGroupOf(beast)).toBe(group);
       expect(heldItemsOf(beast).map(({ item }) => item)).toEqual(items);
+      for (const item of items) {
+        expect(row).toContain(item);
+      }
       expect(promptFileOf(beast).match(/## Prop Sheet: /gu) ?? []).toHaveLength(
         items.length
       );
@@ -505,14 +509,15 @@ describe("the Turnaround prompts", () => {
     }
   );
 
-  test("give the Feral bipeds a T-pose with the proportions of the card", () => {
-    for (const name of ["avalanche-yeti", "cave-troll", "mountain-colossus"]) {
+  test.each(["avalanche-yeti", "cave-troll", "mountain-colossus"])(
+    "give the Feral biped %s a T-pose with the proportions of the card",
+    (name) => {
       const giant = unit(name);
 
       expect(viewPromptOf(giant, "front")).toContain("T-pose");
       expect(setupPromptOf(giant)).toContain(PROPORTION_RULES.card);
     }
-  });
+  );
 
   test("tell the prompts that the Web Spitter stands on eight legs, not four", () => {
     const spider = unit("web-spitter");

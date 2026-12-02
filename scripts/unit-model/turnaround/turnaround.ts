@@ -759,7 +759,7 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
     ],
   ],
   [
-    // The lost shield in his teeth comes from the humor note, not the Props row: it is a part of the card scene, so his mouth is empty.
+    // The Props row of his card does not name the shield in his teeth. It is a part of the card scene, so his mouth is empty.
     "cave-troll",
     [
       {
@@ -878,7 +878,7 @@ const CARD_BODIES = new Map<string, string>([
   ],
 ]);
 
-/** The body note of a biped that keeps its card proportions, or `undefined` for an adult person. */
+/** The body note of a unit that keeps its card proportions (CARD_BODIES), or `undefined` when the pose of its pose group fits it. */
 export const cardBodyOf = (unit: {
   readonly name: string;
 }): string | undefined => CARD_BODIES.get(unit.name);

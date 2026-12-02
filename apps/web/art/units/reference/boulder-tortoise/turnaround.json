@@ -8,7 +8,7 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": ["Moss", "small trees on the shell"],
+  "props": ["moss", "small trees on the shell"],
   "propSheets": [],
   "cutout": "cutout.webp",
   "approval": {
