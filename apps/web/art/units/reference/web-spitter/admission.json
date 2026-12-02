@@ -1,0 +1,41 @@
+{
+  "id": "web-spitter",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    },
+    {
+      "code": "props",
+      "detail": "The person who approves must list the props."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.89,
+      "offPalette": 0.031,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.897,
+      "offPalette": 0.091,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.944,
+      "offPalette": 0.055,
+      "fill": 0.935
+    },
+    "back": {
+      "backgroundEdge": 0.886,
+      "offPalette": 0.049,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.038,
+      "fill": 0.74
+    }
+  }
+}

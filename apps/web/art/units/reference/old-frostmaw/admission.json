@@ -1,32 +1,37 @@
 {
   "id": "old-frostmaw",
-  "passed": true,
-  "problems": [],
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.955,
-      "offPalette": 0.078,
-      "fill": 0.973
+      "backgroundEdge": 1,
+      "offPalette": 0.061,
+      "fill": 0.835
     },
     "three-quarter": {
-      "backgroundEdge": 0.914,
-      "offPalette": 0.117,
-      "fill": 0.987
+      "backgroundEdge": 0.999,
+      "offPalette": 0.062,
+      "fill": 0.895
     },
     "side": {
-      "backgroundEdge": 0.968,
-      "offPalette": 0.061,
-      "fill": 0.973
+      "backgroundEdge": 0.994,
+      "offPalette": 0.059,
+      "fill": 0.905
     },
     "back": {
-      "backgroundEdge": 0.959,
-      "offPalette": 0.053,
-      "fill": 0.965
+      "backgroundEdge": 1,
+      "offPalette": 0.036,
+      "fill": 0.88
     },
     "details": {
       "backgroundEdge": 1,
-      "offPalette": 0.05,
-      "fill": 0.82
+      "offPalette": 0.07,
+      "fill": 0.75
     }
   }
 }

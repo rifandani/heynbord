@@ -1,32 +1,41 @@
 {
   "id": "woolly-mammoth",
-  "passed": true,
-  "problems": [],
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    },
+    {
+      "code": "props",
+      "detail": "The person who approves must list the props."
+    }
+  ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.902,
-      "offPalette": 0.034,
-      "fill": 0.953
+      "backgroundEdge": 0.924,
+      "offPalette": 0.037,
+      "fill": 0.965
     },
     "three-quarter": {
-      "backgroundEdge": 0.888,
-      "offPalette": 0.096,
-      "fill": 0.993
+      "backgroundEdge": 0.904,
+      "offPalette": 0.04,
+      "fill": 0.965
     },
     "side": {
-      "backgroundEdge": 0.895,
-      "offPalette": 0.085,
-      "fill": 0.993
+      "backgroundEdge": 0.936,
+      "offPalette": 0.045,
+      "fill": 0.98
     },
     "back": {
-      "backgroundEdge": 0.915,
-      "offPalette": 0.05,
-      "fill": 0.947
+      "backgroundEdge": 0.927,
+      "offPalette": 0.061,
+      "fill": 0.965
     },
     "details": {
       "backgroundEdge": 1,
-      "offPalette": 0.086,
-      "fill": 0.88
+      "offPalette": 0.043,
+      "fill": 0.765
     }
   }
 }

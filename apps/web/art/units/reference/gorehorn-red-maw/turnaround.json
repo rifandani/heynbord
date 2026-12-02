@@ -9,10 +9,12 @@
     "details": "details.webp"
   },
   "props": ["red light threads"],
+  "propSheets": [],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-06",
-    "notes": "Approved all five views and this prop list by a message to the agent. Hidden sides are inferred from the card painting."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }
