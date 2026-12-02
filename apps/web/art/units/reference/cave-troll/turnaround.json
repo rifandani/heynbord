@@ -1,0 +1,30 @@
+{
+  "id": "cave-troll",
+  "source": "apps/web/public/creature/feral/cave-troll.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["broken stalactite"],
+  "propSheets": [
+    {
+      "item": "broken stalactite",
+      "views": {
+        "front": "prop-broken-stalactite-front.webp",
+        "side": "prop-broken-stalactite-side.webp",
+        "back": "prop-broken-stalactite-back.webp"
+      },
+      "scale": "About as long as his arm from the shoulder to the knuckles. A thick, pale grey stone club with a rough, broken top end and a narrow grip end that fits his fist."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

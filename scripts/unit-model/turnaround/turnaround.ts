@@ -758,6 +758,28 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
       },
     ],
   ],
+  [
+    // The lost shield in his teeth comes from the humor note, not the Props row: it is a part of the card scene, so his mouth is empty.
+    "cave-troll",
+    [
+      {
+        item: "broken stalactite",
+        scale:
+          "About as long as his arm from the shoulder to the knuckles. A thick, pale grey stone club with a rough, broken top end and a narrow grip end that fits his fist.",
+      },
+    ],
+  ],
+  [
+    // The shield is caught on its horn, so the horn of the Turnaround is clean.
+    "crag-rhino",
+    [
+      {
+        item: "broken shield",
+        scale:
+          "The diameter is about as long as its horn. A round wooden shield with blue paint, an iron rim and an iron boss. It is cracked, with splintered planks at its edge and a hole where the horn went through.",
+      },
+    ],
+  ],
 ]);
 
 /**
@@ -823,12 +845,19 @@ const PLANNED_BODY_PLANS = new Map<string, string>([
   ["bramble-nest", "structure"],
   ["bonestake-palisade", "structure"],
   ["junk-barricade", "structure"],
+  ["boulder-tortoise", "quadruped"],
+  ["bristleback-boar", "quadruped"],
+  ["crag-lizard", "quadruped"],
+  ["frost-elk-matriarch", "quadruped"],
+  ["frostfang-lynx", "quadruped"],
+  ["web-spitter", "quadruped"],
 ]);
 
 /**
- * The body of a biped that is not an adult person: a plant spirit or a child.
- * It keeps the proportions of its card painting, and the note tells how it
- * takes the T-pose.
+ * The body of a unit that the pose of its pose group does not fit: a biped
+ * that is not an adult person (a plant spirit or a child), or a quadruped with
+ * more than four legs (a spider). It keeps the proportions of its card
+ * painting, and the note tells how it takes the pose.
  */
 const CARD_BODIES = new Map<string, string>([
   [
@@ -842,6 +871,10 @@ const CARD_BODIES = new Map<string, string>([
   [
     "badland-runt",
     "A young orc boy, the smallest of the warband, with the big ears, the small new tusks and the short, thin body of the card painting. The adult iron helmet is too big for him and falls over one eye. Do not make an adult.",
+  ],
+  [
+    "web-spitter",
+    "A spider with eight legs, four on each side of the body: where a prompt says four legs, use all eight. In the neutral stance, the eight legs stand apart in a wide, even ring, with each leg tip flat on the ground. The round, furry body and the big shiny eyes of the card painting stay. The two short palps at the front are not legs.",
   ],
 ]);
 

@@ -1,0 +1,37 @@
+{
+  "id": "frostfang-lynx",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.049,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.985,
+      "offPalette": 0.05,
+      "fill": 0.93
+    },
+    "side": {
+      "backgroundEdge": 0.981,
+      "offPalette": 0.044,
+      "fill": 0.945
+    },
+    "back": {
+      "backgroundEdge": 0.955,
+      "offPalette": 0.063,
+      "fill": 0.95
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.042,
+      "fill": 0.75
+    }
+  }
+}

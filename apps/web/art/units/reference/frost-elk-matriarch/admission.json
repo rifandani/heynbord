@@ -1,0 +1,41 @@
+{
+  "id": "frost-elk-matriarch",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    },
+    {
+      "code": "props",
+      "detail": "The person who approves must list the props."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.994,
+      "offPalette": 0.079,
+      "fill": 0.9
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.078,
+      "fill": 0.885
+    },
+    "side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.073,
+      "fill": 0.87
+    },
+    "back": {
+      "backgroundEdge": 0.996,
+      "offPalette": 0.084,
+      "fill": 0.9
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.08,
+      "fill": 0.725
+    }
+  }
+}

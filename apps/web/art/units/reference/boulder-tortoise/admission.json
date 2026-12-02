@@ -1,0 +1,37 @@
+{
+  "id": "boulder-tortoise",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.936,
+      "offPalette": 0.059,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.072,
+      "fill": 0.955
+    },
+    "side": {
+      "backgroundEdge": 0.966,
+      "offPalette": 0.075,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.976,
+      "offPalette": 0.075,
+      "fill": 0.93
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.051,
+      "fill": 0.79
+    }
+  }
+}

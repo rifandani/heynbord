@@ -1,0 +1,20 @@
+{
+  "id": "frost-elk-matriarch",
+  "source": "apps/web/public/creature/feral/frost-elk-matriarch.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": [],
+  "propSheets": [],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

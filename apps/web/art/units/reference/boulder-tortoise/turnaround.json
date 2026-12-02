@@ -1,0 +1,20 @@
+{
+  "id": "boulder-tortoise",
+  "source": "apps/web/public/creature/feral/boulder-tortoise.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["Moss", "small trees on the shell"],
+  "propSheets": [],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

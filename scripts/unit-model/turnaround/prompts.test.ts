@@ -475,6 +475,52 @@ describe("the Turnaround prompts", () => {
     }
   );
 
+  test.each([
+    ["avalanche-yeti", "biped", []],
+    ["boulder-tortoise", "quadruped", []],
+    ["bristleback-boar", "quadruped", []],
+    ["cave-troll", "biped", ["broken stalactite"]],
+    ["crag-lizard", "quadruped", []],
+    ["crag-rhino", "quadruped", ["broken shield"]],
+    ["frost-elk-matriarch", "quadruped", []],
+    ["frostfang-lynx", "quadruped", []],
+    ["gorehorn-red-maw", "quadruped", []],
+    ["mountain-colossus", "biped", []],
+    ["old-frostmaw", "quadruped", []],
+    ["rimebreath-drake", "flyer", []],
+    ["tailsweep-basilisk", "quadruped", []],
+    ["web-spitter", "quadruped", []],
+    ["woolly-mammoth", "quadruped", []],
+  ])(
+    "give the Feral %s the pose group %s and a Prop Sheet for each held item",
+    (name, group, items) => {
+      const beast = unit(name);
+
+      expect(poseGroupOf(beast)).toBe(group);
+      expect(heldItemsOf(beast).map(({ item }) => item)).toEqual(items);
+      expect(promptFileOf(beast).match(/## Prop Sheet: /gu) ?? []).toHaveLength(
+        items.length
+      );
+      expect(mountOf(beast)).toBeUndefined();
+    }
+  );
+
+  test("give the Feral bipeds a T-pose with the proportions of the card", () => {
+    for (const name of ["avalanche-yeti", "cave-troll", "mountain-colossus"]) {
+      const giant = unit(name);
+
+      expect(viewPromptOf(giant, "front")).toContain("T-pose");
+      expect(setupPromptOf(giant)).toContain(PROPORTION_RULES.card);
+    }
+  });
+
+  test("tell the prompts that the Web Spitter stands on eight legs, not four", () => {
+    const spider = unit("web-spitter");
+
+    expect(cardBodyOf(spider)).toContain("eight legs");
+    expect(setupPromptOf(spider)).toContain(`Body: ${cardBodyOf(spider)}`);
+  });
+
   test("keep the card pose of the Bramble Nest structure, which has no Unit Spec", () => {
     const nest = unit("bramble-nest");
 

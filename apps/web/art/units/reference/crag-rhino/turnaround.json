@@ -9,10 +9,22 @@
     "details": "details.webp"
   },
   "props": ["broken shield"],
+  "propSheets": [
+    {
+      "item": "broken shield",
+      "views": {
+        "front": "prop-broken-shield-front.webp",
+        "side": "prop-broken-shield-side.webp",
+        "back": "prop-broken-shield-back.webp"
+      },
+      "scale": "The diameter is about as long as its horn. A round wooden shield with blue paint, an iron rim and an iron boss. It is cracked, with splintered planks at its edge and a hole where the horn went through."
+    }
+  ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-06",
-    "notes": "Approved with the known differences: the mane is fuller and the shield breaks differ. The flying shield stays out on purpose. The side and back are inferred."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }
