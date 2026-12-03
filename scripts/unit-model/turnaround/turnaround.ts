@@ -780,6 +780,187 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
       },
     ],
   ],
+  [
+    // The key ring and the teal-trimmed coat are worn, so they stay on the figure. The blank permit and the crow come from the humor note: they are part of the scene, so the hand is empty.
+    "backwatch-bailiff",
+    [
+      {
+        item: "hooked polearm",
+        scale:
+          "About one and a half times his height, from the butt to the hook. A long dark wooden haft with rusted iron bands and rope wraps, a curved rusted blade with a back hook at the top, a small iron bell and torn teal cloth strips that hang below the head.",
+      },
+    ],
+  ],
+  [
+    // The mismatched helmets and the teal cloth are worn, so they stay on the figures.
+    "chattering-cohort",
+    [
+      {
+        item: "oversized sword",
+        scale:
+          "About as long as one skeleton is tall. A wide, rusted straight blade with a chipped edge, a short iron cross guard and a long leather-wrapped grip that three hands can hold.",
+      },
+    ],
+  ],
+  [
+    // The pillow is inside the coffin, so it is a part of that item. The ghost behind him is part of the scene.
+    "coffin-lancer",
+    [
+      {
+        item: "ornate lance",
+        scale:
+          "About one and a half times his height. A tapered tarnished silver lance with a round hand guard, engraved rings and a long point.",
+      },
+      {
+        item: "coffin",
+        scale:
+          "About as tall as his shoulder. A wooden coffin, six-sided, with tarnished silver trim at its edges, a gold fleur-de-lis on its lid and a gold cross pattern below it. It is open at the top, with a small pale pillow inside, and a torn teal cloth hangs on one side.",
+      },
+    ],
+  ],
+  [
+    // He rides the coffin lid as a sled. It is a stiff board with no pose of its own, so it gets a Prop Sheet and not a mount Turnaround. The level stance is for a crossbow, so the lid stands on its end. The long scarf is worn, so it stays on the figure. The cart wheel is part of the scene.
+    "coffin-lid-skater",
+    [
+      {
+        item: "coffin lid",
+        scale:
+          "About as long as he is tall. A flat, six-sided wooden coffin lid of planks, with iron corner plates. He stands on it. On its Prop Sheet it stands on its narrow end: the front view shows its top face, the side view its thin edge and the back view its plain underside.",
+      },
+      {
+        item: "bent-spoon rudder",
+        scale:
+          "About as long as his arm. A big old iron spoon with a bent handle, scratched and dull.",
+      },
+    ],
+  ],
+  [
+    // The key chain and the patched cloak are worn, so they stay on the figure. The new Skeleton with the dinner bowl is part of the scene.
+    "grave-bell-tender",
+    [
+      {
+        item: "large bell",
+        scale:
+          "About as tall as his skull and neck together. A rusted bronze handbell with a short iron handle, a round clapper and a dented rim.",
+      },
+    ],
+  ],
+  [
+    // The rope belt and the rusted shoulder plate are worn, so they stay on the figure. The smaller skeleton with its box is part of the scene.
+    "graveyard-drudge",
+    [
+      {
+        item: "blunt shovel",
+        scale:
+          "About as tall as his chest. A long straight wooden handle and a rusted, blunt iron spade blade.",
+      },
+    ],
+  ],
+  [
+    // The bells are wrapped on the bow, so they are a part of it. The bone-filled quiver is worn, so it stays on the figure. The arrow is not in the Props row: no image shows it.
+    "hushbow",
+    [
+      {
+        item: "bow",
+        scale:
+          "About as tall as its chest to its feet. A short recurve bow of dark wood with cloth wraps along both limbs and small brass bells tied near each tip.",
+        detail:
+          "The bow is strung at rest: the string goes straight from one tip to the other tip.",
+      },
+    ],
+  ],
+  [
+    // The mourning dress and the veil pins are worn, so they stay on the figure. The Wisp is part of the scene.
+    "lantern-widow",
+    [
+      {
+        item: "lantern",
+        scale:
+          "About as tall as her skull and neck together, with its ring. A tall ornate lantern of dark bronze with a pointed roof, filigree panels, glass sides with a pale blue glow inside and a long hanging tassel.",
+      },
+      {
+        item: "empty tea cup",
+        scale:
+          "A small porcelain tea cup on its saucer, about as wide as her hand. White with a faded blue pattern, and empty.",
+      },
+    ],
+  ],
+  [
+    // The small drum hangs at the hip on a strap, so it stays on the figure. The marching skeletons, the banner and the frog are part of the scene.
+    "ossuary-piper",
+    [
+      {
+        item: "pipe bundle",
+        scale:
+          "About as tall as his torso. A fan of crooked bone pipes of different lengths, tied with leather bands, with one blowpipe, a small round medal on a chain and torn teal cloth strips.",
+      },
+    ],
+  ],
+  [
+    // The tattered teal stole is worn, so it stays on the figure. The ring of ghostly heads and the pale threads are part of the scene.
+    "pale-cantor-ysolde",
+    [
+      {
+        item: "silver hymn book",
+        scale:
+          "About as tall as her forearm. A thick book with a silver filigree cover, a small amber stone on the clasp and cream pages. It is open.",
+      },
+    ],
+  ],
+  [
+    // The empty purse and the worn hood are worn, so they stay on the figure. He holds a second small knife to throw, but the Props row names only the dinner knife. The small skeleton and the lantern post are part of the scene.
+    "rattleknife",
+    [
+      {
+        item: "chipped dinner knife",
+        scale:
+          "About as long as his forearm. A big old dinner knife with a rusted, chipped steel blade, a rounded tip and a dark wooden handle with brass rivets.",
+      },
+    ],
+  ],
+  [
+    // The frozen moth rests on her eye and the rusted scale vest and the silver-teal clasp are worn, so they stay on the figure.
+    "rime-eye-reaper",
+    [
+      {
+        item: "frosted grave scythe",
+        scale:
+          "About as tall as she is. A long dark wooden snath with rusted iron bands and two short grips, and a long curved blade covered with frost and hanging icicles.",
+      },
+    ],
+  ],
+  [
+    // The Coin chain, the ornate plate, the false mustache and the crown on the helmet are worn, so they stay on the figure. The receipt and the ghost come from the humor note and the scene: the hand is empty.
+    "sir-odo-last-taxman",
+    [
+      {
+        item: "quill lance",
+        scale:
+          "About as long as he is tall. A long gilded lance with a large white feather quill as its head and a gold hand grip.",
+      },
+      {
+        item: "ledger shield",
+        scale:
+          "About as tall as his chest to his knees. A big square ledger book as a shield, with a dark wooden cover, gold corner fittings, gold fleur-de-lis marks and pale pages with paper slips at its edge.",
+      },
+    ],
+  ],
+  [
+    // The bucket helmet and the pale teal neck cloth are worn, so they stay on the figure.
+    "skeleton",
+    [
+      {
+        item: "chipped sword",
+        scale:
+          "About as long as his arm from the shoulder to the fingertips. A rusted straight sword with a chipped edge, a short iron cross guard and a leather-wrapped grip.",
+      },
+      {
+        item: "round wooden lid",
+        scale:
+          "The diameter is about as long as his thigh and shin together. A round lid of wooden planks used as a shield, with an iron rim, an iron boss in the middle, faded pale teal paint and a grip on the back.",
+      },
+    ],
+  ],
 ]);
 
 /**
@@ -802,6 +983,15 @@ const MOUNTS = new Map<string, HeldItem>([
       item: "powder barrel",
       scale:
         "The barrel and its rocket are about one and a half times as long as she is tall. The barrel diameter is about two thirds of her height.",
+    },
+  ],
+  [
+    // The Props row does not name the pony: the Subject row does. The frosted saddle stays on the pony, and the scroll tube and the cap stay on the rider.
+    "pale-galloper",
+    {
+      item: "spectral marsh pony",
+      scale:
+        "The pony is about one and a third times as tall as he is at the top of its head. A thin, long-legged pony of pale blue ice light, with a frosted mane and tail, glowing pale blue eyes, a rusted bridle and reins, and the frosted brown saddle with a wheel-shaped iron buckle.",
     },
   ],
   [
@@ -851,13 +1041,16 @@ const PLANNED_BODY_PLANS = new Map<string, string>([
   ["frost-elk-matriarch", "quadruped"],
   ["frostfang-lynx", "quadruped"],
   ["web-spitter", "quadruped"],
+  ["winter-maw", "quadruped"],
+  ["restless-wisp", "flyer"],
 ]);
 
 /**
  * The body of a unit that the pose of its pose group does not fit: a biped
- * that is not an adult person (a plant spirit or a child), or a quadruped with
- * more than four legs (a spider). It keeps the proportions of its card
- * painting, and the note tells how it takes the pose.
+ * that is not an adult person (a plant spirit or a child), a unit of three
+ * skeletons, a quadruped with more than four legs (a spider), or a flyer with
+ * no wings (a wisp). It keeps the proportions of its card painting, and the
+ * note tells how it takes the pose.
  */
 const CARD_BODIES = new Map<string, string>([
   [
@@ -875,6 +1068,14 @@ const CARD_BODIES = new Map<string, string>([
   [
     "web-spitter",
     "A spider with eight legs, four on each side of the body: where a prompt says four legs, use all eight. In the neutral stance, the eight legs stand apart in a wide, even ring, with each leg tip flat on the ground. The round, furry body and the big shiny eyes of the card painting stay. The two short palps at the front are not legs.",
+  ],
+  [
+    "chattering-cohort",
+    "Three skeleton soldiers of the same height, side by side in one row, with a gap between them: the fingertips of the T-posed arms do not touch. Each one has its own T-pose. From the viewer's left: the one in the round rusted helmet, the one in the tall crested helmet with a teal plume, and the one in the wide-brimmed kettle hat. Each wears rusted leather armor and a teal neck cloth. In the side view the near skeleton hides most of the other two.",
+  ],
+  [
+    "restless-wisp",
+    "A small floating spirit with no wings, no arms and no legs: where a prompt says wings or legs, it has none. A teardrop of pale teal light, with the friendly skull face at the round front end and a wavy flame-like tail that trails up and back. It floats level, with the face forward. The tiny rusted helmet hangs below the body on its short rusted chain, and it stays on the figure.",
   ],
 ]);
 
@@ -1031,6 +1232,10 @@ export const sourceOf = (unit: TurnaroundUnit): string =>
 /** The text of the Props row of a card. */
 export const propsRowOf = (unit: TurnaroundUnit): string =>
   unit.concept.brief.find(([field]) => field === "Props")?.[1] ?? "";
+
+/** The text of the Subject row of a card. It can name the mount of the unit. */
+export const subjectRowOf = (unit: TurnaroundUnit): string =>
+  unit.concept.brief.find(([field]) => field === "Subject")?.[1] ?? "";
 
 /** The held items of a unit, in the order of the prompt file. */
 export const heldItemsOf = (unit: TurnaroundUnit): readonly HeldItem[] =>

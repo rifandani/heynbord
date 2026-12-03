@@ -1,0 +1,52 @@
+{
+  "id": "rime-eye-reaper",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.009,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.949,
+      "offPalette": 0.007,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.007,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.964,
+      "offPalette": 0.002,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.014,
+      "fill": 0.76
+    },
+    "frosted grave scythe front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.028,
+      "fill": 0.81
+    },
+    "frosted grave scythe side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.013,
+      "fill": 0.81
+    },
+    "frosted grave scythe back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.018,
+      "fill": 0.81
+    }
+  }
+}

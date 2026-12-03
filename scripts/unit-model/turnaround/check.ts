@@ -12,7 +12,8 @@
  * A mounted unit has a second Turnaround for its mount, with the same 5 views.
  *
  * A pixel check cannot find a prop. The person who approves lists the props, and
- * the gate checks that list against the Props row of the card.
+ * the gate checks that list against the Props row of the card. A mount can also
+ * be in the Subject row, because a card can name its mount only there.
  */
 import { existsSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -35,6 +36,7 @@ import {
   readRecord,
   REFERENCE_DIR,
   sourceOf,
+  subjectRowOf,
   unitsOf,
   VIEW_SIZE,
   VIEWS,
@@ -380,10 +382,15 @@ const cutoutFileProblemsOf = (cutout: CutoutFile | undefined): Problem[] => {
   ].map((problem) => ({ view: "cutout", ...problem }));
 };
 
+/** True when a row of the card does not name the prop, with no regard to capital letters. */
+const notIn = (text: string) => (prop: string) =>
+  !text.includes(prop.trim().toLowerCase());
+
 const recordProblems = (
   id: string,
   record: TurnaroundRecord | undefined,
-  propsRow: string
+  propsRow: string,
+  subjectRow: string
 ): readonly Problem[] => {
   if (record?.id !== id) {
     return [
@@ -396,10 +403,13 @@ const recordProblems = (
   const { status, by, date } = record.approval;
   const row = propsRow.toLowerCase();
   const unknown = [
-    ...record.props,
-    ...record.propSheets.map(({ item }) => item),
-    ...(record.mount ? [record.mount.item] : []),
-  ].filter((prop) => !row.includes(prop.trim().toLowerCase()));
+    ...[...record.props, ...record.propSheets.map(({ item }) => item)].filter(
+      notIn(row)
+    ),
+    ...(record.mount ? [record.mount.item] : []).filter(
+      notIn(`${row} ${subjectRow.toLowerCase()}`)
+    ),
+  ];
   return [
     ...(status === "approved" && by !== "" && date !== ""
       ? []
@@ -540,6 +550,7 @@ export const admissionOf = ({
   mount,
   painting,
   propsRow,
+  subjectRow,
   maxOffPalette,
   maxPropOffPalette,
 }: {
@@ -555,6 +566,8 @@ export const admissionOf = ({
   readonly mount: ReadonlyMap<View, LoadedView>;
   readonly painting: Raster;
   readonly propsRow: string;
+  /** The Subject row of the card. Only a mount can come from it. */
+  readonly subjectRow: string;
   /** The palette limit of a unit whose card painting has a strong colored light. */
   readonly maxOffPalette?: number | undefined;
   /** The palette limit of its Prop Sheets, if it is not the limit of the views. */
@@ -576,7 +589,7 @@ export const admissionOf = ({
   });
   const problems = [
     ...images.problems,
-    ...recordProblems(id, record, propsRow),
+    ...recordProblems(id, record, propsRow, subjectRow),
   ];
   return {
     id,
@@ -671,6 +684,7 @@ const admit = async (unit: TurnaroundUnit): Promise<Admission> => {
     mount,
     painting: painting.image,
     propsRow: propsRowOf(unit),
+    subjectRow: subjectRowOf(unit),
     maxOffPalette: limit?.max,
     maxPropOffPalette: limit?.propMax,
   });

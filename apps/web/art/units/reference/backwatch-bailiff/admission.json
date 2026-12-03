@@ -1,0 +1,52 @@
+{
+  "id": "backwatch-bailiff",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.971,
+      "offPalette": 0.047,
+      "fill": 0.94
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.035,
+      "fill": 0.96
+    },
+    "side": {
+      "backgroundEdge": 0.975,
+      "offPalette": 0.041,
+      "fill": 0.945
+    },
+    "back": {
+      "backgroundEdge": 0.968,
+      "offPalette": 0.045,
+      "fill": 0.945
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.06,
+      "fill": 0.795
+    },
+    "hooked polearm front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.076,
+      "fill": 0.81
+    },
+    "hooked polearm side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.034,
+      "fill": 0.785
+    },
+    "hooked polearm back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.042,
+      "fill": 0.815
+    }
+  }
+}

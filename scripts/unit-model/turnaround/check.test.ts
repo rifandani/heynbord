@@ -132,10 +132,12 @@ const admit = (
     readonly mounted?: boolean;
     readonly mount?: ReadonlyMap<View, LoadedView>;
     readonly maxOffPalette?: number;
+    readonly subjectRow?: string;
   } = {}
 ) =>
   admissionOf({
     maxOffPalette: files.maxOffPalette,
+    subjectRow: files.subjectRow ?? "",
     id: "crag-rhino",
     record,
     views,
@@ -442,6 +444,30 @@ describe("the reference admission gate", () => {
 
     expect(codesOf(result)).toEqual(["props"]);
     expect(result.problems[0]?.detail).toContain("flying carpet");
+  });
+
+  test("passes a mount that the Subject row names and the Props row does not", () => {
+    const result = admit(
+      { ...mounted, mount: { ...warCart, item: "spectral marsh pony" } },
+      viewsWith(),
+      {
+        mounted: true,
+        mount: viewsWith(),
+        subjectRow: "A nervous rhino on a spectral marsh pony.",
+      }
+    );
+
+    expect(codesOf(result)).toEqual([]);
+  });
+
+  test("does not take a prop from the Subject row", () => {
+    const result = admit(
+      { ...good, props: ["spectral marsh pony"] },
+      viewsWith(),
+      { subjectRow: "A nervous rhino on a spectral marsh pony." }
+    );
+
+    expect(codesOf(result)).toEqual(["props"]);
   });
 
   test("does not ask a unit with no mount for a mount Turnaround", () => {

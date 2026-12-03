@@ -1,0 +1,31 @@
+{
+  "id": "pale-galloper",
+  "source": "apps/web/public/creature/undead/pale-galloper.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["frosted saddle", "empty scroll tube", "rusted cap"],
+  "propSheets": [],
+  "mount": {
+    "item": "spectral marsh pony",
+    "scale": "The pony is about one and a third times as tall as he is at the top of its head. A thin, long-legged pony of pale blue ice light, with a frosted mane and tail, glowing pale blue eyes, a rusted bridle and reins, and the frosted brown saddle with a wheel-shaped iron buckle.",
+    "views": {
+      "front": "mount-front.webp",
+      "three-quarter": "mount-three-quarter.webp",
+      "side": "mount-side.webp",
+      "back": "mount-back.webp",
+      "details": "mount-details.webp"
+    }
+  },
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

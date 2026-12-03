@@ -8,16 +8,32 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": [
-    "bucket helmet",
-    "chipped sword",
-    "round wooden lid",
-    "pale teal neck cloth"
+  "props": ["bucket helmet", "pale teal neck cloth"],
+  "propSheets": [
+    {
+      "item": "chipped sword",
+      "views": {
+        "front": "prop-chipped-sword-front.webp",
+        "side": "prop-chipped-sword-side.webp",
+        "back": "prop-chipped-sword-back.webp"
+      },
+      "scale": "About as long as his arm from the shoulder to the fingertips. A rusted straight sword with a chipped edge, a short iron cross guard and a leather-wrapped grip."
+    },
+    {
+      "item": "round wooden lid",
+      "views": {
+        "front": "prop-round-wooden-lid-front.webp",
+        "side": "prop-round-wooden-lid-side.webp",
+        "back": "prop-round-wooden-lid-back.webp"
+      },
+      "scale": "The diameter is about as long as his thigh and shin together. A round lid of wooden planks used as a shield, with an iron rim, an iron boss in the middle, faded pale teal paint and a grip on the back."
+    }
   ],
+  "cutout": "cutout.webp",
   "approval": {
-    "status": "approved",
-    "by": "rifandani",
-    "date": "2026-11-07",
-    "notes": "Approved all five views and this prop list by a message to the agent. Known differences: the neck cloth is blue, not pale teal, the helmet may not cover one eye socket enough, and he does not look back for an ally."
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
   }
 }

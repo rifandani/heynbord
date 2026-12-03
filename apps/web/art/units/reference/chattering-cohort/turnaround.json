@@ -1,0 +1,30 @@
+{
+  "id": "chattering-cohort",
+  "source": "apps/web/public/creature/undead/chattering-cohort.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["mismatched helmets", "teal cloth"],
+  "propSheets": [
+    {
+      "item": "oversized sword",
+      "views": {
+        "front": "prop-oversized-sword-front.webp",
+        "side": "prop-oversized-sword-side.webp",
+        "back": "prop-oversized-sword-back.webp"
+      },
+      "scale": "About as long as one skeleton is tall. A wide, rusted straight blade with a chipped edge, a short iron cross guard and a long leather-wrapped grip that three hands can hold."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

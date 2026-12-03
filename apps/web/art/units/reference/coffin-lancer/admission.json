@@ -1,0 +1,67 @@
+{
+  "id": "coffin-lancer",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.946,
+      "offPalette": 0.082,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.937,
+      "offPalette": 0.096,
+      "fill": 0.965
+    },
+    "side": {
+      "backgroundEdge": 0.942,
+      "offPalette": 0.091,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.944,
+      "offPalette": 0.08,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.084,
+      "fill": 0.755
+    },
+    "ornate lance front": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.725
+    },
+    "ornate lance side": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.74
+    },
+    "ornate lance back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.74
+    },
+    "coffin front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.039,
+      "fill": 0.755
+    },
+    "coffin side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.047,
+      "fill": 0.75
+    },
+    "coffin back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.039,
+      "fill": 0.755
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ossuary-piper",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.946,
+      "offPalette": 0.015,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.934,
+      "offPalette": 0.022,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.024,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.95,
+      "offPalette": 0.026,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.029,
+      "fill": 0.78
+    },
+    "pipe bundle front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.028,
+      "fill": 0.75
+    },
+    "pipe bundle side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.033,
+      "fill": 0.75
+    },
+    "pipe bundle back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.045,
+      "fill": 0.75
+    }
+  }
+}

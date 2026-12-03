@@ -1,0 +1,62 @@
+{
+  "id": "pale-galloper",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.001,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.949,
+      "offPalette": 0.016,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.001,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.002,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.002,
+      "fill": 0.755
+    },
+    "mount front": {
+      "backgroundEdge": 0.97,
+      "offPalette": 0.022,
+      "fill": 0.97
+    },
+    "mount three-quarter": {
+      "backgroundEdge": 0.968,
+      "offPalette": 0.03,
+      "fill": 0.955
+    },
+    "mount side": {
+      "backgroundEdge": 0.977,
+      "offPalette": 0.018,
+      "fill": 0.935
+    },
+    "mount back": {
+      "backgroundEdge": 0.976,
+      "offPalette": 0.027,
+      "fill": 0.955
+    },
+    "mount details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.028,
+      "fill": 0.7
+    }
+  }
+}

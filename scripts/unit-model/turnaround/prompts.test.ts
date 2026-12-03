@@ -526,6 +526,77 @@ describe("the Turnaround prompts", () => {
     expect(setupPromptOf(spider)).toContain(`Body: ${cardBodyOf(spider)}`);
   });
 
+  test.each([
+    ["backwatch-bailiff", "biped", ["hooked polearm"]],
+    ["bone-rampart", "structure", []],
+    ["chattering-cohort", "biped", ["oversized sword"]],
+    ["coffin-lancer", "biped", ["ornate lance", "coffin"]],
+    ["coffin-lid-skater", "biped", ["coffin lid", "bent-spoon rudder"]],
+    ["grave-bell-tender", "biped", ["large bell"]],
+    ["graveyard-drudge", "biped", ["blunt shovel"]],
+    ["hushbow", "biped", ["bow"]],
+    ["lantern-widow", "biped", ["lantern", "empty tea cup"]],
+    ["ossuary-piper", "biped", ["pipe bundle"]],
+    ["pale-cantor-ysolde", "biped", ["silver hymn book"]],
+    ["pale-galloper", "biped", []],
+    ["rattleknife", "biped", ["chipped dinner knife"]],
+    ["rime-eye-reaper", "biped", ["frosted grave scythe"]],
+    ["sir-odo-last-taxman", "biped", ["quill lance", "ledger shield"]],
+    ["winter-maw", "quadruped", []],
+    ["skeleton", "biped", ["chipped sword", "round wooden lid"]],
+    ["restless-wisp", "flyer", []],
+  ])(
+    "give the Undead %s the pose group %s and a Prop Sheet for each held item",
+    (name, group, items) => {
+      const undead = unit(name);
+      const row = propsRowOf(undead).toLowerCase();
+
+      expect(poseGroupOf(undead)).toBe(group);
+      expect(heldItemsOf(undead).map(({ item }) => item)).toEqual(items);
+      for (const item of items) {
+        expect(row).toContain(item);
+      }
+      expect(
+        promptFileOf(undead).match(/## Prop Sheet: /gu) ?? []
+      ).toHaveLength(items.length);
+    }
+  );
+
+  test("give the coffin lid that the Coffin-Lid Skater rides an upright Prop Sheet, not a mount", () => {
+    const skater = unit("coffin-lid-skater");
+    const [lid] = heldItemsOf(skater);
+
+    expect(propViewsOf(lid ?? { stance: "level" })).toEqual(PROP_VIEWS);
+    expect(mountOf(skater)).toBeUndefined();
+    expect(viewPromptOf(skater, "front")).toContain("T-pose");
+  });
+
+  test("put the Pale Galloper on the ground and give the spectral marsh pony a mount Turnaround", () => {
+    const galloper = unit("pale-galloper");
+
+    expect(mountOf(galloper)?.item).toBe("spectral marsh pony");
+    expect(viewPromptOf(galloper, "front")).toContain("T-pose");
+    expect(promptFileOf(galloper)).toContain(
+      "## Mount Turnaround: spectral marsh pony"
+    );
+  });
+
+  test("stand the three skeletons of the Chattering Cohort apart, each in a T-pose", () => {
+    const cohort = unit("chattering-cohort");
+
+    expect(cardBodyOf(cohort)).toContain("Three");
+    expect(setupPromptOf(cohort)).toContain(`Body: ${cardBodyOf(cohort)}`);
+    expect(viewPromptOf(cohort, "front")).toContain("T-pose");
+  });
+
+  test("tell the prompts that the Restless Wisp floats with no wings and no legs", () => {
+    const wisp = unit("restless-wisp");
+
+    expect(cardBodyOf(wisp)).toContain("no wings");
+    expect(setupPromptOf(wisp)).toContain(`Body: ${cardBodyOf(wisp)}`);
+    expect(setupPromptOf(wisp)).toContain(PROPORTION_RULES.card);
+  });
+
   test("keep the card pose of the Bramble Nest structure, which has no Unit Spec", () => {
     const nest = unit("bramble-nest");
 

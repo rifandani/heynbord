@@ -1,0 +1,30 @@
+{
+  "id": "rime-eye-reaper",
+  "source": "apps/web/public/creature/undead/rime-eye-reaper.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["rusted scale vest", "silver-teal clasp"],
+  "propSheets": [
+    {
+      "item": "frosted grave scythe",
+      "views": {
+        "front": "prop-frosted-grave-scythe-front.webp",
+        "side": "prop-frosted-grave-scythe-side.webp",
+        "back": "prop-frosted-grave-scythe-back.webp"
+      },
+      "scale": "About as tall as she is. A long dark wooden snath with rusted iron bands and two short grips, and a long curved blade covered with frost and hanging icicles."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

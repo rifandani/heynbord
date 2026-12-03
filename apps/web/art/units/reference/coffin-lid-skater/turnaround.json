@@ -1,0 +1,39 @@
+{
+  "id": "coffin-lid-skater",
+  "source": "apps/web/public/creature/undead/coffin-lid-skater.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["long scarf"],
+  "propSheets": [
+    {
+      "item": "coffin lid",
+      "views": {
+        "front": "prop-coffin-lid-front.webp",
+        "side": "prop-coffin-lid-side.webp",
+        "back": "prop-coffin-lid-back.webp"
+      },
+      "scale": "About as long as he is tall. A flat, six-sided wooden coffin lid of planks, with iron corner plates. He stands on it. On its Prop Sheet it stands on its narrow end: the front view shows its top face, the side view its thin edge and the back view its plain underside."
+    },
+    {
+      "item": "bent-spoon rudder",
+      "views": {
+        "front": "prop-bent-spoon-rudder-front.webp",
+        "side": "prop-bent-spoon-rudder-side.webp",
+        "back": "prop-bent-spoon-rudder-back.webp"
+      },
+      "scale": "About as long as his arm. A big old iron spoon with a bent handle, scratched and dull."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}
