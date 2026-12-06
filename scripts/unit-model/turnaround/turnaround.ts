@@ -476,9 +476,17 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
     ],
   ],
   [
-    // The war banner is tied to his back, so it stays on the figure.
+    // The war banner is tied to his back, but the maintainer wants no banner
+    // in the body views, so it gets its own Prop Sheet. The leather straps stay.
     "howling-charger",
     [
+      {
+        item: "orc war banner",
+        scale:
+          "The pole is about one and a half times his height. A red hide banner with a dark painted war mark hangs from a crossbar near the top of the pole, and a horned skull is on the top of the pole.",
+        detail:
+          "Show the banner only, with no figure and no straps. The pole is straight and upright.",
+      },
       {
         item: "spiked round shield",
         scale:

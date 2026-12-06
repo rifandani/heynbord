@@ -8,12 +8,17 @@
     "back": "back.webp",
     "details": "details.webp"
   },
-  "props": [
-    "orc war banner tied to his back",
-    "leather straps",
-    "iron caps on his tusks"
-  ],
+  "props": ["leather straps", "iron caps on his tusks"],
   "propSheets": [
+    {
+      "item": "orc war banner",
+      "views": {
+        "front": "prop-orc-war-banner-front.webp",
+        "side": "prop-orc-war-banner-side.webp",
+        "back": "prop-orc-war-banner-back.webp"
+      },
+      "scale": "The pole is about one and a half times his height. A red hide banner with a dark painted war mark hangs from a crossbar near the top of the pole, and a horned skull is on the top of the pole."
+    },
     {
       "item": "spiked round shield",
       "views": {

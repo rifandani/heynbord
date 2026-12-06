@@ -388,7 +388,7 @@ describe("the Turnaround prompts", () => {
     ["badland-runt", ["short bone knife"]],
     ["scrap-raider", ["cleaver", "sack"]],
     ["ember-shaman", ["large wooden ladle"]],
-    ["howling-charger", ["spiked round shield"]],
+    ["howling-charger", ["orc war banner", "spiked round shield"]],
     ["skyreaver", ["glider wings", "long snatching hook"]],
     ["pack-stalker", ["hooked hand axe"]],
     ["tusk-brute", ["big wooden club"]],
