@@ -1,0 +1,30 @@
+{
+  "id": "pale-cantor-ysolde",
+  "source": "apps/web/public/creature/undead/pale-cantor-ysolde.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["tattered teal stole"],
+  "propSheets": [
+    {
+      "item": "silver hymn book",
+      "views": {
+        "front": "prop-silver-hymn-book-front.webp",
+        "side": "prop-silver-hymn-book-side.webp",
+        "back": "prop-silver-hymn-book-back.webp"
+      },
+      "scale": "About as tall as her forearm. A thick book with a silver filigree cover, a small amber stone on the clasp and cream pages. It is open."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

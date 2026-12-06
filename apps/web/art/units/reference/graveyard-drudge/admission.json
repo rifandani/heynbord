@@ -1,0 +1,52 @@
+{
+  "id": "graveyard-drudge",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.005,
+      "fill": 0.945
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.011,
+      "fill": 0.96
+    },
+    "side": {
+      "backgroundEdge": 0.963,
+      "offPalette": 0.004,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.014,
+      "fill": 0.95
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.041,
+      "fill": 0.74
+    },
+    "blunt shovel front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.067,
+      "fill": 0.83
+    },
+    "blunt shovel side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.112,
+      "fill": 0.83
+    },
+    "blunt shovel back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.091,
+      "fill": 0.83
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "graveyard-drudge",
+  "source": "apps/web/public/creature/undead/graveyard-drudge.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["rope belt", "rusted shoulder plate"],
+  "propSheets": [
+    {
+      "item": "blunt shovel",
+      "views": {
+        "front": "prop-blunt-shovel-front.webp",
+        "side": "prop-blunt-shovel-side.webp",
+        "back": "prop-blunt-shovel-back.webp"
+      },
+      "scale": "About as tall as his chest. A long straight wooden handle and a rusted, blunt iron spade blade."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

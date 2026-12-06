@@ -1,0 +1,30 @@
+{
+  "id": "rattleknife",
+  "source": "apps/web/public/creature/undead/rattleknife.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["empty purse", "worn hood"],
+  "propSheets": [
+    {
+      "item": "chipped dinner knife",
+      "views": {
+        "front": "prop-chipped-dinner-knife-front.webp",
+        "side": "prop-chipped-dinner-knife-side.webp",
+        "back": "prop-chipped-dinner-knife-back.webp"
+      },
+      "scale": "About as long as his forearm. A big old dinner knife with a rusted, chipped steel blade, a rounded tip and a dark wooden handle with brass rivets."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

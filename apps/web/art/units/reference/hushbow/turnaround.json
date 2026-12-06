@@ -1,0 +1,30 @@
+{
+  "id": "hushbow",
+  "source": "apps/web/public/creature/undead/hushbow.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["bone-filled quiver"],
+  "propSheets": [
+    {
+      "item": "bow",
+      "views": {
+        "front": "prop-bow-front.webp",
+        "side": "prop-bow-side.webp",
+        "back": "prop-bow-back.webp"
+      },
+      "scale": "About as tall as its chest to its feet. A short recurve bow of dark wood with cloth wraps along both limbs and small brass bells tied near each tip."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

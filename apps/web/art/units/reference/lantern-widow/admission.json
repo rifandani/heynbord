@@ -1,0 +1,67 @@
+{
+  "id": "lantern-widow",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.914,
+      "offPalette": 0.021,
+      "fill": 0.975
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.023,
+      "fill": 0.945
+    },
+    "side": {
+      "backgroundEdge": 0.942,
+      "offPalette": 0.013,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.906,
+      "offPalette": 0.022,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.032,
+      "fill": 0.76
+    },
+    "lantern front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.089,
+      "fill": 0.755
+    },
+    "lantern side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.085,
+      "fill": 0.755
+    },
+    "lantern back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.065,
+      "fill": 0.755
+    },
+    "empty tea cup front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.08,
+      "fill": 0.74
+    },
+    "empty tea cup side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.097,
+      "fill": 0.74
+    },
+    "empty tea cup back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.083,
+      "fill": 0.74
+    }
+  }
+}

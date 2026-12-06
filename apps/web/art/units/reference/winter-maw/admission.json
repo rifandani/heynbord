@@ -1,0 +1,37 @@
+{
+  "id": "winter-maw",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.976,
+      "offPalette": 0.049,
+      "fill": 0.945
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.983,
+      "offPalette": 0.047,
+      "fill": 0.93
+    },
+    "side": {
+      "backgroundEdge": 0.995,
+      "offPalette": 0.055,
+      "fill": 0.93
+    },
+    "back": {
+      "backgroundEdge": 0.99,
+      "offPalette": 0.052,
+      "fill": 0.925
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.046,
+      "fill": 0.725
+    }
+  }
+}
