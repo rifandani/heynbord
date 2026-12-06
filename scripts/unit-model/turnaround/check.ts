@@ -382,15 +382,23 @@ const cutoutFileProblemsOf = (cutout: CutoutFile | undefined): Problem[] => {
   ].map((problem) => ({ view: "cutout", ...problem }));
 };
 
-/** True when a row of the card does not name the prop, with no regard to capital letters. */
-const notIn = (text: string) => (prop: string) =>
-  !text.includes(prop.trim().toLowerCase());
+/** True when no row of the card names the prop, with no regard to capital letters. */
+const notIn =
+  (...rows: readonly string[]) =>
+  (prop: string) =>
+    !rows.some((row) => row.toLowerCase().includes(prop.trim().toLowerCase()));
+
+/** The rows of the card that can name a prop or a mount. */
+interface CardRows {
+  readonly propsRow: string;
+  /** Only a mount can come from the Subject row. */
+  readonly subjectRow: string;
+}
 
 const recordProblems = (
   id: string,
   record: TurnaroundRecord | undefined,
-  propsRow: string,
-  subjectRow: string
+  { propsRow, subjectRow }: CardRows
 ): readonly Problem[] => {
   if (record?.id !== id) {
     return [
@@ -401,13 +409,12 @@ const recordProblems = (
     ];
   }
   const { status, by, date } = record.approval;
-  const row = propsRow.toLowerCase();
   const unknown = [
     ...[...record.props, ...record.propSheets.map(({ item }) => item)].filter(
-      notIn(row)
+      notIn(propsRow)
     ),
     ...(record.mount ? [record.mount.item] : []).filter(
-      notIn(`${row} ${subjectRow.toLowerCase()}`)
+      notIn(propsRow, subjectRow)
     ),
   ];
   return [
@@ -589,7 +596,7 @@ export const admissionOf = ({
   });
   const problems = [
     ...images.problems,
-    ...recordProblems(id, record, propsRow, subjectRow),
+    ...recordProblems(id, record, { propsRow, subjectRow }),
   ];
   return {
     id,

@@ -460,6 +460,20 @@ describe("the reference admission gate", () => {
     expect(codesOf(result)).toEqual([]);
   });
 
+  test("fails on a mount whose words run from the end of the Props row into the Subject row", () => {
+    const result = admit(
+      { ...mounted, mount: { ...warCart, item: "war cart. a nervous" } },
+      viewsWith(),
+      {
+        mounted: true,
+        mount: viewsWith(),
+        subjectRow: "A nervous rhino on a spectral marsh pony.",
+      }
+    );
+
+    expect(codesOf(result)).toEqual(["props"]);
+  });
+
   test("does not take a prop from the Subject row", () => {
     const result = admit(
       { ...good, props: ["spectral marsh pony"] },

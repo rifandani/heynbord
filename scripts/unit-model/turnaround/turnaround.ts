@@ -55,9 +55,12 @@ const STANCE_VIEWS: Readonly<Record<PropStance, readonly PropView[]>> = {
   level: ["side", "top", "front"],
 };
 
-/** An item that the card painting shows in a hand. The Turnaround leaves it out. */
+/**
+ * An item that the card painting shows in a hand, or a stiff board that the
+ * unit stands on (the lid of Coffin-Lid Skater). The Turnaround leaves it out.
+ */
 export interface HeldItem {
-  /** The words of the Props row of the card. */
+  /** The words of the Props row of the card. A mount can use the words of the Subject row. */
   readonly item: string;
   /** The size of the item against the character, for a later 3D build. */
   readonly scale: string;
@@ -825,7 +828,9 @@ const HELD_ITEMS = new Map<string, readonly HeldItem[]>([
       {
         item: "coffin lid",
         scale:
-          "About as long as he is tall. A flat, six-sided wooden coffin lid of planks, with iron corner plates. He stands on it. On its Prop Sheet it stands on its narrow end: the front view shows its top face, the side view its thin edge and the back view its plain underside.",
+          "About as long as he is tall. A flat, six-sided wooden coffin lid of planks, with iron corner plates. He stands on it.",
+        detail:
+          "On its Prop Sheet the lid stands on its narrow end: the front view shows its top face, the side view its thin edge and the back view its plain underside.",
       },
       {
         item: "bent-spoon rudder",
@@ -1165,7 +1170,7 @@ export interface PropSheet {
 
 /** The Turnaround of the mount of a mounted unit, in the same folder as the record. */
 export interface MountTurnaround {
-  /** The words of the Props row of the card. */
+  /** The words of the Props row of the card, or of its Subject row. */
   readonly item: string;
   readonly views: Readonly<Record<View, string>>;
   readonly scale: string;
@@ -1229,13 +1234,17 @@ export const unitsOf = (): readonly TurnaroundUnit[] => {
 export const sourceOf = (unit: TurnaroundUnit): string =>
   `apps/web/public/creature/${unit.folder}/${unit.name}.webp`;
 
+/** The text of one row of the brief of a card, or "" if the card has no such row. */
+const briefRowOf = (unit: TurnaroundUnit, field: string): string =>
+  unit.concept.brief.find(([name]) => name === field)?.[1] ?? "";
+
 /** The text of the Props row of a card. */
 export const propsRowOf = (unit: TurnaroundUnit): string =>
-  unit.concept.brief.find(([field]) => field === "Props")?.[1] ?? "";
+  briefRowOf(unit, "Props");
 
 /** The text of the Subject row of a card. It can name the mount of the unit. */
 export const subjectRowOf = (unit: TurnaroundUnit): string =>
-  unit.concept.brief.find(([field]) => field === "Subject")?.[1] ?? "";
+  briefRowOf(unit, "Subject");
 
 /** The held items of a unit, in the order of the prompt file. */
 export const heldItemsOf = (unit: TurnaroundUnit): readonly HeldItem[] =>
