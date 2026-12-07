@@ -66,17 +66,6 @@ const PROP_FRAME =
 const BACKGROUND =
   "A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.";
 
-/** The ADR-0023 Turnaround of a Boss. A Boss with no entry has no Turnaround prompts. */
-const requireTurnaround = (boss: BossConcept): BossTurnaround => {
-  const turnaround = turnaroundOf(boss);
-  if (!turnaround) {
-    throw new Error(
-      `${boss.name}: add the Boss to BOSS_TURNAROUNDS before its Turnaround`
-    );
-  }
-  return turnaround;
-};
-
 /** The held items are not on the figure. Each one has its own Prop Sheet. */
 const heldItemsNoteOf = ({ heldItems }: BossTurnaround): string =>
   heldItems.length > 0
@@ -115,7 +104,7 @@ const viewBriefOf = (turnaround: BossTurnaround, view: View): string => {
 
 /** One Turnaround view of a Boss under ADR-0023. */
 export const turnaroundPromptOf = (boss: BossConcept, view: View): string => {
-  const turnaround = requireTurnaround(boss);
+  const turnaround = turnaroundOf(boss);
   return [
     view === "details"
       ? "Paint one square detail sheet, with separate close-ups of the attached fantasy character. Use at most six clear panels."
@@ -165,7 +154,7 @@ const MOUNT_CAMERAS: Readonly<Record<View, string>> = {
 
 /** One view of the mount Turnaround of a mounted Boss (ADR-0023). */
 export const mountPromptOf = (boss: BossConcept, view: View): string => {
-  const { mount } = requireTurnaround(boss);
+  const { mount } = turnaroundOf(boss);
   if (!mount) {
     throw new Error(`${boss.name}: no mount in BOSS_TURNAROUNDS`);
   }
@@ -190,14 +179,6 @@ export const cutoutPromptOf = (boss: BossConcept): string =>
 
 const turnaroundSectionsOf = (boss: BossConcept): readonly string[] => {
   const turnaround = turnaroundOf(boss);
-  if (!turnaround) {
-    return [
-      "## Turnaround",
-      "",
-      "This Boss keeps its portrait Turnaround. Its ADR-0023 Turnaround waits for its entry in `BOSS_TURNAROUNDS` of `scripts/boss-art/concepts.ts`.",
-      "",
-    ];
-  }
   return [
     ...VIEWS.flatMap((view) => [
       `## ${view} → ${view}.png`,

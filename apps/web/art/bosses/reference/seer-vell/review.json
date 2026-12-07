@@ -1,0 +1,262 @@
+{
+  "bossId": "seerVell",
+  "name": "Seer Vell",
+  "role": "Dungeon Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/public/dungeons/stop-2.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/elf.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.png",
+      "sha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "export": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.webp",
+      "exportSha256": "f0704447fffc3c6cb62266a04a65e4303e80f2c1033b5e37c7cfc4bc9dc8816c",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.prompt.txt",
+      "promptSha256": "b8934e0e9b2ddbd2bf6bf11e67292e3a697fdf0168c4bbf7a138528ecd579208",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/cutout-a9fe1505be55.png",
+      "sha256": "a9fe1505be55aa1d75a20031c2e69118785f5348df9a677ec277c57ea56c656e",
+      "export": "apps/web/art/bosses/reference/seer-vell/cutout-a9fe1505be55.webp",
+      "exportSha256": "4416c360041c979e6aef190ace1fea48ee5e2422d7bbfc7247aef2bd6ab7514e",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/cutout-a9fe1505be55.prompt.txt",
+      "promptSha256": "113dfb206b3a3170f5a45596b2b55578a48f9a109f4aad1dc1bb5b4d8929f5b3",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "handChanges": {
+        "date": "2026-12-07",
+        "by": "orchestrator (Claude)",
+        "change": "Opaque groups of the flat background grey (204 to 224, neutral, 200 px or more at 2048) that were caught between hair locks, fur tufts or branches were set to transparent, with a half-alpha ring of 1 px, in the raw PNG and in the 2048 x 2048 WebP (lossless again). The RGB is unchanged.",
+        "reason": "The matte of the child left closed background gaps opaque. The orchestrator found them on a dark background."
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "a9fe1505be55aa1d75a20031c2e69118785f5348df9a677ec277c57ea56c656e",
+        "method": "Viewed the cutout on a dark background at 100% and measured opaque background-grey groups before and after the change.",
+        "notes": "The front view figure on genuine alpha, with no opaque background gap left.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/front-83db48c6ff00.png",
+      "sha256": "83db48c6ff00cbee84c6309229c7d0fbcd7fe7258ea706ec8e171e5e82f5b205",
+      "export": "apps/web/art/bosses/reference/seer-vell/front-83db48c6ff00.webp",
+      "exportSha256": "042517116dec6fb33c876f27d02bac32cd12ef912354241a87c91487bc449bd3",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/front-83db48c6ff00.prompt.txt",
+      "promptSha256": "3843ac162d69240080af0d14ca65f26246510692fa7ddc059f8cce50844310c1",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "83db48c6ff00cbee84c6309229c7d0fbcd7fe7258ea706ec8e171e5e82f5b205",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/three-quarter-f7917ce78041.png",
+      "sha256": "f7917ce780416a9534074a235bf84ef3eb4bf7f66b6daf3e1048e708cf76bfd1",
+      "export": "apps/web/art/bosses/reference/seer-vell/three-quarter-f7917ce78041.webp",
+      "exportSha256": "4437905bc7b7e55664ce32ceee5a0c047314dd184fb12af897fe28ddfa987aaa",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/three-quarter-f7917ce78041.prompt.txt",
+      "promptSha256": "faeda536afd6c4db92b87d12ae5cf1bf64cb66adb4c87e8fde81faf9b8544088",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "f7917ce780416a9534074a235bf84ef3eb4bf7f66b6daf3e1048e708cf76bfd1",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/side-2ae7420cf43b.png",
+      "sha256": "2ae7420cf43bf705e80c0f46da17c1da200b1c272da8d36d4f029cb92cd35536",
+      "export": "apps/web/art/bosses/reference/seer-vell/side-2ae7420cf43b.webp",
+      "exportSha256": "411277f4c3033bf60f2748e144958baf7273e11159fe6b8b576cecaa7535e57b",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/side-2ae7420cf43b.prompt.txt",
+      "promptSha256": "b6367782c83915b66e1e2cc6c0e55271f327ef40c532ca8e8474f6b8d1c4f6f2",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "2ae7420cf43bf705e80c0f46da17c1da200b1c272da8d36d4f029cb92cd35536",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/back-5e80625603eb.png",
+      "sha256": "5e80625603ebe7279fccc7725fe310d83bd04db558d0b7da7b8030913b207b77",
+      "export": "apps/web/art/bosses/reference/seer-vell/back-5e80625603eb.webp",
+      "exportSha256": "f4707f0f169e361b8a85b9d99a8230550d5bcfb10968bbf54da2a8098c370b15",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/back-5e80625603eb.prompt.txt",
+      "promptSha256": "badfd536a9ab925ae9d15f2ebb3514322ae88f6a04109b1932225674a3872260",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "5e80625603ebe7279fccc7725fe310d83bd04db558d0b7da7b8030913b207b77",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/details-6d3bf99d1b35.png",
+      "sha256": "6d3bf99d1b35fd631dab1120e818af201d7dbfff4840148b1774b86ce42c254d",
+      "export": "apps/web/art/bosses/reference/seer-vell/details-6d3bf99d1b35.webp",
+      "exportSha256": "4699f8b662f8b9a4d05a839f37e9cbcf9dd28798bbbfc275ac604c391362aeaf",
+      "width": 1454,
+      "height": 1454,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/details-6d3bf99d1b35.prompt.txt",
+      "promptSha256": "295c01c1e689db410ac23f836a4ad8a0b8099907cdac92a7a48222e938efdf55",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "6d3bf99d1b35fd631dab1120e818af201d7dbfff4840148b1774b86ce42c254d",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-ice-crystal-staff-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-front-1bcce7a96696.png",
+      "sha256": "1bcce7a96696cf19a2849f557f530f26c8231c038d275409b0b926f280aee3b3",
+      "export": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-front-1bcce7a96696.webp",
+      "exportSha256": "1198fc642bf0c9f8f003ba4792df1cc8e8bd40dc5d15ac3770fa233b16b8ca15",
+      "width": 1454,
+      "height": 1454,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-front-1bcce7a96696.prompt.txt",
+      "promptSha256": "f4531e01cbb239180cba0fb804838fbda48b0448af40f936f7f16cb58499195f",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "1bcce7a96696cf19a2849f557f530f26c8231c038d275409b0b926f280aee3b3",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-ice-crystal-staff-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-side-aa6f3a005795.png",
+      "sha256": "aa6f3a0057951f66d4a29e72bcee7348abdd0c23ab552ac7870f4dffd1714951",
+      "export": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-side-aa6f3a005795.webp",
+      "exportSha256": "8e91cdff90ddb10f36e91329dcd2c32abfa66acb444db049b4670b97ce0fba3a",
+      "width": 1454,
+      "height": 1454,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-side-aa6f3a005795.prompt.txt",
+      "promptSha256": "0da10e09049924302200b37373e154532c63e392f736a845acbae15c638bf5f0",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "aa6f3a0057951f66d4a29e72bcee7348abdd0c23ab552ac7870f4dffd1714951",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-ice-crystal-staff-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-back-adbfd205567c.png",
+      "sha256": "adbfd205567c7217276d81be0e30519462add8f678c9af3c04affabf137c4788",
+      "export": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-back-adbfd205567c.webp",
+      "exportSha256": "abc79d1e53b9c2b8db165748c070c384deefda99bc76cd35cc575eb34c466be3",
+      "width": 1454,
+      "height": 1454,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-back-adbfd205567c.prompt.txt",
+      "promptSha256": "0a610b9870730b9fa142d1d65abc75e29760154cec6557686766c48377d50997",
+      "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "adbfd205567c7217276d81be0e30519462add8f678c9af3c04affabf137c4788",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with the fingers together and a clear thumb. 7.5 heads tall. The silver-blonde braids, the circlet with the blue gem, the white fur mantle, the ice-blue and white robes with snowflake embroidery, the silver chest straps, the pouches on her right hip, the silver vambraces and the fur-topped boots agree in all views and with the Boss Illustration. The yeti cub is left out, as the brief says. The ice-crystal staff Prop Sheet shows one staff in 3 views. Known differences: the staff has a global correction that lowers its saturation; the glow flecks of the illustration are left out.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "ice-crystal staff",
+      "stance": "upright",
+      "scale": "From the foot to the top of the crystal, it is about one and one fifth of her height. The shaft fits one hand.",
+      "views": {
+        "front": "prop-ice-crystal-staff-front",
+        "side": "prop-ice-crystal-staff-side",
+        "back": "prop-ice-crystal-staff-back"
+      }
+    }
+  ]
+}

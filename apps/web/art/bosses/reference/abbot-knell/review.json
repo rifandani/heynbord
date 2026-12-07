@@ -1,0 +1,262 @@
+{
+  "bossId": "abbotKnell",
+  "name": "Abbot Knell",
+  "role": "Dungeon Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/public/dungeons/stop-2.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/undead.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.png",
+      "sha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "export": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.webp",
+      "exportSha256": "4c4c64235077c9d041815dde702088579f61fd6714927aa1be9ee159a1e17d03",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.prompt.txt",
+      "promptSha256": "6befcd2badee488281534300bd4536f9f0da03b11b2ee0c8eb571e916b4a44ca",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/cutout-d74846c4c34e.png",
+      "sha256": "d74846c4c34e6001463018d1aad1ff45178e32652ee62a6703bf5d821eb174f9",
+      "export": "apps/web/art/bosses/reference/abbot-knell/cutout-d74846c4c34e.webp",
+      "exportSha256": "4f5325510e93b55ab6e7ea73737eb821bcd678300b8ec5707187547e9ff79117",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/cutout-d74846c4c34e.prompt.txt",
+      "promptSha256": "4d75ac0861129e261ad7804995fb0ec8bb6444661453cb9a38a83fd22c5f258b",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "d74846c4c34e6001463018d1aad1ff45178e32652ee62a6703bf5d821eb174f9",
+        "method": "Viewed the cutout on a dark background at 100% and measured opaque background-grey groups before and after the change.",
+        "notes": "The front view figure on genuine alpha, with no opaque background gap left.",
+        "humanApproval": "pending"
+      },
+      "handChanges": {
+        "date": "2026-12-07",
+        "by": "orchestrator (Claude)",
+        "change": "Opaque groups of the flat background grey (204 to 224, neutral, 200 px or more at 2048) that were caught between hair locks, fur tufts or branches were set to transparent, with a half-alpha ring of 1 px, in the raw PNG and in the 2048 x 2048 WebP (lossless again). The RGB is unchanged.",
+        "reason": "The matte of the child left closed background gaps opaque. The orchestrator found them on a dark background."
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/front-9ed9f4594b86.png",
+      "sha256": "9ed9f4594b86323bde1f2797b1f15e21a37948c1341af405f223fa01e989ccb6",
+      "export": "apps/web/art/bosses/reference/abbot-knell/front-9ed9f4594b86.webp",
+      "exportSha256": "dbcc7137f29d6a31d1f8be079014e5d9ba4aa065922936d23dc9b3de9c04094b",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/front-9ed9f4594b86.prompt.txt",
+      "promptSha256": "dc657b236369e8f8d0c058f85b1f324762e877e271f318b2fafd82b0dfab872e",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "9ed9f4594b86323bde1f2797b1f15e21a37948c1341af405f223fa01e989ccb6",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/three-quarter-29c1d1add6cb.png",
+      "sha256": "29c1d1add6cb9e5c274bdab28b005a617de37cc6c78716b0aca3d42748122c79",
+      "export": "apps/web/art/bosses/reference/abbot-knell/three-quarter-29c1d1add6cb.webp",
+      "exportSha256": "b1bbb90b6b3e428afcaf5baa243be3f5e8616090220770d34c3da55e66a7a39a",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/three-quarter-29c1d1add6cb.prompt.txt",
+      "promptSha256": "c39145c35cbcf087ccee67acd93ae792629beb731e541fa301259705ea2abd59",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "29c1d1add6cb9e5c274bdab28b005a617de37cc6c78716b0aca3d42748122c79",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/side-96802305d1cb.png",
+      "sha256": "96802305d1cb42b6413d5232451908bdef57852cb7539198d2ef937227af6514",
+      "export": "apps/web/art/bosses/reference/abbot-knell/side-96802305d1cb.webp",
+      "exportSha256": "a2c0b30ae436d4da3cd454a8ea1bb5153268a1b85425f386b58e82dd2d3fce95",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/side-96802305d1cb.prompt.txt",
+      "promptSha256": "d04aba43f736289d1aab7ccffa64ca7b31cc807c1cad9546f1d43ece2fde2262",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "96802305d1cb42b6413d5232451908bdef57852cb7539198d2ef937227af6514",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/back-2edc63914b28.png",
+      "sha256": "2edc63914b2871abf5f2e594f5d4a426d31cd8e6284066500e366205e22517e7",
+      "export": "apps/web/art/bosses/reference/abbot-knell/back-2edc63914b28.webp",
+      "exportSha256": "0a8ced18f9b75cff062f2ec6c6b4976182a64948e5e5f12d63fbefbe669e38bf",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/back-2edc63914b28.prompt.txt",
+      "promptSha256": "363cc1823c351d3ededc49f9a32d095890b16f47cd51551d4f6d04204f228950",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "2edc63914b2871abf5f2e594f5d4a426d31cd8e6284066500e366205e22517e7",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/details-41ff066ee520.png",
+      "sha256": "41ff066ee520c36109d57bbab56a8fc5bca1055ae3011f69041c92d00fc93490",
+      "export": "apps/web/art/bosses/reference/abbot-knell/details-41ff066ee520.webp",
+      "exportSha256": "c30a5fdd10fe577ec08bec6a0cd944e125aa2e7f93913d6a3ccb87651b515f0c",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/details-41ff066ee520.prompt.txt",
+      "promptSha256": "ea5e62d79bffd72a15b742eb051fe5f37f7e947609a46017b8886a665bbec6f0",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "41ff066ee520c36109d57bbab56a8fc5bca1055ae3011f69041c92d00fc93490",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-bronze-hand-bell-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-front-1dbf467b7d99.png",
+      "sha256": "1dbf467b7d992cf1cd21dbc491357604006dbede83d28cb71cfac6816fc2c832",
+      "export": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-front-1dbf467b7d99.webp",
+      "exportSha256": "346b6dee679269a10b00fc5ae47de950e86bdcb1cd861d6c0ce5132839b7f1dc",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-front-1dbf467b7d99.prompt.txt",
+      "promptSha256": "b86163b0175010b8bebcd21c448e265b1ae0648ba06bc80583bfc93b9318b83e",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "1dbf467b7d992cf1cd21dbc491357604006dbede83d28cb71cfac6816fc2c832",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-bronze-hand-bell-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-side-49150bed58a8.png",
+      "sha256": "49150bed58a87188d24452d551a4b306fbdeb418299ed1f6bab16742e6fa226b",
+      "export": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-side-49150bed58a8.webp",
+      "exportSha256": "e7f2c52b0f7c992fc5b40ccf970b5b30acef6642f0413a52ef061ed68f18b4dd",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-side-49150bed58a8.prompt.txt",
+      "promptSha256": "1cde027122b7146610dac4218ce2075193fe97b5c3ba88b070869cfed874edf8",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "49150bed58a87188d24452d551a4b306fbdeb418299ed1f6bab16742e6fa226b",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-bronze-hand-bell-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-back-1a24be161d43.png",
+      "sha256": "1a24be161d43d7f6393cc79fe5896272001f89b6b0c629aaaecf6e8f0ff0a074",
+      "export": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-back-1a24be161d43.webp",
+      "exportSha256": "2719f446d334fdf923910653d54dc8bd8a8fe0a21455127b12d4f722f68413c7",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-back-1a24be161d43.prompt.txt",
+      "promptSha256": "3b2c3807aa3a1bd373853691259d0969f69be0f3b5f82026b5d8a172547f719d",
+      "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "1a24be161d43d7f6393cc79fe5896272001f89b6b0c629aaaecf6e8f0ff0a074",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb. The smiling skull face with long white hair and beard, the pale-teal and gold mitre, the pale-teal hooded robe with gold fleur-de-lis, the cream outer robe with cross cut-outs, the white fur, the medallion collar, the double belt with the pouch on his right hip and the small censer agree in all views and with the Boss Illustration. The bronze hand bell Prop Sheet copies the bell of the illustration: crown knob, fleur-de-lis, the mouth down and the turned handle out of the mouth with a bronze ball. A round bell looks almost the same from each side. Known differences: fine embroidery and wood grain differ from the illustration.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "bronze hand bell",
+      "stance": "upright",
+      "scale": "From the end of the handle to the top of the crown knob, it is about as long as his forearm and hand. The mouth of the bell is about as wide as his head.",
+      "views": {
+        "front": "prop-bronze-hand-bell-front",
+        "side": "prop-bronze-hand-bell-side",
+        "back": "prop-bronze-hand-bell-back"
+      }
+    }
+  ]
+}

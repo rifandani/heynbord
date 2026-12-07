@@ -11,13 +11,7 @@ import path from "node:path";
 import sharp from "sharp";
 
 import { writeImageGrid } from "../art-helpers.ts";
-import {
-  assetKeysOf,
-  readBosses,
-  REFERENCE_DIR,
-  ROOT,
-  turnaroundOf,
-} from "./concepts.ts";
+import { assetKeysOf, readBosses, REFERENCE_DIR, ROOT } from "./concepts.ts";
 
 interface FaceCrop {
   readonly x: number;
@@ -121,7 +115,7 @@ const published = await Promise.all(
         tile: { width: 300, height: 400 },
         columns: 4,
         // The ADR-0023 views are square, so a cover crop cuts the T-pose arms.
-        fit: turnaroundOf(boss) ? "contain" : "cover",
+        fit: "contain",
       });
     }
     return {

@@ -28,11 +28,6 @@ if (!boss || !assetKeysOf(boss).includes(asset)) {
   );
 }
 const turnaround = turnaroundOf(boss);
-if (asset !== "illustration" && !turnaround) {
-  throw new Error(
-    `${boss.name}: add the Boss to BOSS_TURNAROUNDS before its ADR-0023 Turnaround`
-  );
-}
 const directory = path.join(REFERENCE_DIR, boss.file);
 const recordPath = path.join(directory, "review.json");
 const record = JSON.parse(readFileSync(recordPath, "utf-8"));
@@ -130,24 +125,22 @@ record.assets[asset] = {
 if (same && previous.visualReview) {
   record.assets[asset].visualReview = previous.visualReview;
 }
-if (turnaround) {
-  record.turnaround = "ADR-0023";
-  record.pose = turnaround.pose;
-  record.propSheets = turnaround.heldItems.map((held) => ({
-    item: held.item,
-    stance: held.stance ?? "upright",
-    scale: held.scale,
-    views: Object.fromEntries(
-      propViewsOf(held).map((view) => [view, propFileOf(held.item, view)])
-    ),
-  }));
-  if (turnaround.mount) {
-    record.mount = {
-      item: turnaround.mount.item,
-      scale: turnaround.mount.scale,
-      views: Object.fromEntries(VIEWS.map((view) => [view, mountFileOf(view)])),
-    };
-  }
+record.turnaround = "ADR-0023";
+record.pose = turnaround.pose;
+record.propSheets = turnaround.heldItems.map((held) => ({
+  item: held.item,
+  stance: held.stance ?? "upright",
+  scale: held.scale,
+  views: Object.fromEntries(
+    propViewsOf(held).map((view) => [view, propFileOf(held.item, view)])
+  ),
+}));
+if (turnaround.mount) {
+  record.mount = {
+    item: turnaround.mount.item,
+    scale: turnaround.mount.scale,
+    views: Object.fromEntries(VIEWS.map((view) => [view, mountFileOf(view)])),
+  };
 }
 if (asset === "illustration" && !same) {
   for (const dependent of assetKeysOf(boss).filter(

@@ -1,0 +1,26 @@
+Use case: illustration-story. Asset type: full-body Boss Illustration for Heynbord, a fantasy card battle game.
+
+The Creature Card references control the style only. Do not copy their characters or their scenes.
+
+The separate identity reference is apps/web/art/bosses/reference/legacy/stop-3.webp. Use only the named character in that reference, as identified below. Keep its face and defining features. Do not copy other figures or the background.
+
+Character: Old Bramble. Region Boss. Race: Feral. Class: Warrior.
+Subject: A huge old tree giant with a face in thick bark, heavy bark brows, amber eyes and one eye half open.
+Costume: A long moss beard, a loose crown of red leaves and brambles woven through his broad trunk.
+Props: His branch arms and root feet are part of his body. No separate weapon.
+Palette: Warm bark brown, moss green, deep emerald, amber and autumn red.
+Identity note: Keep the huge tree at the back of the legacy painting, with the bark face and branch crown. Use the Thornwood storyboard for amber eyes, moss beard and red leaves.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+
+Pose: His whole root-footed body in a right-facing three-quarter stance, one great branch hand raised slowly from sleep.
+
+Scene: A simple old forest clearing with a low thorn hedge.
+
+Humor note: His half-open eye suggests that the visitor woke him much too early.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+
+Paint one new illustration of this Boss. Do not make a contact sheet or multiple views.

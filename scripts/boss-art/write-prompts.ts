@@ -86,32 +86,30 @@ for (const boss of bosses) {
     `${illustrationPromptOf(boss)}\n`
   );
   const turnaround = turnaroundOf(boss);
-  if (turnaround) {
+  writeFileSync(
+    path.join(raw, "cutout-prompt.txt"),
+    `${cutoutPromptOf(boss)}\n`
+  );
+  for (const view of VIEWS) {
     writeFileSync(
-      path.join(raw, "cutout-prompt.txt"),
-      `${cutoutPromptOf(boss)}\n`
+      path.join(raw, `${view}-prompt.txt`),
+      `${turnaroundPromptOf(boss, view)}\n`
     );
-    for (const view of VIEWS) {
+  }
+  for (const held of turnaround.heldItems) {
+    for (const view of propViewsOf(held)) {
       writeFileSync(
-        path.join(raw, `${view}-prompt.txt`),
-        `${turnaroundPromptOf(boss, view)}\n`
+        path.join(raw, `${propFileOf(held.item, view)}-prompt.txt`),
+        `${propPromptOf(boss, held, view)}\n`
       );
     }
-    for (const held of turnaround.heldItems) {
-      for (const view of propViewsOf(held)) {
-        writeFileSync(
-          path.join(raw, `${propFileOf(held.item, view)}-prompt.txt`),
-          `${propPromptOf(boss, held, view)}\n`
-        );
-      }
-    }
-    if (turnaround.mount) {
-      for (const view of VIEWS) {
-        writeFileSync(
-          path.join(raw, `${mountFileOf(view)}-prompt.txt`),
-          `${mountPromptOf(boss, view)}\n`
-        );
-      }
+  }
+  if (turnaround.mount) {
+    for (const view of VIEWS) {
+      writeFileSync(
+        path.join(raw, `${mountFileOf(view)}-prompt.txt`),
+        `${mountPromptOf(boss, view)}\n`
+      );
     }
   }
   const review = path.join(reference, "review.json");

@@ -5,7 +5,13 @@ import {
   propFileOf,
   propViewsOf,
 } from "../unit-model/turnaround/turnaround.ts";
-import { assetKeysOf, readBosses, turnaroundOf, VIEWS } from "./concepts.ts";
+import {
+  assetKeysOf,
+  mountViewOf,
+  readBosses,
+  turnaroundOf,
+  VIEWS,
+} from "./concepts.ts";
 import {
   cutoutPromptOf,
   mountPromptOf,
@@ -53,7 +59,7 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
 
   test("give one Prop Sheet section for each held item", () => {
     const file = promptFileOf(brassbelly);
-    const held = turnaroundOf(brassbelly)?.heldItems ?? [];
+    const held = turnaroundOf(brassbelly).heldItems;
 
     expect(held.map(({ item }) => item)).toEqual(["ornate crossbow"]);
     for (const each of held) {
@@ -65,7 +71,7 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
   });
 
   test("show only the item on a Prop Sheet, at true scale", () => {
-    const [crossbow] = turnaroundOf(brassbelly)?.heldItems ?? [];
+    const [crossbow] = turnaroundOf(brassbelly).heldItems;
     if (!crossbow) {
       throw new Error("no held item");
     }
@@ -80,7 +86,7 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
   });
 
   test("show the crossbow as a level item, from the side, the top and the front", () => {
-    const [crossbow] = turnaroundOf(brassbelly)?.heldItems ?? [];
+    const [crossbow] = turnaroundOf(brassbelly).heldItems;
 
     expect(crossbow && propViewsOf(crossbow)).toEqual(["side", "top", "front"]);
   });
@@ -103,7 +109,7 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
   test("keep a Boss with no held item free of Prop Sheets", () => {
     const bramble = boss("old-bramble");
 
-    expect(turnaroundOf(bramble)?.heldItems).toEqual([]);
+    expect(turnaroundOf(bramble).heldItems).toEqual([]);
     expect(promptFileOf(bramble)).not.toContain("## Prop Sheet");
     expect(turnaroundPromptOf(bramble, "front")).not.toContain(
       "Do not show these held items"
@@ -161,6 +167,14 @@ describe("the assets of a Boss record", () => {
       "prop-scepter-back",
       ...VIEWS.map(mountFileOf),
     ]);
+  });
+
+  test("map a mount asset to its mount view, and no other asset", () => {
+    expect(VIEWS.map((view) => mountViewOf(mountFileOf(view)))).toEqual([
+      ...VIEWS,
+    ]);
+    expect(mountViewOf("front")).toBeUndefined();
+    expect(mountViewOf("prop-scepter-front")).toBeUndefined();
   });
 
   test("stay at 7 for a Boss with no held item and no mount", () => {

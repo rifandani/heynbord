@@ -1,0 +1,7 @@
+Use case: background-extraction. Asset type: Illustration Cutout.
+
+Use the attached front view of the Turnaround of Rootwarden Sylla as the edit target.
+
+Remove only the flat background. Do not paint the figure again: the figure, the pose, the hands and the camera stay the same, pixel for pixel. Keep a clean edge on the hair, the feathers and the cloth.
+
+Output a square PNG with genuine transparent pixels. No solid-color or checkerboard background, no cast shadow, no text and no watermark.

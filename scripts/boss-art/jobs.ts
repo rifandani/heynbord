@@ -9,6 +9,7 @@ import {
   assetKeysOf,
   fieldOf,
   isView,
+  mountViewOf,
   RAW_DIR,
   readBosses,
   REFERENCE_DIR,
@@ -18,6 +19,7 @@ import {
 import {
   cutoutPromptOf,
   illustrationPromptOf,
+  mountPromptOf,
   propPromptOf,
   turnaroundPromptOf,
 } from "./prompts.ts";
@@ -43,7 +45,7 @@ const jobs = readBosses().flatMap((boss) => {
       : assetKeysOf(boss).filter((asset) => asset !== "illustration");
   if (
     phase === "references" &&
-    (record.assets.illustration.status !== "generated" || !turnaround)
+    record.assets.illustration.status !== "generated"
   ) {
     return [];
   }
@@ -52,18 +54,21 @@ const jobs = readBosses().flatMap((boss) => {
     .map((asset) => {
       const identity = fieldOf(boss, "Identity reference");
       const main = asset === "illustration";
-      const held = turnaround?.heldItems.flatMap((item) =>
+      const [held] = turnaround.heldItems.flatMap((item) =>
         propViewsOf(item).flatMap((view) =>
           propFileOf(item.item, view) === asset ? [{ item, view }] : []
         )
-      )[0];
+      );
+      const mountView = mountViewOf(asset);
       const prompt = main
         ? illustrationPromptOf(boss)
         : held
           ? propPromptOf(boss, held.item, held.view)
-          : isView(asset)
-            ? turnaroundPromptOf(boss, asset)
-            : cutoutPromptOf(boss);
+          : mountView
+            ? mountPromptOf(boss, mountView)
+            : isView(asset)
+              ? turnaroundPromptOf(boss, asset)
+              : cutoutPromptOf(boss);
       const references = main
         ? [
             ...pilots,

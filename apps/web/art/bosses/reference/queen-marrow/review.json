@@ -1,0 +1,256 @@
+{
+  "bossId": "queenMarrow",
+  "name": "Queen Marrow",
+  "role": "Region Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/art/bosses/reference/legacy/stop-3.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/undead.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.png",
+      "sha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "export": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.webp",
+      "exportSha256": "0e5c67fc17862876d8059cc2419ff1862259748a9287b42aff095b782686dcec",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.prompt.txt",
+      "promptSha256": "2bb7209c2fee7025b21ac8a057708548b21e0d85c59958eda0fdf9385ec66464",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/cutout-de11a85a9a9b.png",
+      "sha256": "de11a85a9a9bcc03a9da013d5518e60f23c53b6ca2fd4d539bdf7d3ac7a8830e",
+      "export": "apps/web/art/bosses/reference/queen-marrow/cutout-de11a85a9a9b.webp",
+      "exportSha256": "9ea7b366cfeecf2d12e2a6be4247ec6d704a074a12565e853fda6acdaacd76fe",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/cutout-de11a85a9a9b.prompt.txt",
+      "promptSha256": "4b2f2ef6a0b73781f52dd3bc434c121e8f2126052646cfeb98c518ec056d34a8",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "de11a85a9a9bcc03a9da013d5518e60f23c53b6ca2fd4d539bdf7d3ac7a8830e",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/front-35c8edf47e25.png",
+      "sha256": "35c8edf47e25c2e38b8858567473483da81d78a0d2fb462d4fc070c1ac5e7ce7",
+      "export": "apps/web/art/bosses/reference/queen-marrow/front-35c8edf47e25.webp",
+      "exportSha256": "5646444916cd3570ce067325a2ce15a0fda9cb4288f6d82fe76a454fbad24143",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/front-35c8edf47e25.prompt.txt",
+      "promptSha256": "2815c6e50e6ac92ac6996dab1559d227b866aaf58c8b6442378e1dc188c058f5",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "35c8edf47e25c2e38b8858567473483da81d78a0d2fb462d4fc070c1ac5e7ce7",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/three-quarter-beb15e60cca1.png",
+      "sha256": "beb15e60cca12aeb0c3d6d50c5da46463b0ca50f71ce59eb92f25b0cda443313",
+      "export": "apps/web/art/bosses/reference/queen-marrow/three-quarter-beb15e60cca1.webp",
+      "exportSha256": "c15fa6dc9070de1209858b74cdcb6a89563a5040e1ebc4972213efd15f47e5f1",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/three-quarter-beb15e60cca1.prompt.txt",
+      "promptSha256": "019eae6cae6b4a156dc451bf4ccce02286adcfa5fb7a984ee9ccae56997f1a42",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "beb15e60cca12aeb0c3d6d50c5da46463b0ca50f71ce59eb92f25b0cda443313",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/side-622d542e69d6.png",
+      "sha256": "622d542e69d6587020f7f5f4c938d0c30afcd1e5006e969d1208bc46095ada8e",
+      "export": "apps/web/art/bosses/reference/queen-marrow/side-622d542e69d6.webp",
+      "exportSha256": "0aa2ed7d91920498cd118c28432778288549e2c5fb78972b2f5ad75e3c53522b",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/side-622d542e69d6.prompt.txt",
+      "promptSha256": "8d3facb65f413a038a91c387fb28b65cd34fb0f607f80ce924ac77b1b072ac31",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "622d542e69d6587020f7f5f4c938d0c30afcd1e5006e969d1208bc46095ada8e",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/back-431a5b6820c9.png",
+      "sha256": "431a5b6820c98b305a584b05ffbb4d8179b22b85eb23f79b99e7aafb612afd9c",
+      "export": "apps/web/art/bosses/reference/queen-marrow/back-431a5b6820c9.webp",
+      "exportSha256": "8b5c5d93f1a4ab1f979eb155617c40a599a666d22084ac62b5f75e4a69c1b741",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/back-431a5b6820c9.prompt.txt",
+      "promptSha256": "0461364599259a472c0631d735e20572a3eeb2cf0c15dfceb41f040b6f9d35fe",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "431a5b6820c98b305a584b05ffbb4d8179b22b85eb23f79b99e7aafb612afd9c",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/details-d113cb0cd957.png",
+      "sha256": "d113cb0cd9575ec4baaf25350d41db1280db47eb80d44ea68e270015496ce5bd",
+      "export": "apps/web/art/bosses/reference/queen-marrow/details-d113cb0cd957.webp",
+      "exportSha256": "e60a9ee19c7d4dd0533825540a591f00e548cab125bfd09ca438b28da9897d49",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/details-d113cb0cd957.prompt.txt",
+      "promptSha256": "19ee1c1966887f8baf1e96be5dfc6b0b21483a328f03bda172630b31ee01abb7",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "d113cb0cd9575ec4baaf25350d41db1280db47eb80d44ea68e270015496ce5bd",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-slender-staff-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-front-9c2a8dfca4b1.png",
+      "sha256": "9c2a8dfca4b10859fe7559e8e84c49729787d10a3cff3469c333dd090077673e",
+      "export": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-front-9c2a8dfca4b1.webp",
+      "exportSha256": "5f7edd1b2c2c2169edc3a192ff3e4aa2abc7ae13bc2d7a6ab1ac62ee89ecb383",
+      "width": 1510,
+      "height": 1510,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-front-9c2a8dfca4b1.prompt.txt",
+      "promptSha256": "1a243a5101fa7b3dbd041bec0d7540b6321f1f7be1c48567dfca2911e20ce9a4",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "9c2a8dfca4b10859fe7559e8e84c49729787d10a3cff3469c333dd090077673e",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-slender-staff-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-side-19f0e131edeb.png",
+      "sha256": "19f0e131edeb9dd1c9833aae45db49d3ec80c01eb277fca6e20bbd5f02424c77",
+      "export": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-side-19f0e131edeb.webp",
+      "exportSha256": "d53560a418c4f3a511f3dea75c063ca6095be369ba638f8299c3e44f0d409dd3",
+      "width": 1450,
+      "height": 1450,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-side-19f0e131edeb.prompt.txt",
+      "promptSha256": "ff3dbf800ca5f403d88bc4b5c649fb49340fe66edd5bea3ce1c5940e499338a6",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "19f0e131edeb9dd1c9833aae45db49d3ec80c01eb277fca6e20bbd5f02424c77",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-slender-staff-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-back-9386dd0fcfb2.png",
+      "sha256": "9386dd0fcfb2025cdb8c8054cbca75fc75365a7942a19d3a14e3b5662bd6694e",
+      "export": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-back-9386dd0fcfb2.webp",
+      "exportSha256": "ea02fba80b74683fda7bdc432b9fdacde539769c199d97d21de80de835739b09",
+      "width": 1474,
+      "height": 1474,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-back-9386dd0fcfb2.prompt.txt",
+      "promptSha256": "9c0cca3bc38ce4478c2944c45db1ae42c7024794c3d95158b6584e0fd62895c0",
+      "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "9386dd0fcfb2025cdb8c8054cbca75fc75365a7942a19d3a14e3b5662bd6694e",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale face with high cheekbones, the long pale hair, the branching gold crown with the green gem, the dark purple feathered collar, the gold bodice, the gold belt chains, the violet robes with gold and cream trim, the ring on her left hand and the gold shoes agree in all views and with the Boss Illustration. The slender staff Prop Sheet shows one staff with the gold cage and the green crystal in 3 views. Known differences: small crown and cloth details vary between views; the back of the belt and the chains are inferred.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "slender staff",
+      "stance": "upright",
+      "scale": "From the foot spike to the top of its head, it is about as tall as she is, with her crown. The shaft fits one hand.",
+      "views": {
+        "front": "prop-slender-staff-front",
+        "side": "prop-slender-staff-side",
+        "back": "prop-slender-staff-back"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Prop Sheet: the longbow of Rootwarden Sylla, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+
+Copy the longbow of the Boss Illustration: living root wood, twisted brown roots with green vines and small leaves along the limbs, a wrapped leather grip, and one tiny new leaf that grows from the bow above the grip. It is strung: one thin string goes from one tip to the other tip.
+
+View: side. The item turns 90 degrees to the right: the viewer sees its edge and its depth.
+
+Scale: From tip to tip, it is about as tall as she is. The grip fits one hand. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.

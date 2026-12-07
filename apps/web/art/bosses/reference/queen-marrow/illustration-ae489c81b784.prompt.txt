@@ -1,0 +1,26 @@
+Use case: illustration-story. Asset type: full-body Boss Illustration for Heynbord, a fantasy card battle game.
+
+The Creature Card references control the style only. Do not copy their characters or their scenes.
+
+The separate identity reference is apps/web/art/bosses/reference/legacy/stop-3.webp. Use only the named character in that reference, as identified below. Keep its face and defining features. Do not copy other figures or the background.
+
+Character: Queen Marrow. Region Boss. Race: Undead. Class: Mage.
+Subject: A tall thin Undead queen with a pale face, high cheekbones, long light hair and a proud, calm expression.
+Costume: Long violet robes with gold and bone-white trim, a branching bone-white crown and a dark feathered collar.
+Props: A slender staff that holds a small soft green light.
+Palette: Violet, bone white, pale teal, old gold and soft green light.
+Identity note: Keep the tall violet-robed figure at the front right of the legacy painting, with the branching crown and green staff light.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+
+Pose: Full body in a right-facing three-quarter stance, staff upright, her free hand making a precise command.
+
+Scene: A simple stone causeway with a soft distant marsh castle.
+
+Humor note: Her royal dignity survives even when a reed catches the hem of her robe.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+
+Paint one new illustration of this Boss. Do not make a contact sheet or multiple views.

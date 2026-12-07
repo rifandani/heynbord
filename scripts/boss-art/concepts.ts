@@ -137,10 +137,9 @@ export interface BossTurnaround {
 }
 
 /**
- * The Bosses with an ADR-0023 Turnaround: square views, a T-pose or a neutral
- * pose with nothing held, a Prop Sheet for each held item and an Illustration
- * Cutout of the front view. A Boss that is not in this table keeps its portrait Turnaround
- * until its ticket adds it here.
+ * The ADR-0023 Turnaround of each Boss: square views, a T-pose or a neutral
+ * pose with nothing held, a Prop Sheet for each held item, a mount Turnaround
+ * for a mounted Boss and an Illustration Cutout of the front view.
  */
 const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
   [
@@ -217,6 +216,12 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
             "Copy the staff of the Boss Illustration: a dark shaft with an old gold spiral band along it and gold rings, a long pointed gold foot, and at the top a cage of branching gold prongs, like her crown, that holds one small glowing green crystal.",
         },
       ],
+      palette: {
+        max: 0.14,
+        propMax: 0.15,
+        calibration:
+          "The Boss Illustration is in strong warm sunlight. Her portrait views of 2026-11-11 measured 0.158 to 0.237 (#211). On 2026-12-07 the side view measured 0.137, the back view 0.121 and the staff Prop Sheet up to 0.143; the other views pass the shared limit.",
+      },
     },
   ],
   [
@@ -249,6 +254,12 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
             "Copy the longbow of the Boss Illustration: living root wood, twisted brown roots with green vines and small leaves along the limbs, a wrapped leather grip, and one tiny new leaf that grows from the bow above the grip. It is strung: one thin string goes from one tip to the other tip.",
         },
       ],
+      palette: {
+        max: 0.13,
+        propMax: 0.19,
+        calibration:
+          "The Boss Illustration is in strong golden sunlight in a mine passage. On 2026-12-07, after a global Lab correction, the detail sheet measured 0.123 and the longbow Prop Sheet 0.168 to 0.188; the other views pass the shared limit. The illustration shows the bow in few pixels, with its leaves in sunlight.",
+      },
     },
   ],
   [
@@ -265,6 +276,11 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
             "Copy the bell of the Boss Illustration: a polished bronze bell with fleur-de-lis shapes raised on its side and a small crown-shaped knob on top. The mouth opens down. A turned wooden handle comes out of the mouth: it goes up into the bell, and a round bronze ball sits on it at the mouth.",
         },
       ],
+      palette: {
+        max: 0.15,
+        calibration:
+          "The Boss Illustration mixes strong warm sunlight with a cold blue ice light. On 2026-12-07 the front view measured 0.145, the back view 0.143 and the detail sheet 0.148; the other views and the bell Prop Sheet pass the shared limit.",
+      },
     },
   ],
   [
@@ -348,20 +364,30 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
   ],
 ]);
 
-/** The ADR-0023 Turnaround of a Boss, or `undefined` for a portrait Turnaround. */
+/** The ADR-0023 Turnaround of a Boss. Every Boss has one. */
 export const turnaroundOf = (boss: {
   readonly file: string;
-}): BossTurnaround | undefined => BOSS_TURNAROUNDS.get(boss.file);
+}): BossTurnaround => {
+  const turnaround = BOSS_TURNAROUNDS.get(boss.file);
+  if (!turnaround) {
+    throw new Error(`${boss.file}: no entry in BOSS_TURNAROUNDS`);
+  }
+  return turnaround;
+};
 
 /** The asset keys of the Prop Sheets of a Boss: `prop-ornate-crossbow-front`. */
 const propKeysOf = (boss: { readonly file: string }): string[] =>
-  (turnaroundOf(boss)?.heldItems ?? []).flatMap((held) =>
+  turnaroundOf(boss).heldItems.flatMap((held) =>
     propViewsOf(held).map((view) => propFileOf(held.item, view))
   );
 
 /** The asset keys of the mount Turnaround of a mounted Boss: `mount-front`. */
 const mountKeysOf = (boss: { readonly file: string }): string[] =>
-  turnaroundOf(boss)?.mount ? VIEWS.map(mountFileOf) : [];
+  turnaroundOf(boss).mount ? VIEWS.map(mountFileOf) : [];
+
+/** The mount view of a mount asset key (`mount-side` gives `side`), or `undefined`. */
+export const mountViewOf = (asset: string): View | undefined =>
+  VIEWS.find((view) => mountFileOf(view) === asset);
 
 /** Every asset of the review record of a Boss, in the order of the contact sheet. */
 export const assetKeysOf = (boss: { readonly file: string }): string[] => [

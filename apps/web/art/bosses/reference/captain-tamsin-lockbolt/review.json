@@ -40,23 +40,29 @@
     "cutout": {
       "status": "generated",
       "approval": "pending",
-      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-a22435937795.png",
-      "sha256": "a22435937795fae715e3798e2017c31e8189a7ae3d4565ac2642b35b78021ae1",
-      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-a22435937795.webp",
-      "exportSha256": "3e4a28bd87995138506246b5e80dddb090773581c750e9c12f184eca68229c28",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-923642ad10d1.png",
+      "sha256": "923642ad10d1be99f4193cd63bfb8cd18d4a19ca370f3e6b0eb1828d3b9d4559",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-923642ad10d1.webp",
+      "exportSha256": "5bc6f8bf197f14de27f0653f24da9f68ad331b18f9d57986108e143b90444e62",
       "width": 1254,
       "height": 1254,
       "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
-      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-a22435937795.prompt.txt",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-923642ad10d1.prompt.txt",
       "promptSha256": "efbe2963b38cd329d5c7f6028a61f7fcfce94d72531f5e6261022863e0ff2e20",
       "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "handChanges": {
+        "date": "2026-12-07",
+        "by": "orchestrator (Claude)",
+        "change": "Opaque groups of the flat background grey (204 to 224, neutral, 200 px or more at 2048) that were caught between hair locks, fur tufts or branches were set to transparent, with a half-alpha ring of 1 px, in the raw PNG and in the 2048 x 2048 WebP (lossless again). The RGB is unchanged.",
+        "reason": "The matte of the child left closed background gaps opaque. The orchestrator found them on a dark background."
+      },
       "visualReview": {
         "date": "2026-12-07",
         "reviewer": "orchestrator (Claude), not the generating child",
         "status": "accepted-by-orchestrator",
-        "sha256": "a22435937795fae715e3798e2017c31e8189a7ae3d4565ac2642b35b78021ae1",
-        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
-        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "sha256": "923642ad10d1be99f4193cd63bfb8cd18d4a19ca370f3e6b0eb1828d3b9d4559",
+        "method": "Viewed the cutout on a dark background at 100% and measured opaque background-grey groups before and after the change.",
+        "notes": "The front view figure on genuine alpha, with no opaque background gap left.",
         "humanApproval": "pending"
       }
     },
