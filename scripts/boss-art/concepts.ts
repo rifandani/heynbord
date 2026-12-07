@@ -193,7 +193,7 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
       palette: {
         propMax: 0.17,
         calibration:
-          "On 2026-12-07 the staff Prop Sheet measured 0.144 to 0.165, after a global Lab correction toward the illustration. The Boss Illustration shows the staff in sunlight and in few pixels, so the bright cyan glow and the violet of the cap are rare in its palette. The views measure 0.055 to 0.114.",
+          "On 2026-12-07 the staff Prop Sheet measured 0.355 to 0.466, and 0.144 to 0.165 after one global Lab correction toward the illustration (chroma x0.75), which its record gives. The Boss Illustration shows the staff in sunlight and in few pixels, so the bright cyan glow and the violet of the cap are rare in its palette. The views measure 0.055 to 0.114.",
       },
     },
   ],

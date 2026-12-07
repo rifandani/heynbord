@@ -29,6 +29,16 @@
         "sha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
         "by": "implementation agent",
         "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "Both hands have five digits; the staff is one connected root shaft with one glowing cap; the leaf mantle, brooch and gown trim are not melted; no text or mark.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
       }
     },
     "cutout": {
@@ -167,6 +177,12 @@
         "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
         "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
         "humanApproval": "pending"
+      },
+      "colorCorrection": {
+        "by": "the generating child, before the upscale review",
+        "kind": "one global Lab transform on every pixel, the flat background kept",
+        "transform": "L -0.6513, chroma x0.75, a -2.3878, b +4.0902 (off-palette 0.229 before)",
+        "reason": "The staff glow and the leaves were more saturated than the sunlit Boss Illustration."
       }
     },
     "prop-root-wood-staff-front": {
@@ -190,6 +206,12 @@
         "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
         "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
         "humanApproval": "pending"
+      },
+      "colorCorrection": {
+        "by": "the generating child, before the upscale review",
+        "kind": "one global Lab transform on every pixel, the flat background kept",
+        "transform": "L -1.0391, chroma x0.75, a -2.1118, b +5.0 (off-palette 0.355 before)",
+        "reason": "The staff glow and the leaves were more saturated than the sunlit Boss Illustration."
       }
     },
     "prop-root-wood-staff-side": {
@@ -213,6 +235,12 @@
         "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
         "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
         "humanApproval": "pending"
+      },
+      "colorCorrection": {
+        "by": "the generating child, before the upscale review",
+        "kind": "one global Lab transform on every pixel, the flat background kept",
+        "transform": "L -1.0391, chroma x0.75, a -2.1118, b +5.0 (off-palette 0.402 before)",
+        "reason": "The staff glow and the leaves were more saturated than the sunlit Boss Illustration."
       }
     },
     "prop-root-wood-staff-back": {
@@ -236,6 +264,12 @@
         "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
         "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
         "humanApproval": "pending"
+      },
+      "colorCorrection": {
+        "by": "the generating child, before the upscale review",
+        "kind": "one global Lab transform on every pixel, the flat background kept",
+        "transform": "L -1.0391, chroma x0.75, a -2.1118, b +5.0 (off-palette 0.466 before)",
+        "reason": "The staff glow and the leaves were more saturated than the sunlit Boss Illustration."
       }
     }
   },

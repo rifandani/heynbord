@@ -29,6 +29,16 @@
         "sha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
         "by": "implementation agent",
         "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "A tree giant with complete branch hands and root feet; bark face, moss beard, branch crown and red leaves are clear. Both eyes are narrowed, where the brief asks for one half-open eye: an identity note, not slop.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
       }
     },
     "cutout": {

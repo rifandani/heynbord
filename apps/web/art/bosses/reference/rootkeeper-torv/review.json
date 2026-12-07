@@ -29,6 +29,16 @@
         "sha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
         "by": "implementation agent",
         "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "Both hands have five digits; root armor and copper clamps are clear. The blade hilt has some loose roots: a small detail, so the Prop Sheet makes the blade one clean shape.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
       }
     },
     "cutout": {

@@ -29,6 +29,16 @@
         "sha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
         "by": "implementation agent",
         "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "Both hands have five digits; the staff and its green light are one straight, complete object; crown, feathered collar and gold trim are clear; no text or mark.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
       }
     },
     "cutout": {

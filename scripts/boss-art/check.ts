@@ -11,7 +11,6 @@ import {
   referenceAdmissionOf,
   sizeProblemsOf,
 } from "../unit-model/turnaround/check.ts";
-import type { PropView, View } from "../unit-model/turnaround/turnaround.ts";
 import {
   mountFileOf,
   propFileOf,
@@ -88,41 +87,34 @@ const referenceProblemsOf = async (
 ) => {
   const turnaround = turnaroundOf(boss);
   const { heldItems } = turnaround;
-  const views = presentOf<View, LoadedView>(
-    await Promise.all(
-      VIEWS.map(async (view) => [view, await loadedOf(assets[view])] as const)
-    )
-  );
+  /** The loaded exports of `views`, by view. `keyOf` gives the asset key of a view. */
+  const loadedViewsOf = async <Name extends string>(
+    views: readonly Name[],
+    keyOf: (view: Name) => string
+  ): Promise<ReadonlyMap<Name, LoadedView>> =>
+    presentOf<Name, LoadedView>(
+      await Promise.all(
+        views.map(
+          async (view) => [view, await loadedOf(assets[keyOf(view)])] as const
+        )
+      )
+    );
+  const views = await loadedViewsOf(VIEWS, (view) => view);
   const propSheets = new Map(
     await Promise.all(
       heldItems.map(
         async (held) =>
           [
             held.item,
-            presentOf<PropView, LoadedView>(
-              await Promise.all(
-                propViewsOf(held).map(
-                  async (view) =>
-                    [
-                      view,
-                      await loadedOf(assets[propFileOf(held.item, view)]),
-                    ] as const
-                )
-              )
+            await loadedViewsOf(propViewsOf(held), (view) =>
+              propFileOf(held.item, view)
             ),
           ] as const
       )
     )
   );
   const mount = turnaround.mount
-    ? presentOf<View, LoadedView>(
-        await Promise.all(
-          VIEWS.map(
-            async (view) =>
-              [view, await loadedOf(assets[mountFileOf(view)])] as const
-          )
-        )
-      )
+    ? await loadedViewsOf(VIEWS, mountFileOf)
     : undefined;
   const cutout = assets.cutout?.export
     ? await cutoutOf(full(assets.cutout.export))
@@ -140,7 +132,8 @@ const referenceProblemsOf = async (
     mount,
     painting: painting.image,
     maxOffPalette: turnaround.palette?.max,
-    maxPropOffPalette: turnaround.palette?.propMax ?? turnaround.palette?.max,
+    // The admission uses the view limit when a Boss gives no Prop Sheet limit.
+    maxPropOffPalette: turnaround.palette?.propMax,
   }).problems;
 };
 

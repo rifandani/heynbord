@@ -29,6 +29,16 @@
         "sha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
         "by": "implementation agent",
         "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "Both hands have five digits; the staff and its ice crystals are one object; the yeti cub is a scene companion; fur mantle and embroidery are clear; no text or mark.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
       }
     },
     "cutout": {
