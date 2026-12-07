@@ -1,0 +1,15 @@
+Prop Sheet: the quill-tipped staff of Archivist Nera Quill, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+
+Copy the staff of the Boss Illustration: a straight polished brown wooden shaft with brass rings, a long brass foot cap, and at the top a brass collar with a small brass ring that holds one large cream quill feather.
+
+View: front. The viewer sees the face of the item: the blade face of a weapon, the painted face of a shield.
+
+Scale: From the foot to the tip of the feather, it is a little taller than she is. The shaft fits one hand. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.

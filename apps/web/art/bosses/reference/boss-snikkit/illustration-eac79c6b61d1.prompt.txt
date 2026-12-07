@@ -1,0 +1,26 @@
+Use case: illustration-story. Asset type: full-body Boss Illustration for Heynbord, a fantasy card battle game.
+
+The Creature Card references control the style only. Do not copy their characters or their scenes.
+
+The separate identity reference is apps/web/public/creature/goblin/boss-snikkit.webp. Use only the named character in that reference, as identified below. Keep its face and defining features. Do not copy other figures or the background.
+
+Character: Boss Snikkit. Region Boss. Race: Goblin. Class: Ranger.
+Subject: An old small Goblin with grey skin, a white beard, a large nose and long pointed ears.
+Costume: A battered bucket crown, patched red-and-brown clothes and a heavy leather belt.
+Props: A lit torch scepter and his little cart full of round bombs.
+Palette: Dusty red, warm brown, brass, grey skin and orange flame.
+Identity note: This is Creature Card goblin.bossSnikkit. Keep the same face, crown, torch and cart. Use its existing Turnaround to resolve hidden parts.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+
+Pose: Full body on his cart in a three-quarter view, chest toward the right, holding the torch high.
+
+Scene: A simple red-stone mine track with a soft tunnel entrance.
+
+Humor note: He looks certain that his bucket is a royal crown.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+
+Paint one new illustration of this Boss. Do not make a contact sheet or multiple views.

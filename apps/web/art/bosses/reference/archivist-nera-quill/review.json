@@ -1,0 +1,335 @@
+{
+  "bossId": "archivistNeraQuill",
+  "name": "Archivist Nera Quill",
+  "role": "Dungeon Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "none",
+  "styleReference": "apps/web/art/bosses/raw/style/undead.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.png",
+      "sha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.webp",
+      "exportSha256": "f693aba3e9014526b07aaefbbcaf55c925d2388f14787b4fa553f478e3ead8dd",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.prompt.txt",
+      "promptSha256": "35d4268fb68393b2abf77eea15bb5a0bcf8ed28f80a60c6b1d77d89b1f8e1305",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/cutout-88b6f278cdf0.png",
+      "sha256": "88b6f278cdf09191d3f8fcba1e30d19a3e9122392c7eb8506f34f49d29297fff",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/cutout-88b6f278cdf0.webp",
+      "exportSha256": "bda67bffc7c3f89a387b0a7d5a95bd93ef9f643d93b707f748e35dfd565178e6",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/cutout-88b6f278cdf0.prompt.txt",
+      "promptSha256": "e1a29fa03db77ccae81839829bc0663fe9ab3ae734c9e5bea1ee6cd2876e6f11",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "88b6f278cdf09191d3f8fcba1e30d19a3e9122392c7eb8506f34f49d29297fff",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/front-65bdfa17c1f2.png",
+      "sha256": "65bdfa17c1f29fb30bb6f658ca4f4dde7d38f530d8797a8ec5adc57469ddc649",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/front-65bdfa17c1f2.webp",
+      "exportSha256": "c77891e7c37cd76c4073e4bd9a8294a301ccd22531738db4df4f0835302c0b92",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/front-65bdfa17c1f2.prompt.txt",
+      "promptSha256": "4be83d027d16c3cc50f564ca03b583458c602b4ba735440f3d67365e7f7c2331",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "65bdfa17c1f29fb30bb6f658ca4f4dde7d38f530d8797a8ec5adc57469ddc649",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/three-quarter-071e3c6c67ef.png",
+      "sha256": "071e3c6c67ef42e2b27fab4a9724588a8b0d60a726379fe75d8eaa5a664ce833",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/three-quarter-071e3c6c67ef.webp",
+      "exportSha256": "87b62404f0b05bea666b427d7a29efeab1cc333bdd0a9be8de6abb84b72e80c4",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/three-quarter-071e3c6c67ef.prompt.txt",
+      "promptSha256": "244f5823f53a9f1609ea8f26b01d141ba2ee6bfd548fe6efc24b1df13b28a15e",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "071e3c6c67ef42e2b27fab4a9724588a8b0d60a726379fe75d8eaa5a664ce833",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/side-aad0065c0894.png",
+      "sha256": "aad0065c0894d3a4a8d305dc68c76d98795809c0ba557fd68a917b16b63e2948",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/side-aad0065c0894.webp",
+      "exportSha256": "7540e319f87b276a8712dcea994aeb73370ef4f9eb3091c6903853dc20810a2b",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/side-aad0065c0894.prompt.txt",
+      "promptSha256": "49122a7d11d45b2fda51ee926b9f2d949ce06e8c9baa0446b25c42bebae94582",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "aad0065c0894d3a4a8d305dc68c76d98795809c0ba557fd68a917b16b63e2948",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/back-82987df2a7bf.png",
+      "sha256": "82987df2a7bf8c2fc5fa96bc13c2aa9bdba86d3696e1adda0a9e59a51429d24a",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/back-82987df2a7bf.webp",
+      "exportSha256": "8b2992bc8bea165477a84efb72926115d080adfbbb3c7441ad38aa7ffcc4a8b6",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/back-82987df2a7bf.prompt.txt",
+      "promptSha256": "c4717fb956d6bd4cf72062b917689e326c785d2da6d5af4d1d7c9aec4161182a",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "82987df2a7bf8c2fc5fa96bc13c2aa9bdba86d3696e1adda0a9e59a51429d24a",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/details-d25ee9523f90.png",
+      "sha256": "d25ee9523f9080074c67d56730f82b1583591f85184800a31356e3d282c720f9",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/details-d25ee9523f90.webp",
+      "exportSha256": "71cff0e8d752da6bef95e343b301f1ef4ac4f6757fcc1ee1aa0fff5ce5bab8ba",
+      "width": 1480,
+      "height": 1480,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/details-d25ee9523f90.prompt.txt",
+      "promptSha256": "f7bd6c3e425b766ca0a4639dfd797d5e4992550861a4f99449e85cb50ad62822",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "d25ee9523f9080074c67d56730f82b1583591f85184800a31356e3d282c720f9",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-quill-tipped-staff-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-front-7ff4f557846a.png",
+      "sha256": "7ff4f557846a06a5fc8de554b5db8b707e96aec1163e127fca918b556a1407c7",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-front-7ff4f557846a.webp",
+      "exportSha256": "aa68006c90bffbe9e237785b49a6916f4c586f76748a3a6a5d58ba6cf917560b",
+      "width": 1510,
+      "height": 1510,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-front-7ff4f557846a.prompt.txt",
+      "promptSha256": "cfb05feb48de5a61727f6f13610308bd7d19df11eb988e898de45e9b9df01894",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "7ff4f557846a06a5fc8de554b5db8b707e96aec1163e127fca918b556a1407c7",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-quill-tipped-staff-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-side-1bba8451101c.png",
+      "sha256": "1bba8451101ccc24695e5780422da48d291a88fef31236788a707715e48717ce",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-side-1bba8451101c.webp",
+      "exportSha256": "1ccf0672bf40505601b43690515562502f3a6b961eaa7f06569ed247af161529",
+      "width": 1517,
+      "height": 1517,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-side-1bba8451101c.prompt.txt",
+      "promptSha256": "4c8155911b3b9512d8a25a49d7f61a8f0d4b42e36fb2b22c5723c40e2b005baf",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "1bba8451101ccc24695e5780422da48d291a88fef31236788a707715e48717ce",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-quill-tipped-staff-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-back-7c30faaf833e.png",
+      "sha256": "7c30faaf833e8921f928c9744aaf7a5d68837982e4d64af7a6718c6fa044800a",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-back-7c30faaf833e.webp",
+      "exportSha256": "529b4559a70d2d9edde2420e173c4aacda5d86b772a389c877ea0f92ce403b84",
+      "width": 1528,
+      "height": 1528,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-back-7c30faaf833e.prompt.txt",
+      "promptSha256": "153ebc6b22d2901c555b72fb78ad38d1761b2f5e87a561084c394330c742c1f6",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "7c30faaf833e8921f928c9744aaf7a5d68837982e4d64af7a6718c6fa044800a",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-floating-ledger-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-front-feea210988fd.png",
+      "sha256": "feea210988fdbb2ff58b9d5bb8f7967bda7dc0d737c6e6c7ba672935ae895f93",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-front-feea210988fd.webp",
+      "exportSha256": "f4585a3b659bd2e22edfe879c07a8bb7b0d2ced092b119d290fc66af59f41832",
+      "width": 1279,
+      "height": 1279,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-front-feea210988fd.prompt.txt",
+      "promptSha256": "79d3f1c3ad947d8490d3692bc1a1032e9df92cfcfd26825d2b77748adef58335",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "feea210988fdbb2ff58b9d5bb8f7967bda7dc0d737c6e6c7ba672935ae895f93",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-floating-ledger-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-side-28b29f94164a.png",
+      "sha256": "28b29f94164ae61abaadb06c1f705dcb7be9a3a34c5ac270a96737ab18198a11",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-side-28b29f94164a.webp",
+      "exportSha256": "b2aa768417f992a24c4a56e24af2cb5c306e01bf9034aa9e2aa2e2383133341d",
+      "width": 1368,
+      "height": 1368,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-side-28b29f94164a.prompt.txt",
+      "promptSha256": "8265db54f6f753abb688605263b6a0988843ead5f3b03516e9502cc0addfd87b",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "28b29f94164ae61abaadb06c1f705dcb7be9a3a34c5ac270a96737ab18198a11",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-floating-ledger-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-back-4e28063f6615.png",
+      "sha256": "4e28063f6615214380cbc6053bb4d209dab4019908402a4529d33bafba24619d",
+      "export": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-back-4e28063f6615.webp",
+      "exportSha256": "088ed13209cc695f94905d84005416caaae8ed66b725c195db122e5c5ce1f624",
+      "width": 1283,
+      "height": 1283,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-back-4e28063f6615.prompt.txt",
+      "promptSha256": "cc1f24f604a5de9d8b850d898f11c98283670a49f3917294ae602ef2c8aa73e9",
+      "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "4e28063f6615214380cbc6053bb4d209dab4019908402a4529d33bafba24619d",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty bony hands with 4 bony fingers and a bony thumb, two forearm bones. 6.95 heads tall. The old pale face with round gold spectacles, the silver-grey bun with the navy bow, the ink-blue robes with ochre trim, the cravat, the satchel on her right hip and the sealed ink bottle at the belt agree in all views and with the Boss Illustration. The quill-tipped staff and the floating ledger Prop Sheets each show one item in 3 views. Known differences: the ledger has two buckled straps, the illustration shows one; the prop sheets had a global Lab correction, and the background was set again to the flat 214 after the orchestrator rejected a background box.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "quill-tipped staff",
+      "stance": "upright",
+      "scale": "From the foot to the tip of the feather, it is a little taller than she is. The shaft fits one hand.",
+      "views": {
+        "front": "prop-quill-tipped-staff-front",
+        "side": "prop-quill-tipped-staff-side",
+        "back": "prop-quill-tipped-staff-back"
+      }
+    },
+    {
+      "item": "floating ledger",
+      "stance": "upright",
+      "scale": "Closed, it is about one fifth of her height tall and a little less wide, and about as thick as her hand is wide.",
+      "views": {
+        "front": "prop-floating-ledger-front",
+        "side": "prop-floating-ledger-side",
+        "back": "prop-floating-ledger-back"
+      }
+    }
+  ]
+}

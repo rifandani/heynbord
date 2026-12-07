@@ -1,12 +1,14 @@
 import { describe, expect, test } from "bun:test";
 
 import {
+  mountFileOf,
   propFileOf,
   propViewsOf,
 } from "../unit-model/turnaround/turnaround.ts";
 import { assetKeysOf, readBosses, turnaroundOf, VIEWS } from "./concepts.ts";
 import {
   cutoutPromptOf,
+  mountPromptOf,
   promptFileOf,
   propPromptOf,
   turnaroundPromptOf,
@@ -91,12 +93,49 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
     expect(prompt).not.toContain("Boss Illustration");
   });
 
-  test("leave out the Turnaround of a Boss with no ADR-0023 entry", () => {
-    const tamsin = boss("captain-tamsin-lockbolt");
+  test("give every Boss an ADR-0023 Turnaround", () => {
+    for (const each of readBosses()) {
+      expect(turnaroundOf(each)).toBeDefined();
+      expect(promptFileOf(each)).toContain("## front → front.png");
+    }
+  });
 
-    expect(turnaroundOf(tamsin)).toBeUndefined();
-    expect(promptFileOf(tamsin)).not.toContain("## front");
-    expect(promptFileOf(tamsin)).toContain("## Main illustration");
+  test("keep a Boss with no held item free of Prop Sheets", () => {
+    const bramble = boss("old-bramble");
+
+    expect(turnaroundOf(bramble)?.heldItems).toEqual([]);
+    expect(promptFileOf(bramble)).not.toContain("## Prop Sheet");
+    expect(turnaroundPromptOf(bramble, "front")).not.toContain(
+      "Do not show these held items"
+    );
+  });
+
+  test("give each held item of a Boss with two items its own Prop Sheet", () => {
+    const file = promptFileOf(boss("rootkeeper-torv"));
+
+    expect(file).toContain("## Prop Sheet: root shield");
+    expect(file).toContain("## Prop Sheet: root-wood blade");
+  });
+
+  test("stand the rider of a mounted Boss on the ground, with a mount Turnaround", () => {
+    const snikkit = boss("boss-snikkit");
+    const file = promptFileOf(snikkit);
+
+    expect(turnaroundPromptOf(snikkit, "front")).toContain(
+      "stands on the ground"
+    );
+    expect(file).toContain("## Mount Turnaround: mine-cart throne");
+    for (const view of VIEWS) {
+      expect(file).toContain(`${mountFileOf(view)}.png`);
+    }
+  });
+
+  test("show only the mount in a mount view, with no rider", () => {
+    const prompt = mountPromptOf(boss("boss-snikkit"), "side");
+
+    expect(prompt).toContain("no rider");
+    expect(prompt).toContain("square image with a 1:1 aspect");
+    expect(prompt).toContain("The front of the mount points to the right");
   });
 });
 
@@ -112,8 +151,20 @@ describe("the assets of a Boss record", () => {
     ]);
   });
 
-  test("stay at 7 for a Boss with no ADR-0023 entry", () => {
-    expect(assetKeysOf(boss("seer-vell"))).toEqual([
+  test("add the mount Turnaround views of a mounted Boss after its Prop Sheets", () => {
+    expect(assetKeysOf(boss("boss-snikkit"))).toEqual([
+      "illustration",
+      "cutout",
+      ...VIEWS,
+      "prop-scepter-front",
+      "prop-scepter-side",
+      "prop-scepter-back",
+      ...VIEWS.map(mountFileOf),
+    ]);
+  });
+
+  test("stay at 7 for a Boss with no held item and no mount", () => {
+    expect(assetKeysOf(boss("old-bramble"))).toEqual([
       "illustration",
       "cutout",
       ...VIEWS,

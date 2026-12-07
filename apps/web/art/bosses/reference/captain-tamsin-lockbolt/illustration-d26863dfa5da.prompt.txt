@@ -1,0 +1,7 @@
+Edit the attached full-body fantasy card painting of Captain Tamsin Lockbolt.
+
+Refine only the tan strings on the painted crossbow. The added lower side is present, but its string connects at a different place from the upper string.
+
+Keep both existing curved bow limbs. Keep the upper tan line from the upper tip to the small rear fitting on top of the wooden body (about x607,y544 in this 1086x1448 image). Move the rear end of the lower tan line up to that SAME point; its other end stays attached to the lower curved tip (about x630,y728). Remove the extra tan line between the lower tip and the front metal rail, just above the lower curved limb. There must be only TWO tan cord segments, joined at ONE common rear point, making one clear V.
+
+Keep the exact character, face, expression, pose, hands, clothes, other props, both existing curved limbs, background and full portrait framing. Match the existing warm hand-painted fantasy style, brushwork, colors and light. Change only the painted cord lines. No text or marks.

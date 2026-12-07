@@ -14,6 +14,7 @@ import {
 } from "../unit-model/turnaround/check.ts";
 import type { PropView, View } from "../unit-model/turnaround/turnaround.ts";
 import {
+  mountFileOf,
   propFileOf,
   propViewsOf,
 } from "../unit-model/turnaround/turnaround.ts";
@@ -122,6 +123,16 @@ const referenceProblemsOf = async (
       )
     )
   );
+  const mount = turnaround?.mount
+    ? presentOf<View, LoadedView>(
+        await Promise.all(
+          VIEWS.map(
+            async (view) =>
+              [view, await loadedOf(assets[mountFileOf(view)])] as const
+          )
+        )
+      )
+    : undefined;
   const cutout = assets.cutout?.export
     ? await cutoutOf(full(assets.cutout.export))
     : undefined;
@@ -134,10 +145,11 @@ const referenceProblemsOf = async (
     })),
     loadedPropSheets: propSheets,
     cutout,
-    mounted: false,
-    mount: undefined,
+    mounted: turnaround?.mount !== undefined,
+    mount,
     painting: painting.image,
     maxOffPalette: turnaround?.palette?.max,
+    maxPropOffPalette: turnaround?.palette?.propMax ?? turnaround?.palette?.max,
   }).problems;
 };
 

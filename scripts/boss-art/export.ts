@@ -5,9 +5,11 @@ import path from "node:path";
 import sharp from "sharp";
 
 import {
+  mountFileOf,
   propFileOf,
   propViewsOf,
   VIEW_SIZE,
+  VIEWS,
 } from "../unit-model/turnaround/turnaround.ts";
 import {
   assetKeysOf,
@@ -139,6 +141,13 @@ if (turnaround) {
       propViewsOf(held).map((view) => [view, propFileOf(held.item, view)])
     ),
   }));
+  if (turnaround.mount) {
+    record.mount = {
+      item: turnaround.mount.item,
+      scale: turnaround.mount.scale,
+      views: Object.fromEntries(VIEWS.map((view) => [view, mountFileOf(view)])),
+    };
+  }
 }
 if (asset === "illustration" && !same) {
   for (const dependent of assetKeysOf(boss).filter(

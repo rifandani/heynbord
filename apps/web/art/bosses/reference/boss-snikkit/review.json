@@ -1,0 +1,484 @@
+{
+  "bossId": "bossSnikkit",
+  "name": "Boss Snikkit",
+  "role": "Region Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/public/creature/goblin/boss-snikkit.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/goblin.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/illustration-eac79c6b61d1.png",
+      "sha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/illustration-eac79c6b61d1.webp",
+      "exportSha256": "6465e51529784db4c28d75a34adc3e09d9068dc9751ca7e9319bd4bcaa0d155e",
+      "width": 600,
+      "height": 800,
+      "generator": "reused Creature Card painting",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/illustration-eac79c6b61d1.prompt.txt",
+      "promptSha256": "7a88aa5529ecf58fa0d396fbc8f04a3859a646af91a47275dd0c50bdb3a3365c",
+      "illustrationSha256": null,
+      "reusedSource": "apps/web/public/creature/goblin/boss-snikkit.webp",
+      "reusedSourceSha256": "9dbbdaf1673a13e63e1f913c138c365f1df24cfe53fd3226586f965ef19b42f4",
+      "promptPurpose": "Reproduction brief; this file was reused, not newly generated.",
+      "sourceApproval": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Same Snikkit identity; established source reused without a change of character."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+        "by": "implementation agent",
+        "reason": "Established Creature Card identity under the maintainer-approved production scope."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/cutout-87ead267593f.png",
+      "sha256": "87ead267593f9ac91bed786b5fdb41f7dc8ea335f0a69060696cc845b19d8802",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/cutout-87ead267593f.webp",
+      "exportSha256": "f2153b99b67dcbffdabe52e0142c59a550c9e7eeff31ba92926dfc9ca04d08e0",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/cutout-87ead267593f.prompt.txt",
+      "promptSha256": "519588c95dadf996bbbd63f8950bc0e96e8898421069398e70ba1b9c936896f0",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/cutout.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "87ead267593f9ac91bed786b5fdb41f7dc8ea335f0a69060696cc845b19d8802",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/front-521f91d05fe5.png",
+      "sha256": "521f91d05fe5aac76244131dda51d669e8a05f16f995563917ed92e9ccfbabd2",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/front-521f91d05fe5.webp",
+      "exportSha256": "28723d5bf8b0bde33db7649b4c230d17a4dc05a2d2748ce6611c79e33aac1e6f",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/front-521f91d05fe5.prompt.txt",
+      "promptSha256": "def64d46e2f3125cdb972d57ad9dfe1ea0595287c7612a5f9c2d21b74e3f5a0b",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/front.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "521f91d05fe5aac76244131dda51d669e8a05f16f995563917ed92e9ccfbabd2",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/three-quarter-301d722d068f.png",
+      "sha256": "301d722d068f3f9938b8cf2ee96433493152ef233aeb44092d73a53e3305b2d1",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/three-quarter-301d722d068f.webp",
+      "exportSha256": "7a2544ee7428ead92009a3815b7490757c8b6cba188303583db1b085f23a9020",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/three-quarter-301d722d068f.prompt.txt",
+      "promptSha256": "6638a88fac4b9cf8dcf0d484b7ef97d9253c24654c9d10cf94c99b7a9d4e19a4",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/three-quarter.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "301d722d068f3f9938b8cf2ee96433493152ef233aeb44092d73a53e3305b2d1",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/side-368271d480a2.png",
+      "sha256": "368271d480a26cb45287c9847ea366d6a4398d49e026a24e7fcc3ab1bde7ca5d",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/side-368271d480a2.webp",
+      "exportSha256": "84f86e81d5ea2a6e89047953f06797c991d2b580f55c122185a4efe5c3b67f00",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/side-368271d480a2.prompt.txt",
+      "promptSha256": "a3d252ee1ed813cb3bd73c9c142c637f826a0b741f110b6cbe25b9b621a4e56f",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/side.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "368271d480a26cb45287c9847ea366d6a4398d49e026a24e7fcc3ab1bde7ca5d",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/back-b65af09f72be.png",
+      "sha256": "b65af09f72be29d155c84ef7541589891a69391f9062b8b079275af32d502aa2",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/back-b65af09f72be.webp",
+      "exportSha256": "fdf7465ac650570846ecf4f1d669e1cb8bfb2a1ea76b9e5aaed6f9b365b6dfc9",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/back-b65af09f72be.prompt.txt",
+      "promptSha256": "271be388c0454c443b14bfb74b1ecee47c3683c14a1f5eda3a5a3c2bd901b668",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/back.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "b65af09f72be29d155c84ef7541589891a69391f9062b8b079275af32d502aa2",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/details-daba353ab75e.png",
+      "sha256": "daba353ab75ea31641953a8bfaea316535c01e2cb529bac1c2b743071d237070",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/details-daba353ab75e.webp",
+      "exportSha256": "fdb6e54b59024beb03fc0593c29b42375f3c17e9967032c3fac52a3c3c025aeb",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/details-daba353ab75e.prompt.txt",
+      "promptSha256": "45f5d0598acc5e376d9630713bcac572ea4f8be95ada8659d5fd8f7d09cf58c7",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/details.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "daba353ab75ea31641953a8bfaea316535c01e2cb529bac1c2b743071d237070",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-scepter-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-front-fa3639a62abc.png",
+      "sha256": "fa3639a62abcdc74d395aa3789657aaa16945f8b7be2ba165ec0d3ab977958e9",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-front-fa3639a62abc.webp",
+      "exportSha256": "85cc47cd89d79afa4c9182cf9f9821b8db21e2ba4d974487b120024119b0480a",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-front-fa3639a62abc.prompt.txt",
+      "promptSha256": "b8891a6ec7c649fc8ef4017656fd52c7e36eb17a5e2fee05f0d0214bcb110c08",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/prop-scepter-front.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "fa3639a62abcdc74d395aa3789657aaa16945f8b7be2ba165ec0d3ab977958e9",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-scepter-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-side-c1c07393b253.png",
+      "sha256": "c1c07393b2535bd6892adfdfe7ea5dd770dd923102d5481db606bf413fe385e9",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-side-c1c07393b253.webp",
+      "exportSha256": "3e1eaaaa972ddee2f6af2ae486a6a66cc8e90ffe8e52e20787b19751adfaafa0",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-side-c1c07393b253.prompt.txt",
+      "promptSha256": "ed1fb4b110937e0387190fbf3f4d05650969e7d68a297b75e1caa478275bb13e",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/prop-scepter-side.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "c1c07393b2535bd6892adfdfe7ea5dd770dd923102d5481db606bf413fe385e9",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-scepter-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-back-3950d78c07d5.png",
+      "sha256": "3950d78c07d5b8d067c0d471c38e631aa4a033f1c176118de012efd4643f8e0d",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-back-3950d78c07d5.webp",
+      "exportSha256": "00e842fd510fecacaca5ccaf5154a514c0b62f08d55da3747ad0e695061dfa47",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/prop-scepter-back-3950d78c07d5.prompt.txt",
+      "promptSha256": "00130b8f6aeed1b8749beba2a6a271e5331dd419e028739e3446a072c6a50d06",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/prop-scepter-back.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "3950d78c07d5b8d067c0d471c38e631aa4a033f1c176118de012efd4643f8e0d",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "mount-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/mount-front-7e6ac4be302e.png",
+      "sha256": "7e6ac4be302e71b0d05727689c24bcead0a74087e5edf56bd538d2140f0d0321",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/mount-front-7e6ac4be302e.webp",
+      "exportSha256": "f2371f59b1c64f6398cf5d8dbbe73a90fdf5bf5d56d764f134b0e87b50e84d30",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/mount-front-7e6ac4be302e.prompt.txt",
+      "promptSha256": "af285f0a0f932fa9511d55628b9ba0d0cc3860992cbe61321ff62e1bdafeeb59",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/mount-front.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "7e6ac4be302e71b0d05727689c24bcead0a74087e5edf56bd538d2140f0d0321",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "mount-three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/mount-three-quarter-0343d6a33476.png",
+      "sha256": "0343d6a33476020b70468aa078200d6af82358245059a07ed5bbc3970cb081db",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/mount-three-quarter-0343d6a33476.webp",
+      "exportSha256": "8b7029a776c4a6f3a14cf7c3b7038ec23d2a4df4e3722094c440f035eed04ae1",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/mount-three-quarter-0343d6a33476.prompt.txt",
+      "promptSha256": "bfce20204a223e315b6cb606b1ad498388ea6765a5af3290ea89d54769530278",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/mount-three-quarter.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "0343d6a33476020b70468aa078200d6af82358245059a07ed5bbc3970cb081db",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "mount-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/mount-side-2f33bdc259ec.png",
+      "sha256": "2f33bdc259eceee382d4647909f5a5a984aae7f484ba8f44cceb7c2a3c316d88",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/mount-side-2f33bdc259ec.webp",
+      "exportSha256": "ba253dce6cb75f862ea7674380c20707d5fa4484f03417095cc94df5820fb498",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/mount-side-2f33bdc259ec.prompt.txt",
+      "promptSha256": "6e31e91ebc797a5d5a408b9b45ae242f6e29a2bba0f7c6334191e2a542449d61",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/mount-side.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "2f33bdc259eceee382d4647909f5a5a984aae7f484ba8f44cceb7c2a3c316d88",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "mount-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/mount-back-f60dacc93ef7.png",
+      "sha256": "f60dacc93ef7488716348cf01634d258a90c688482e677b20d068f479ca58eff",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/mount-back-f60dacc93ef7.webp",
+      "exportSha256": "20185c860ff32952141d85420693c4da9bfc90dc4cee094d5d8f4df7116e1e0b",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/mount-back-f60dacc93ef7.prompt.txt",
+      "promptSha256": "9f62bd97263282e57c71c3290cd269dd0975574843d2bfee0863f03be15e88ae",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/mount-back.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "f60dacc93ef7488716348cf01634d258a90c688482e677b20d068f479ca58eff",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    },
+    "mount-details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/boss-snikkit/mount-details-8a9ada5ac51d.png",
+      "sha256": "8a9ada5ac51db17277006f9cdee74d6c0c14aee6930381dc54dcf766958cf62f",
+      "export": "apps/web/art/bosses/reference/boss-snikkit/mount-details-8a9ada5ac51d.webp",
+      "exportSha256": "e14c981829a2ebfafb4e2365ece849c3a81db1a4528aa09e538eb3c4dac9d6ed",
+      "width": 2048,
+      "height": 2048,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/boss-snikkit/mount-details-8a9ada5ac51d.prompt.txt",
+      "promptSha256": "72c758e6d8697481899a734905178598fec6503c4305a59ff41671bfc8296efe",
+      "illustrationSha256": "eac79c6b61d186de079e03bfa75142b331eb04f3c8a0a69c58043bbd437f8f4a",
+      "reusedFrom": {
+        "record": "apps/web/art/units/reference/boss-snikkit/turnaround.json",
+        "file": "apps/web/art/units/reference/boss-snikkit/mount-details.webp",
+        "ticket": "#216",
+        "approvedBy": "rifandani",
+        "approvedDate": "2026-11-28"
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "8a9ada5ac51db17277006f9cdee74d6c0c14aee6930381dc54dcf766958cf62f",
+        "method": "Compared the contact sheet row with the Boss Illustration, which is his card painting. The export is a byte copy of the approved unit Turnaround file.",
+        "notes": "The same images as his unit Turnaround of #216: T-pose, empty hands, the bucket crown and the hourglass worn, the scepter on its Prop Sheet and the mine-cart throne in its own Turnaround.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "scepter",
+      "stance": "upright",
+      "scale": "About two thirds of his height, from the foot to the top of the cage. A brass torch with a cage at its top and a lit flame. The grip fits one fist.",
+      "views": {
+        "front": "prop-scepter-front",
+        "side": "prop-scepter-side",
+        "back": "prop-scepter-back"
+      }
+    }
+  ],
+  "mount": {
+    "item": "mine-cart throne",
+    "scale": "The cart is about one and a half times as long as he is tall, and its side is about as tall as his chest. A riveted iron and wood mine cart on four rail wheels, with the gold crown sign on its side, torn red banners, and the pile of black bombs with short fuses that fills it.",
+    "views": {
+      "front": "mount-front",
+      "three-quarter": "mount-three-quarter",
+      "side": "mount-side",
+      "back": "mount-back",
+      "details": "mount-details"
+    }
+  }
+}

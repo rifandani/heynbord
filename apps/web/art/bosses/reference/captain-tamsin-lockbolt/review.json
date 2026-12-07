@@ -1,0 +1,277 @@
+{
+  "bossId": "captainTamsinLockbolt",
+  "name": "Captain Tamsin Lockbolt",
+  "role": "Dungeon Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "none",
+  "styleReference": "apps/web/art/bosses/raw/style/human.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "approved",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.png",
+      "sha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.webp",
+      "exportSha256": "a041a5f082b6cb2032dedafd5f50284349524835462eada5b9f0022034fff8fc",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.prompt.txt",
+      "promptSha256": "c20ba30bc5b9e91436abfc5be993330bbed9397f7fd2870229d50a316793d83a",
+      "illustrationSha256": null,
+      "inputSource": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-7a87d4b69548.png",
+      "inputSha256": "7a87d4b69548582407ac2cf89d7837ea130391f281a52eea7552e4676f9a1061",
+      "visualReview": {
+        "date": "2026-11-11",
+        "reviewer": "implementation agent",
+        "status": "ready-for-maintainer-review",
+        "humanApproval": "approved",
+        "method": "Viewed the full PNG and a native-resolution crossbow crop after the string cleanup.",
+        "inspectionCrop": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da-crossbow.png",
+        "limbs": "Both curved limbs and their complete tips are visible, connected to the front of the body.",
+        "strings": "Two tan cord segments form one V, joined at the same small gold rear fitting. Each outer end connects to its curved limb tip. The extra cord above the lower limb is removed.",
+        "identityAndScene": "Overall identity, face, pose, blue coat, silver braid, oversized keys and vault scene remain. Small painted details changed between edits; pixel identity is not claimed."
+      },
+      "reviewNotes": "Maintainer accepted the corrected pilot and authorized production on 2026-11-11.",
+      "approvedBy": "maintainer",
+      "approvedDate": "2026-11-11",
+      "approvalNote": "Maintainer accepted the corrected sample and said: cool, continue."
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-a22435937795.png",
+      "sha256": "a22435937795fae715e3798e2017c31e8189a7ae3d4565ac2642b35b78021ae1",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-a22435937795.webp",
+      "exportSha256": "3e4a28bd87995138506246b5e80dddb090773581c750e9c12f184eca68229c28",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-a22435937795.prompt.txt",
+      "promptSha256": "efbe2963b38cd329d5c7f6028a61f7fcfce94d72531f5e6261022863e0ff2e20",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "a22435937795fae715e3798e2017c31e8189a7ae3d4565ac2642b35b78021ae1",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/front-738aa2d17f91.png",
+      "sha256": "738aa2d17f91b749617fbdcdaab444769543935df6902d80e8e5f437b86862a2",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/front-738aa2d17f91.webp",
+      "exportSha256": "983cd88099efaa1f28d54a10bbfe674d68ff626aeb851ee11db43b9531c06df3",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/front-738aa2d17f91.prompt.txt",
+      "promptSha256": "b9d6be55f768d8ed9705f8f77cc9caeb310b726f73b06bdabfb0c3f1b669efe0",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "738aa2d17f91b749617fbdcdaab444769543935df6902d80e8e5f437b86862a2",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/three-quarter-964e82b2162c.png",
+      "sha256": "964e82b2162c9519be9ebccc109c808003ce23a4834c1989485e18074cc966c8",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/three-quarter-964e82b2162c.webp",
+      "exportSha256": "93b72ac2bcf5ddfcf50975483f3ae6169e65ed0cc127951311d0da8ff798d2f8",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/three-quarter-964e82b2162c.prompt.txt",
+      "promptSha256": "836fbbcf55e0a1b16479959dd4b6f4402335968332395bdecab826a1624d5721",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "964e82b2162c9519be9ebccc109c808003ce23a4834c1989485e18074cc966c8",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/side-7a17ba28ccd7.png",
+      "sha256": "7a17ba28ccd779fd041d14ee30483ae917756584158314c9daba21e78fe3cd33",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/side-7a17ba28ccd7.webp",
+      "exportSha256": "45856956f79ff9fc31ccf3b19d6cd95fde6028f8b22bcca91120341962b7c592",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/side-7a17ba28ccd7.prompt.txt",
+      "promptSha256": "8c211ce6bd97a89d1eb39933de9316539d1d3fa57efcf41b8241943c9a64a025",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "7a17ba28ccd779fd041d14ee30483ae917756584158314c9daba21e78fe3cd33",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/back-b2bdbab32206.png",
+      "sha256": "b2bdbab322064bcccb0adf40d403b530d3f2e439098c455a4292e93e06b1821b",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/back-b2bdbab32206.webp",
+      "exportSha256": "d553de140e06b67a312f2dda7e8a0145d81b014df733c14a1c8c49a39eec91b3",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/back-b2bdbab32206.prompt.txt",
+      "promptSha256": "4207fc1ffa5c6f1a7247d9243f872b6a8204aace134c4ac3e95910d267c085d6",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "b2bdbab322064bcccb0adf40d403b530d3f2e439098c455a4292e93e06b1821b",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/details-556ff3ce54a3.png",
+      "sha256": "556ff3ce54a327540e516bb0c258a3f9d9a0de0c47bc2c09b53b4d5c0f038ea8",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/details-556ff3ce54a3.webp",
+      "exportSha256": "7044ab5f775bf51218b75b67bb60cbc4d1c0b3f298c3c4e62582364208b0a605",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/details-556ff3ce54a3.prompt.txt",
+      "promptSha256": "4f1ac5133c9dc78672fabeaf9d845e46a89452fe19157163af55a63590d9521b",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "556ff3ce54a327540e516bb0c258a3f9d9a0de0c47bc2c09b53b4d5c0f038ea8",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-mechanical-crossbow-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-side-cbbcecdd2a5c.png",
+      "sha256": "cbbcecdd2a5c77fb325f0a8bedc3ef5f8d579743924f333dacac00c76b915bbe",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-side-cbbcecdd2a5c.webp",
+      "exportSha256": "c2840c1584f2f565d1697d9eaef8351dfb49683e2fc040b7b1cd610e448a3e26",
+      "width": 1504,
+      "height": 1504,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-side-cbbcecdd2a5c.prompt.txt",
+      "promptSha256": "be0ff72ef40b31f351d5a38e3d544c864b5ffcebcea5d154c8984c2ebe41e5f5",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "cbbcecdd2a5c77fb325f0a8bedc3ef5f8d579743924f333dacac00c76b915bbe",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      },
+      "promptNote": "The image was generated from a prompt that put the gear on the left side of the stock. The recorded prompt has the corrected text (right side), which agrees with the Boss Illustration and with this image."
+    },
+    "prop-mechanical-crossbow-top": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-top-998a3f3987b2.png",
+      "sha256": "998a3f3987b25b62d73d002aa2a43549740e2496b74862d48b2ff2a22433a518",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-top-998a3f3987b2.webp",
+      "exportSha256": "ae7dc735c96cfb854ceab31dcc89c8b4349ee022e7bfff7d40077411239094d5",
+      "width": 1542,
+      "height": 1542,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-top-998a3f3987b2.prompt.txt",
+      "promptSha256": "66434d090f8e77fd5eb4646a18f78b69fb34c05d2f622d44efa9c709fcd09fc8",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "998a3f3987b25b62d73d002aa2a43549740e2496b74862d48b2ff2a22433a518",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      },
+      "handChanges": {
+        "date": "2026-12-07",
+        "by": "orchestrator (Claude)",
+        "change": "Flipped horizontally, the raw PNG and the processed 2048 x 2048 image, then encoded again at WebP quality 90. Then the near-neutral light grey (215 to 228) inside the bow, between the limbs and the string, was set to the flat background grey 214 in both images.",
+        "reason": "The gear was on the left side of the stock; the Boss Illustration and the side view show it on the right side. The area inside the bow was a lighter grey than the background."
+      },
+      "promptNote": "The image was generated from a prompt that put the gear on the left side of the stock. The recorded prompt has the corrected text (right side), which agrees with the Boss Illustration and with this image."
+    },
+    "prop-mechanical-crossbow-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-front-62f365bcf0bb.png",
+      "sha256": "62f365bcf0bbb5db336b5384e10fa312ea4039357e0342d147763639ed6a9261",
+      "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-front-62f365bcf0bb.webp",
+      "exportSha256": "c67737312d35fc86255e0c2877cf189474b03c06fb02299bf7c0eb477aac1b15",
+      "width": 1988,
+      "height": 1988,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-front-62f365bcf0bb.prompt.txt",
+      "promptSha256": "30dea0852dd53fd2824d79e478c8e548ed2083be4e67a61d4811715547d22b2c",
+      "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "62f365bcf0bbb5db336b5384e10fa312ea4039357e0342d147763639ed6a9261",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb in fingerless gloves. 7.6 heads tall. The silver braid, the shoulder guard and the oversized key ring are on her right side in every view, as in the Boss Illustration. The mechanical crossbow Prop Sheet passes the crossbow facts: a steel recurve with the center at the front and the tips back, brass tip caps, a tan string from both tips to one latch, a loaded bolt with its steel head in front of the bow, and the brass gear on the right side of the stock. Known differences: small grey patches remain between some hair locks at the cutout edge.",
+        "humanApproval": "pending"
+      },
+      "handChanges": {
+        "date": "2026-12-07",
+        "by": "orchestrator (Claude)",
+        "change": "Flipped horizontally, the raw PNG and the processed 2048 x 2048 image, then encoded again at WebP quality 90.",
+        "reason": "The view put the brass gear on the left side of the stock. The Boss Illustration and the side view show it on the right side. The rest of the view is symmetric."
+      },
+      "promptNote": "The image was generated from a prompt that put the gear on the left side of the stock. The recorded prompt has the corrected text (right side), which agrees with the Boss Illustration and with this image."
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "mechanical crossbow",
+      "stance": "level",
+      "scale": "From the butt of the stock to the head of the bolt, it is about half of her height. The bow is about as wide as her shoulders. The grip fits one gloved hand.",
+      "views": {
+        "side": "prop-mechanical-crossbow-side",
+        "top": "prop-mechanical-crossbow-top",
+        "front": "prop-mechanical-crossbow-front"
+      }
+    }
+  ]
+}

@@ -1255,8 +1255,9 @@ export const subjectRowOf = (unit: TurnaroundUnit): string =>
   briefRowOf(unit, "Subject");
 
 /** The held items of a unit, in the order of the prompt file. */
-export const heldItemsOf = (unit: TurnaroundUnit): readonly HeldItem[] =>
-  HELD_ITEMS.get(unit.name) ?? [];
+export const heldItemsOf = (unit: {
+  readonly name: string;
+}): readonly HeldItem[] => HELD_ITEMS.get(unit.name) ?? [];
 
 /** The palette limits of a unit, or `undefined` for the shared limit. */
 export const paletteLimitOf = (
@@ -1264,8 +1265,9 @@ export const paletteLimitOf = (
 ): PaletteLimit | undefined => PALETTE_LIMITS.get(unit.name);
 
 /** The mount of a unit, or `undefined` for a unit that rides nothing. */
-export const mountOf = (unit: TurnaroundUnit): HeldItem | undefined =>
-  MOUNTS.get(unit.name);
+export const mountOf = (unit: {
+  readonly name: string;
+}): HeldItem | undefined => MOUNTS.get(unit.name);
 
 /** The file of one mount Turnaround view, with no extension: `mount-front`. */
 export const mountFileOf = (view: View): string => `mount-${view}`;

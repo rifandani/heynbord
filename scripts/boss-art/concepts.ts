@@ -8,6 +8,9 @@ import type {
   View,
 } from "../unit-model/turnaround/turnaround.ts";
 import {
+  heldItemsOf,
+  mountFileOf,
+  mountOf,
   propFileOf,
   propViewsOf,
   VIEWS,
@@ -118,11 +121,19 @@ export interface BossTurnaround {
   readonly pose: PoseGroup;
   /** Each held item gets a Prop Sheet. Worn items stay on the figure. */
   readonly heldItems: readonly HeldItem[];
+  /** The mount of a mounted Boss gets its own Turnaround, and the rider stands. */
+  readonly mount?: HeldItem;
   /**
-   * A palette limit above the shared limit of the admission, for a Boss
+   * Palette limits above the shared limit of the admission, for a Boss
    * Illustration in a strong colored light. The views have a neutral light.
+   * `propMax` is the limit of the Prop Sheets: the illustration shows a held
+   * item in few pixels, so its palette has few of the true colors of that item.
    */
-  readonly palette?: { readonly max: number; readonly calibration: string };
+  readonly palette?: {
+    readonly max?: number;
+    readonly propMax?: number;
+    readonly calibration: string;
+  };
 }
 
 /**
@@ -154,6 +165,187 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
       },
     },
   ],
+  [
+    // Boss Snikkit is Creature Card goblin.bossSnikkit, and his Boss
+    // Illustration is that card painting. His Boss Turnaround is the unit
+    // Turnaround that the maintainer approved in #216, so the two agree.
+    // The bucket crown and the stolen hourglass on its chain are worn items.
+    "boss-snikkit",
+    {
+      pose: "biped",
+      heldItems: heldItemsOf({ name: "boss-snikkit" }),
+      mount: mountOf({ name: "boss-snikkit" }),
+    },
+  ],
+  [
+    // The leaf mantle, the belt, the gold brooch and the belt pouch are worn items.
+    "lady-glimmerbough",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "root-wood staff",
+          scale:
+            "From the foot to the top of the mushroom cap, it is a little taller than she is. The cap is about twice as wide as her head. The shaft fits one hand.",
+          detail:
+            "Copy the staff of the Boss Illustration: a slender shaft of warm brown root wood, made of two or three thin roots that twist around each other, with small violet glowcap mushrooms that grow on it. At the top, curling roots hold one broad, round mushroom cap: pale violet on top, with a soft cyan glow under it.",
+        },
+      ],
+      palette: {
+        propMax: 0.17,
+        calibration:
+          "On 2026-12-07 the staff Prop Sheet measured 0.144 to 0.165, after a global Lab correction toward the illustration. The Boss Illustration shows the staff in sunlight and in few pixels, so the bright cyan glow and the violet of the cap are rare in its palette. The views measure 0.055 to 0.114.",
+      },
+    },
+  ],
+  [
+    // His branch arms, root feet, moss beard and leaf crown are parts of his body (ADR-0023).
+    "old-bramble",
+    { pose: "biped", heldItems: [] },
+  ],
+  [
+    // The feathered collar, the crown and the belt chains are worn items.
+    "queen-marrow",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "slender staff",
+          scale:
+            "From the foot spike to the top of its head, it is about as tall as she is, with her crown. The shaft fits one hand.",
+          detail:
+            "Copy the staff of the Boss Illustration: a dark shaft with an old gold spiral band along it and gold rings, a long pointed gold foot, and at the top a cage of branching gold prongs, like her crown, that holds one small glowing green crystal.",
+        },
+      ],
+    },
+  ],
+  [
+    // The hard hat with its lamp, the belt with its pouch and tools, and the gloves are worn items.
+    "foreman-gritjaw",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "sledgehammer",
+          scale:
+            "From the bottom of the head to the end of the handle, it is a little more than half of his height. The head is a block about as long as his forearm. The handle fits one gloved fist.",
+          detail:
+            "Copy the hammer of the Boss Illustration: a battered, rough grey iron head with rivets and dents, fixed to a thick wooden handle by a riveted iron collar. Leather straps and copper bands wrap the handle, with a wider band at its top end.",
+        },
+      ],
+    },
+  ],
+  [
+    // The quiver on her back, the satchel, the belt and the bracers are worn items.
+    "rootwarden-sylla",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "longbow",
+          scale:
+            "From tip to tip, it is about as tall as she is. The grip fits one hand.",
+          detail:
+            "Copy the longbow of the Boss Illustration: living root wood, twisted brown roots with green vines and small leaves along the limbs, a wrapped leather grip, and one tiny new leaf that grows from the bow above the grip. It is strung: one thin string goes from one tip to the other tip.",
+        },
+      ],
+    },
+  ],
+  [
+    // The belt with its pouch, the chain and the small censer, and the medallion collar are worn items.
+    "abbot-knell",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "bronze hand bell",
+          scale:
+            "From the end of the handle to the top of the crown knob, it is about as long as his forearm and hand. The mouth of the bell is about as wide as his head.",
+          detail:
+            "Copy the bell of the Boss Illustration: a polished bronze bell with fleur-de-lis shapes raised on its side and a small crown-shaped knob on top. The mouth opens down. A turned wooden handle comes out of the mouth: it goes up into the bell, and a round bronze ball sits on it at the mouth.",
+        },
+      ],
+    },
+  ],
+  [
+    // The fur mantle, the belt with its pouches and the bracers are worn items. The yeti cub is a scene companion.
+    "seer-vell",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "ice-crystal staff",
+          scale:
+            "From the foot to the top of the crystal, it is about one and one fifth of her height. The shaft fits one hand.",
+          detail:
+            "Copy the staff of the Boss Illustration: a dark brown wooden shaft with a silver spiral band along it and a silver foot cap. At the top, curled silver prongs hold a cluster of pale blue ice crystals, with one large point. A small ice crystal hangs from the head on a short silver chain.",
+        },
+      ],
+    },
+  ],
+  [
+    // The ring of vault keys at her hip, the shoulder guard and the belts are worn items.
+    "captain-tamsin-lockbolt",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "mechanical crossbow",
+          scale:
+            "From the butt of the stock to the head of the bolt, it is about half of her height. The bow is about as wide as her shoulders. The grip fits one gloved hand.",
+          stance: "level",
+          detail:
+            "Copy the crossbow of the Boss Illustration. The stock is dark red-brown wood with brass bands and brass rails. A brass gear wheel is on the right side of the stock, in front of the latch. A steel rail runs along the top. The bow is grey steel, a recurve, with brass end caps at the tips. The string is tan cord. The crossbow is loaded: one bolt with a steel head lies on the rail, and its head is in front of the bow.",
+        },
+      ],
+    },
+  ],
+  [
+    // The root armor, the copper clamps and the belt are worn items.
+    "rootkeeper-torv",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "root shield",
+          scale:
+            "From its top to its point, it is about as tall as from his knees to his chin. It is about as wide as his shoulders.",
+          detail:
+            "Copy the shield of the Boss Illustration: a kite shield of thick living roots that weave together, with patches of moss and small leaves, held by riveted copper bands across it and along its edge. The back has a copper arm strap and a hand grip.",
+        },
+        {
+          item: "root-wood blade",
+          scale:
+            "From the pommel to the point, it is about as long as his arm from the elbow to the fingertips. The grip fits one hand.",
+          detail:
+            "Copy the blade of the Boss Illustration: a grip of twisted root with a copper ring at each end, and a broad, flat blade of hard pale root wood with a fine grain, a sharp point and a little moss near the grip. It is one clean shape, with no loose roots.",
+        },
+      ],
+    },
+  ],
+  [
+    // The belt, the satchel and the sealed ink bottle on the belt are worn items.
+    "archivist-nera-quill",
+    {
+      pose: "biped",
+      heldItems: [
+        {
+          item: "quill-tipped staff",
+          scale:
+            "From the foot to the tip of the feather, it is a little taller than she is. The shaft fits one hand.",
+          detail:
+            "Copy the staff of the Boss Illustration: a straight polished brown wooden shaft with brass rings, a long brass foot cap, and at the top a brass collar with a small brass ring that holds one large cream quill feather.",
+        },
+        {
+          item: "floating ledger",
+          scale:
+            "Closed, it is about one fifth of her height tall and a little less wide, and about as thick as her hand is wide.",
+          detail:
+            "Copy the ledger of the Boss Illustration: a large closed book with plain red-brown leather covers, brass corner caps and a brass-buckled leather strap that holds it closed. The covers and the page edges have no letters, symbols or marks. It stands upright on its bottom edge, with no glow.",
+        },
+      ],
+    },
+  ],
 ]);
 
 /** The ADR-0023 Turnaround of a Boss, or `undefined` for a portrait Turnaround. */
@@ -167,10 +359,15 @@ const propKeysOf = (boss: { readonly file: string }): string[] =>
     propViewsOf(held).map((view) => propFileOf(held.item, view))
   );
 
+/** The asset keys of the mount Turnaround of a mounted Boss: `mount-front`. */
+const mountKeysOf = (boss: { readonly file: string }): string[] =>
+  turnaroundOf(boss)?.mount ? VIEWS.map(mountFileOf) : [];
+
 /** Every asset of the review record of a Boss, in the order of the contact sheet. */
 export const assetKeysOf = (boss: { readonly file: string }): string[] => [
   "illustration",
   "cutout",
   ...VIEWS,
   ...propKeysOf(boss),
+  ...mountKeysOf(boss),
 ];

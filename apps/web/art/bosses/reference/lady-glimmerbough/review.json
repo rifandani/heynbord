@@ -1,0 +1,256 @@
+{
+  "bossId": "ladyGlimmerbough",
+  "name": "Lady Glimmerbough",
+  "role": "Region Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "none",
+  "styleReference": "apps/web/art/bosses/raw/style/elf.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.png",
+      "sha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.webp",
+      "exportSha256": "02d4981a057e9e6881cf7250f5df2be48a2387d1a658b485a836a3f3db9e23e3",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.prompt.txt",
+      "promptSha256": "7b1e55b98068ccbf223f502b0a927219ec52a88d5da963002d2e70c4b856b84c",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/cutout-fbe82d4af295.png",
+      "sha256": "fbe82d4af2958f55453723c8223e6a66635497ebea7bbe3de024a02e38d2ebf6",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/cutout-fbe82d4af295.webp",
+      "exportSha256": "99fa9c27ca6ed1f9abae837ec098150a2f1623ac8029cfd768f11dfcacc691be",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/cutout-fbe82d4af295.prompt.txt",
+      "promptSha256": "9ea50969524be2af2e8cfe413d6a3db3efa6d96b6f6282d9445376f79bde3d2c",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "fbe82d4af2958f55453723c8223e6a66635497ebea7bbe3de024a02e38d2ebf6",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/front-92af68633ed3.png",
+      "sha256": "92af68633ed3f38864004c4257ad12f67bc182a60c825e25399660abe05dfae9",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/front-92af68633ed3.webp",
+      "exportSha256": "b54465202181be9009ea06f9b6740fec4fa8cccfc731086deb06660dde198ee7",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/front-92af68633ed3.prompt.txt",
+      "promptSha256": "16674097e4035a0a0cccf777ddd44a783eb240651485f870d2ad65fdcacac882",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "92af68633ed3f38864004c4257ad12f67bc182a60c825e25399660abe05dfae9",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/three-quarter-e67d3beef89a.png",
+      "sha256": "e67d3beef89a5b590eb271476297753bccb99c2b9db475eb74e07d90e5395dd3",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/three-quarter-e67d3beef89a.webp",
+      "exportSha256": "a19d1ffa6e716af29b154387c0ba29b0b926ce3a816cf1cfa6624c5156a5e90c",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/three-quarter-e67d3beef89a.prompt.txt",
+      "promptSha256": "0d9016222f3250af57eda4f3d72df518ee8476b1e5a9fa7ee70994872708a5c6",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "e67d3beef89a5b590eb271476297753bccb99c2b9db475eb74e07d90e5395dd3",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/side-9bb011768d74.png",
+      "sha256": "9bb011768d7487a426d907f46fa50dfd67ce19687721c49e5130810e9bed65b0",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/side-9bb011768d74.webp",
+      "exportSha256": "b4143f166fac37554f6298682d083c405eb1c39afd333788610d462be067f752",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/side-9bb011768d74.prompt.txt",
+      "promptSha256": "df73b119fd646330a1e75867f3978249bb47e24d72270d89090c108522698a14",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "9bb011768d7487a426d907f46fa50dfd67ce19687721c49e5130810e9bed65b0",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/back-f26ebc772b78.png",
+      "sha256": "f26ebc772b78f77222cccce0f9d0cce37129e6416eb334d415b849367abdb4e9",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/back-f26ebc772b78.webp",
+      "exportSha256": "61f804a5f69125064fd2f3effc52b0f3add8beb72c26e6310848054ca21014f0",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/back-f26ebc772b78.prompt.txt",
+      "promptSha256": "13f59ff337c5f3a1326b14cb991e2463b73598e85c06dfa6dc77df1075e4a9f8",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "f26ebc772b78f77222cccce0f9d0cce37129e6416eb334d415b849367abdb4e9",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/details-42283dba0c0e.png",
+      "sha256": "42283dba0c0e39d185b91d899c50c889ccd94f094374ef41dbc7402fa643eecf",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/details-42283dba0c0e.webp",
+      "exportSha256": "d6557e4d77f6572c10c2f1b462a5ac60b34c36e990bcfaff7798134a0d626c7a",
+      "width": 1354,
+      "height": 1354,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/details-42283dba0c0e.prompt.txt",
+      "promptSha256": "ea3390f4f5a3cd7657fbd37e7e964ae2c3fda115a8b9245a5dc75d3698698ea4",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "42283dba0c0e39d185b91d899c50c889ccd94f094374ef41dbc7402fa643eecf",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-wood-staff-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-front-2c8e6452f8ad.png",
+      "sha256": "2c8e6452f8ad3d024579dc10a624fbc3caf273cf84324ab36bad28b959ea37c7",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-front-2c8e6452f8ad.webp",
+      "exportSha256": "96161d51e1e98fe4816a851ee028cddef4ab5dd19b57e59347a26b7bf55f7f9e",
+      "width": 1474,
+      "height": 1474,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-front-2c8e6452f8ad.prompt.txt",
+      "promptSha256": "a7cf2fbe786e5026e2c47ddd0dd9efe4a000b7be93f2644a43eedcb500abbd25",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "2c8e6452f8ad3d024579dc10a624fbc3caf273cf84324ab36bad28b959ea37c7",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-wood-staff-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-side-4175d2f96cb2.png",
+      "sha256": "4175d2f96cb222446ba22fa34dfc6984c0ed37ae23dbd0dbc1aa3722dc592536",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-side-4175d2f96cb2.webp",
+      "exportSha256": "0ee16175507bcb5787adb07daccb1719ad85f607707ebe3d613380355813d42f",
+      "width": 1474,
+      "height": 1474,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-side-4175d2f96cb2.prompt.txt",
+      "promptSha256": "bd9951814c3a3dd41613970eedff38301f7c791b63e101f8a35ed7f8675b3abd",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "4175d2f96cb222446ba22fa34dfc6984c0ed37ae23dbd0dbc1aa3722dc592536",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-wood-staff-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-back-c195bc37676a.png",
+      "sha256": "c195bc37676a2d132f7d7506cf8edcac4c9ea3dba0ec8b2e3b34d632bf3eaf0a",
+      "export": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-back-c195bc37676a.webp",
+      "exportSha256": "d49ebd4c256d0d7e90b8870e4d50f71b47eb57c58183dc12c19da3d7d2c1f4dc",
+      "width": 1474,
+      "height": 1474,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-back-c195bc37676a.prompt.txt",
+      "promptSha256": "52861b92b67c96524871b67c2a9801204fd82d2de431ef98c9d756b7495b02e7",
+      "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "c195bc37676a2d132f7d7506cf8edcac4c9ea3dba0ec8b2e3b34d632bf3eaf0a",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. The pale braided hair, the mushroom circlet, the leaf mantle with glowcaps, the gold brooch, the cream sleeves and the pouch on her right hip agree in all views and with the Boss Illustration. The root-wood staff Prop Sheet shows one staff with the glowing cap in 3 views; its palette needs the Prop Sheet limit 0.17. Known differences: hair waves, leaf overlap and mushroom spacing vary between views.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "root-wood staff",
+      "stance": "upright",
+      "scale": "From the foot to the top of the mushroom cap, it is a little taller than she is. The cap is about twice as wide as her head. The shaft fits one hand.",
+      "views": {
+        "front": "prop-root-wood-staff-front",
+        "side": "prop-root-wood-staff-side",
+        "back": "prop-root-wood-staff-back"
+      }
+    }
+  ]
+}

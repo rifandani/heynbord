@@ -1,0 +1,15 @@
+Prop Sheet: the sledgehammer of Foreman Gritjaw, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+
+Copy the hammer of the Boss Illustration: a battered, rough grey iron head with rivets and dents, fixed to a thick wooden handle by a riveted iron collar. Leather straps and copper bands wrap the handle, with a wider band at its top end.
+
+View: side. The item turns 90 degrees to the right: the viewer sees its edge and its depth.
+
+Scale: From the bottom of the head to the end of the handle, it is a little more than half of his height. The head is a block about as long as his forearm. The handle fits one gloved fist. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.

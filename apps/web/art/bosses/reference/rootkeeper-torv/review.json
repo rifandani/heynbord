@@ -1,0 +1,335 @@
+{
+  "bossId": "rootkeeperTorv",
+  "name": "Rootkeeper Torv",
+  "role": "Dungeon Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "none",
+  "styleReference": "apps/web/art/bosses/raw/style/elf.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/illustration-8120eee1cfab.png",
+      "sha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/illustration-8120eee1cfab.webp",
+      "exportSha256": "39705b9e35445d59c50d278e5450109272acefe86b3ee93ee720030d0a309098",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/illustration-8120eee1cfab.prompt.txt",
+      "promptSha256": "c2e057bbf25b60cc976fbd8a911cc83d843ae33070a9f1cbe10decb58b6a1ce6",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/cutout-c1b80cf0ffab.png",
+      "sha256": "c1b80cf0ffabc575a1c82eec07c98c793ad71738272ee1541c885cca7205480d",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/cutout-c1b80cf0ffab.webp",
+      "exportSha256": "bf71f4dab24a77ca93c56bc89c5028ae2c92ea2cccd6b79935796fc77043928d",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/cutout-c1b80cf0ffab.prompt.txt",
+      "promptSha256": "76ec5ca729c71cc222c8681112129b5da264bb5be21eddf3d93b034e080cca2f",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "c1b80cf0ffabc575a1c82eec07c98c793ad71738272ee1541c885cca7205480d",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/front-3d26b008fc57.png",
+      "sha256": "3d26b008fc573c312fa3f858f4803825045f3daa4a6909226dc88f89c8ee2dcd",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/front-3d26b008fc57.webp",
+      "exportSha256": "75d19cb8d207d465c0126c0978f99386634467da669cbf3212ed9c688fd492a9",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/front-3d26b008fc57.prompt.txt",
+      "promptSha256": "e796a7208b38388811d41096b323ee7f5d278625e481d791c70b0c5fc22d2ec9",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "3d26b008fc573c312fa3f858f4803825045f3daa4a6909226dc88f89c8ee2dcd",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/three-quarter-fee4e5d566c2.png",
+      "sha256": "fee4e5d566c279b5e46339984b42115d3a3a4370c46eae194ebcdc0c081c3cbf",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/three-quarter-fee4e5d566c2.webp",
+      "exportSha256": "b5ce0bd41b83f6494cc8427f3b32d29f8e46379e6d2de61620ea6b550552e548",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/three-quarter-fee4e5d566c2.prompt.txt",
+      "promptSha256": "074f8ee66e510e01434dc5953eeb5a35ac8a6fc5e1e010d73b6e1d8b9a7b819a",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "fee4e5d566c279b5e46339984b42115d3a3a4370c46eae194ebcdc0c081c3cbf",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/side-2d2f8e841d1f.png",
+      "sha256": "2d2f8e841d1f09550932fefca738314acac5a6c4710ecaaf81ffd8c1b1039abe",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/side-2d2f8e841d1f.webp",
+      "exportSha256": "ba55a1208cb98932ce30d7dd1ab7b55bbb824374ef88b10852efceee8b5d9060",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/side-2d2f8e841d1f.prompt.txt",
+      "promptSha256": "71c64b85d8c92174ba67d62b65487afe3cacd33db7df92bc0e8296a49f440171",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "2d2f8e841d1f09550932fefca738314acac5a6c4710ecaaf81ffd8c1b1039abe",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/back-e271c8606c0d.png",
+      "sha256": "e271c8606c0df8eadd868a9119aec0bc9b911d3808341ab49affa9c69bdca230",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/back-e271c8606c0d.webp",
+      "exportSha256": "b34a3d2b71f1d87035e1e28fbeea3a2be7c026abefb9136941340a970b9c1316",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/back-e271c8606c0d.prompt.txt",
+      "promptSha256": "b1245c6193b5e2730eb79c5308ea22c72e50e58d01900a3642b2a36d7eb966d6",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "e271c8606c0df8eadd868a9119aec0bc9b911d3808341ab49affa9c69bdca230",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/details-7fb499ea27fc.png",
+      "sha256": "7fb499ea27fcb0fb755b067c5757ab4e280e5ce7a7cd38104ab8018228a082e5",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/details-7fb499ea27fc.webp",
+      "exportSha256": "0988ee760a66af97c51892da17dc821af7f514b312e7599a850cd739c1259dc4",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/details-7fb499ea27fc.prompt.txt",
+      "promptSha256": "984d93be625ecc9b1b6bd846b1832ce26b8732718db448cbb7bc68a509808a2b",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "7fb499ea27fcb0fb755b067c5757ab4e280e5ce7a7cd38104ab8018228a082e5",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-shield-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-front-7e03f78d94f7.png",
+      "sha256": "7e03f78d94f75c8b41a98a5d9199f376b14870afde31b50ffa185cae85929630",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-front-7e03f78d94f7.webp",
+      "exportSha256": "be9b097c0145d59b62c90030c6f419b854334f2a5e6e1987ae23166f0e5de688",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-front-7e03f78d94f7.prompt.txt",
+      "promptSha256": "4221f1f0f7f74f03a697d89a6a1e7da5fc1bcfd9e75d7791aad28433a70969d4",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "7e03f78d94f75c8b41a98a5d9199f376b14870afde31b50ffa185cae85929630",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-shield-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-side-2d75dcc4cfc2.png",
+      "sha256": "2d75dcc4cfc26dc273a7b673ca649ed91c1d5a8be003977505ecbe6098ea2d9a",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-side-2d75dcc4cfc2.webp",
+      "exportSha256": "f2ebf8194878fd74312f21afd1c9a44f169ccf33b3bd2197178029d08304795b",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-side-2d75dcc4cfc2.prompt.txt",
+      "promptSha256": "ba5dce2ea910cfdadd6a1320f1db709899abc9c0749937d3b1c0790250d143b8",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "2d75dcc4cfc26dc273a7b673ca649ed91c1d5a8be003977505ecbe6098ea2d9a",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-shield-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-back-dce69b2d2f19.png",
+      "sha256": "dce69b2d2f195420554da8f548082a0971650f75efb17416723d66600d008c58",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-back-dce69b2d2f19.webp",
+      "exportSha256": "a3f3c2f72b89564ca56ae37427b81d4a611d799eb55417ce92f56a861fec1bce",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-back-dce69b2d2f19.prompt.txt",
+      "promptSha256": "4230b82ce08e772f36ff22109720a30efc75ebebf233d10b5db6ed04fd390eff",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "dce69b2d2f195420554da8f548082a0971650f75efb17416723d66600d008c58",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-wood-blade-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-front-bbfeb9a35632.png",
+      "sha256": "bbfeb9a35632c464fe68430ca1727b253dbd65b471fae3cab10f3cc0f58fcefc",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-front-bbfeb9a35632.webp",
+      "exportSha256": "2280098b91a1ae9ec6122232d90eb0f224d19e4d58fcb0c2f3b56fece48aade6",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-front-bbfeb9a35632.prompt.txt",
+      "promptSha256": "0aa04c9e1c95a6851eb092c5fd3845aa882b5a194fac8871c001c09edcf2b1d4",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "bbfeb9a35632c464fe68430ca1727b253dbd65b471fae3cab10f3cc0f58fcefc",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-wood-blade-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-side-6d56437cc509.png",
+      "sha256": "6d56437cc509c7cea35f5ccd6f94ebccbea09bea5b851b9338945f38011c6d59",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-side-6d56437cc509.webp",
+      "exportSha256": "d2ef16b196b7e56871bf45bc18211fa5ac8372f2af129917b2c0984599beada6",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-side-6d56437cc509.prompt.txt",
+      "promptSha256": "9b1972b1daa4a955eb39248bfde3d69d849630005721aea6a8447d0745ccd059",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "6d56437cc509c7cea35f5ccd6f94ebccbea09bea5b851b9338945f38011c6d59",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-root-wood-blade-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-back-5b0613134fd0.png",
+      "sha256": "5b0613134fd0c42bf173970486e252ea1c29832968d33dd5b5e856cecf2f2050",
+      "export": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-back-5b0613134fd0.webp",
+      "exportSha256": "f8c114d8192c72ab36047e6495ab68958c3288740fc68ec516902654b070edd5",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-back-5b0613134fd0.prompt.txt",
+      "promptSha256": "549914dc428407ca8f399c2fdc7e0ebbd6444726d479baa063b5f2c4aca931f8",
+      "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "5b0613134fd0c42bf173970486e252ea1c29832968d33dd5b5e856cecf2f2050",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty Elf hands with 4 fingers and a thumb. A normal Elf face, cropped dark hair, the root armor with copper clamps, the green shoot at his left collar, the moss-green tabard and the boots agree in all views and with the Boss Illustration. The root shield Prop Sheet shows the root face, the edge and the strap and grip at the back. The root-wood blade Prop Sheet is one clean shape: the loose roots of the illustration hilt are left out, as the brief asks. The shield views have one global Lab chroma correction of 0.90.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "root shield",
+      "stance": "upright",
+      "scale": "From its top to its point, it is about as tall as from his knees to his chin. It is about as wide as his shoulders.",
+      "views": {
+        "front": "prop-root-shield-front",
+        "side": "prop-root-shield-side",
+        "back": "prop-root-shield-back"
+      }
+    },
+    {
+      "item": "root-wood blade",
+      "stance": "upright",
+      "scale": "From the pommel to the point, it is about as long as his arm from the elbow to the fingertips. The grip fits one hand.",
+      "views": {
+        "front": "prop-root-wood-blade-front",
+        "side": "prop-root-wood-blade-side",
+        "back": "prop-root-wood-blade-back"
+      }
+    }
+  ]
+}

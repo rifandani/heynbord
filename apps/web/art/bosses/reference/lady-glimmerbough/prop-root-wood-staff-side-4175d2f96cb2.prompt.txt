@@ -1,0 +1,15 @@
+Prop Sheet: the root-wood staff of Lady Glimmerbough, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+
+Copy the staff of the Boss Illustration: a slender shaft of warm brown root wood, made of two or three thin roots that twist around each other, with small violet glowcap mushrooms that grow on it. At the top, curling roots hold one broad, round mushroom cap: pale violet on top, with a soft cyan glow under it.
+
+View: side. The item turns 90 degrees to the right: the viewer sees its edge and its depth.
+
+Scale: From the foot to the top of the mushroom cap, it is a little taller than she is. The cap is about twice as wide as her head. The shaft fits one hand. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.
