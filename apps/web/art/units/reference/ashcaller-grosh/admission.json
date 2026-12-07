@@ -9,29 +9,29 @@
   ],
   "measures": {
     "front": {
-      "backgroundEdge": 0.946,
-      "offPalette": 0.093,
-      "fill": 0.97
+      "backgroundEdge": 0.938,
+      "offPalette": 0.112,
+      "fill": 0.975
     },
     "three-quarter": {
       "backgroundEdge": 0.943,
-      "offPalette": 0.091,
+      "offPalette": 0.117,
       "fill": 0.98
     },
     "side": {
-      "backgroundEdge": 0.952,
-      "offPalette": 0.095,
+      "backgroundEdge": 0.951,
+      "offPalette": 0.111,
       "fill": 0.97
     },
     "back": {
-      "backgroundEdge": 0.949,
-      "offPalette": 0.075,
-      "fill": 0.965
+      "backgroundEdge": 0.945,
+      "offPalette": 0.081,
+      "fill": 0.975
     },
     "details": {
       "backgroundEdge": 1,
-      "offPalette": 0.082,
-      "fill": 0.785
+      "offPalette": 0.107,
+      "fill": 0.81
     },
     "ash-caked staff front": {
       "backgroundEdge": 1,
