@@ -1,0 +1,47 @@
+{
+  "id": "sidestep-shiv",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.91,
+      "offPalette": 0.095,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.903,
+      "offPalette": 0.085,
+      "fill": 0.985
+    },
+    "side": {
+      "backgroundEdge": 0.92,
+      "offPalette": 0.076,
+      "fill": 0.98
+    },
+    "back": {
+      "backgroundEdge": 0.92,
+      "offPalette": 0.087,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.086,
+      "fill": 0.73
+    },
+    "small knives front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.086,
+      "fill": 0.72
+    },
+    "small knives side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.097,
+      "fill": 0.71
+    },
+    "small knives back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.094,
+      "fill": 0.725
+    }
+  }
+}

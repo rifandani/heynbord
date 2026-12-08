@@ -18,7 +18,6 @@ import { hasDebuff, removeOneDebuff } from "./debuffs";
 import { drawCard } from "./hand";
 import { healedAmount, healUnit } from "./heal";
 import { runResolutionPhase } from "./resolution";
-import { areaSquares } from "./targets";
 import type {
   BattleState,
   FieldEffect,
@@ -306,24 +305,24 @@ export const runStartPhase = (ctx: StepContext): void => {
   }
 };
 
-/**
- * The enemy Units in the area of `field`, in the action order of their Side.
- * The list is fixed before the hits.
- */
-const unitsInField = (ctx: StepContext, field: FieldEffect): UnitState[] => {
-  const squares = areaSquares(field.owner, field.lane, field.position, field);
-  return actionOrder(ctx.state, otherSide(field.owner)).filter((unit) =>
-    squares.some(
-      (square) => square.lane === unit.lane && square.position === unit.position
-    )
+/** The enemy Unit on the Square of `field`, or `undefined`. */
+const unitInField = (
+  ctx: StepContext,
+  field: FieldEffect
+): UnitState | undefined =>
+  ctx.state.units.find(
+    (unit) =>
+      unit.owner !== field.owner &&
+      unit.lane === field.lane &&
+      unit.position === field.position
   );
-};
 
 /**
- * Each Field Effect of the active Side hits (GDD 4.8): its damage to each
- * enemy Unit in its area, in the order of play. It is normal Skill damage:
- * Bulwark, Crit of the caster's Trinket and Block apply, and Fire gives Burn
- * and Frost gives Freeze. Two Field Effects on the same Square both hit.
+ * Each Field Effect of the active Side hits (GDD 4.8, ADR-0061): its damage
+ * to the enemy Unit on its Square, in the order of play. It is normal Skill
+ * damage: Bulwark, Crit of the caster's Trinket and Block apply, and Fire
+ * gives Burn and Frost gives Freeze. Two Field Effects on the same Square
+ * both hit.
  */
 const strikeFieldEffects = (ctx: StepContext): void => {
   const { state } = ctx;
@@ -337,20 +336,18 @@ const strikeFieldEffects = (ctx: StepContext): void => {
         turns: field.turns - 1,
       })
     );
-    const caster = { side: field.owner, hero: field.hero };
-    const crit = heroState(state, caster).skillCrit;
-    for (const unit of unitsInField(ctx, field)) {
-      if (isOver(ctx) || !findUnit(state, unit.id)) {
-        continue;
-      }
-      damageUnit(ctx, unit, {
-        amount: field.amount,
-        damageType: field.damageType,
-        source: "field",
-        dealer: heroDealer(caster),
-        crit,
-      });
+    const unit = unitInField(ctx, field);
+    if (!unit) {
+      continue;
     }
+    const caster = { side: field.owner, hero: field.hero };
+    damageUnit(ctx, unit, {
+      amount: field.amount,
+      damageType: field.damageType,
+      source: "field",
+      dealer: heroDealer(caster),
+      crit: heroState(state, caster).skillCrit,
+    });
   }
 };
 

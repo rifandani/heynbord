@@ -88,6 +88,13 @@ export const SHELF_LIP_SHADOW =
 /** The drop of the gold plate of a selected pool segment. */
 export const PACKS_SEGMENT_SHADOW = "shadow-[0_1px_2px_rgba(60,30,5,0.45)]";
 
+/**
+ * A scroll box of the Packs with no visible scroll bar, as the Tower column.
+ * The wheel, the drag, the keys and the screen reader still scroll it.
+ */
+export const PACKS_NO_SCROLLBAR =
+  "[scrollbar-width:none] [&::-webkit-scrollbar]:hidden";
+
 /** The lamps over the counter of the Card shop. */
 export const SHOP_LAMP =
   "radial-gradient(closest-side, rgba(255, 206, 130, 0.32), rgba(255, 180, 90, 0.12) 55%, transparent)";
@@ -107,3 +114,13 @@ export const SHOP_MOTE_SHADOW = "0 0 6px 1px rgba(255, 226, 160, 0.7)";
 /** The drop of the shopkeeper's speech bubble. */
 export const SHOP_BUBBLE_FILTER =
   "drop-shadow(0 3px 0 rgba(0, 0, 0, 0.35)) drop-shadow(0 10px 24px rgba(0, 0, 0, 0.35))";
+
+/** The white heart of the light when a Pack bursts or a Legendary card turns. */
+export const PACK_FLASH_CORE = "#fffaf0";
+
+/** The dark that falls over the room while a Rare+ card turns. */
+export const PACK_DIM = "rgb(6, 4, 3)";
+
+/** The dust that a card raises when it lands on the counter. */
+export const PACK_DUST =
+  "radial-gradient(closest-side, rgba(255, 228, 180, 0.55), rgba(255, 210, 150, 0.18) 60%, transparent)";

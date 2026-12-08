@@ -1,0 +1,32 @@
+{
+  "id": "junk-walker",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.945,
+      "offPalette": 0.091,
+      "fill": 0.94
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.092,
+      "fill": 0.945
+    },
+    "side": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.095,
+      "fill": 0.945
+    },
+    "back": {
+      "backgroundEdge": 0.939,
+      "offPalette": 0.089,
+      "fill": 0.945
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.096,
+      "fill": 0.735
+    }
+  }
+}

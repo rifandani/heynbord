@@ -1,0 +1,266 @@
+{
+  "bossId": "rootwardenSylla",
+  "name": "Rootwarden Sylla",
+  "role": "Dungeon Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/public/dungeons/stop-1.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/elf.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.png",
+      "sha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.webp",
+      "exportSha256": "685e23a28da15dc476c047af2caee5a76a50a1aa6bb949b4d037366ed90ad7f8",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.prompt.txt",
+      "promptSha256": "60d35707328ebaefc31ed3fa69759d8f1a3e62d9604d98a9c7da6c6a00143730",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "Both hands have five digits; the longbow is strung from tip to tip; the quiver, satchel and mantle are complete; no text or mark.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/cutout-dbd6c7341858.png",
+      "sha256": "dbd6c73418589e5ed9777ab71c493025dc5a0bea5187d5638eb8ca37f7356006",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/cutout-dbd6c7341858.webp",
+      "exportSha256": "0c4d7009022d92fc4c765a6eaf788a75c548f693a6ad29a936932ab2b341d31b",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/cutout-dbd6c7341858.prompt.txt",
+      "promptSha256": "0a9b87ec8af0d6c2eb9927565ebd1cab7f4805538f8b31102853f3e393f17a23",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "dbd6c73418589e5ed9777ab71c493025dc5a0bea5187d5638eb8ca37f7356006",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/front-86d4ca069481.png",
+      "sha256": "86d4ca069481582c8815706b20f3b08006b837be3bae9b76b9b6d6a468a6416a",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/front-86d4ca069481.webp",
+      "exportSha256": "8e9772ccab1d44e6e04a157686ec7b4472805183da41d7e67a04e68a525891e5",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/front-86d4ca069481.prompt.txt",
+      "promptSha256": "1168a169067e7821cec5ffe4535bff2508ea93e251abcf09bc05707c66ea004d",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "86d4ca069481582c8815706b20f3b08006b837be3bae9b76b9b6d6a468a6416a",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/three-quarter-ad4fe0b0ea2c.png",
+      "sha256": "ad4fe0b0ea2c78ef717b03480b51a94a31ab11deb7c3c3f661f9f5d3745beab3",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/three-quarter-ad4fe0b0ea2c.webp",
+      "exportSha256": "b03e73a463cc568a5588d6da470d977fb999b9b5b3eae04ac3f0f23600922ee9",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/three-quarter-ad4fe0b0ea2c.prompt.txt",
+      "promptSha256": "795f28fa74daf0764123e95d7e7834857c3800b7d4355fcd0f8680ad95f18f2d",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "ad4fe0b0ea2c78ef717b03480b51a94a31ab11deb7c3c3f661f9f5d3745beab3",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/side-6ec4b92381f1.png",
+      "sha256": "6ec4b92381f1848dcb1beaea5a4392ad0f52c2b2c175ccf1693161bd152d2f1c",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/side-6ec4b92381f1.webp",
+      "exportSha256": "08a95287099d7407afa8df40e895bf3c571e2b7dd8d9045a2a221bd1c9a6fb15",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/side-6ec4b92381f1.prompt.txt",
+      "promptSha256": "37e725e6be3fad4fc02e6fe014b18bc42fe100f791c19f5c14735ae4f2adc815",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "6ec4b92381f1848dcb1beaea5a4392ad0f52c2b2c175ccf1693161bd152d2f1c",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/back-89504c6bf7e7.png",
+      "sha256": "89504c6bf7e77fa3b7b7610f2ae37faa6e8206ad9c279df5d99f8f6b6d9d366f",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/back-89504c6bf7e7.webp",
+      "exportSha256": "96625fa3b2a7dd9f47f33ff75698ea0bae94e16ff470b490e9e83078299146d7",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/back-89504c6bf7e7.prompt.txt",
+      "promptSha256": "86345ac2323c1442a3f0d3fe12d7713d4ddb0dd116bf1b28fa6daa80d89fd272",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "89504c6bf7e77fa3b7b7610f2ae37faa6e8206ad9c279df5d99f8f6b6d9d366f",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/details-c218d9c6a609.png",
+      "sha256": "c218d9c6a609c4f068586edb935a4e7b9869400e0f8238e9c82d06c07eaae749",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/details-c218d9c6a609.webp",
+      "exportSha256": "69e12a44f44f417996c8a029dca52b0c131ddadf893f2d6c767dc39f7ba9014b",
+      "width": 1504,
+      "height": 1504,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/details-c218d9c6a609.prompt.txt",
+      "promptSha256": "442e0093dcf5515c6283c3fac09e6c706528d8283d9e9e749432285cfd4f89df",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "c218d9c6a609c4f068586edb935a4e7b9869400e0f8238e9c82d06c07eaae749",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-longbow-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-front-6444eaf33f0a.png",
+      "sha256": "6444eaf33f0a16bbe493929a8bb8dbc4f2d14a62b5658b5647a5bf6748e2379d",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-front-6444eaf33f0a.webp",
+      "exportSha256": "d69bb3504c984d2a0ed2e1bf92183b2f12e2aae484b642558ce7082daaa9c85c",
+      "width": 1504,
+      "height": 1504,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-front-6444eaf33f0a.prompt.txt",
+      "promptSha256": "a32bbc9535ea08a63fa2c8726b9e8a7074a187c1e7bfa847a5b47425dfe4fa96",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "6444eaf33f0a16bbe493929a8bb8dbc4f2d14a62b5658b5647a5bf6748e2379d",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-longbow-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-side-9ad271f2ef5f.png",
+      "sha256": "9ad271f2ef5fc2b19cc3522a98b2eb9e34f403337eef69494a9338ebd3b45d6c",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-side-9ad271f2ef5f.webp",
+      "exportSha256": "53b2ba5087074d3cdfad3759c79723963fbbfc9eee2a923a33ed6585edd01339",
+      "width": 1504,
+      "height": 1504,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-side-9ad271f2ef5f.prompt.txt",
+      "promptSha256": "67b1c48073c6e24ab0cfb366b339693e5d8fc65211f41ec45ec27c7dcec058ab",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "9ad271f2ef5fc2b19cc3522a98b2eb9e34f403337eef69494a9338ebd3b45d6c",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-longbow-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-back-685e074d876d.png",
+      "sha256": "685e074d876dae943d4d0a3bd03f1d65527d72ea9a0083892237a5682cd04882",
+      "export": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-back-685e074d876d.webp",
+      "exportSha256": "321efc5a4eecf9bfa4b39e990f902122398ef09837df016e69f6b5ed8d6447cc",
+      "width": 1504,
+      "height": 1504,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-back-685e074d876d.prompt.txt",
+      "promptSha256": "55bd6f97c0c60209f3f26bc93cbd61a8861677bebbc07e8b21e939719564ca53",
+      "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "685e074d876dae943d4d0a3bd03f1d65527d72ea9a0083892237a5682cd04882",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty hands with 4 fingers and a thumb. 7.8 heads tall. The curly brown hair with two braids, the leaf circlet, the freckles, the long leaf mantle, the laced bodice, the satchel on her right hip and the quiver with white-fletched arrows on her back agree in all views and with the Boss Illustration. The longbow Prop Sheet shows one strung bow: edge-on from the front and the back, and the full curve with a straight string from tip to tip from the side. The back view and the bow views have a global Lab correction. Known differences: the small vine leaves on the bow are in other places than in the illustration.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "longbow",
+      "stance": "upright",
+      "scale": "From tip to tip, it is about as tall as she is. The grip fits one hand.",
+      "views": {
+        "front": "prop-longbow-front",
+        "side": "prop-longbow-side",
+        "back": "prop-longbow-back"
+      }
+    }
+  ]
+}

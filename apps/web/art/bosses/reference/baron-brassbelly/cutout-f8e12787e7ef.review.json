@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/cutout-f8e12787e7ef.png",
+  "sha256": "f8e12787e7efbbcea7c3cdcad54e7f0cdaf90807a71dea76190daa0958abf6a6",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/cutout-f8e12787e7ef.png",
+  "exportSha256": "f8e12787e7efbbcea7c3cdcad54e7f0cdaf90807a71dea76190daa0958abf6a6",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/cutout-f8e12787e7ef.prompt.txt",
+  "promptSha256": "e20cfbffd7a88cb874c44161c7e3001496ebdfb7305afc480446c921c7e4eb5b",
+  "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "f8e12787e7efbbcea7c3cdcad54e7f0cdaf90807a71dea76190daa0958abf6a6",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

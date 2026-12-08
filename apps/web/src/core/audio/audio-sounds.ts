@@ -26,7 +26,10 @@ export type SoundName =
   | "finalHit"
   | "kneel"
   | "packTear"
+  | "packStrain"
+  | "cardLand"
   | "cardFlip"
+  | "revealRise"
   | "revealRare"
   | "revealEpic"
   | "revealLegendary"
@@ -205,7 +208,19 @@ export const makeSounds = (
       noise(0.28, 3200, 0.22);
       noise(0.16, 1400, 0.12);
     },
+    // The paper of a Pack gives a little under the finger, before it tears.
+    packStrain: () => noise(0.05, 2900, 0.07),
+    // A face-down card lands on the counter: a soft thud of card on wood.
+    cardLand: () => {
+      noise(0.07, 520, 0.2);
+      tone(118, 0.09, { type: "sine", gain: 0.12 });
+    },
     cardFlip: () => noise(0.07, 2400, 0.14),
+    // The slow turn of an Epic or Legendary card: a rising swell of air.
+    revealRise: () => {
+      noise(0.9, 1600, 0.05);
+      tone(196, 0.95, { type: "sine", slideTo: 784, gain: 0.05 });
+    },
     // The chime of a revealed card grows with its Rank.
     revealRare: () => {
       tone(784, 0.22, { type: "sine", gain: 0.14 });

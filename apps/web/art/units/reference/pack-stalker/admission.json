@@ -1,0 +1,47 @@
+{
+  "id": "pack-stalker",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.967,
+      "offPalette": 0.065,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.967,
+      "offPalette": 0.052,
+      "fill": 0.95
+    },
+    "side": {
+      "backgroundEdge": 0.974,
+      "offPalette": 0.053,
+      "fill": 0.935
+    },
+    "back": {
+      "backgroundEdge": 0.971,
+      "offPalette": 0.065,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.034,
+      "fill": 0.725
+    },
+    "hooked hand axe front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.065,
+      "fill": 0.81
+    },
+    "hooked hand axe side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.041,
+      "fill": 0.82
+    },
+    "hooked hand axe back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.045,
+      "fill": 0.81
+    }
+  }
+}

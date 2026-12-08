@@ -1,0 +1,62 @@
+{
+  "id": "marshal-elian-voss",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.018,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.96,
+      "offPalette": 0.022,
+      "fill": 0.965
+    },
+    "side": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.074,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.071,
+      "fill": 0.955
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.051,
+      "fill": 0.755
+    },
+    "command sword front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.113,
+      "fill": 0.705
+    },
+    "command sword side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.07,
+      "fill": 0.685
+    },
+    "command sword back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.091,
+      "fill": 0.7
+    },
+    "banner front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.118,
+      "fill": 0.77
+    },
+    "banner side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.094,
+      "fill": 0.77
+    },
+    "banner back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.065,
+      "fill": 0.77
+    }
+  }
+}

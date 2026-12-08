@@ -1,0 +1,41 @@
+{
+  "id": "mountain-colossus",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    },
+    {
+      "code": "props",
+      "detail": "The person who approves must list the props."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.977,
+      "offPalette": 0.078,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.969,
+      "offPalette": 0.08,
+      "fill": 0.95
+    },
+    "side": {
+      "backgroundEdge": 0.992,
+      "offPalette": 0.078,
+      "fill": 0.91
+    },
+    "back": {
+      "backgroundEdge": 0.976,
+      "offPalette": 0.063,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.072,
+      "fill": 0.78
+    }
+  }
+}

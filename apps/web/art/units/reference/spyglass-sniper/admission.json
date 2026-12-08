@@ -1,0 +1,47 @@
+{
+  "id": "spyglass-sniper",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.923,
+      "offPalette": 0.062,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.923,
+      "offPalette": 0.059,
+      "fill": 0.985
+    },
+    "side": {
+      "backgroundEdge": 0.94,
+      "offPalette": 0.071,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.916,
+      "offPalette": 0.077,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.06,
+      "fill": 0.755
+    },
+    "long crossbow front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.064,
+      "fill": 0.45
+    },
+    "long crossbow side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.058,
+      "fill": 0.68
+    },
+    "long crossbow top": {
+      "backgroundEdge": 1,
+      "offPalette": 0.057,
+      "fill": 0.71
+    }
+  }
+}

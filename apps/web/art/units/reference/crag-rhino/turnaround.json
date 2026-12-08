@@ -1,0 +1,30 @@
+{
+  "id": "crag-rhino",
+  "source": "apps/web/public/creature/feral/crag-rhino.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["broken shield"],
+  "propSheets": [
+    {
+      "item": "broken shield",
+      "views": {
+        "front": "prop-broken-shield-front.webp",
+        "side": "prop-broken-shield-side.webp",
+        "back": "prop-broken-shield-back.webp"
+      },
+      "scale": "The diameter is about as long as its horn. A round wooden shield with blue paint, an iron rim and an iron boss. It is cracked, with splintered planks at its edge and a hole where the horn went through."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

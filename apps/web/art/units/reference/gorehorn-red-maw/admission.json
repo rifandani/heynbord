@@ -1,0 +1,37 @@
+{
+  "id": "gorehorn-red-maw",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.919,
+      "offPalette": 0.077,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.931,
+      "offPalette": 0.079,
+      "fill": 0.955
+    },
+    "side": {
+      "backgroundEdge": 0.941,
+      "offPalette": 0.078,
+      "fill": 0.95
+    },
+    "back": {
+      "backgroundEdge": 0.929,
+      "offPalette": 0.07,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.086,
+      "fill": 0.815
+    }
+  }
+}

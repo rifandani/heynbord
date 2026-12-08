@@ -1,0 +1,36 @@
+Use case: illustration-story. Asset type: full-body Boss Illustration for Heynbord, a fantasy card battle game.
+
+The Creature Card references control the style only. Do not copy their characters or their scenes.
+
+The separate identity reference is apps/web/art/bosses/reference/legacy/stop-3.webp. Use only the named character in that reference, as identified below. Keep its face and defining features. Do not copy other figures or the background.
+
+Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
+Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
+Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
+Props: An ornate crossbow, loaded with one bolt, held low in both hands, a leather belt and a small coin purse.
+Palette: Warm brass, red, plum, cream and worn brown leather.
+Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+Crossbow illustration: show both curved sides of the bow, with two complete tips, and both tan string lines forming a visible V toward the same point on the wooden body. The near curved side and near string must be present, not hidden or omitted. Keep the painted parts aligned in perspective and the hands clear. The detail sheet must show both curved tips and the complete V-shaped string.
+
+Pose: Full body in a three-quarter stance, chest and lead foot toward the right. He lifts his chin as if announcing another toll.
+
+Scene: A simple sunny farm-road toll gate and a soft distant timber hall.
+
+Humor note: His polished belly armor and enormous feathered hat make him look much grander than his little toll gate.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+
+Paint one new illustration of this Boss. Do not make a contact sheet or multiple views.
+
+This image is a masked edit of illustration-4ea668fc933b.png (mask x 558-894, y 646-742). Only the masked pixels come from the edit. Edit prompt:
+
+Use case: precise-object-edit
+Asset type: a small masked repair to an approved painted fantasy illustration.
+Input image 1 is the EDIT TARGET, the full painting of Baron Brassbelly. Input images 2 and 3 are REFERENCE ONLY: accepted top and side prop-sheet views of the decorative crossbow and its single bolt. Input image 4 is the MASK for image 1, exactly aligned at 1086 x 1448 pixels: white means editable, black means preserve. Soft gray is only a narrow blend edge. Return the full edited painting, with the same framing and alignment as image 1. Do not return a mask, diagram, crop or prop sheet.
+Make ONLY ONE change inside the white mask: add ONE small loaded bolt resting on the steel rail on top of the ornate crossbow stock. Match the bolt design in the prop references: a thin warm brown wooden shaft, one small faceted BRASS head, and compact RED AND CREAM feather fletching at its rear. Match the existing painted style, upper-left sunlight, scale and perspective. Keep crisp painted detail and a small contact shadow on the rail.
+Exact placement on image 1: the rear nock touches the existing tan string at the latch near (562,668), beside the leftmost rear hand. The shaft follows the top steel rail diagonally RIGHT AND SLIGHTLY DOWN to a brass head at about (880,728), just before the gold nose fitting and bow. The bolt must lie on the rail, with its underside touching it. The brass point faces FORWARD to the RIGHT AND DOWN, along the stock, toward the bow and gold nose fitting. The red and cream fletching is at the LEFT rear end, just in front of the latch, about x 574 to 628. It must NOT be near the front brass head. The bolt is a little shorter than the stock between latch and bow. There is exactly one shaft, one head and one rear feather group.
+Both original tan string segments must stay intact, in exactly the same place, and meet at the same original latch. The small rear feather group can be behind the existing upper string, but cannot remove, move, repaint or bend either string. The nock meets the string at the latch. Preserve every other object and pixel: face, hat, hands and all fingers, bow limbs, string segments, trigger loop, hanging ring, belt, purse, coat, background, lighting and all ornament. Do not alter the crossbow stock or steel rail beyond the bolt and its small contact shadow. No smear, no seam, no extra object, no text, no labels, no watermark. Do not redesign, sharpen, recolor, upscale or repaint the rest of the picture.

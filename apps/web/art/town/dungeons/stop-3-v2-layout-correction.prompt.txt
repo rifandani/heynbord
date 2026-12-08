@@ -1,0 +1,11 @@
+Edit the attached painted Broken Vault scene. Keep its three new characters and the same painted fantasy look. Return one full 3:2 landscape image.
+
+Image 1 is the scene to edit. Image 2 is a simple geometric layout guide only; do NOT paint its colored rectangles or its line. Use the guide to make the cast narrower and to leave room for the game panel.
+
+Fit ALL THREE characters AND every carried prop between 30% and 62% of the image width. The entire right side from x62% onward must be ONLY calm plain grey rock, with no person, book, staff, roots, chest or other object. Reduce and reposition the cast uniformly to fit; keep natural body proportions, complete feet and props. All feet must stand on the same floor line at y77%.
+
+Place Tamsin in the blue guide box at the left, Torv slightly behind in the taller green center box, and Nera in the violet box at the right. Tamsin and Nera each occupy about 43% of image height. Torv occupies about 51%. Keep their faces clearly separated and visible. Place Nera's floating ledger CLOSE above her right hand, inside the small brown guide box, not at the far right of the picture.
+
+Keep the same faces, costumes, hairstyles, root armor, copper clamps, crossbow with its two clear strings, oversized keys, root shield, short blade, spectacles, quill staff and blank ledger. Do not bring back the old Baron, tree giant or crowned Queen.
+
+Keep the empty lift well, timber guide rails, level landing, broken brass vault door, stone columns, warm upper-left light and environment scale. The guide rails stay at x4% and x26.2%. Keep the left well empty. Keep the scene friendly and grand. No labels, colored guide boxes, letters, numbers, UI, symbols, borders or watermark.

@@ -215,9 +215,17 @@ const effectSquares = (
   })).filter((square) => onBoard(square, lanes));
 };
 
+/** The Squares that a Skill Card of `side` hits at `target`, in order from the caster's Hero (`effectSquares`). */
+export const skillSquares = (
+  skill: SkillCardDefinition,
+  side: Side,
+  target: Target,
+  lanes: number
+): readonly CastSquare[] => effectSquares(skill.effect, side, target, lanes);
+
 /** The Squares that a cast hits, in order from the caster's Hero (`effectSquares`). */
 export const castSquares = (cast: Cast, lanes: number): readonly CastSquare[] =>
-  effectSquares(cast.skill.effect, cast.side, cast.target, lanes);
+  skillSquares(cast.skill, cast.side, cast.target, lanes);
 
 /**
  * The full area of a target of a card in the Hand, while the player selects

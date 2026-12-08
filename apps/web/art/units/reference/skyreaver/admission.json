@@ -1,0 +1,62 @@
+{
+  "id": "skyreaver",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.925,
+      "offPalette": 0.063,
+      "fill": 0.975
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.915,
+      "offPalette": 0.057,
+      "fill": 0.99
+    },
+    "side": {
+      "backgroundEdge": 0.933,
+      "offPalette": 0.074,
+      "fill": 0.98
+    },
+    "back": {
+      "backgroundEdge": 0.924,
+      "offPalette": 0.061,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.064,
+      "fill": 0.795
+    },
+    "glider wings front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.06,
+      "fill": 0.81
+    },
+    "glider wings side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.055,
+      "fill": 0.39
+    },
+    "glider wings back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.041,
+      "fill": 0.81
+    },
+    "long snatching hook front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.089,
+      "fill": 0.77
+    },
+    "long snatching hook side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.072,
+      "fill": 0.77
+    },
+    "long snatching hook back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.072,
+      "fill": 0.77
+    }
+  }
+}

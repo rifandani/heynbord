@@ -86,8 +86,6 @@ const field: FieldEffect = {
   card: { instanceId: 130, cardId: "mage.fireball", rank: "epic" },
   lane: 0,
   position: 6,
-  lanes: 1,
-  columns: 1,
   amount: 2,
   damageType: "fire",
   turns: 2,
@@ -543,12 +541,14 @@ describe("the effect lines", () => {
 
   it("names the card of a Field Effect when it is placed and when it hits", () => {
     const card = { _tag: "Card", cardId: "mage.fireball", rank: "epic" };
-    expect(lineOf(Event.FieldEffectPlaced({ field }))?.args).toEqual({
+    expect(
+      lineOf(Event.FieldEffectPlaced({ fields: [field], turns: 2 }))?.args
+    ).toEqual({
       card,
       turns: 2,
     });
     const text = textOf("field", [
-      Event.FieldEffectPlaced({ field }),
+      Event.FieldEffectPlaced({ fields: [field], turns: 2 }),
       Event.FieldEffectStruck({ fieldId: 7, turns: 1 }),
     ]);
     expect(text.summary).toEqual({

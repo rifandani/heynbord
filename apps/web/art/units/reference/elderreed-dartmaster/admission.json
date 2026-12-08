@@ -1,0 +1,47 @@
+{
+  "id": "elderreed-dartmaster",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.987,
+      "offPalette": 0.027,
+      "fill": 0.915
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.983,
+      "offPalette": 0.023,
+      "fill": 0.92
+    },
+    "side": {
+      "backgroundEdge": 0.985,
+      "offPalette": 0.051,
+      "fill": 0.92
+    },
+    "back": {
+      "backgroundEdge": 0.987,
+      "offPalette": 0.047,
+      "fill": 0.915
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.075,
+      "fill": 0.785
+    },
+    "reed blowpipe front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.042,
+      "fill": 0.8
+    },
+    "reed blowpipe side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.015,
+      "fill": 0.8
+    },
+    "reed blowpipe back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.045,
+      "fill": 0.8
+    }
+  }
+}

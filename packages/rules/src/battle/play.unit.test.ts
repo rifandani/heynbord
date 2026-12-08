@@ -261,8 +261,8 @@ describe("Skill Cards (GDD 4.8)", () => {
       state,
       play(0, Target.Square({ lane: 0, position: 6 }))
     );
-    expect(unitById(next, first.id)?.hp).toBe(2);
-    expect(unitById(next, second.id)?.hp).toBe(2);
+    expect(unitById(next, first.id)?.hp).toBe(3);
+    expect(unitById(next, second.id)?.hp).toBe(3);
     expect(unitById(next, outside.id)?.hp).toBe(6);
   });
 
@@ -880,7 +880,7 @@ describe("Priest Skill Cards (GDD 5.5)", () => {
       const second = run(first.state, play(0, square(0, 9)));
       expect(unitById(second.state, burned.id)).toMatchObject({
         hp: 6,
-        ward: 1,
+        ward: 2,
         burn: 2,
       });
     });
@@ -2329,34 +2329,36 @@ describe("Sabotage (GDD 5.4, ADR-0017)", () => {
 });
 
 describe("Unique (GDD 5.4)", () => {
-  const VOSS = "human.marshalElianVoss";
+  // Only a Specialist has Unique (ADR-0059).
+  const ALDRIC = "human.serAldricStonewall";
 
   it("has no target while a friendly Unit from the same card is on the Board", () => {
     const state = emptyBattle();
-    placeUnit(state, { cardId: VOSS, owner: "player", position: 4 });
-    giveHand(state, "player", [[VOSS, 0]]);
-    expect(isBlockedByUnique(VOSS, [VOSS])).toBe(true);
-    expect(isBlockedByUnique(VOSS, [])).toBe(false);
+    placeUnit(state, { cardId: ALDRIC, owner: "player", position: 4 });
+    giveHand(state, "player", [[ALDRIC, 0]]);
+    expect(isBlockedByUnique(ALDRIC, [ALDRIC])).toBe(true);
+    expect(isBlockedByUnique(ALDRIC, [])).toBe(false);
     expect(legalTargets(state, 0, 0)).toEqual([]);
     expect(violation(step(state, play(0, square(0, 0))))).toBe("IllegalTarget");
   });
 
+  // A Specialist has only the Legendary Rank, but the rule counts each Rank.
   it("counts a Unit of any Rank", () => {
     const state = emptyBattle();
     placeUnit(state, {
-      cardId: VOSS,
+      cardId: ALDRIC,
       owner: "player",
       position: 4,
       rank: "epic",
     });
-    giveHand(state, "player", [[VOSS, 0, "legendary"]]);
+    giveHand(state, "player", [[ALDRIC, 0, "legendary"]]);
     expect(legalTargets(state, 0, 0)).toEqual([]);
   });
 
   it("does not count an enemy Unit from the same card", () => {
     const state = emptyBattle();
-    placeUnit(state, { cardId: VOSS, owner: "enemy", position: 8 });
-    giveHand(state, "player", [[VOSS, 0]]);
+    placeUnit(state, { cardId: ALDRIC, owner: "enemy", position: 8 });
+    giveHand(state, "player", [[ALDRIC, 0]]);
     expect(legalTargets(state, 0, 0)).toHaveLength(3);
   });
 
@@ -2377,8 +2379,8 @@ describe("Unique (GDD 5.4)", () => {
   it("lets the card be played again when the Unit is not on the Board", () => {
     const state = emptyBattle();
     giveHand(state, "player", [
-      [VOSS, 0],
-      [VOSS, 0],
+      [ALDRIC, 0],
+      [ALDRIC, 0],
     ]);
     const { state: next } = run(state, play(0, square(0, 0)));
     expect(legalTargets(next, 0, 0)).toEqual([]);
@@ -2394,7 +2396,7 @@ describe("Unique (GDD 5.4)", () => {
         ...stage,
         enemy: {
           ...stage.enemy,
-          startUnits: [{ cardId: VOSS, rank: "epic", lane: 0, position: 9 }],
+          startUnits: [{ cardId: ALDRIC, rank: "epic", lane: 0, position: 9 }],
         },
       },
       player: {
@@ -2405,7 +2407,7 @@ describe("Unique (GDD 5.4)", () => {
       },
     });
     state.activeSide = "enemy";
-    giveHand(state, "enemy", [[VOSS, 0]]);
+    giveHand(state, "enemy", [[ALDRIC, 0]]);
     expect(
       legalTargets(state, 0, heroOf(state, "enemy").hand.length - 1)
     ).toEqual([]);

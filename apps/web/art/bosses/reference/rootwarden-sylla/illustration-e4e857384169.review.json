@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.png",
+  "sha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+  "export": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.webp",
+  "exportSha256": "685e23a28da15dc476c047af2caee5a76a50a1aa6bb949b4d037366ed90ad7f8",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.prompt.txt",
+  "promptSha256": "60d35707328ebaefc31ed3fa69759d8f1a3e62d9604d98a9c7da6c6a00143730",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

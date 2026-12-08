@@ -1,0 +1,20 @@
+{
+  "id": "rimebreath-drake",
+  "source": "apps/web/public/creature/feral/rimebreath-drake.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["icicles on its nose"],
+  "propSheets": [],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

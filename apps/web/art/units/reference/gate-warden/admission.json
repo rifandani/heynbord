@@ -1,0 +1,47 @@
+{
+  "id": "gate-warden",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.97,
+      "offPalette": 0.05,
+      "fill": 0.95
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.955,
+      "offPalette": 0.053,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.042,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.968,
+      "offPalette": 0.048,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.063,
+      "fill": 0.805
+    },
+    "glaive front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.058,
+      "fill": 0.79
+    },
+    "glaive side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.052,
+      "fill": 0.76
+    },
+    "glaive back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.119,
+      "fill": 0.785
+    }
+  }
+}

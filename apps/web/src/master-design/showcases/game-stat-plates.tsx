@@ -64,7 +64,7 @@ export const GameStatPlatesShowcase = () => (
       <div className={`${PLATE} bg-parchment border-frame-wood`}>
         <VariantGrid>
           {DAMAGE_TYPES.map((damageType) => (
-            <Variant key={damageType} label={damageType}>
+            <Variant key={damageType} label={damageType} onParchment>
               <Sword damageType={damageType} value={4} />
             </Variant>
           ))}
@@ -78,12 +78,12 @@ export const GameStatPlatesShowcase = () => (
       </h4>
       <div className={`${PLATE} bg-parchment border-frame-wood`}>
         <VariantGrid>
-          <Variant label="12px deck card">
+          <Variant label="12px deck card" onParchment>
             <span className="block text-xs">
               <CardFrame cardId="human.riverKnight" rank="rare" countdown={2} />
             </span>
           </Variant>
-          <Variant label="20px details card">
+          <Variant label="20px details card" onParchment>
             <span className="text-[20px]">
               <CardFrame cardId="human.riverKnight" rank="rare" countdown={2} />
             </span>

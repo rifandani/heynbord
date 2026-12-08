@@ -1,0 +1,47 @@
+{
+  "id": "rattleknife",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.011,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.943,
+      "offPalette": 0.007,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.006,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.015,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.02,
+      "fill": 0.775
+    },
+    "chipped dinner knife front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.002,
+      "fill": 0.75
+    },
+    "chipped dinner knife side": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.75
+    },
+    "chipped dinner knife back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.75
+    }
+  }
+}

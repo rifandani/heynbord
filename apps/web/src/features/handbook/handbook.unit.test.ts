@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
+
 import type { CardDefinition, RaceId } from "@workspace/rules";
 import {
   CARDS,
@@ -36,6 +39,7 @@ import {
   firstTokenRank,
   getEntry,
   keywordEntryId,
+  keywordIcon,
   nameAliasKeys,
   openPlace,
   RANK_TABLE,
@@ -99,6 +103,12 @@ const translator = (locale: Locale) => {
 const textIn = (locale: Locale) => {
   const translate = translator(locale);
   return (ref: TextRef) => resolveText(translate, ref);
+};
+
+/** The text of the first line of an Entry: the rule of a Keyword. */
+const ruleText = (id: EntryId, locale: Locale = "en-us") => {
+  const [ref] = getEntry(id).body;
+  return ref && textIn(locale)(ref);
 };
 
 const allRefs = (ref: TextRef): TextRef[] => [
@@ -276,6 +286,32 @@ describe("Entries of Keywords, Statuses and Damage Types", () => {
     }
   });
 
+  it("gives each Keyword Entry an icon: the Status icon for a Keyword that is a Status, else its own art", () => {
+    const statusKeywords = new Set(["bleed", "entangle", "hobble", "poison"]);
+    for (const keyword of KEYWORDS) {
+      const entry = getEntry(keywordEntryId(keyword));
+      expect(entry.icon, keyword).toEqual(keywordIcon(keyword));
+      if (statusKeywords.has(keyword)) {
+        expect(entry.icon, keyword).toEqual({
+          kind: "status",
+          status: keyword,
+        });
+      } else {
+        expect(entry.icon, keyword).toEqual({ kind: "keyword", keyword });
+        expect(
+          existsSync(
+            path.join(
+              import.meta.dirname,
+              "../../../public/keywords",
+              `${keyword}.webp`
+            )
+          ),
+          keyword
+        ).toBe(true);
+      }
+    }
+  });
+
   it("gives each Damage Type a rule in its Entry, and Physical a text of its own", () => {
     for (const card of CARDS) {
       if (card.kind !== "creature") {
@@ -306,6 +342,21 @@ describe("Entries of Keywords, Statuses and Damage Types", () => {
     expect(text(getEntry("keywordSwarm").name)).toBe("Swarm N");
     expect(text(getEntry("statusPoison").name)).toBe("Poison N");
     expect(text(getEntry("statusFreeze").name)).toBe("Frozen");
+  });
+
+  it("counts N Turns and N Squares in the rules of Bleed, Hobble and Knockback (#198)", () => {
+    expect(ruleText("keywordBleed")).toBe(
+      "The enemy Unit it hits gets half of each heal, rounded down, for N Turns. Retaliate does not apply Bleed."
+    );
+    expect(ruleText("keywordHobble")).toBe(
+      "The enemy Unit it hits has a maximum Speed of 1 for N Turns. Retaliate does not apply Hobble."
+    );
+    expect(ruleText("keywordKnockback")).toBe(
+      "Pushes the enemy Unit it hits N Squares back. Retaliate does not apply Knockback."
+    );
+    expect(ruleText("keywordKnockback", "id-id")).toBe(
+      "Mendorong Unit musuh yang diserangnya N Petak ke belakang. Balas tidak menerapkan Hentakan."
+    );
   });
 });
 

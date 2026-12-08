@@ -2,7 +2,6 @@ import type { BattleEvent, DamageType } from "@workspace/rules";
 
 import {
   BLOCKED_HIT,
-  CAST_COLOR,
   DAMAGE_COLORS,
   FX_ANCHORS,
   HEAL_COLOR,
@@ -30,7 +29,7 @@ export interface Spray extends SprayMotion {
 export type HitPresetKey = `hit:${DamageType}` | "hit:blocked";
 
 /** The dust puffs at the feet of a Unit that moves or is Pushed. */
-export const DUST_PRESETS = ["move", "push"] as const;
+const DUST_PRESETS = ["move", "push"] as const;
 
 export type DustPresetKey = (typeof DUST_PRESETS)[number];
 
@@ -46,7 +45,6 @@ export type FxPresetKey =
   | "ranged"
   | HitPresetKey
   | DustPresetKey
-  | "windup"
   | ImpactPresetKey;
 
 /**
@@ -219,24 +217,6 @@ export const FX_PRESETS: Readonly<Record<FxPresetKey, FxPreset>> = {
     },
     color: null,
     time: 550,
-  },
-  // The Wind-up: a rune ring at the feet of the caster, and soft motes that
-  // go up from its edge and turn slowly around the Hero. It is the same for
-  // all Classes, because the position of the Hero shows who casts.
-  windup: {
-    main: "rune-ring",
-    size: 2.1,
-    trail: null,
-    spray: {
-      slot: "glow",
-      count: 16,
-      speed: [-0.3, 0.05],
-      up: 1.7,
-      size: [0.36, 0.56],
-      spin: 2,
-    },
-    color: CAST_COLOR,
-    time: 340,
   },
   // A green cross that grows on the Unit, and sparks that go up.
   heal: {

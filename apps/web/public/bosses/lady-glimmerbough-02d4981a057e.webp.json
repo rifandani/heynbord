@@ -1,0 +1,9 @@
+{
+  "bossId": "ladyGlimmerbough",
+  "source": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.png",
+  "sourceSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+  "sha256": "02d4981a057e9e6881cf7250f5df2be48a2387d1a658b485a836a3f3db9e23e3",
+  "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending"
+}

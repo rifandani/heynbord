@@ -1,0 +1,47 @@
+{
+  "id": "ashspit-hunter",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.954,
+      "offPalette": 0.03,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.946,
+      "offPalette": 0.033,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.024,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.038,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.028,
+      "fill": 0.78
+    },
+    "iron fire tube front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.079,
+      "fill": 0.795
+    },
+    "iron fire tube side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.045,
+      "fill": 0.795
+    },
+    "iron fire tube back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.043,
+      "fill": 0.795
+    }
+  }
+}

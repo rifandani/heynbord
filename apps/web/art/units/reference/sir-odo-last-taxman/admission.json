@@ -1,0 +1,62 @@
+{
+  "id": "sir-odo-last-taxman",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.013,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.943,
+      "offPalette": 0.017,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.968,
+      "offPalette": 0.025,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.95,
+      "offPalette": 0.011,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.028,
+      "fill": 0.745
+    },
+    "quill lance front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.008,
+      "fill": 0.8
+    },
+    "quill lance side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.014,
+      "fill": 0.785
+    },
+    "quill lance back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.025,
+      "fill": 0.8
+    },
+    "ledger shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.031,
+      "fill": 0.7
+    },
+    "ledger shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.033,
+      "fill": 0.72
+    },
+    "ledger shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.071,
+      "fill": 0.7
+    }
+  }
+}

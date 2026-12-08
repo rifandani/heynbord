@@ -6,6 +6,7 @@ import { useId, useRef } from "react";
 import { mergeProps, useFocusWithin, useHover } from "react-aria";
 import { Button } from "react-aria-components";
 
+import { bossArt } from "@/features/battle/boss-art";
 import { cardText } from "@/features/battle/card-text";
 import { GlyphIcon } from "@/features/battle/components/glyph-icon";
 import { classGlyph } from "@/features/battle/glyphs";
@@ -279,6 +280,7 @@ export const BossDossier = ({
   const { tr, text } = useGameText();
   const ruleText = useRuleText();
   const nameId = useId();
+  const art = bossArt(boss.id);
   const { bind, details } = useRewardPeek({
     placement: "left",
     testId: "dossier-unit-peek",
@@ -307,17 +309,29 @@ export const BossDossier = ({
       <div className="flex items-start gap-2.5">
         <span className="relative mt-0.5 shrink-0">
           <span
-            className="border-bronze-rim text-ink grid size-9 place-items-center rounded-full border-2 [@media(max-height:500px)]:size-7"
+            className="border-bronze-rim text-ink grid size-9 place-items-center overflow-hidden rounded-full border-2 [@media(max-height:500px)]:size-7"
             style={{
               backgroundImage: DUNGEON_CSS.sealBone,
               boxShadow: DUNGEON_CSS.plate2Soft,
             }}
             aria-hidden
           >
-            <GlyphIcon
-              glyph={classGlyph(boss.classId)}
-              className="size-5 [@media(max-height:500px)]:size-4"
-            />
+            {art ? (
+              <img
+                src={art.portrait}
+                alt=""
+                width={128}
+                height={128}
+                decoding="async"
+                className="size-full object-cover"
+                data-testid="dungeon-boss-portrait"
+              />
+            ) : (
+              <GlyphIcon
+                glyph={classGlyph(boss.classId)}
+                className="size-5 [@media(max-height:500px)]:size-4"
+              />
+            )}
           </span>
           <BossPin
             number={index + 1}

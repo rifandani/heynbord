@@ -1,0 +1,41 @@
+{
+  "id": "tailsweep-basilisk",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    },
+    {
+      "code": "props",
+      "detail": "The person who approves must list the props."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.969,
+      "offPalette": 0.059,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.967,
+      "offPalette": 0.078,
+      "fill": 0.965
+    },
+    "side": {
+      "backgroundEdge": 0.973,
+      "offPalette": 0.065,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.964,
+      "offPalette": 0.047,
+      "fill": 0.955
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.088,
+      "fill": 0.76
+    }
+  }
+}

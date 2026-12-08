@@ -24,10 +24,13 @@ export const RACE_COLORS: Readonly<
   >
 > = {
   human: {
-    main: "#2f5bd3",
+    // Royal blue. It is bright enough that the dark outline and the blue band
+    // of the crown icon stand out, and the gold crown keeps 3:1 (WCAG 2.2 AA
+    // for non-text contrast).
+    main: "#2f5bc4",
     second: "#e3b341",
-    light: "#6f93ee",
-    dark: "#1a3277",
+    light: "#4a78dc",
+    dark: "#1a3484",
   },
   elf: {
     main: "#4c9a3b",

@@ -1,0 +1,47 @@
+{
+  "id": "halberdier",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.052,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.032,
+      "fill": 0.965
+    },
+    "side": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.01,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.04,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.073,
+      "fill": 0.75
+    },
+    "halberd front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.066,
+      "fill": 0.73
+    },
+    "halberd side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.001,
+      "fill": 0.735
+    },
+    "halberd back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.059,
+      "fill": 0.745
+    }
+  }
+}

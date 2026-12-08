@@ -1,0 +1,15 @@
+{
+  "bossId": "queenMarrow",
+  "source": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.png",
+  "sourceSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+  "sha256": "fd017c2f661f967e635f57b2bea0704d07399d29de4ae5910bc953eb954dd519",
+  "prompt": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending",
+  "crop": {
+    "left": 435,
+    "top": 91,
+    "width": 282,
+    "height": 282
+  }
+}

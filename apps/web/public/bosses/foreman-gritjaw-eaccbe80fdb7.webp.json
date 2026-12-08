@@ -1,0 +1,9 @@
+{
+  "bossId": "foremanGritjaw",
+  "source": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.png",
+  "sourceSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+  "sha256": "eaccbe80fdb7e66da7fb0836d3f27bb2b97ebeaed0a3b2219704ac9de5f8c3b8",
+  "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending"
+}

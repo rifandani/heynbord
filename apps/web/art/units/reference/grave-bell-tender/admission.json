@@ -1,0 +1,47 @@
+{
+  "id": "grave-bell-tender",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.012,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.94,
+      "offPalette": 0.014,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.035,
+      "fill": 0.955
+    },
+    "back": {
+      "backgroundEdge": 0.955,
+      "offPalette": 0.018,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.011,
+      "fill": 0.785
+    },
+    "large bell front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.003,
+      "fill": 0.16
+    },
+    "large bell side": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.16
+    },
+    "large bell back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.16
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Edit the attached wide fantasy mine painting to make the new Broken Vault Dungeon stop. Return ONE full 3:2 landscape image, intended for a 1536 by 1024 export.
+
+Image 1 is the environment and layout reference only. Images 2, 3 and 4 are the exact character and style references: Captain Tamsin Lockbolt, Rootkeeper Torv and Archivist Nera Quill, respectively.
+
+Keep the original grey stone vault, broken round brass door, timber guide rails, upper-left warm light, old brass fittings and the straight level landing. Keep the empty lift well at the left, between the rails at roughly 4% and 26% of the width. Keep the floor line at 77% of image height. Do not draw a lift, rope or cage. From 62% of image width to the right edge, keep calm low-contrast plain rock; a game panel covers this part.
+
+REPLACE all three old characters from Image 1. Remove the round red-coated Baron, the giant tree face and the violet-robed crowned Queen completely. Show only the following three new Bosses in the central lair, all with full bodies and their feet on the same landing, in this left-to-right order:
+
+At about 38% of the image width: Captain Tamsin Lockbolt from Image 2, a lean older Human woman with a silver braid, blue captain's coat with cream panels, worn boots, large crossbow and oversized vault keys. She is about 43% of image height, from y34% to y77%. Keep both curved sides of her crossbow and the two clear tan string lines from her reference.
+
+At about 48% of image width, slightly behind the others: Rootkeeper Torv from Image 3. A broad Elf man in living-root armor with copper clamps, with a visible Elf face and pointed ears, a root shield and short root-wood blade. He is the broadest figure and about 51% of image height, from y26% to y77%. He is an Elf wearing armor, not a tree giant. Keep his head and shoulders visible between the other two.
+
+At about 57% of image width: Archivist Nera Quill from Image 4, a slim Undead woman with pale bone features, round spectacles, ink-blue and parchment robes, a quill staff and a floating closed ledger with a blank cover. She is about 43% of image height, from y34% to y77%. No crown, no violet gown, no green staff light.
+
+These former vault keepers guard the supplies, the roots that support the vault and its records. Small closed supply chests, supporting roots and closed ledgers can sit behind them. Keep the same bright warm painted fantasy style and level of detail as the references. The place is grand, friendly and a little funny.
+
+No old Region Bosses, no extra people, no character lineup panels, no words, letters, numbers, runes, symbols on book covers, labels, UI, logos, borders or watermarks. Keep the original image's full-screen environment framing.

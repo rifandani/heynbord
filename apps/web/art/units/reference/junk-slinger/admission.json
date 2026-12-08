@@ -1,0 +1,47 @@
+{
+  "id": "junk-slinger",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.936,
+      "offPalette": 0.045,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.928,
+      "offPalette": 0.047,
+      "fill": 0.99
+    },
+    "side": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.045,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.933,
+      "offPalette": 0.033,
+      "fill": 0.975
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.041,
+      "fill": 0.78
+    },
+    "sling front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.019,
+      "fill": 0.76
+    },
+    "sling side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.019,
+      "fill": 0.765
+    },
+    "sling back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.76
+    }
+  }
+}

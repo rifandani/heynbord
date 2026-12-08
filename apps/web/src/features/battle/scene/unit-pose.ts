@@ -5,6 +5,10 @@ import type { PlayingEvent } from "@/features/battle/battle-session";
 import { pushEase } from "@/features/battle/battle-timeline";
 import type { UnitView } from "@/features/battle/battle-view";
 import { fliesNow } from "@/features/battle/battle-view";
+import {
+  ATTACK_TIMING,
+  attackTier,
+} from "@/features/battle/scene/attack-tiers";
 import { laneZ, squareX } from "@/features/battle/scene/layout";
 import type { Status } from "@/features/battle/scene/status-visuals";
 import { loopStatuses } from "@/features/battle/scene/status-visuals";
@@ -249,6 +253,19 @@ const attacked: EventPose = (unit, event, progress, pose) => {
     return;
   }
   const dir = unit.owner === "player" ? 1 : -1;
+  const tier = attackTier(event.ranged, unit.range);
+  if (tier === "lance" || tier === "meteor") {
+    // A heavy shot: the Unit leans back as it charges, and the release
+    // kicks it back, then it settles.
+    const { release } = ATTACK_TIMING[tier];
+    const after = (progress - release) / (1 - release);
+    const charge = Math.min(1, progress / release);
+    pose.lean = after < 0 ? -0.16 * charge * dir : -0.16 * (1 - after) * dir;
+    pose.x -=
+      after < 0 ? 0 : Math.sin(Math.min(1, after * 2) * Math.PI) * 0.16 * dir;
+    pose.y += tier === "meteor" && after < 0 ? charge * 0.08 : 0;
+    return;
+  }
   if (event.ranged) {
     pose.lean = Math.sin(Math.min(1, progress * 2.5) * Math.PI) * -0.12 * dir;
     return;

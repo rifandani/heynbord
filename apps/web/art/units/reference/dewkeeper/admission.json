@@ -1,0 +1,62 @@
+{
+  "id": "dewkeeper",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.014,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.942,
+      "offPalette": 0.015,
+      "fill": 0.985
+    },
+    "side": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.021,
+      "fill": 0.98
+    },
+    "back": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.01,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.026,
+      "fill": 0.78
+    },
+    "crystal bowl front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.002,
+      "fill": 0.74
+    },
+    "crystal bowl side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.001,
+      "fill": 0.735
+    },
+    "crystal bowl back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.001,
+      "fill": 0.74
+    },
+    "reed staff front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.044,
+      "fill": 0.82
+    },
+    "reed staff side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.035,
+      "fill": 0.82
+    },
+    "reed staff back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.82
+    }
+  }
+}

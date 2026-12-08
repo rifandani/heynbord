@@ -1,0 +1,15 @@
+{
+  "bossId": "ladyGlimmerbough",
+  "source": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.png",
+  "sourceSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+  "sha256": "57113d374cf9e9d11fc0588673e521b19d351ee3f040aedada086d9ced42dfc7",
+  "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending",
+  "crop": {
+    "left": 402,
+    "top": 80,
+    "width": 304,
+    "height": 304
+  }
+}

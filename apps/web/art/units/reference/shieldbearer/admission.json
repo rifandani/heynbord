@@ -1,0 +1,62 @@
+{
+  "id": "shieldbearer",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.96,
+      "offPalette": 0.027,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.043,
+      "fill": 0.96
+    },
+    "side": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.097,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.053,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 0.782,
+      "offPalette": 0.046,
+      "fill": 0.98
+    },
+    "short sword front": {
+      "backgroundEdge": 0.995,
+      "offPalette": 0.05,
+      "fill": 0.92
+    },
+    "short sword side": {
+      "backgroundEdge": 0.997,
+      "offPalette": 0.039,
+      "fill": 0.915
+    },
+    "short sword back": {
+      "backgroundEdge": 0.995,
+      "offPalette": 0.035,
+      "fill": 0.92
+    },
+    "large round shield front": {
+      "backgroundEdge": 0.899,
+      "offPalette": 0.078,
+      "fill": 0.955
+    },
+    "large round shield side": {
+      "backgroundEdge": 0.981,
+      "offPalette": 0.011,
+      "fill": 0.97
+    },
+    "large round shield back": {
+      "backgroundEdge": 0.9,
+      "offPalette": 0.008,
+      "fill": 0.955
+    }
+  }
+}

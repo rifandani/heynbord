@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.png",
+  "sha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+  "export": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.webp",
+  "exportSha256": "0e5c67fc17862876d8059cc2419ff1862259748a9287b42aff095b782686dcec",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.prompt.txt",
+  "promptSha256": "2bb7209c2fee7025b21ac8a057708548b21e0d85c59958eda0fdf9385ec66464",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

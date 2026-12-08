@@ -1,0 +1,37 @@
+{
+  "id": "avalanche-yeti",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.97,
+      "offPalette": 0.066,
+      "fill": 0.99
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.935,
+      "offPalette": 0.064,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.066,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.969,
+      "offPalette": 0.077,
+      "fill": 0.99
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.088,
+      "fill": 0.82
+    }
+  }
+}

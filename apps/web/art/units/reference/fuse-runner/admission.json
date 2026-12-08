@@ -1,0 +1,47 @@
+{
+  "id": "fuse-runner",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.928,
+      "offPalette": 0.086,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.94,
+      "offPalette": 0.082,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.077,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.934,
+      "offPalette": 0.052,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.091,
+      "fill": 0.75
+    },
+    "round black bomb front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.069,
+      "fill": 0.77
+    },
+    "round black bomb side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.087,
+      "fill": 0.77
+    },
+    "round black bomb back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.073,
+      "fill": 0.78
+    }
+  }
+}

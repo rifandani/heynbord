@@ -1,0 +1,47 @@
+{
+  "id": "hushbow",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.941,
+      "offPalette": 0.028,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.934,
+      "offPalette": 0.022,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.01,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.945,
+      "offPalette": 0.008,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.018,
+      "fill": 0.805
+    },
+    "bow front": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.775
+    },
+    "bow side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.001,
+      "fill": 0.775
+    },
+    "bow back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.775
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "river-knight",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.094,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.949,
+      "offPalette": 0.079,
+      "fill": 0.965
+    },
+    "side": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.117,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.108,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.12,
+      "fill": 0.53
+    },
+    "lance front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.052,
+      "fill": 0.73
+    },
+    "lance side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.038,
+      "fill": 0.705
+    },
+    "lance back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.023,
+      "fill": 0.73
+    },
+    "mount front": {
+      "backgroundEdge": 0.966,
+      "offPalette": 0.06,
+      "fill": 0.955
+    },
+    "mount three-quarter": {
+      "backgroundEdge": 0.974,
+      "offPalette": 0.075,
+      "fill": 0.95
+    },
+    "mount side": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.102,
+      "fill": 0.955
+    },
+    "mount back": {
+      "backgroundEdge": 0.981,
+      "offPalette": 0.048,
+      "fill": 0.93
+    },
+    "mount details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.101,
+      "fill": 0.655
+    }
+  }
+}

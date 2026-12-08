@@ -11,17 +11,12 @@ import {
 } from "@/features/battle/scene/fx-slots";
 import { fxPlaceholderAtlas } from "@/features/battle/scene/textures";
 
-export type {
-  FxCell,
-  FxSlot,
-  FxSlotName,
-} from "@/features/battle/scene/fx-slots";
+export type { FxCell, FxSlotName } from "@/features/battle/scene/fx-slots";
 export {
   FX_ATLAS_SIZE,
   FX_SLOTS,
   fxSlotIcon,
   fxSlotNames,
-  fxSlotUv,
 } from "@/features/battle/scene/fx-slots";
 
 /**

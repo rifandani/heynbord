@@ -1,0 +1,52 @@
+{
+  "id": "ashcaller-grosh",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.938,
+      "offPalette": 0.112,
+      "fill": 0.975
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.943,
+      "offPalette": 0.117,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.111,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.945,
+      "offPalette": 0.081,
+      "fill": 0.975
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.107,
+      "fill": 0.81
+    },
+    "ash-caked staff front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.071,
+      "fill": 0.79
+    },
+    "ash-caked staff side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.082,
+      "fill": 0.795
+    },
+    "ash-caked staff back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.067,
+      "fill": 0.79
+    }
+  }
+}

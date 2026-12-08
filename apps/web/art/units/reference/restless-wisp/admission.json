@@ -1,0 +1,32 @@
+{
+  "id": "restless-wisp",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.985,
+      "offPalette": 0.022,
+      "fill": 0.925
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.982,
+      "offPalette": 0.029,
+      "fill": 0.91
+    },
+    "side": {
+      "backgroundEdge": 0.975,
+      "offPalette": 0.015,
+      "fill": 0.93
+    },
+    "back": {
+      "backgroundEdge": 0.982,
+      "offPalette": 0.013,
+      "fill": 0.935
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.05,
+      "fill": 0.775
+    }
+  }
+}

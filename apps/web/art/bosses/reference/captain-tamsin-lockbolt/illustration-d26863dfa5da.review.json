@@ -1,0 +1,31 @@
+{
+  "status": "generated",
+  "approval": "approved",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.png",
+  "sha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+  "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.webp",
+  "exportSha256": "a041a5f082b6cb2032dedafd5f50284349524835462eada5b9f0022034fff8fc",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.prompt.txt",
+  "promptSha256": "c20ba30bc5b9e91436abfc5be993330bbed9397f7fd2870229d50a316793d83a",
+  "illustrationSha256": null,
+  "inputSource": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-7a87d4b69548.png",
+  "inputSha256": "7a87d4b69548582407ac2cf89d7837ea130391f281a52eea7552e4676f9a1061",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "humanApproval": "approved",
+    "method": "Viewed the full PNG and a native-resolution crossbow crop after the string cleanup.",
+    "inspectionCrop": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da-crossbow.png",
+    "limbs": "Both curved limbs and their complete tips are visible, connected to the front of the body.",
+    "strings": "Two tan cord segments form one V, joined at the same small gold rear fitting. Each outer end connects to its curved limb tip. The extra cord above the lower limb is removed.",
+    "identityAndScene": "Overall identity, face, pose, blue coat, silver braid, oversized keys and vault scene remain. Small painted details changed between edits; pixel identity is not claimed."
+  },
+  "reviewNotes": "Maintainer accepted the corrected pilot and authorized production on 2026-11-11.",
+  "approvedBy": "maintainer",
+  "approvedDate": "2026-11-11",
+  "approvalNote": "Maintainer accepted the corrected sample and said: cool, continue."
+}

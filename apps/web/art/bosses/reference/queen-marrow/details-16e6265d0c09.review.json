@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/queen-marrow/details-16e6265d0c09.png",
+  "sha256": "16e6265d0c09bb75ecfd9a7c11345e5d7601799d86e2fa90d1048a0eda197ce5",
+  "export": "apps/web/art/bosses/reference/queen-marrow/details-16e6265d0c09.webp",
+  "exportSha256": "bff04097d6fbb4ddc42279852c8cc6256fc559482bc6e5cf92e56b43f7f68250",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/queen-marrow/details-16e6265d0c09.prompt.txt",
+  "promptSha256": "6c5b396c81b8d7639d4bdefe7d63bdf98086d79d0ff25fa74df75ad029b7c5a3",
+  "illustrationSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "16e6265d0c09bb75ecfd9a7c11345e5d7601799d86e2fa90d1048a0eda197ce5",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

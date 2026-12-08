@@ -1,0 +1,5 @@
+interface:
+  display_name: "Generate Image"
+  short_description: "Generate or regenerate a painting with Sol, then review and install it"
+policy:
+  allow_implicit_invocation: false

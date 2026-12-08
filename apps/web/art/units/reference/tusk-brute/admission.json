@@ -1,0 +1,47 @@
+{
+  "id": "tusk-brute",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.088,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.934,
+      "offPalette": 0.084,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.08,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.066,
+      "fill": 0.96
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.09,
+      "fill": 0.78
+    },
+    "big wooden club front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.081,
+      "fill": 0.64
+    },
+    "big wooden club side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.088,
+      "fill": 0.64
+    },
+    "big wooden club back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.089,
+      "fill": 0.64
+    }
+  }
+}

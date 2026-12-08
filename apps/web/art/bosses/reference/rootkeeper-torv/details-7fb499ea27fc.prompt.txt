@@ -1,0 +1,22 @@
+Paint one square detail sheet, with separate close-ups of the attached fantasy character. Use at most six clear panels.
+
+The attached approved main illustration of Rootkeeper Torv is the identity and style reference. Keep the same face, body, costume, palette and proportions. Do not copy its pose, its scene or its held items.
+
+Character: Rootkeeper Torv. Dungeon Boss. Race: Elf. Class: Warrior.
+Subject: A broad-shouldered Elf man with a visible Elf face, long pointed ears, cropped dark hair and a steady expression.
+Costume: Large living-root armor fitted around an Elf body, held by worn copper clamps, with moss-green cloth and heavy boots.
+Props: One broad root shield and a short root-wood blade.
+Palette: Warm root brown, moss green, copper and natural skin tones.
+Identity note: A new Elf in armor, with normal Elf hands, face and feet. He is not a tree giant and has no branch crown or moss beard. He guards the roots that support the vault.
+
+Do not show these held items: root shield, root-wood blade. Each one has its own Prop Sheet. The Props row above describes the illustration, not this image.
+
+View: detail sheet. One close-up for each identity feature of the main illustration (the face, the headwear, the clothing fasteners and the worn items), in a clean grid, with space between them. Do not show a held item: each held item has its own Prop Sheet. No labels or arrows.
+
+- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

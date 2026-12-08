@@ -1,0 +1,32 @@
+{
+  "id": "mesa-pit-fighter",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.095,
+      "fill": 0.825
+    },
+    "three-quarter": {
+      "backgroundEdge": 1,
+      "offPalette": 0.092,
+      "fill": 0.815
+    },
+    "side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.094,
+      "fill": 0.81
+    },
+    "back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.077,
+      "fill": 0.82
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.081,
+      "fill": 0.82
+    }
+  }
+}

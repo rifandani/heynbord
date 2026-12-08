@@ -1,0 +1,52 @@
+{
+  "id": "cave-troll",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.982,
+      "offPalette": 0.031,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.974,
+      "offPalette": 0.029,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.028,
+      "fill": 0.94
+    },
+    "back": {
+      "backgroundEdge": 0.981,
+      "offPalette": 0.024,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.057,
+      "fill": 0.77
+    },
+    "broken stalactite front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.036,
+      "fill": 0.78
+    },
+    "broken stalactite side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.057,
+      "fill": 0.78
+    },
+    "broken stalactite back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.035,
+      "fill": 0.78
+    }
+  }
+}

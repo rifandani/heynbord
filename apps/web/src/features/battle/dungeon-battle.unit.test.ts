@@ -221,7 +221,7 @@ describe("the names of a Dungeon Battle", () => {
     expect(battleNameRef(options)).toEqual({ key: "dungeons.dungeon-1.name" });
     const third = startDungeon(qaThreeBossDungeon(), 1).options;
     expect(enemyNameRef(third, 2)).toEqual({
-      key: "dungeons.dungeon-3.bosses.queenMarrow",
+      key: "dungeons.dungeon-3.bosses.archivistNeraQuill",
     });
     expect(battleNameRef(third)).toEqual({ key: "dungeons.dungeon-3.name" });
   });

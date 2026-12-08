@@ -1,0 +1,32 @@
+{
+  "id": "cave-bear",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.925,
+      "offPalette": 0.093,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.923,
+      "offPalette": 0.117,
+      "fill": 0.95
+    },
+    "side": {
+      "backgroundEdge": 0.926,
+      "offPalette": 0.072,
+      "fill": 0.98
+    },
+    "back": {
+      "backgroundEdge": 0.927,
+      "offPalette": 0.054,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.078,
+      "fill": 0.59
+    }
+  }
+}

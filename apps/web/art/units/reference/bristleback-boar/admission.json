@@ -1,0 +1,41 @@
+{
+  "id": "bristleback-boar",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    },
+    {
+      "code": "props",
+      "detail": "The person who approves must list the props."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.066,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.958,
+      "offPalette": 0.073,
+      "fill": 0.955
+    },
+    "side": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.077,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.946,
+      "offPalette": 0.063,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.08,
+      "fill": 0.69
+    }
+  }
+}

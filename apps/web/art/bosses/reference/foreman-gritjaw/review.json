@@ -1,0 +1,266 @@
+{
+  "bossId": "foremanGritjaw",
+  "name": "Foreman Gritjaw",
+  "role": "Dungeon Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/public/dungeons/stop-1.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/orc.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.png",
+      "sha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.webp",
+      "exportSha256": "eaccbe80fdb7e66da7fb0836d3f27bb2b97ebeaed0a3b2219704ac9de5f8c3b8",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.prompt.txt",
+      "promptSha256": "21e0452c87313419dec538c90421de5492c3a756a22276d57c04da5a8323cc54",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "Gloved hands have five digits; the sledgehammer head, collar and handle are one connected object; buckles, straps and the lamp hat are clear; no text or mark.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/cutout-d985227c9dc2.png",
+      "sha256": "d985227c9dc257e744d17f7003375acf71e100ab1957bffd2d2942b9d5736fdd",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/cutout-d985227c9dc2.webp",
+      "exportSha256": "7fe1c87be1659f68c4a922e550bf52463ceb0a9cd84767b5d689007aee80ca5a",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/cutout-d985227c9dc2.prompt.txt",
+      "promptSha256": "69524a2348e3814c416e86e4a987e562d84d7383fce618f58439702b80a4a901",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "d985227c9dc257e744d17f7003375acf71e100ab1957bffd2d2942b9d5736fdd",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/front-88b4be687555.png",
+      "sha256": "88b4be6875556e99b049296e4c9bb7cdc6fd90b009e8ee391ea0e7caf401f980",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/front-88b4be687555.webp",
+      "exportSha256": "dc742e48b8d626f73d13ecc7c275ee1adbf4727fa80dcd3ec04f3de04fa3d26e",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/front-88b4be687555.prompt.txt",
+      "promptSha256": "36226bcf3ac137d0d6cc64d2737d631c476d1e626f98aae19cefffd87b09cb7b",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "88b4be6875556e99b049296e4c9bb7cdc6fd90b009e8ee391ea0e7caf401f980",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/three-quarter-88d804f5634e.png",
+      "sha256": "88d804f5634ec9bce9e64d3e202c3d9ed2df240820c2d6b5e575cca2e7c90fe6",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/three-quarter-88d804f5634e.webp",
+      "exportSha256": "426bb4d749914694d4c7620327c2b1fca61993ed74b941d1cf5e84611f987832",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/three-quarter-88d804f5634e.prompt.txt",
+      "promptSha256": "7f1f3f9dcc568317dffec7eb37483746c5d581e6d9687acc63810a00a77a32ec",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "88d804f5634ec9bce9e64d3e202c3d9ed2df240820c2d6b5e575cca2e7c90fe6",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/side-480a0692bec7.png",
+      "sha256": "480a0692bec7e7dbaeb2aea92a1f4c6389f6c7f64cc07bb54f22715351467e2e",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/side-480a0692bec7.webp",
+      "exportSha256": "58ad5851a2af20c04fad0ade34bf9f2862f777eefec6600e629d8cc595ee3ba8",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/side-480a0692bec7.prompt.txt",
+      "promptSha256": "3a464e77479dec52ff8d5ce2740cc1c8b8d409c905d8b121cab309f5e9838d29",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "480a0692bec7e7dbaeb2aea92a1f4c6389f6c7f64cc07bb54f22715351467e2e",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/back-ea1d5a1dbe22.png",
+      "sha256": "ea1d5a1dbe220d5fdc8cb7d826238ce2ff62962d6adc461fd2b672ed707d35eb",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/back-ea1d5a1dbe22.webp",
+      "exportSha256": "c54f555579ffcf28703d0d4762376993801e8d756bf6134af3cf7bdbef2e1023",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/back-ea1d5a1dbe22.prompt.txt",
+      "promptSha256": "38087829042d7a9889b973c8b32136034794e294459ee14abdd5a8f53c1e16c6",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "ea1d5a1dbe220d5fdc8cb7d826238ce2ff62962d6adc461fd2b672ed707d35eb",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/details-f8b7f6dc612d.png",
+      "sha256": "f8b7f6dc612d3a7b3026774e3619af9fc38e7d26b55c9ec8faa2737826809bce",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/details-f8b7f6dc612d.webp",
+      "exportSha256": "193b090918b3cb6341460852f3ea6735cc43418da439ca87b9144956fffd438c",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/details-f8b7f6dc612d.prompt.txt",
+      "promptSha256": "1849279881e98c090a894da555980231b3ed0d84079a0295b7d79bd8bdebd33a",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "f8b7f6dc612d3a7b3026774e3619af9fc38e7d26b55c9ec8faa2737826809bce",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-sledgehammer-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-front-01e7310f24d7.png",
+      "sha256": "01e7310f24d7569e7cfc6e58027fe0a59266fecff804950b4c324a385e206dc4",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-front-01e7310f24d7.webp",
+      "exportSha256": "af7c6d80aa274bc56beeeb8c08c3b45d9db2c32923e19f7130744dab5f127f34",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-front-01e7310f24d7.prompt.txt",
+      "promptSha256": "d05b7f046684a2ec19349c6bbb5293b05cfb7a1f19068d3c152dcdf2c7abe317",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "01e7310f24d7569e7cfc6e58027fe0a59266fecff804950b4c324a385e206dc4",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-sledgehammer-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-side-1b8da3190bd3.png",
+      "sha256": "1b8da3190bd33f6069e27674fd3085679aed603c53c371bde035dd34d70a0259",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-side-1b8da3190bd3.webp",
+      "exportSha256": "eb34d95eb955103ed074acd2e362ba466156ea39b1c7b4e9bc46f73558fa5849",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-side-1b8da3190bd3.prompt.txt",
+      "promptSha256": "1bf75d12c910c67fa8351460a08a640711a7771e32c230245d5eb9d084e78585",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "1b8da3190bd33f6069e27674fd3085679aed603c53c371bde035dd34d70a0259",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-sledgehammer-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-back-8a1d73c44343.png",
+      "sha256": "8a1d73c443431eab9f1f3b9420393a6931e67df2c4ce945452351a0f1db37ead",
+      "export": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-back-8a1d73c44343.webp",
+      "exportSha256": "ac90dfb4cb9ebb3b775e5de4a86f79fba9fc772a6f4196fc76ab0c1ccdd6791b",
+      "width": 1554,
+      "height": 1554,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-back-8a1d73c44343.prompt.txt",
+      "promptSha256": "11904fc9d9244f3a11db2a46c7a1b0504d5fdc12a2d0a282d849f7b8d98ed639",
+      "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "8a1d73c443431eab9f1f3b9420393a6931e67df2c4ce945452351a0f1db37ead",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "T-pose, palms down, empty gloved hands with 4 fingers and a thumb. 7.3 heads tall. The hard hat with its lamp, the crossed straps, the belt with the gauge and the pouch on his right hip agree in all views and with the Boss Illustration. The sledgehammer Prop Sheet shows one hammer in 3 views. Known differences: earrings on both ears, reconstructed back straps.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "sledgehammer",
+      "stance": "upright",
+      "scale": "From the bottom of the head to the end of the handle, it is a little more than half of his height. The head is a block about as long as his forearm. The handle fits one gloved fist.",
+      "views": {
+        "front": "prop-sledgehammer-front",
+        "side": "prop-sledgehammer-side",
+        "back": "prop-sledgehammer-back"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "howling-charger",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.986,
+      "offPalette": 0.115,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.928,
+      "offPalette": 0.089,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.952,
+      "offPalette": 0.102,
+      "fill": 0.96
+    },
+    "back": {
+      "backgroundEdge": 0.985,
+      "offPalette": 0.119,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.075,
+      "fill": 0.785
+    },
+    "orc war banner front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.083,
+      "fill": 0.79
+    },
+    "orc war banner side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.079,
+      "fill": 0.79
+    },
+    "orc war banner back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.087,
+      "fill": 0.79
+    },
+    "spiked round shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.046,
+      "fill": 0.75
+    },
+    "spiked round shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.085,
+      "fill": 0.75
+    },
+    "spiked round shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.75
+    }
+  }
+}

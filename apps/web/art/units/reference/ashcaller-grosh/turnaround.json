@@ -1,0 +1,30 @@
+{
+  "id": "ashcaller-grosh",
+  "source": "apps/web/public/creature/orc/ashcaller-grosh.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": ["hanging iron runes", "small hourglass"],
+  "propSheets": [
+    {
+      "item": "ash-caked staff",
+      "views": {
+        "front": "prop-ash-caked-staff-front.webp",
+        "side": "prop-ash-caked-staff-side.webp",
+        "back": "prop-ash-caked-staff-back.webp"
+      },
+      "scale": "About as tall as he is plus his head, from the foot to the forked top. A charred, cracked wooden staff with glowing ember cracks. Iron runes and brass discs hang on chains from its top. The grip fits one fist."
+    }
+  ],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

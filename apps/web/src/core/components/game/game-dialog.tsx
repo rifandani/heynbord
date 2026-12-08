@@ -39,6 +39,8 @@ export interface GameDialogProps {
   readonly role?: "dialog" | "alertdialog";
   /** The class of the `Modal`: use it for a wider dialog, not for the frame. */
   readonly className?: string;
+  /** The class of the scroll box (`Dialog`): use it to hide the scroll bar. */
+  readonly bodyClassName?: string;
   /** A dialog that must not close on a click outside (a forced choice). */
   readonly isDismissable?: boolean;
 }
@@ -131,6 +133,7 @@ export const GameDialog = ({
   closeTestId,
   role,
   className,
+  bodyClassName,
   isDismissable = true,
 }: GameDialogProps) => (
   <ModalOverlay
@@ -152,7 +155,10 @@ export const GameDialog = ({
           no scrollbar comes and moves the buttons. */}
       <Dialog
         role={role}
-        className="-mb-2 max-h-[calc(100dvh-3rem)] overflow-y-auto pb-2 outline-none"
+        className={cn(
+          "-mb-2 max-h-[calc(100dvh-3rem)] overflow-y-auto pb-2 outline-none",
+          bodyClassName
+        )}
         data-testid={testId}
       >
         {({ close }) => (
@@ -194,6 +200,7 @@ export const GameSheet = ({
   closeTestId,
   role,
   className,
+  bodyClassName,
   isDismissable = true,
 }: Omit<GameDialogProps, "size">) => (
   <ModalOverlay
@@ -212,7 +219,10 @@ export const GameSheet = ({
     >
       <Dialog
         role={role}
-        className="-mb-2 max-h-[calc(100dvh-1.5rem)] overflow-y-auto pb-2 outline-none"
+        className={cn(
+          "-mb-2 max-h-[calc(100dvh-1.5rem)] overflow-y-auto pb-2 outline-none",
+          bodyClassName
+        )}
         data-testid={testId}
       >
         {({ close }) => (

@@ -1,0 +1,37 @@
+{
+  "id": "rimebreath-drake",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.101,
+      "fill": 0.915
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.996,
+      "offPalette": 0.07,
+      "fill": 0.935
+    },
+    "side": {
+      "backgroundEdge": 0.997,
+      "offPalette": 0.053,
+      "fill": 0.89
+    },
+    "back": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.064,
+      "fill": 0.91
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.034,
+      "fill": 0.76
+    }
+  }
+}

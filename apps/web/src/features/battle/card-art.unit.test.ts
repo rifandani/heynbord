@@ -17,6 +17,7 @@ import {
   battleModelCopies,
   battleUnitSources,
   cardIllustration,
+  cardThumbnail,
   sourceId,
   hasCardArt,
   hasTokenArt,
@@ -46,6 +47,21 @@ const firstUnit = (state: BattleState) => {
 
 const inPublic = (file: string) =>
   existsSync(new URL(`../../../public${file}`, import.meta.url));
+
+describe("cardThumbnail", () => {
+  it("keeps the path of the art under the thumbnail folder", () => {
+    expect(cardThumbnail("human.crossbowGuard")).toBe(
+      "/card-thumbs/creature/human/crossbow-guard.webp"
+    );
+  });
+
+  it("has a file for each card with art (`bun web thumbs:gen`)", () => {
+    const missing = CARDS.filter(
+      (card) => hasCardArt(card.id) && !inPublic(cardThumbnail(card.id))
+    ).map((card) => card.id);
+    expect(missing).toEqual([]);
+  });
+});
 
 describe("cardIllustration", () => {
   it("puts the kebab-case card name in the folder of its Race or Class", () => {
@@ -172,16 +188,33 @@ const webpSize = (file: Buffer): readonly [number, number] => {
 };
 
 describe("card art files", () => {
-  it("are all 600 × 800 (art direction 5.3)", () => {
+  it("are 600 × 800, and Human, Orc, Goblin, Elf, Feral, Undead and Token art and Warrior, Ranger, Priest and Mage skill art is 1200 × 1600 (art direction 5.3)", () => {
     const wrong = ["creature", "skills"].flatMap((folder) => {
       const root = new URL(`../../../public/${folder}/`, import.meta.url);
       return readdirSync(root, { recursive: true, encoding: "utf-8" })
         .filter((path) => path.endsWith(".webp"))
-        .map((path) => {
+        .flatMap((path) => {
           const [width, height] = webpSize(readFileSync(new URL(path, root)));
-          return `${folder}/${path} ${width} × ${height}`;
-        })
-        .filter((line) => !line.endsWith(" 600 × 800"));
+          const hd =
+            (folder === "creature" &&
+              (path.startsWith("human/") ||
+                path.startsWith("orc/") ||
+                path.startsWith("goblin/") ||
+                path.startsWith("elf/") ||
+                path.startsWith("feral/") ||
+                path.startsWith("undead/") ||
+                path.startsWith("token/"))) ||
+            (folder === "skills" &&
+              (path.startsWith("warrior/") ||
+                path.startsWith("ranger/") ||
+                path.startsWith("priest/") ||
+                path.startsWith("mage/")));
+          const expected = hd ? "1200 × 1600" : "600 × 800";
+          const size = `${width} × ${height}`;
+          return size === expected
+            ? []
+            : [`${folder}/${path} ${size}, expected ${expected}`];
+        });
     });
     expect(wrong).toEqual([]);
   });

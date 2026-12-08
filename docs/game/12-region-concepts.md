@@ -119,16 +119,16 @@ The Regions, enemies, Debut Races and Bosses come from GDD 3.3. The names are dr
 
 ### 2.2 The Red Mesas
 
-`Region 2` · Orc tribes and Goblin miners · Debut Race: Goblin · Boss: Boss Snikkit · Stages in [14 — Campaign Stages, 3.1](./14-campaign-stages.md#31-stages)
+`Region 2` · Orc tribes and Goblin miners · Debut Race: Goblin · Boss: Gilda Gleamgrab · Stages in [14 — Campaign Stages, 3.1](./14-campaign-stages.md#31-stages)
 
 | Item | Brief |
 | --- | --- |
-| Place | A dry land of red mesas with flat tops and deep canyons between them. The Orc tribes live on the mesas. Under them, the Goblins dig mines and sell scrap. Boss Snikkit, the goblin mine king, pays the Orcs with rocks that he paints gold. |
+| Place | A dry land of red mesas with flat tops and deep canyons between them. The Orc tribes live on the mesas. Under them, the Goblins dig mines and sell scrap. Gilda Gleamgrab, the Gilt Queen of the goblin mines, pays the Orcs with rocks that she paints gold. |
 | Trail | A dusty road between the mesas, then plank walkways and rail tracks along a canyon, then a ramp up to the mine hall in the largest mesa. |
 | Landmarks | 1 The Dust Road: a dusty road between two red mesas, with an orc lookout post · 2 The Scrap Market: goblin market stalls of scrap under awnings · 3 The Powder Shed: a small shed with powder barrels and a smoking roof · 4 The Junk Wall: a wall of scrap, carts and bones across a canyon · 5 Sniper's Ridge: a high ledge with a big brass spyglass · 6 The Fighting Pit: an orc fighting pit with a crowd fence · 7 The War Drum Camp: an orc camp with very big war drums · 8 The Cave-in: a collapsed mine tunnel with rubble and props · 9 The Mine Mouth: a big mine entrance with rail tracks and smoke |
-| Boss landmark | Snikkit's Throne Hall: a mine hall cut into the largest mesa, with a gate of scrap and a huge bucket crown on top. |
+| Boss landmark | Gilda's Throne Hall: a mine hall cut into the largest mesa, with a gate of scrap and a huge bucket on top. |
 | Palette | Rust red, ochre, dusty orange, clear sky blue, soft teal shade. The light is still warm from the upper left. |
-| Humor note | A goblin pays an orc with a rock painted gold. An orc tries on Snikkit's bucket crown. |
+| Humor note | A goblin pays an orc with a rock painted gold. An orc tries on Gilda's crown of painted rocks. |
 | Time and weather | A bright, dry midday with a few high clouds. |
 | Battle Painting | A flat, dusty clay floor between the mesas. Brief in [13 — Battlefield Concepts, 1.2](./13-battlefield-concepts.md#12-the-red-mesas). |
 
@@ -184,7 +184,6 @@ The game docs do not keep the image prompts of the Region Maps. Run `bun campaig
 - `map-style-reference.png`: the Town painting. It sets the style and the camera.
 - `map-set-reference.png`: the Hearthvale Region Map. Regions 2 to 5 attach it, so that the set matches.
 - `<region>/prompts.md`: the Region Map conversation, then the Battle Painting conversation ([13 — Battlefield Concepts](./13-battlefield-concepts.md)).
-- `hearthvale/story-prompts.md`: the fframes production prompt for the opening and ending, with the current text in both Locales. Its source is `scripts/campaign-art/hearthvale-story-prompts.md`; the text comes from the [Hearthvale storyboard](./scenes/hearthvale-storyboard.md).
 
 The Region Map prompts come from the brief of the Region in section 2, the clearing centers in 1.1, and the scene line of the Region in `scripts/campaign-art/scenes.ts`: the land, the road, the ground of the clearings and the Boss landmark, in a few words. Add a scene line when you add a Region. To change an image, change the brief or the scene line, then run the script again.
 

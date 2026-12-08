@@ -1,0 +1,32 @@
+{
+  "id": "junk-barricade",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.07,
+      "fill": 0.795
+    },
+    "three-quarter": {
+      "backgroundEdge": 1,
+      "offPalette": 0.085,
+      "fill": 0.815
+    },
+    "side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.085,
+      "fill": 0.795
+    },
+    "back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.023,
+      "fill": 0.79
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.059,
+      "fill": 0.725
+    }
+  }
+}

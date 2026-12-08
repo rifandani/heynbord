@@ -1,0 +1,26 @@
+Use case: illustration-story. Asset type: full-body Boss Illustration for Heynbord, a fantasy card battle game.
+
+The Creature Card references control the style only. Do not copy their characters or their scenes.
+
+This is a new character. Use the written identity below.
+
+Character: Rootkeeper Torv. Dungeon Boss. Race: Elf. Class: Warrior.
+Subject: A broad-shouldered Elf man with a visible Elf face, long pointed ears, cropped dark hair and a steady expression.
+Costume: Large living-root armor fitted around an Elf body, held by worn copper clamps, with moss-green cloth and heavy boots.
+Props: One broad root shield and a short root-wood blade.
+Palette: Warm root brown, moss green, copper and natural skin tones.
+Identity note: A new Elf in armor, with normal Elf hands, face and feet. He is not a tree giant and has no branch crown or moss beard. He guards the roots that support the vault.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+
+Pose: Full body in a right-facing three-quarter stance, root shield forward and both feet firmly planted.
+
+Scene: A simple cracked vault column held together by thick roots.
+
+Humor note: A small new shoot has escaped one carefully tightened copper clamp.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+
+Paint one new illustration of this Boss. Do not make a contact sheet or multiple views.

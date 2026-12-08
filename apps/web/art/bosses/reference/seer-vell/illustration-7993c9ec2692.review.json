@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.png",
+  "sha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+  "export": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.webp",
+  "exportSha256": "f0704447fffc3c6cb62266a04a65e4303e80f2c1033b5e37c7cfc4bc9dc8816c",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.prompt.txt",
+  "promptSha256": "b8934e0e9b2ddbd2bf6bf11e67292e3a697fdf0168c4bbf7a138528ecd579208",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

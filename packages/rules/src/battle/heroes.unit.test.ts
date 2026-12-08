@@ -104,8 +104,6 @@ describe("A Side with 2 or more Heroes (ADR-0009)", () => {
       card: { instanceId: 77, cardId: "mage.wildfire", rank: "common" },
       lane: 0,
       position: 2,
-      lanes: 1,
-      columns: 1,
       amount: 1,
       damageType: "fire",
       turns: 2,

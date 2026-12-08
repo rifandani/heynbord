@@ -52,6 +52,21 @@ export const PAINTED_PART_WIDTH = {
 } as const;
 
 /**
+ * How far a painted storey is pulled up over the storey above it, in storey
+ * widths. The top of a cornice is an arc: its corners are transparent for the
+ * first rows, and the wall above it ends flat, so a plain stack shows a sky
+ * wedge at each join. The arc is 13 px deep on a storey and 18.5 px on a Boss
+ * storey (in the 1536 px width of the image: the first row that is opaque
+ * across the whole wall). The values add 1 px of margin, so that a rounding
+ * of the box height cannot open a hairline gap. The cornice stands in front
+ * of the wall above it, as a real cornice does.
+ */
+export const STOREY_OVERLAP = {
+  storey: 14 / HEYNSPIRE_ART_SIZE.storey.width,
+  bossStorey: 20 / HEYNSPIRE_ART_SIZE.bossStorey.width,
+} as const;
+
+/**
  * The stair of the base, in percent of its image: the top step, and the
  * inner edges of the posts and the tops of the low walls at its sides.
  * Floor 1 stands on the top step, behind the plinth: the base cuts the

@@ -1,0 +1,18 @@
+{
+  "status": "needs-revision",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/front-e7e5615d6ba8.png",
+  "sha256": "e7e5615d6ba84a8d481378b928fcc39b08ef3080dba2deafed47a23d7e4ed7ce",
+  "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/front-e7e5615d6ba8.webp",
+  "exportSha256": "48dc71f9fcd93be6531b7697f0ef890f703a80359cc64fce2fc4f3bf1475da40",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/front-e7e5615d6ba8.prompt.txt",
+  "promptSha256": "795f699da5d9c705b2f2312b23fbba0718dd57dd4406fa3e47291db1967e977b",
+  "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+  "visualReview": {
+    "status": "needs-revision",
+    "notes": "Combined views instead of the requested single view."
+  }
+}

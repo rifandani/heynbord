@@ -1,0 +1,20 @@
+{
+  "id": "woolly-mammoth",
+  "source": "apps/web/public/creature/feral/woolly-mammoth.webp",
+  "views": {
+    "front": "front.webp",
+    "three-quarter": "three-quarter.webp",
+    "side": "side.webp",
+    "back": "back.webp",
+    "details": "details.webp"
+  },
+  "props": [],
+  "propSheets": [],
+  "cutout": "cutout.webp",
+  "approval": {
+    "status": "pending",
+    "by": "",
+    "date": "",
+    "notes": ""
+  }
+}

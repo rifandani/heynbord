@@ -20,6 +20,7 @@ import { CloseIcon } from "@/core/components/game/icons";
 import { randomSeed } from "@/core/utils/random";
 import { preloadStageBattle } from "@/features/battle/battle-preload";
 import type { BattleOptions } from "@/features/battle/battle-session";
+import { regionBossArt } from "@/features/battle/boss-art";
 import { CardFrame } from "@/features/battle/components/card-frame";
 import { GlyphIcon } from "@/features/battle/components/glyph-icon";
 import { classGlyph } from "@/features/battle/glyphs";
@@ -137,29 +138,47 @@ const deckOption = ({ isSelected }: { readonly isSelected: boolean }) =>
 const EnemyRow = ({ stop }: { readonly stop: TrailStage }) => {
   const { tr, text } = useGameText();
   const { stage } = stop;
+  const art = stage.boss ? regionBossArt(stage.region) : undefined;
   return (
     <Row label={tr("campaign.panel.enemy")} className={INK[1]}>
-      <p className="flex items-center gap-2 font-bold">
-        <span
-          className="bg-enemy-deep text-cream grid size-7 shrink-0 place-items-center rounded-lg [@media(max-height:500px)]:size-6"
-          aria-hidden
-        >
-          <GlyphIcon
-            glyph={classGlyph(stage.enemy.classId)}
-            className="size-4"
+      <div className="flex items-center gap-3 [@media(max-height:500px)]:gap-2">
+        {art ? (
+          <img
+            src={art.illustration}
+            alt=""
+            width={600}
+            height={800}
+            decoding="async"
+            className="border-bronze-rim h-36 w-27 shrink-0 rounded-md border object-contain [@media(max-height:500px)]:h-24 [@media(max-height:500px)]:w-18"
+            data-testid="region-boss-illustration"
           />
-        </span>
-        <span className="min-w-0 leading-tight [@media(max-height:500px)]:text-sm">
-          {tr("campaign.panel.enemyLine", {
-            name: tr(`stages.${stage.id}.enemy`),
-            className: text(classText(stage.enemy.classId)),
-          })}
-        </span>
-      </p>
-      <p className="text-ink-soft mt-1 text-xs">
-        {tr("campaign.panel.heroHp", { hp: stage.enemy.heroHp })} ·{" "}
-        {tr("campaign.panel.level", { level: stage.recommendedLevel })}
-      </p>
+        ) : null}
+        <div className="min-w-0">
+          <p className="flex items-center gap-2 font-bold">
+            {art ? null : (
+              <span
+                className="bg-enemy-deep text-cream grid size-7 shrink-0 place-items-center rounded-lg [@media(max-height:500px)]:size-6"
+                aria-hidden
+              >
+                <GlyphIcon
+                  glyph={classGlyph(stage.enemy.classId)}
+                  className="size-4"
+                />
+              </span>
+            )}
+            <span className="min-w-0 leading-tight [@media(max-height:500px)]:text-sm">
+              {tr("campaign.panel.enemyLine", {
+                name: tr(`stages.${stage.id}.enemy`),
+                className: text(classText(stage.enemy.classId)),
+              })}
+            </span>
+          </p>
+          <p className="text-ink-soft mt-1 text-xs">
+            {tr("campaign.panel.heroHp", { hp: stage.enemy.heroHp })} ·{" "}
+            {tr("campaign.panel.level", { level: stage.recommendedLevel })}
+          </p>
+        </div>
+      </div>
     </Row>
   );
 };

@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.png",
+  "sha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+  "export": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.webp",
+  "exportSha256": "f693aba3e9014526b07aaefbbcaf55c925d2388f14787b4fa553f478e3ead8dd",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.prompt.txt",
+  "promptSha256": "35d4268fb68393b2abf77eea15bb5a0bcf8ed28f80a60c6b1d77d89b1f8e1305",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

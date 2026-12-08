@@ -17,10 +17,18 @@ const ART_CACHE = "web-art-v1";
 /** Folders in `public/` with game art. The precache leaves them out (see `vite.config.ts`). */
 const ART_FOLDERS = [
   "/creature/",
+  "/bosses/",
+  "/dungeons/",
+  "/card-thumbs/",
   "/models/units/",
   "/skills/",
   "/town/",
   "/battle/",
+  "/damage/",
+  "/race/",
+  "/class/",
+  "/stat/",
+  "/keywords/",
   "/models/heroes/",
   "/hero-portraits/",
   "/gear-looks/",
@@ -108,7 +116,7 @@ registerRoute(
     cacheName: ART_CACHE,
     plugins: [
       new ExpirationPlugin({
-        maxEntries: 300,
+        maxEntries: 450,
         maxAgeSeconds: 60 * 60 * 24 * 30,
         purgeOnQuotaError: true,
       }),

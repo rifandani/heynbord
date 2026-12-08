@@ -508,6 +508,36 @@ describe("cardText (CRD-08)", () => {
     expect(knockbackName("legendary")).toBe("Knockback 3");
   });
 
+  it.each([
+    ["goblin.ankleSnatcher", "common", "hobble", "Hobble 1", "for 1 Turn."],
+    ["human.paviseArbalist", "legendary", "hobble", "Hobble 3", "for 3 Turns."],
+    ["feral.frostfangLynx", "common", "bleed", "Bleed 1", "for 1 Turn."],
+    ["feral.frostfangLynx", "epic", "bleed", "Bleed 2", "for 2 Turns."],
+    [
+      "human.shieldbearer",
+      "common",
+      "knockback",
+      "Knockback 1",
+      "1 Square back.",
+    ],
+    [
+      "human.shieldbearer",
+      "legendary",
+      "knockback",
+      "Knockback 3",
+      "3 Squares back.",
+    ],
+  ] as const)(
+    "counts the Turns or Squares in the rule of %s at %s (#198)",
+    (cardId, rank, keyword, name, count) => {
+      const text = creature(cardId, rank).keywords.find(
+        (item) => item.keyword === keyword
+      );
+      expect(text && resolve(text.name)).toBe(name);
+      expect(text && resolve(text.rule)).toContain(count);
+    }
+  );
+
   it("shows the Charge value and rule of a Howling Charger copy for its Rank", () => {
     expect(chargeText("uncommon")).toEqual([
       "Charge 1",
@@ -534,21 +564,20 @@ describe("cardText (CRD-08)", () => {
       "Wall",
     ]);
     expect(names("human.marshalElianVoss", "epic")).toEqual([
-      "Unique",
       "Bulwark 2",
       "Rally 2",
       "Mid-range",
     ]);
     expect(names("orc.warchiefGrukka", "epic")).toEqual([
-      "Unique",
       "Charge 2",
       "Heroic 3",
       "Swift",
     ]);
-    expect(names("feral.oldFrostmaw", "epic")).toEqual([
+    expect(names("human.serAldricStonewall", "legendary")).toEqual([
       "Unique",
-      "Bleed 2",
-      "Trample",
+      "Rally 2",
+      "Iron Guard",
+      "Wallbreaker",
     ]);
     const [rally] = creature("orc.warhowlerDrummer", "uncommon").keywords;
     expect(rally && resolve(rally.rule)).toBe(

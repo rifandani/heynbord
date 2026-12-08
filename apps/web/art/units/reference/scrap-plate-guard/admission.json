@@ -1,0 +1,62 @@
+{
+  "id": "scrap-plate-guard",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.921,
+      "offPalette": 0.053,
+      "fill": 0.985
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.914,
+      "offPalette": 0.055,
+      "fill": 0.985
+    },
+    "side": {
+      "backgroundEdge": 0.947,
+      "offPalette": 0.047,
+      "fill": 0.98
+    },
+    "back": {
+      "backgroundEdge": 0.934,
+      "offPalette": 0.043,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.069,
+      "fill": 0.775
+    },
+    "cart-wheel shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.013,
+      "fill": 0.79
+    },
+    "cart-wheel shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.031,
+      "fill": 0.805
+    },
+    "cart-wheel shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.79
+    },
+    "short pick front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.051,
+      "fill": 0.51
+    },
+    "short pick side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.022,
+      "fill": 0.405
+    },
+    "short pick back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.047,
+      "fill": 0.51
+    }
+  }
+}

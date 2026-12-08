@@ -83,17 +83,17 @@ export const GameRankGemsShowcase = () => (
         In a card and alone
       </h4>
       <div className="bg-parchment border-frame-wood flex flex-wrap items-start gap-10 rounded-2xl border-4 p-6">
-        <Variant label="in a Rare card">
+        <Variant label="in a Rare card" onParchment>
           <span className="block text-xs">
             <CardFrame cardId="human.riverKnight" rank="rare" countdown={2} />
           </span>
         </Variant>
-        <Variant label="alone, at the same font size">
+        <Variant label="alone, at the same font size" onParchment>
           <span className="text-xs">
             <RankGems rank="rare" />
           </span>
         </Variant>
-        <Variant label="in a Legendary card">
+        <Variant label="in a Legendary card" onParchment>
           <span className="block text-xs">
             <CardFrame
               cardId="human.riverKnight"
@@ -102,7 +102,7 @@ export const GameRankGemsShowcase = () => (
             />
           </span>
         </Variant>
-        <Variant label="alone, at the same font size">
+        <Variant label="alone, at the same font size" onParchment>
           <span className="text-xs">
             <RankGems rank="legendary" />
           </span>

@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.png",
+  "sha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+  "export": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.webp",
+  "exportSha256": "02d4981a057e9e6881cf7250f5df2be48a2387d1a658b485a836a3f3db9e23e3",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.prompt.txt",
+  "promptSha256": "7b1e55b98068ccbf223f502b0a927219ec52a88d5da963002d2e70c4b856b84c",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

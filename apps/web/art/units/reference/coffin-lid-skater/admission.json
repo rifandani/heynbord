@@ -1,0 +1,62 @@
+{
+  "id": "coffin-lid-skater",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.955,
+      "offPalette": 0.061,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.955,
+      "offPalette": 0.034,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.968,
+      "offPalette": 0.076,
+      "fill": 0.95
+    },
+    "back": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.097,
+      "fill": 0.955
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.05,
+      "fill": 0.79
+    },
+    "coffin lid front": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.76
+    },
+    "coffin lid side": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.76
+    },
+    "coffin lid back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.76
+    },
+    "bent-spoon rudder front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.014,
+      "fill": 0.55
+    },
+    "bent-spoon rudder side": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.55
+    },
+    "bent-spoon rudder back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.55
+    }
+  }
+}

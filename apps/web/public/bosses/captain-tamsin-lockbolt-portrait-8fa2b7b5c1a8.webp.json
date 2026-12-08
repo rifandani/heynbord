@@ -1,0 +1,15 @@
+{
+  "bossId": "captainTamsinLockbolt",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.png",
+  "sourceSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+  "sha256": "8fa2b7b5c1a84a840d2416fd1553fc85290d47b6fb6bade9d5fdab473741c757",
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "approved",
+  "crop": {
+    "left": 288,
+    "top": 27,
+    "width": 293,
+    "height": 293
+  }
+}

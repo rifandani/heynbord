@@ -1,0 +1,23 @@
+Use case: identity-preserve. Asset type: Boss Turnaround.
+
+The attached approved main illustration of Baron Brassbelly is the identity and style reference. Keep the same face, costume, props, palette and proportions. Only the camera and neutral pose can change.
+
+Character: Baron Brassbelly. Region Boss. Race: Human. Class: Warrior.
+Subject: A round middle-aged Human bandit lord with a broad face, curled dark moustache and smug smile.
+Costume: A very large plum hat with red and cream feathers, rounded brass belly breastplate, red coat with cream fur trim, purple breeches and heavy boots.
+Props: An ornate crossbow held low in both hands, a leather belt and a small coin purse.
+Palette: Warm brass, red, plum, cream and worn brown leather.
+Identity note: Keep the short round Human at the front left of the legacy painting: hat, feathers, moustache, brass breastplate and red fur-trimmed coat. The other two figures are separate characters.
+
+One detail sheet with separate close-ups of the face, clothing fasteners and identity props. Keep space between the close-ups. No labels or arrows.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+Crossbow illustration: show both curved sides of the bow, with two complete tips, and both tan string lines forming a visible V toward the same point on the wooden body. The near curved side and near string must be present, not hidden or omitted. Keep the painted parts aligned in perspective and the hands clear. The detail sheet must show both curved tips and the complete V-shaped string.
+
+A flat, plain pale-grey background. No scene, floor line, gradient, cast shadow or scene companions. Show only what this character wears, carries or is made from. Do not add a prop.
+
+In the side and back views, keep natural depth and occlusion. Do not add a duplicate limb, string or prop to make a hidden part visible. The detail sheet shows the complete props separately.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

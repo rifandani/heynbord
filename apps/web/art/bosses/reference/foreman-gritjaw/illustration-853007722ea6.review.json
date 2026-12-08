@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.png",
+  "sha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+  "export": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.webp",
+  "exportSha256": "eaccbe80fdb7e66da7fb0836d3f27bb2b97ebeaed0a3b2219704ac9de5f8c3b8",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.prompt.txt",
+  "promptSha256": "21e0452c87313419dec538c90421de5492c3a756a22276d57c04da5a8323cc54",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

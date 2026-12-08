@@ -1,0 +1,47 @@
+{
+  "id": "ankle-snatcher",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.941,
+      "offPalette": 0.096,
+      "fill": 0.975
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.937,
+      "offPalette": 0.079,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.093,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.941,
+      "offPalette": 0.027,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.08,
+      "fill": 0.765
+    },
+    "hook front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.084,
+      "fill": 0.71
+    },
+    "hook side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.067,
+      "fill": 0.71
+    },
+    "hook back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.076,
+      "fill": 0.71
+    }
+  }
+}

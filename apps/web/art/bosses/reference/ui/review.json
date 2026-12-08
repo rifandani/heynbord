@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-11",
+  "reviewer": "implementation agent",
+  "screens": [
+    {
+      "surface": "Campaign Boss Stage Panel",
+      "desktop": "1280 x 720",
+      "phone": "844 x 390"
+    },
+    {
+      "surface": "Dungeon 3 dossiers and painting",
+      "desktop": "1600 x 720",
+      "phone": "844 x 390"
+    }
+  ],
+  "result": "passed",
+  "notes": "Boss images load and retain aspect ratio. Names, Class, HP and Fight remain clear. Dungeon cast fits left of the panel. Dossiers scroll within the panel. Screenshots wait for image decoding, finish finite animations and hide unrelated toast notifications.",
+  "e2e": "2 tests passed",
+  "designTokens": "passed; no raw colors",
+  "detector": "no findings"
+}

@@ -1,0 +1,22 @@
+Paint ONE full-body fantasy character in ONE view. Exactly one figure in the image. No lineup, no extra heads, no other angles, no inset panels, no detail sheet and no contact sheet.
+
+The attached approved main illustration of Lady Glimmerbough is the identity and style reference. Keep the same face, body, costume, palette and proportions. Do not copy its pose, its scene or its held items.
+
+Character: Lady Glimmerbough. Region Boss. Race: Elf. Class: Priest.
+Subject: A tall graceful Elf woman with long pale hair, long ears, clear cyan eyes and a composed face.
+Costume: A mantle of broad green leaves over a flowing moss-green gown, with small violet glowcap details.
+Props: A slender root-wood staff topped with a softly glowing cyan mushroom cap.
+Palette: Moss green, pale hair, violet, warm brown and soft cyan light.
+Identity note: Keep the long pale hair, leaf mantle, glowcap staff and cyan eyes from the Glowcap Hollows storyboard.
+
+Do not show these held items: root-wood staff. Each one has its own Prop Sheet. The Props row above describes the illustration, not this image.
+
+View: front. An orthographic view: no perspective. The subject faces the viewer. Pose: a T-pose. The arms go straight out to the sides at shoulder height, palms down, with empty hands and open fingers. The legs are straight, with the feet at shoulder width, flat on the ground. The figure has empty hands.
+
+- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

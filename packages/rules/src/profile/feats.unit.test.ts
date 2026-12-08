@@ -709,7 +709,7 @@ const FIXTURES: readonly FeatFixture[] = [
   raceFixture("onlyGoblin", "goblin"),
   raceFixture("onlyFeral", "feral"),
   raceFixture("creaturesOnly", "elf"),
-  strong("commonOnly", stage("3-10"), threeOf("common", RACE_CARDS.human), 354),
+  strong("commonOnly", stage("3-10"), threeOf("common", RACE_CARDS.human), 352),
   raceFixture("untouched", "orc"),
   strong(
     "swiftBoss",
@@ -731,7 +731,7 @@ const FIXTURES: readonly FeatFixture[] = [
     deck: threeOf("common", RACE_CARDS.feral),
     level: 20,
     gear: NO_GEAR,
-    seed: 233,
+    seed: 89,
   },
   strong("rout", BOSS_STAGE, threeOf("legendary", RACE_CARDS.goblin), 16),
   strong("fullZone", BOSS_STAGE, threeOf("legendary", RACE_CARDS.undead), 1),
@@ -783,7 +783,7 @@ const FIXTURES: readonly FeatFixture[] = [
         ["feral.frostfangLynx", 2],
       ] as const
     ).flatMap(([cardId, count]) => copies(count, cardId, "legendary")),
-    48
+    49
   ),
   strong(
     "noLosses",
@@ -802,7 +802,7 @@ const FIXTURES: readonly FeatFixture[] = [
     "untouchedVault",
     dungeon("dungeon-3"),
     threeOf("legendary", RACE_CARDS.feral),
-    1
+    3
   ),
 ];
 

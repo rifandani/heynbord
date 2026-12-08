@@ -1,0 +1,1087 @@
+{
+  "bosses": 12,
+  "expectedAssets": 126,
+  "failures": [],
+  "report": [
+    {
+      "id": "baronBrassbelly",
+      "role": "Region Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.png",
+          "sha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/cutout-d09d3f56ca08.png",
+          "sha256": "d09d3f56ca0881cc2b5b54b097c940f3eebe4118f07436654265a6fe9b8360d5",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/front-a76b6bb1dc67.png",
+          "sha256": "a76b6bb1dc6782dad18397adc095e97bceb8deb15c08438275c4e2b39b637924",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-5daf073d5270.png",
+          "sha256": "5daf073d527026168b3f1018c4949c4a923a50f50639f77580347ee848ac7c1c",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/side-584be3b815e5.png",
+          "sha256": "584be3b815e5e4a8b77ce07630515208d0cbd63f7e058e534f820c7cbffc2238",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/back-6103a25b78c4.png",
+          "sha256": "6103a25b78c49d5483a8d662ec075fa34cbdacc36653ba5803d1f23d838433ca",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/details-579c028d3cff.png",
+          "sha256": "579c028d3cff0b36721e8c17131038e92b6e1ae01856883ba14175823a1a377b",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-ornate-crossbow-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-side-a4e23851085d.png",
+          "sha256": "a4e23851085dd9ce6acf0f48388f99ad083b813f2d475313cc05c590732dedbf",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-ornate-crossbow-top",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-top-b5e1cb0ab453.png",
+          "sha256": "b5e1cb0ab4533b9a4a3e0dca45d83d5d0ce3448cd389fff6db0a9fee76a4ee7e",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-ornate-crossbow-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/baron-brassbelly/prop-ornate-crossbow-front-184db621a6a0.png",
+          "sha256": "184db621a6a0bed32b7b715673c6c4fb9f85b79baf8233812b0937206718f6f3",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "gildaGleamgrab",
+      "role": "Region Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/illustration-b90bd9ae15af.png",
+          "sha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+          "approval": "approved",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/cutout-7fa7c9a7116c.png",
+          "sha256": "7fa7c9a7116c819c824d67753f52c0a8ffb9921db96985d8090635f96197d58a",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/front-4ebde8f83621.png",
+          "sha256": "4ebde8f83621e5bc184c560a07c5f104a262cdd358995d4effcf289842bd7608",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/three-quarter-ad953b1401f7.png",
+          "sha256": "ad953b1401f7cffde2ea4412cf4e5e5170ebf981a901060adb352bef3e799f47",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/side-093c7481e03c.png",
+          "sha256": "093c7481e03cc8548c45d716cffdc01f34290f708d6843d2b6b15a454ff1759c",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/back-5fb2f17d5808.png",
+          "sha256": "5fb2f17d5808390545d5d886e5f95b651f49a8be08f78bcb6daab1a03a2dfcd2",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/details-f9c2b3ac82c9.png",
+          "sha256": "f9c2b3ac82c98d0f7475837169182398b93093804a5625f1a74c754e9ced4342",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "prop-paint-brush-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-front-bac0410380b6.png",
+          "sha256": "bac0410380b65b38e1aed5661565150be7d6223dfa03185c06a42521bf623617",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "prop-paint-brush-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-side-5a915e92d504.png",
+          "sha256": "5a915e92d50447bbf131f359bf0068a8d927db6f0f03cad45eacedbcfccc83a7",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "prop-paint-brush-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-back-2abcce503ddf.png",
+          "sha256": "2abcce503ddfa98c14cc9d4c659569c115f24604147adaa8d1000be004cd8cb9",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "prop-sling-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-front-9748a3ee3ec2.png",
+          "sha256": "9748a3ee3ec2384aacb96fc00926ab32ef7f31564032e90f413971de8f115864",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "prop-sling-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-side-99e3603a0397.png",
+          "sha256": "99e3603a03979320498db8961001745b1a6fbc7159709f2ca5375333512d7766",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        },
+        {
+          "key": "prop-sling-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-back-9834169f973f.png",
+          "sha256": "9834169f973f69641dc0c59fc7f8fab92c0b3d3aee4414c605a6d2bd24f1658b",
+          "approval": "pending",
+          "visualReview": "not-reviewed"
+        }
+      ]
+    },
+    {
+      "id": "ladyGlimmerbough",
+      "role": "Region Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/illustration-619d2e2ca4a7.png",
+          "sha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/cutout-fbe82d4af295.png",
+          "sha256": "fbe82d4af2958f55453723c8223e6a66635497ebea7bbe3de024a02e38d2ebf6",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/front-92af68633ed3.png",
+          "sha256": "92af68633ed3f38864004c4257ad12f67bc182a60c825e25399660abe05dfae9",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/three-quarter-e67d3beef89a.png",
+          "sha256": "e67d3beef89a5b590eb271476297753bccb99c2b9db475eb74e07d90e5395dd3",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/side-9bb011768d74.png",
+          "sha256": "9bb011768d7487a426d907f46fa50dfd67ce19687721c49e5130810e9bed65b0",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/back-f26ebc772b78.png",
+          "sha256": "f26ebc772b78f77222cccce0f9d0cce37129e6416eb334d415b849367abdb4e9",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/details-42283dba0c0e.png",
+          "sha256": "42283dba0c0e39d185b91d899c50c889ccd94f094374ef41dbc7402fa643eecf",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-wood-staff-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-front-2c8e6452f8ad.png",
+          "sha256": "2c8e6452f8ad3d024579dc10a624fbc3caf273cf84324ab36bad28b959ea37c7",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-wood-staff-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-side-4175d2f96cb2.png",
+          "sha256": "4175d2f96cb222446ba22fa34dfc6984c0ed37ae23dbd0dbc1aa3722dc592536",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-wood-staff-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/lady-glimmerbough/prop-root-wood-staff-back-c195bc37676a.png",
+          "sha256": "c195bc37676a2d132f7d7506cf8edcac4c9ea3dba0ec8b2e3b34d632bf3eaf0a",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "oldBramble",
+      "role": "Region Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.png",
+          "sha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/old-bramble/cutout-ce5721644657.png",
+          "sha256": "ce5721644657260c5e72e847ffbfc7c2bcd35b5131c169cea5e7c19a76a6c97d",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/old-bramble/front-0cfec9f01608.png",
+          "sha256": "0cfec9f016089a20eab55cdbd30be2386281f8a7a2bc2369eab226e278c107a5",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/old-bramble/three-quarter-cc6b27cb9fab.png",
+          "sha256": "cc6b27cb9fab272a2c8d9f515f376995ff7c8e2f96bbc5d13a1daa120b2cebb3",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/old-bramble/side-ff98366515bb.png",
+          "sha256": "ff98366515bb0cb0625763f6a24cfc05b5a4b8486865b123394627a6f0c249ea",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/old-bramble/back-22f4b60292e0.png",
+          "sha256": "22f4b60292e0e51d76352e660e5e9de1e8bfa0ddfe5d661cee29018a401cc6c0",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/old-bramble/details-ecec6ea92e9f.png",
+          "sha256": "ecec6ea92e9f7e80495f02e4940889a82d7916f369d85d94a15812ce59be0c04",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "queenMarrow",
+      "role": "Region Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.png",
+          "sha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/cutout-de11a85a9a9b.png",
+          "sha256": "de11a85a9a9bcc03a9da013d5518e60f23c53b6ca2fd4d539bdf7d3ac7a8830e",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/front-35c8edf47e25.png",
+          "sha256": "35c8edf47e25c2e38b8858567473483da81d78a0d2fb462d4fc070c1ac5e7ce7",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/three-quarter-beb15e60cca1.png",
+          "sha256": "beb15e60cca12aeb0c3d6d50c5da46463b0ca50f71ce59eb92f25b0cda443313",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/side-622d542e69d6.png",
+          "sha256": "622d542e69d6587020f7f5f4c938d0c30afcd1e5006e969d1208bc46095ada8e",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/back-431a5b6820c9.png",
+          "sha256": "431a5b6820c98b305a584b05ffbb4d8179b22b85eb23f79b99e7aafb612afd9c",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/details-d113cb0cd957.png",
+          "sha256": "d113cb0cd9575ec4baaf25350d41db1280db47eb80d44ea68e270015496ce5bd",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-slender-staff-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-front-9c2a8dfca4b1.png",
+          "sha256": "9c2a8dfca4b10859fe7559e8e84c49729787d10a3cff3469c333dd090077673e",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-slender-staff-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-side-19f0e131edeb.png",
+          "sha256": "19f0e131edeb9dd1c9833aae45db49d3ec80c01eb277fca6e20bbd5f02424c77",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-slender-staff-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/queen-marrow/prop-slender-staff-back-9386dd0fcfb2.png",
+          "sha256": "9386dd0fcfb2025cdb8c8054cbca75fc75365a7942a19d3a14e3b5662bd6694e",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "foremanGritjaw",
+      "role": "Dungeon Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/illustration-853007722ea6.png",
+          "sha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/cutout-d985227c9dc2.png",
+          "sha256": "d985227c9dc257e744d17f7003375acf71e100ab1957bffd2d2942b9d5736fdd",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/front-88b4be687555.png",
+          "sha256": "88b4be6875556e99b049296e4c9bb7cdc6fd90b009e8ee391ea0e7caf401f980",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/three-quarter-88d804f5634e.png",
+          "sha256": "88d804f5634ec9bce9e64d3e202c3d9ed2df240820c2d6b5e575cca2e7c90fe6",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/side-480a0692bec7.png",
+          "sha256": "480a0692bec7e7dbaeb2aea92a1f4c6389f6c7f64cc07bb54f22715351467e2e",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/back-ea1d5a1dbe22.png",
+          "sha256": "ea1d5a1dbe220d5fdc8cb7d826238ce2ff62962d6adc461fd2b672ed707d35eb",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/details-f8b7f6dc612d.png",
+          "sha256": "f8b7f6dc612d3a7b3026774e3619af9fc38e7d26b55c9ec8faa2737826809bce",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-sledgehammer-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-front-01e7310f24d7.png",
+          "sha256": "01e7310f24d7569e7cfc6e58027fe0a59266fecff804950b4c324a385e206dc4",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-sledgehammer-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-side-1b8da3190bd3.png",
+          "sha256": "1b8da3190bd33f6069e27674fd3085679aed603c53c371bde035dd34d70a0259",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-sledgehammer-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/foreman-gritjaw/prop-sledgehammer-back-8a1d73c44343.png",
+          "sha256": "8a1d73c443431eab9f1f3b9420393a6931e67df2c4ce945452351a0f1db37ead",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "rootwardenSylla",
+      "role": "Dungeon Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.png",
+          "sha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/cutout-dbd6c7341858.png",
+          "sha256": "dbd6c73418589e5ed9777ab71c493025dc5a0bea5187d5638eb8ca37f7356006",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/front-86d4ca069481.png",
+          "sha256": "86d4ca069481582c8815706b20f3b08006b837be3bae9b76b9b6d6a468a6416a",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/three-quarter-ad4fe0b0ea2c.png",
+          "sha256": "ad4fe0b0ea2c78ef717b03480b51a94a31ab11deb7c3c3f661f9f5d3745beab3",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/side-6ec4b92381f1.png",
+          "sha256": "6ec4b92381f1848dcb1beaea5a4392ad0f52c2b2c175ccf1693161bd152d2f1c",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/back-89504c6bf7e7.png",
+          "sha256": "89504c6bf7e77fa3b7b7610f2ae37faa6e8206ad9c279df5d99f8f6b6d9d366f",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/details-c218d9c6a609.png",
+          "sha256": "c218d9c6a609c4f068586edb935a4e7b9869400e0f8238e9c82d06c07eaae749",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-longbow-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-front-6444eaf33f0a.png",
+          "sha256": "6444eaf33f0a16bbe493929a8bb8dbc4f2d14a62b5658b5647a5bf6748e2379d",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-longbow-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-side-9ad271f2ef5f.png",
+          "sha256": "9ad271f2ef5fc2b19cc3522a98b2eb9e34f403337eef69494a9338ebd3b45d6c",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-longbow-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootwarden-sylla/prop-longbow-back-685e074d876d.png",
+          "sha256": "685e074d876dae943d4d0a3bd03f1d65527d72ea9a0083892237a5682cd04882",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "abbotKnell",
+      "role": "Dungeon Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.png",
+          "sha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/cutout-d74846c4c34e.png",
+          "sha256": "d74846c4c34e6001463018d1aad1ff45178e32652ee62a6703bf5d821eb174f9",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/front-9ed9f4594b86.png",
+          "sha256": "9ed9f4594b86323bde1f2797b1f15e21a37948c1341af405f223fa01e989ccb6",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/three-quarter-29c1d1add6cb.png",
+          "sha256": "29c1d1add6cb9e5c274bdab28b005a617de37cc6c78716b0aca3d42748122c79",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/side-96802305d1cb.png",
+          "sha256": "96802305d1cb42b6413d5232451908bdef57852cb7539198d2ef937227af6514",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/back-2edc63914b28.png",
+          "sha256": "2edc63914b2871abf5f2e594f5d4a426d31cd8e6284066500e366205e22517e7",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/details-41ff066ee520.png",
+          "sha256": "41ff066ee520c36109d57bbab56a8fc5bca1055ae3011f69041c92d00fc93490",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-bronze-hand-bell-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-front-1dbf467b7d99.png",
+          "sha256": "1dbf467b7d992cf1cd21dbc491357604006dbede83d28cb71cfac6816fc2c832",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-bronze-hand-bell-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-side-49150bed58a8.png",
+          "sha256": "49150bed58a87188d24452d551a4b306fbdeb418299ed1f6bab16742e6fa226b",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-bronze-hand-bell-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/abbot-knell/prop-bronze-hand-bell-back-1a24be161d43.png",
+          "sha256": "1a24be161d43d7f6393cc79fe5896272001f89b6b0c629aaaecf6e8f0ff0a074",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "seerVell",
+      "role": "Dungeon Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.png",
+          "sha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/cutout-a9fe1505be55.png",
+          "sha256": "a9fe1505be55aa1d75a20031c2e69118785f5348df9a677ec277c57ea56c656e",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/front-83db48c6ff00.png",
+          "sha256": "83db48c6ff00cbee84c6309229c7d0fbcd7fe7258ea706ec8e171e5e82f5b205",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/three-quarter-f7917ce78041.png",
+          "sha256": "f7917ce780416a9534074a235bf84ef3eb4bf7f66b6daf3e1048e708cf76bfd1",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/side-2ae7420cf43b.png",
+          "sha256": "2ae7420cf43bf705e80c0f46da17c1da200b1c272da8d36d4f029cb92cd35536",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/back-5e80625603eb.png",
+          "sha256": "5e80625603ebe7279fccc7725fe310d83bd04db558d0b7da7b8030913b207b77",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/details-6d3bf99d1b35.png",
+          "sha256": "6d3bf99d1b35fd631dab1120e818af201d7dbfff4840148b1774b86ce42c254d",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-ice-crystal-staff-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-front-1bcce7a96696.png",
+          "sha256": "1bcce7a96696cf19a2849f557f530f26c8231c038d275409b0b926f280aee3b3",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-ice-crystal-staff-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-side-aa6f3a005795.png",
+          "sha256": "aa6f3a0057951f66d4a29e72bcee7348abdd0c23ab552ac7870f4dffd1714951",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-ice-crystal-staff-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/seer-vell/prop-ice-crystal-staff-back-adbfd205567c.png",
+          "sha256": "adbfd205567c7217276d81be0e30519462add8f678c9af3c04affabf137c4788",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "captainTamsinLockbolt",
+      "role": "Dungeon Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-d26863dfa5da.png",
+          "sha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+          "approval": "approved",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-923642ad10d1.png",
+          "sha256": "923642ad10d1be99f4193cd63bfb8cd18d4a19ca370f3e6b0eb1828d3b9d4559",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/front-738aa2d17f91.png",
+          "sha256": "738aa2d17f91b749617fbdcdaab444769543935df6902d80e8e5f437b86862a2",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/three-quarter-964e82b2162c.png",
+          "sha256": "964e82b2162c9519be9ebccc109c808003ce23a4834c1989485e18074cc966c8",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/side-7a17ba28ccd7.png",
+          "sha256": "7a17ba28ccd779fd041d14ee30483ae917756584158314c9daba21e78fe3cd33",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/back-b2bdbab32206.png",
+          "sha256": "b2bdbab322064bcccb0adf40d403b530d3f2e439098c455a4292e93e06b1821b",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/details-556ff3ce54a3.png",
+          "sha256": "556ff3ce54a327540e516bb0c258a3f9d9a0de0c47bc2c09b53b4d5c0f038ea8",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-mechanical-crossbow-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-side-cbbcecdd2a5c.png",
+          "sha256": "cbbcecdd2a5c77fb325f0a8bedc3ef5f8d579743924f333dacac00c76b915bbe",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-mechanical-crossbow-top",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-top-998a3f3987b2.png",
+          "sha256": "998a3f3987b25b62d73d002aa2a43549740e2496b74862d48b2ff2a22433a518",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-mechanical-crossbow-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/prop-mechanical-crossbow-front-62f365bcf0bb.png",
+          "sha256": "62f365bcf0bbb5db336b5384e10fa312ea4039357e0342d147763639ed6a9261",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "rootkeeperTorv",
+      "role": "Dungeon Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/illustration-8120eee1cfab.png",
+          "sha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/cutout-c1b80cf0ffab.png",
+          "sha256": "c1b80cf0ffabc575a1c82eec07c98c793ad71738272ee1541c885cca7205480d",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/front-3d26b008fc57.png",
+          "sha256": "3d26b008fc573c312fa3f858f4803825045f3daa4a6909226dc88f89c8ee2dcd",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/three-quarter-fee4e5d566c2.png",
+          "sha256": "fee4e5d566c279b5e46339984b42115d3a3a4370c46eae194ebcdc0c081c3cbf",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/side-2d2f8e841d1f.png",
+          "sha256": "2d2f8e841d1f09550932fefca738314acac5a6c4710ecaaf81ffd8c1b1039abe",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/back-e271c8606c0d.png",
+          "sha256": "e271c8606c0df8eadd868a9119aec0bc9b911d3808341ab49affa9c69bdca230",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/details-7fb499ea27fc.png",
+          "sha256": "7fb499ea27fcb0fb755b067c5757ab4e280e5ce7a7cd38104ab8018228a082e5",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-shield-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-front-7e03f78d94f7.png",
+          "sha256": "7e03f78d94f75c8b41a98a5d9199f376b14870afde31b50ffa185cae85929630",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-shield-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-side-2d75dcc4cfc2.png",
+          "sha256": "2d75dcc4cfc26dc273a7b673ca649ed91c1d5a8be003977505ecbe6098ea2d9a",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-shield-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-shield-back-dce69b2d2f19.png",
+          "sha256": "dce69b2d2f195420554da8f548082a0971650f75efb17416723d66600d008c58",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-wood-blade-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-front-bbfeb9a35632.png",
+          "sha256": "bbfeb9a35632c464fe68430ca1727b253dbd65b471fae3cab10f3cc0f58fcefc",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-wood-blade-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-side-6d56437cc509.png",
+          "sha256": "6d56437cc509c7cea35f5ccd6f94ebccbea09bea5b851b9338945f38011c6d59",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-root-wood-blade-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/rootkeeper-torv/prop-root-wood-blade-back-5b0613134fd0.png",
+          "sha256": "5b0613134fd0c42bf173970486e252ea1c29832968d33dd5b5e856cecf2f2050",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "archivistNeraQuill",
+      "role": "Dungeon Boss",
+      "assets": [
+        {
+          "key": "illustration",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.png",
+          "sha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+          "approval": "pending",
+          "visualReview": "ready-for-maintainer-review"
+        },
+        {
+          "key": "cutout",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/cutout-2d5ebcec00b4.png",
+          "sha256": "2d5ebcec00b44203a6358270325e26eea7bef2fdb12d9e78823e33ef8c15e7d6",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/front-65bdfa17c1f2.png",
+          "sha256": "65bdfa17c1f29fb30bb6f658ca4f4dde7d38f530d8797a8ec5adc57469ddc649",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "three-quarter",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/three-quarter-071e3c6c67ef.png",
+          "sha256": "071e3c6c67ef42e2b27fab4a9724588a8b0d60a726379fe75d8eaa5a664ce833",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/side-aad0065c0894.png",
+          "sha256": "aad0065c0894d3a4a8d305dc68c76d98795809c0ba557fd68a917b16b63e2948",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/back-82987df2a7bf.png",
+          "sha256": "82987df2a7bf8c2fc5fa96bc13c2aa9bdba86d3696e1adda0a9e59a51429d24a",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "details",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/details-d25ee9523f90.png",
+          "sha256": "d25ee9523f9080074c67d56730f82b1583591f85184800a31356e3d282c720f9",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-quill-tipped-staff-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-front-7ff4f557846a.png",
+          "sha256": "7ff4f557846a06a5fc8de554b5db8b707e96aec1163e127fca918b556a1407c7",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-quill-tipped-staff-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-side-1bba8451101c.png",
+          "sha256": "1bba8451101ccc24695e5780422da48d291a88fef31236788a707715e48717ce",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-quill-tipped-staff-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-quill-tipped-staff-back-7c30faaf833e.png",
+          "sha256": "7c30faaf833e8921f928c9744aaf7a5d68837982e4d64af7a6718c6fa044800a",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-floating-ledger-front",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-front-feea210988fd.png",
+          "sha256": "feea210988fdbb2ff58b9d5bb8f7967bda7dc0d737c6e6c7ba672935ae895f93",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-floating-ledger-side",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-side-28b29f94164a.png",
+          "sha256": "28b29f94164ae61abaadb06c1f705dcb7be9a3a34c5ac270a96737ab18198a11",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        },
+        {
+          "key": "prop-floating-ledger-back",
+          "status": "generated",
+          "source": "apps/web/art/bosses/reference/archivist-nera-quill/prop-floating-ledger-back-4e28063f6615.png",
+          "sha256": "4e28063f6615214380cbc6053bb4d209dab4019908402a4529d33bafba24619d",
+          "approval": "pending",
+          "visualReview": "accepted-by-orchestrator"
+        }
+      ]
+    }
+  ]
+}

@@ -42,7 +42,7 @@ import {
   pushUnit,
   runExtraActions,
 } from "./resolution";
-import { unitsInArea } from "./targets";
+import { areaSquares, unitsInArea } from "./targets";
 import type {
   CardInstance,
   FieldEffect,
@@ -759,8 +759,10 @@ const randomEnemyUnits = (
 };
 
 /**
- * A Field Effect goes on the Board (GDD 4.8). It hits first in the End Phase
- * of this Turn: `runEndPhase` does the hits.
+ * A Field Effect goes on each Square of the area (GDD 4.8, ADR-0061). It hits
+ * first in the End Phase of this Turn: `runEndPhase` does the hits. A Square
+ * that already has a Field Effect of the same card from the same Hero gets
+ * no second one: its turns stack, and it keeps the higher amount.
  */
 const placeFieldEffect = (
   ctx: StepContext,
@@ -773,22 +775,50 @@ const placeFieldEffect = (
     return;
   }
   const { state } = ctx;
-  const field: FieldEffect = {
-    id: state.nextId,
-    owner: caster.side,
-    hero: caster.hero,
-    card,
-    lane: target.lane,
-    position: target.position,
-    lanes: effect.lanes,
-    columns: effect.columns,
-    amount: skillAmountForRank(effect.amount, card.rank),
-    damageType: effect.damageType,
-    turns: effect.turns,
-  };
-  state.nextId += 1;
-  state.fieldEffects.push(field);
-  ctx.events.push(BattleEvent.FieldEffectPlaced({ field: { ...field } }));
+  const amount = skillAmountForRank(effect.amount, card.rank);
+  const placed = areaSquares(
+    caster.side,
+    target.lane,
+    target.position,
+    effect
+  ).map(({ lane, position }) => {
+    const stack = state.fieldEffects.find(
+      (field) =>
+        field.owner === caster.side &&
+        field.hero === caster.hero &&
+        field.card.cardId === card.cardId &&
+        field.lane === lane &&
+        field.position === position
+    );
+    if (stack) {
+      stack.turns += effect.turns;
+      if (amount > stack.amount) {
+        stack.amount = amount;
+        stack.card = card;
+      }
+      return stack;
+    }
+    const field: FieldEffect = {
+      id: state.nextId,
+      owner: caster.side,
+      hero: caster.hero,
+      card,
+      lane,
+      position,
+      amount,
+      damageType: effect.damageType,
+      turns: effect.turns,
+    };
+    state.nextId += 1;
+    state.fieldEffects.push(field);
+    return field;
+  });
+  ctx.events.push(
+    BattleEvent.FieldEffectPlaced({
+      fields: placed.map((field) => ({ ...field })),
+      turns: effect.turns,
+    })
+  );
 };
 
 /**

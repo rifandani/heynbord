@@ -1,0 +1,15 @@
+Prop Sheet: the mechanical crossbow of Captain Tamsin Lockbolt, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item lies level, as it is held to shoot, with its front (the bow end) forward. Build it as a real crossbow: the bow is fixed across the front end of the stock, at a right angle to it. The bow bends back toward the shooter: its center is at the front, and the string pulls both tips back toward the latch. The tips are behind the center of the bow, never in front of it. The string goes from one bow tip to the other bow tip and is drawn back to the latch on top of the stock. The bolt lies in the groove on top of the stock, in front of the latch. The trigger is under the stock.
+
+Copy the crossbow of the Boss Illustration. The stock is dark red-brown wood with brass bands and brass rails. A brass gear wheel is on the right side of the stock, in front of the latch. A steel rail runs along the top. The bow is grey steel, a recurve, with brass end caps at the tips. The string is tan cord. The crossbow is loaded: one bolt with a steel head lies on the rail, and its head is in front of the bow.
+
+View: side. A profile from the right side. The front of the item points to the right of the image. The viewer sees the full length of the stock, the bolt on top of it and the trigger under it. The bow lies flat, level with the stock, so the viewer sees it end-on. The near limb is a band at the height of the stock, in front of the stock: it runs back from the front of the stock to its tip and hides that part of the stock. The far limb is behind the stock and does not show. The bow does not rise above the stock or hang below it. The bolt rests in its groove and touches the top of the stock along its length. From the side, the string lies flat on top of the stock, behind the bolt, so do not paint a separate string line.
+
+Scale: From the butt of the stock to the head of the bolt, it is about half of her height. The bow is about as wide as her shoulders. The grip fits one gloved hand. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.

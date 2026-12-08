@@ -1,0 +1,15 @@
+Prop Sheet: the ice-crystal staff of Seer Vell, with the materials, the colors and the ornament of the attached approved Boss Illustration. Each view of this Prop Sheet shows the item from a different camera, so no two views look the same.
+
+Show only the item: no hand, no figure. An orthographic view: no perspective. The item stands upright in the center.
+
+Copy the staff of the Boss Illustration: a dark brown wooden shaft with a silver spiral band along it and a silver foot cap. At the top, curled silver prongs hold a cluster of pale blue ice crystals, with one large point. A small ice crystal hangs from the head on a short silver chain.
+
+View: back. The item turns 180 degrees: the viewer sees its back, such as the straps and the handle of a shield.
+
+Scale: From the foot to the top of the crystal, it is about one and one fifth of her height. The shaft fits one hand. Keep the same scale in the 3 views of this Prop Sheet.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole item with clear space around it. Keep one scale in the 3 views: in the view where the item is longest, it fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, arrows, frame, border, logo, signature or watermark.

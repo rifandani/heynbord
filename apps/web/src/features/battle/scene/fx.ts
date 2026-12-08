@@ -1,14 +1,12 @@
 import type { BattleEvent, DamageType } from "@workspace/rules";
-import { getCard } from "@workspace/rules";
 
-import { DAMAGE_COLORS, FX_ANCHORS } from "@/core/components/game/tokens";
-import type { PlayingEvent } from "@/features/battle/battle-session";
+import { FX_ANCHORS } from "@/core/components/game/tokens";
 import type { BattleSpeed } from "@/features/battle/battle-timeline";
 import { eventDuration, pushArrival } from "@/features/battle/battle-timeline";
 import type { BattleView } from "@/features/battle/battle-view";
 import { fliesNow } from "@/features/battle/battle-view";
-import type { Cast } from "@/features/battle/cast";
-import { castSquares, effectColor } from "@/features/battle/cast";
+import type { AttackTier } from "@/features/battle/scene/attack-tiers";
+import { attackTier } from "@/features/battle/scene/attack-tiers";
 import { fieldTiles } from "@/features/battle/scene/field-tiles";
 import type {
   FxPresetKey,
@@ -21,24 +19,11 @@ import {
   tickBurst,
 } from "@/features/battle/scene/fx-presets";
 import type { KeywordPlate } from "@/features/battle/scene/keyword-plates";
-import {
-  CAMERA_PITCH,
-  HERO_FIGURE_Y,
-  heroX,
-  heroZ,
-  laneZ,
-  squareX,
-  worldOf,
-} from "@/features/battle/scene/layout";
-import type {
-  Billboard,
-  BurstName,
-  Particle,
-} from "@/features/battle/scene/particles";
-import {
-  BURST_DURATION,
-  slotParticle,
-} from "@/features/battle/scene/particles";
+import { laneZ, squareX, worldOf } from "@/features/battle/scene/layout";
+import type { BurstName } from "@/features/battle/scene/particles";
+import { BURST_DURATION } from "@/features/battle/scene/particles";
+import type { SkillFx } from "@/features/battle/scene/skill-cast";
+import { skillCastFx } from "@/features/battle/scene/skill-cast";
 import {
   CLEANSE_RING,
   RALLY_TINT,
@@ -84,8 +69,37 @@ export type Fx =
       /** In scene seconds. Speed ×2 halves it. */
       readonly duration: number;
     }
-  | ({ readonly kind: "billboard" } & Billboard)
+  | AttackFx
+  | SkillFx
   | KeywordPlate;
+
+/** A place on the Board: the feet of a figure, and its height. */
+interface Spot3 {
+  readonly x: number;
+  readonly z: number;
+  readonly height: number;
+}
+
+/**
+ * The basic attack of a Unit, from the wind-up to the end of its impact
+ * (`vfx/attack-prims.ts`). The Range of the attacker gives the tier, and its
+ * Damage Type gives the colors. `start` and the times are in scene seconds.
+ */
+export interface AttackFx {
+  readonly kind: "attack";
+  readonly tier: AttackTier;
+  readonly damageType: DamageType;
+  /** 1 when the attacker faces right (the player), -1 when it faces left. */
+  readonly dir: 1 | -1;
+  readonly from: Spot3;
+  readonly to: Spot3;
+  readonly start: number;
+  /** The time of the attack event. The impact happens inside it. */
+  readonly event: number;
+  /** The time that the impact stays after the event: the crater, the rings. */
+  readonly linger: number;
+  readonly seed: number;
+}
 
 /** The ring of a Rebirth: the pale Undead spirit light. */
 const REBORN_RING = REBORN_TINT;
@@ -99,10 +113,12 @@ export const fxList: Fx[] = [];
 const FX_LIFETIME = { number: 1.1, ring: 0.7 } as const;
 
 /** How long an effect plays, in scene seconds. */
-export const fxLifetime = (fx: Fx): number =>
-  fx.kind === "number" || fx.kind === "ring"
-    ? FX_LIFETIME[fx.kind]
-    : fx.duration;
+export const fxLifetime = (fx: Fx): number => {
+  if (fx.kind === "number" || fx.kind === "ring") {
+    return FX_LIFETIME[fx.kind];
+  }
+  return fx.kind === "attack" ? fx.event + fx.linger : fx.duration;
+};
 
 type Spot = NonNullable<ReturnType<typeof worldOf>>;
 
@@ -142,38 +158,39 @@ const eventSeconds = (
   before: BattleView
 ): number => eventDuration(event, speed, before) / 1000;
 
-/**
- * The slash of a melee attack starts at this progress, when the lunge
- * reaches the target. The lunge is fully forward at 0.55 (`unit-pose.ts`).
- */
-const MELEE_IMPACT = 0.5;
+/** The impact of an attack stays this long after its event, at speed ×1. */
+const ATTACK_LINGER = 0.55;
 
-/** The slash at the target of a melee attack, from the impact to the end of the attack. */
-const meleeSlash = (
+/**
+ * The basic attack of a Unit: one effect from the wind-up at the attacker to
+ * the impact at the target. Its look comes from the Range of the attacker
+ * (`attack-tiers.ts`). It does not change the time of the event: the
+ * timeline already gives the attack the time of its tier.
+ */
+const attackFx = (
   event: Extract<BattleEvent, { readonly _tag: "UnitAttacked" }>,
   before: BattleView,
   time: number,
   speed: BattleSpeed
 ): Fx[] => {
   const attacker = before.units.find((unit) => unit.id === event.unitId);
-  const at = worldOf(before, event.target);
-  if (event.ranged || !attacker || !at) {
+  const from = worldOf(before, { _tag: "Unit", unitId: event.unitId });
+  const to = worldOf(before, event.target);
+  if (!attacker || !from || !to) {
     return [];
   }
-  const duration = eventSeconds(event, speed, before);
-  const preset = FX_PRESETS.melee;
   return [
     {
-      kind: "billboard",
-      slot: preset.main,
-      color: preset.color ?? DAMAGE_COLORS[attacker.damageType],
-      size: preset.size,
-      mirror: attacker.owner === "enemy",
-      x: at.x,
-      z: at.z,
-      height: at.height * 0.55,
-      start: time + duration * MELEE_IMPACT,
-      duration: duration * (1 - MELEE_IMPACT),
+      kind: "attack",
+      tier: attackTier(event.ranged, attacker.range),
+      damageType: attacker.damageType,
+      dir: attacker.owner === "player" ? 1 : -1,
+      from,
+      to,
+      start: time,
+      event: eventSeconds(event, speed, before),
+      linger: ATTACK_LINGER / speed,
+      seed: Math.round(time * 997 + from.x * 31 + to.z * 17) % 9973,
     },
   ];
 };
@@ -303,48 +320,23 @@ const dustPuffs = (
   }));
 };
 
-/** The height of a rune ring on the ground. */
-const RUNE_RING_HEIGHT = 0.04;
-
-/**
- * The wind-up lasts to this progress of its cast. It fades while the spell
- * bolt leaves at `BOLT_START`.
- */
-const WINDUP_END = 0.6;
-
-/**
- * The wind-up of a Skill Card cast: a rune ring at the feet of the caster
- * Hero, and particles. It is the same for all Classes. It fills the first
- * part of the cast, so a longer enemy cast has a longer wind-up.
- */
-const windup = (
-  event: Extract<BattleEvent, { readonly _tag: "CardPlayed" }>,
-  before: BattleView,
-  time: number,
-  speed: BattleSpeed
-): Fx => ({
-  kind: "particles",
-  burst: "windup",
-  scale: 1,
-  x: heroX(event.side),
-  z: heroZ(before, event.side, event.hero.hero),
-  height: RUNE_RING_HEIGHT,
-  start: time,
-  duration: eventSeconds(event, speed, before) * WINDUP_END,
-});
-
-/** A ring on each Square of a Field Effect area, in the color of its Damage Type. */
-const fieldRings = (view: BattleView, fieldId: number, time: number): Fx[] => {
-  const field = view.fieldEffects.find((each) => each.id === fieldId);
-  return field
-    ? fieldTiles([field], view.lanes).map((tile) => ({
-        kind: "ring",
-        color: tile.color,
-        x: tile.x,
-        z: tile.z,
-        start: time,
-      }))
-    : [];
+/** A ring on the Square of each Field Effect of `fieldIds`, in the color of its Damage Type. */
+const fieldRings = (
+  view: BattleView,
+  fieldIds: readonly number[],
+  time: number
+): Fx[] => {
+  const ids = new Set(fieldIds);
+  return fieldTiles(
+    view.fieldEffects.filter((field) => ids.has(field.id)),
+    view.lanes
+  ).map((tile) => ({
+    kind: "ring",
+    color: tile.color,
+    x: tile.x,
+    z: tile.z,
+    start: time,
+  }));
 };
 
 /**
@@ -361,10 +353,14 @@ const fieldAndParalyzeFx = (
 ): Fx[] => {
   switch (event._tag) {
     case "FieldEffectPlaced": {
-      return fieldRings(after, event.field.id, time);
+      return fieldRings(
+        after,
+        event.fields.map((field) => field.id),
+        time
+      );
     }
     case "FieldEffectStruck": {
-      return fieldRings(before, event.fieldId, time);
+      return fieldRings(before, [event.fieldId], time);
     }
     case "AttackSkipped": {
       const at = worldOf(after, { _tag: "Unit", unitId: event.unitId });
@@ -447,7 +443,7 @@ export const fxForEvent = (
 ): Fx[] => {
   switch (event._tag) {
     case "UnitAttacked": {
-      return meleeSlash(event, before, time, speed);
+      return attackFx(event, before, time, speed);
     }
     case "UnitMoved":
     case "UnitPushed": {
@@ -494,9 +490,16 @@ export const fxForEvent = (
       ];
     }
     case "CardPlayed": {
-      return getCard(event.card.cardId).kind === "skill"
-        ? [windup(event, before, time, speed)]
-        : [];
+      // A Skill Card cast: the charge of the Class, the delivery and the
+      // impact of its element (`skill-cast.ts`).
+      const cast = skillCastFx(
+        event,
+        before,
+        time,
+        eventSeconds(event, speed, before),
+        speed
+      );
+      return cast ? [cast] : [];
     }
     case "BulwarkGained": {
       const at = worldOf(after, { _tag: "Unit", unitId: event.unitId });
@@ -534,199 +537,3 @@ export const fxByKind = (fxs: readonly Fx[], size: number) => ({
   number: ofKind(fxs, "number", size),
   ring: ofKind(fxs, "ring", size),
 });
-
-interface Projectile {
-  readonly x: number;
-  readonly y: number;
-  readonly z: number;
-  readonly color: string;
-  /** 1 for an arrow or a bolt of a Unit. A spell is larger. */
-  readonly size: number;
-}
-
-/**
- * The middle of the Squares that a cast hits, the Hero of a Hero target, or
- * `null` for a cast with no target.
- */
-const castCenter = (
-  cast: Cast,
-  view: BattleView
-): { readonly x: number; readonly z: number } | null => {
-  const { lanes } = view;
-  if (cast.target._tag === "Hero") {
-    return {
-      x: heroX(cast.target.side),
-      z: heroZ(view, cast.target.side, cast.target.hero),
-    };
-  }
-  const squares = castSquares(cast, lanes);
-  if (squares.length === 0) {
-    return null;
-  }
-  // The middle of all the Squares, also of an area of more Lanes.
-  const sum = squares.reduce(
-    (total, square) => ({
-      x: total.x + squareX(square.position),
-      z: total.z + laneZ(square.lane, lanes),
-    }),
-    { x: 0, z: 0 }
-  );
-  return { x: sum.x / squares.length, z: sum.z / squares.length };
-};
-
-/** The spell bolt flies in the second half of the cast reveal. */
-const BOLT_START = 0.5;
-const BOLT_END = 0.92;
-
-/**
- * Where the spell bolt of a Skill Card cast is now: from the caster Hero to
- * the middle of the target Squares. `null` before and after its flight.
- */
-export const spellBoltAt = (
-  cast: Cast | null,
-  view: BattleView,
-  progress: number
-): Projectile | null => {
-  if (cast?.phase !== "reveal") {
-    return null;
-  }
-  const to = castCenter(cast, view);
-  const flight = (progress - BOLT_START) / (BOLT_END - BOLT_START);
-  if (!to || flight < 0 || flight > 1) {
-    return null;
-  }
-  // Fast at the end, as a thrown spell.
-  const eased = flight * flight;
-  const fromX = heroX(cast.side);
-  const fromZ = heroZ(view, cast.side, cast.hero);
-  const fromY = HERO_FIGURE_Y + 0.6;
-  return {
-    x: fromX + (to.x - fromX) * eased,
-    y: fromY + (0.5 - fromY) * eased + Math.sin(eased * Math.PI) * 1.2,
-    z: fromZ + (to.z - fromZ) * eased,
-    color: effectColor(cast.skill.effect),
-    size: 2.2 - eased * 0.6,
-  };
-};
-
-/** The projectile of a ranged attack leaves at this progress. */
-const FLIGHT_START = 0.2;
-
-/**
- * Where the projectile of a ranged attack is now, and its color, or `null`
- * when no projectile flies (art direction 2.1). It arrives at the end of the
- * attack, so the hit waits for it.
- */
-export const projectileAt = (
-  current: PlayingEvent | null | undefined,
-  progress: number
-): Projectile | null => {
-  if (current?.event._tag !== "UnitAttacked" || !current.event.ranged) {
-    return null;
-  }
-  const { before, event } = current;
-  const from = worldOf(before, { _tag: "Unit", unitId: event.unitId });
-  const to = worldOf(before, event.target);
-  const attacker = before.units.find((unit) => unit.id === event.unitId);
-  const flight = (progress - FLIGHT_START) / (1 - FLIGHT_START);
-  if (!from || !to || !attacker || flight < 0) {
-    return null;
-  }
-  return {
-    x: from.x + (to.x - from.x) * flight,
-    y: 0.8 + Math.sin(flight * Math.PI) * 0.9,
-    z: from.z + (to.z - from.z) * flight,
-    color: DAMAGE_COLORS[attacker.damageType],
-    size: 1,
-  };
-};
-
-/** The trail shows where the projectile was in this part of the attack. */
-const TRAIL_SPAN = 0.12;
-
-/** The camera looks down at this angle, so a world height is shorter on the screen. */
-const PITCH = (CAMERA_PITCH * Math.PI) / 180;
-
-/**
- * The atlas quads of a projectile (web ADR-0008): a glow head at `head`, and a
- * trail streak from `tail` to the head. With no `tail`, only the head flies.
- * The `size` of the projectile scales the images of the ranged preset.
- */
-const flightQuads = (head: Projectile, tail: Projectile | null): Particle[] => {
-  const preset = FX_PRESETS.ranged;
-  const size = preset.size * head.size;
-  const glow = slotParticle(preset.main, {
-    x: head.x,
-    y: head.y,
-    z: head.z,
-    size,
-    stretch: 1,
-    rotation: 0,
-    color: head.color,
-    opacity: 1,
-    burst: true,
-  });
-  if (!preset.trail || !tail) {
-    return [glow];
-  }
-  // The direction of the flight on the screen. The camera has no yaw.
-  const across = head.x - tail.x;
-  const up =
-    (head.y - tail.y) * Math.cos(PITCH) - (head.z - tail.z) * Math.sin(PITCH);
-  const width = size * 0.45;
-  const length = Math.hypot(across, up) + width;
-  return [
-    slotParticle(preset.trail, {
-      x: (head.x + tail.x) / 2,
-      y: (head.y + tail.y) / 2,
-      z: (head.z + tail.z) / 2,
-      size: width,
-      stretch: length / width,
-      rotation: Math.atan2(up, across),
-      color: head.color,
-      opacity: 0.85,
-      burst: true,
-    }),
-    glow,
-  ];
-};
-
-/**
- * The atlas quads of a ranged projectile now. With reduced motion, only the
- * head flies.
- */
-export const projectileParticles = (
-  current: PlayingEvent | null | undefined,
-  progress: number,
-  reducedMotion = false
-): Particle[] => {
-  const head = projectileAt(current, progress);
-  if (!head) {
-    return [];
-  }
-  const tail = reducedMotion
-    ? null
-    : projectileAt(current, Math.max(progress - TRAIL_SPAN, FLIGHT_START));
-  return flightQuads(head, tail);
-};
-
-/**
- * The atlas quads of the spell bolt of a Skill Card cast now, in the color
- * of its effect. With reduced motion, the bolt is hidden: the cast shows only
- * its card and its target Squares.
- */
-export const spellBoltParticles = (
-  cast: Cast | null,
-  view: BattleView,
-  progress: number,
-  reducedMotion = false
-): Particle[] => {
-  const head = reducedMotion ? null : spellBoltAt(cast, view, progress);
-  if (!head) {
-    return [];
-  }
-  return flightQuads(
-    head,
-    spellBoltAt(cast, view, Math.max(progress - TRAIL_SPAN, BOLT_START))
-  );
-};

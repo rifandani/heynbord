@@ -3,6 +3,7 @@ import { getCard } from "@workspace/rules";
 
 import type { BattleView } from "@/features/battle/battle-view";
 import { hasManyHeroes } from "@/features/battle/battle-view";
+import { attackNeed, attackTier } from "@/features/battle/scene/attack-tiers";
 import {
   FX_PRESETS,
   hitPreset,
@@ -54,8 +55,9 @@ const BASE_DURATION: Readonly<Record<BattleEvent["_tag"], number>> = {
   DebuffRemoved: 300,
   // The area fades in on the Board.
   FieldEffectPlaced: 420,
-  // The area pulses, then its hits play.
-  FieldEffectStruck: 300,
+  // Each Square of the area pulses, then its hit plays (ADR-0061). The
+  // Squares strike one after the other, so each beat is short.
+  FieldEffectStruck: 120,
   FieldEffectEnded: 200,
   // No beat of its own: the Battle Log (#74) uses it, and its Keyword Plate
   // (#75) shows at the same time as its result, so the Battle does not wait.
@@ -107,9 +109,6 @@ const CAST_DURATION = { player: 700, enemy: 1050 } as const;
  */
 export const EFFECT_LIMIT = { UnitAttacked: 900, DamageDealt: 520 } as const;
 
-/** The projectile of a ranged attack flies one world unit (one Square) in this time. */
-const FLIGHT_PER_UNIT = 55;
-
 /** The world distance from the attacker to its target in `view`. */
 const flightDistance = (
   event: Extract<BattleEvent, { readonly _tag: "UnitAttacked" }>,
@@ -123,9 +122,10 @@ const flightDistance = (
 /** The time that the attack or hit effect of an event needs at speed ×1, or 0. */
 const effectNeed = (event: BattleEvent, view: BattleView): number => {
   if (event._tag === "UnitAttacked") {
-    return event.ranged
-      ? FX_PRESETS.ranged.time + flightDistance(event, view) * FLIGHT_PER_UNIT
-      : FX_PRESETS.melee.time;
+    // The Range of the attacker picks the look, and its time (`attack-tiers.ts`).
+    const attacker = view.units.find((unit) => unit.id === event.unitId);
+    const tier = attackTier(event.ranged, attacker?.range ?? 1);
+    return attackNeed(tier, event.ranged ? flightDistance(event, view) : 0);
   }
   if (event._tag === "DamageDealt") {
     return tickBurst(event) ? 0 : FX_PRESETS[hitPreset(event)].time;

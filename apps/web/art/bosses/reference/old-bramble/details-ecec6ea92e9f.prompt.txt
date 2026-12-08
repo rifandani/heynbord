@@ -1,0 +1,20 @@
+Paint one square detail sheet, with separate close-ups of the attached fantasy character. Use at most six clear panels.
+
+The attached approved main illustration of Old Bramble is the identity and style reference. Keep the same face, body, costume, palette and proportions. Do not copy its pose, its scene or its held items.
+
+Character: Old Bramble. Region Boss. Race: Feral. Class: Warrior.
+Subject: A huge old tree giant with a face in thick bark, heavy bark brows, amber eyes and one eye half open.
+Costume: A long moss beard, a loose crown of red leaves and brambles woven through his broad trunk.
+Props: His branch arms and root feet are part of his body. No separate weapon.
+Palette: Warm bark brown, moss green, deep emerald, amber and autumn red.
+Identity note: Keep the huge tree at the back of the legacy painting, with the bark face and branch crown. Use the Thornwood storyboard for amber eyes, moss beard and red leaves.
+
+View: detail sheet. One close-up for each identity feature of the main illustration (the face, the headwear, the clothing fasteners and the worn items), in a clean grid, with space between them. Do not show a held item: each held item has its own Prop Sheet. No labels or arrows.
+
+- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

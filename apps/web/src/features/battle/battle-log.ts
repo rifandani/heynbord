@@ -172,9 +172,6 @@ const endPhaseOpening = (
   event: BattleEvent,
   current: Opening | null
 ): Opening | null => {
-  if (event._tag === "FieldEffectStruck") {
-    return { kind: "field", actor: null };
-  }
   if (event._tag !== "DamageDealt") {
     return null;
   }
@@ -219,6 +216,32 @@ const openingOf = (
   const inPhase = phase || current === null || START_PHASE.has(current.kind);
   return inPhase && current?.kind !== kind ? { kind, actor: null } : null;
 };
+
+/**
+ * The card of each Field Effect, from its `FieldEffectPlaced`. Each Square
+ * has its own Field Effect (ADR-0061), so the strikes of the Squares of one
+ * card in an End Phase go into one Log Entry.
+ */
+const fieldCardsOf = (
+  events: readonly BattleEvent[]
+): ReadonlyMap<number, string> =>
+  new Map(
+    events.flatMap((event) =>
+      event._tag === "FieldEffectPlaced"
+        ? event.fields.map((field) => [field.id, field.card.cardId] as const)
+        : []
+    )
+  );
+
+/** A new "field" Log Entry when a strike of another card starts, else `null`. */
+const fieldOpening = (
+  cardId: string | undefined,
+  current: Opening | null,
+  currentCard: string | undefined
+): Opening | null =>
+  current?.kind === "field" && cardId === currentCard
+    ? null
+    : { kind: "field", actor: null };
 
 interface Draft {
   readonly kind: LogEntryKind;
@@ -291,6 +314,8 @@ const groupEvents = (
   let casting = false;
   // The first silent event that waits for the next Log Entry.
   let waiting: number | null = null;
+  const fieldCards = fieldCardsOf(events);
+  let fieldCard: string | undefined;
   for (const [index, event] of events.entries()) {
     if (event._tag === "TurnStarted") {
       turns.push({
@@ -305,7 +330,15 @@ const groupEvents = (
       waiting ??= index;
       continue;
     }
-    const opening = openingOf(event, current, phase, casting);
+    const struck =
+      event._tag === "FieldEffectStruck"
+        ? fieldCards.get(event.fieldId)
+        : undefined;
+    const opening =
+      event._tag === "FieldEffectStruck"
+        ? fieldOpening(struck, current, fieldCard)
+        : openingOf(event, current, phase, casting);
+    fieldCard = struck ?? fieldCard;
     casting = castingAfter(event, casting);
     if (opening || drafts.length === 0) {
       const next = opening ?? { kind: "action", actor: null };

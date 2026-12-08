@@ -1,0 +1,476 @@
+{
+  "step": "opening-03",
+  "method": "Built-in imagegen key art plus layered Python/Pillow motion. No temporal video model.",
+  "format": "GIF",
+  "delivery_request": "GIF v5 replaces the former WebP delivery instruction. Exact original prompts below stay unchanged for source provenance.",
+  "dimensions": [1920, 1080],
+  "poster_dimensions": [1920, 1080],
+  "decoded_frames": 300,
+  "unique_decoded_frames": 300,
+  "delay_pattern": [30, 30, 40],
+  "pattern_verified_for_all_frames": true,
+  "delays_ms": [
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+  ],
+  "total_ms": 10000,
+  "average_fps": 30,
+  "loop": 0,
+  "loop_meaning": "infinite",
+  "presentation_sampling": "Cumulative time before each frame; not frame index / 30.",
+  "animation_path": "apps/web/public/story/hearthvale/v5/opening-03.gif",
+  "poster_path": "apps/web/public/story/hearthvale/v5/opening-03.poster.webp",
+  "animation_bytes": 436838826,
+  "poster_bytes": 1142124,
+  "animation_sha256": "e46bd78362c7a4b1c9fdc091fe90702f11d609acc90889c31a059d6342f194ef",
+  "poster_sha256": "aa06eadb6c3d19aba59d597927b12aa6949c11e399328f65b9a5ceff59c17d6a",
+  "poster_encoding": {
+    "format": "static WebP",
+    "quality": 96,
+    "method": 6,
+    "source": "Independent original RGB render at 5.1 seconds; no GIF-derived poster."
+  },
+  "source_art": [
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/bearing-mask.png",
+      "bytes": 3214,
+      "sha256": "c356afa50b62ad4db7de21233a5a391c17b6044409d15a1c814514285fc59470",
+      "dimensions": [1920, 1080]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/bird-pose-0.webp",
+      "bytes": 201890,
+      "sha256": "e6fd26382a014d762d47a3631d5e691c0282194ab535f2e903bff7fd5bee1f08",
+      "dimensions": [724, 724]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/bird-pose-1.webp",
+      "bytes": 214930,
+      "sha256": "0e4e180b90bd54b8d27fbaa51bafdb740a042c22d99473750e9184e6553bfb4c",
+      "dimensions": [724, 724]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/bird-pose-2.webp",
+      "bytes": 192158,
+      "sha256": "22fc9510f5801c29463193a66c8eafde3ac3627afa9a5a18a8c485ca1008eb2c",
+      "dimensions": [724, 724]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/bird-poses-source.png",
+      "bytes": 963691,
+      "sha256": "38bd0f855255f5abd36c759fdc5c15b7fa2d652a4371061030146aa1bfef1163",
+      "dimensions": [2172, 724]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/cart-matte-source.png",
+      "bytes": 2285563,
+      "sha256": "6c30f1731bac9237b2102948c4542945f6343feddc773d13d3892fe8a279c420",
+      "dimensions": [1536, 1024]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/cart-pose-0.webp",
+      "bytes": 272582,
+      "sha256": "a187cf2f1213eead433ce1586fa68913252c5b5d45e2b76d1a3df1c3ae810da2",
+      "dimensions": [720, 384]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/cart-pose-1.webp",
+      "bytes": 268318,
+      "sha256": "2ef3ecd6132797048313bf2d8c039e32be3526583c2bc3c105afb9638f937399",
+      "dimensions": [720, 384]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/cart-pose-2.webp",
+      "bytes": 271794,
+      "sha256": "784d375604623b467b14deb3c9cb987cec89081b48fe59df507b62b40d9773a5",
+      "dimensions": [720, 384]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/cart-pose-3.webp",
+      "bytes": 275618,
+      "sha256": "b0606805d33727cb654c4e02ea10d3baa922e2f0ecfa352e0a76e10a3139811f",
+      "dimensions": [720, 384]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/cart-poses-source.png",
+      "bytes": 2658703,
+      "sha256": "b1d222127f4c94c77ddf51678e0d844d21386643dde5ba2dfafa0d69ab06fc43",
+      "dimensions": [1536, 1024]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/cloud-source.png",
+      "bytes": 1708619,
+      "sha256": "463d08aff7c70a25dc47c62caebfe5fbe739b353313c843c5efbe2880f62b3d9",
+      "dimensions": [1672, 941]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/foreground-source.png",
+      "bytes": 1348866,
+      "sha256": "7d2da0908d59cfc5a577a32a81567d2c9a3ca4dcc13cb2aaf69ce273451d8b72",
+      "dimensions": [1672, 941]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/main-source.png",
+      "bytes": 3801950,
+      "sha256": "24eb0aae788d3a079bacc1daf808c0430c852c1ceaf48eb8cc899d0587c5d947",
+      "dimensions": [1672, 941]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/river-mask.png",
+      "bytes": 30690,
+      "sha256": "cdd0bb4b0e3ed5e2722500b3fe449bf8e37b48c2089789f1d7fa91cc1e2ada76",
+      "dimensions": [1920, 1080]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/wheel-face.webp",
+      "bytes": 131670,
+      "sha256": "a65fc953f28780faa4dd40f1b31ce0a67e76d2276871701093c138c35b6b9a3b",
+      "dimensions": [320, 320]
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-03/wheel-source.png",
+      "bytes": 2725199,
+      "sha256": "21552961ee7f70294fd09a6cbafa4ff319124bf97e306b839f34844c8482c4b0",
+      "dimensions": [1254, 1254]
+    }
+  ],
+  "exact_prompts": [
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03.txt",
+      "sha256": "a8e13056ee4deb526d685bf731a264accef8bd052b7ece397cc46df5ec1f8040",
+      "text": "Create the third Hearthvale opening shot: the audience enters a living valley that feeds the towns of Heynbord. The mood changes from the devastated past to a flourishing present. Make the scene feel inhabited and tangible, with a cinematic aerial approach that resolves near the roads, river and working mill.\n\nWorld and composition\nPreserve Hearthvale's identity: golden wheat fields on rolling hills, a winding blue river, wooden bridges, a timber watermill, timber cottages, a tree watchtower and the distant ornate hat-roofed hall. Replace the flat overview with a broad, layered landscape seen through a gap in moving clouds. In the near field, tall wheat heads and a branch catch the morning light. A small bread cart pulled along the road, farmers or villagers at work, and birds over the river supply scale and life. The mill is intact and peaceful in this present-day scene; do not show a new disaster. Keep architectural proportions, river direction and road connections coherent.\n\nAction and life\nThe waterwheel turns slowly, the river flows in a clear direction with small white ripples, and broken specular highlights travel with the water. Wheat bends in patches under a gentle wind rather than moving as one flat texture. A bread cart advances along an actual road, its wheels rotating and its shadow moving with it. Chimney smoke rises gently. A small flock crosses the valley with staggered wingbeats and differing depth. Near leaves and wheat move more than distant trees. Clouds and their shadows drift at different speeds; broad shadow areas must not flicker. Choose a primary action, the approach toward the mill and bread road, and keep other motion subordinate.\n\nCamera and timing\nBegin just above a near cloud bank and glide through the opening, descending toward the river and the road. Use a measured cinematic crane move with a slight lateral arc. The cloud layer crosses the lens while the hill, mill and distant hall reveal separately. From seconds three to seven, reveal the moving bread cart and waterwheel. In the final seconds the camera settles into a welcoming landscape with continued near-field parallax. Use a closed, floating arc or a foreground cloud veil to repeat smoothly after 10 seconds. Avoid a mechanical full-frame scale oscillation, reverse-moving carts, or a bird teleport across a visible seam.\n\nLook and lighting\nPhotorealistic textures mixed with expressive stylized fantasy architecture and warm painterly color. Show wood grain and worn wheel paddles, stone mortar, individual wheat seed heads, weathered roof tiles, cloth sacks, cart ironwork and clear water over rock. Early sunlight comes from a consistent low angle, produces gold rim light on wheat and roof edges, and casts long soft shadows. Blue skylight gives natural separation. Include bright cloud edges, soft volumetric rays, a thin layer of morning mist above the river, and gradual atmospheric perspective across distant hills. Keep highlights controlled and color rich without oversaturation or a uniform gold filter. This should feel like a premium fantasy film establishing a real home worth protecting.\n\nDelivery\nA silent full-color 1920x1080 animated WebP, exactly 300 distinct frames in 10 seconds, with [30,30,40] ms delays repeated 100 times and an infinite loop. Encode from original RGB renders at quality 75-85, method 4-6. Save opening-03.webp as the animation and opening-03.poster.webp as the static poster. Aim for 10-30 MB, with visual quality first. No title, captions, interface, logo, border or Player Hero. Keep important subjects clear of the bottom fifth where the game draws narration. Avoid a static painted map with a few dots, fake water glitter scattered on land, cutout seams, a lifeless village, or generic unrelated castle architecture.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03-art-bird-poses.txt",
+      "sha256": "7817fa71a20665832d9c75da142d5840d5607adf6491f982bab2556522bdeb3f",
+      "text": "Use case: stylized-concept\nAsset type: three-pose bird wingbeat atlas, real transparent PNG.\nPrimary request: Three views of the SAME small natural swallow flying toward the RIGHT, arranged horizontally with generous transparent gaps. Whole bird in each frame. Left bird has both wings raised in the upstroke; middle bird wings spread level in a glide; right bird wings swept down in the downstroke. View the birds slightly from above, matching an elevated cinematic valley camera. Natural accurate small bird anatomy, one head, two wings, subtle pointed forked tail. Dark slate-brown feather texture with warm upper-left golden edge light. This bird will be only 18-30 pixels wide in a landscape; its silhouette must read clearly, rich feather edges rather than a logo.\nStyle: detailed photorealistic fantasy film natural-history art, soft blue skylight, no exaggerated cartoon expression. Consistent rightward facing, size, registration and body angle in all three poses.\nBackground: remove the entire background with EXACTLY alpha zero, even between wings and body. Opaque birds with clean antialiased alpha edges. No atmosphere, cloud, sun, shadow plane, labels, grid, text, checkerboard, border or scenery. Landscape canvas with three separate birds across one row.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03-art-cart-matte.txt",
+      "sha256": "df663a5af8b829c7a7131371cd40f1ed153386cc46912ba237d3d14506aa1c42",
+      "text": "Use case: background-extraction\nAsset type: production-ready transparent four-frame horse cart animation atlas.\nEdit target: the attached four-pose horse and bread cart sheet. Change ONLY the background and edge matte. Preserve all FOUR poses, their locations, size, body/driver/cargo design, rich photoreal textures and lighting.\nRemove the ENTIRE pale checkerboard/background. It must be exactly fully transparent (alpha zero), including the spaces between legs, above the cart, around and between the reins, through wheel spokes, and all margins and cell gaps. Remove the milky white halo around horse legs, mane, harness, reins and cart. Preserve clean naturally antialiased alpha edges, warm brown horse hair, leather straps, wheel spokes, driver face, bread, linen sacks. Opaque actual objects, truly transparent void, no white fringes, no grey semitransparent background wash. Do not replace background with another color or a drawn checkerboard. Deliver PNG with real alpha. Four poses remain separated in the SAME 2x2 grid. No other changes.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03-art-cart-poses.txt",
+      "sha256": "51e455822bc9260ba491d4e1d0be19165721346f534294b409d0eac66941a99a",
+      "text": "Use case: stylized-concept\nAsset type: four-pose animation atlas for a small horse pulling a bread cart in Hearthvale. Real transparent alpha background.\nInput image: the Hearthvale watermill valley gives the matching detailed fantasy film style, elevated camera angle and upper-left warm sunlight.\nPrimary request: A coherent 2 by 2 grid of FOUR equal-sized frames of the SAME brown farm horse pulling the SAME small rustic bread wagon with a seated driver, traveling toward image RIGHT. Each cell contains the entire small ensemble, horse on the right, cart on the left, no object cut off and generous transparent margins. Elevated three-quarter side camera, we see tops of wagon loaves and sacks and the horse's back, at about 15 degrees down. Matching scale, registration, identical driver, tack, cargo and wagon in all four cells. Leave genuinely transparent blank space between cells and behind every subject.\nAnimation poses: top-left horse walk contact pose near foreleg forward and near rearleg back; top-right passing pose near foreleg bent under torso, opposite legs forward; bottom-left opposite contact pose near foreleg back and near rearleg forward; bottom-right second passing pose. Horse walking naturally in a calm four-beat walk, NO gallop, raised hooves distinct. Cart body stays level across poses. Driver is a small believable village baker wearing a cream shirt, brown vest and straw hat, natural hands holding reins, seated looking toward road. Readable clean horse anatomy, exactly four legs, one head.\nMaterials/style: photorealistic texture with warm painterly fantasy realism. Chestnut horse, dark mane, leather harness correctly connects to timber shafts, worn oak cart ironwork, spoked wooden wheels, cream linen sacks and wicker baskets with bread loaves. Low upper-left morning sun gives fine golden rims, blue skylight on dark sides. No painted ground or shadow under the ensemble, because contact shadow is added in animation. No background or scenery. No writing, grid lines, frame numbers, captions, border, watermark. Wide 3:2 or square canvas at high resolution with four well-separated poses. Not icons or vector clip art.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03-art-cloud.txt",
+      "sha256": "541ba515c8f5d9d64090d46b53202afedb3aed1925e761e15bc090e4e911bcfb",
+      "text": "Use case: stylized-concept\nAsset type: near-lens cinematic cloud-bank depth layer, landscape 16:9 PNG with true transparent alpha around its soft perimeter.\nPrimary request: A broad soft white and blue-silver morning cumulus cloud bank, seen close through a crane camera, against transparent void. Large billowing cloud body fills the LOWER TWO THIRDS and extends past bottom and both side edges. Upper third is transparent with an uneven natural rolling cloud silhouette and individual wisps, so the cloud can sweep up across the frame. Cloud body is opaque at bottom and center but the upper wispy boundary is semitransparent alpha, no hard outline.\nLighting: low warm golden sunlight from upper LEFT, beautiful controlled bright rim on upper lobes, cool subtle blue-grey shaded interior, real volumetric density, richly detailed soft transitions, natural white without flat grey fog or featureless white screen. Detailed fantasy film matte-painting realism matching Hearthvale morning, 2560x1440 landscape requested.\nConstraints: ONLY one cloud bank, no sky, no ground, no sun disk, no text, no objects, no checkerboard painted in the image, no shadow plane, no border. Preserve TRUE transparency around the entire upper irregular edge.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03-art-foreground.txt",
+      "sha256": "68c448dd481322eb7e7095401c4115efd7d2771fcbec4d784a1488ca5477c2a9",
+      "text": "Use case: stylized-concept\nAsset type: isolated foreground depth layer for a 16:9 cinematic Hearthvale landscape, PNG with REAL transparent alpha, no background.\nReference: use the just-generated Hearthvale watermill valley ONLY for the same textured fantasy film art and low upper-left golden morning light; do not recreate the landscape.\nPrimary request: A detailed near-camera cluster of golden ripe wheat and a delicate oak branch, arranged as an open framing element across the bottom and right edge. Tall gracefully bending wheat stalks with individual awns and kernels at bottom left and bottom right. The center upper three quarters and center bottom should be truly transparent. Wheat stalks rise from outside the lower edge; a thin leafy oak branch enters from upper-right, its leaves hang near the right edge only, no trunk. Rich natural volume and color, photorealistic botanical surface textures blended with the expressive fantasy painting of the valley. Warm translucent golden rim light from upper left, cool natural green leaf undersides, no white outline.\nComposition: wide 16:9 canvas. Left wheat tuft spans x0-24 percent and y64-100 percent. Right wheat tuft spans x73-100 percent and y68-100 percent. Right oak leaves span x87-100 percent and y0-35 percent. Large clear central opening. Enough separation between stems to permit wind deformation. Do not add a field or ground, river, buildings, sky, sun, opaque shadows, haze, border, writing, or any background. Transparent void between all stems and leaves. This is layered cinematic artwork, no icons or flat vectors.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03-art-main.txt",
+      "sha256": "3e05ab735f29321527a5f52da2851e852686b244c3f7e19cabb5b61088c0c853",
+      "text": "Use case: stylized-concept\nAsset type: high-definition fantasy film establishing-shot background plate for layered cinematic animation, landscape 16:9, 2560 by 1440 requested.\nInput image: Hearthvale region map is a WORLD IDENTITY reference only. Create a completely new cinematic camera view, never a map crop.\nPrimary request: A flourishing, inhabited Hearthvale at golden early morning, a home worth protecting. View from a crane about 20 meters above wheat near a river, looking gently down and across the valley with a wide 32 mm cinema lens. Premium fantasy film art with photorealistic natural textures, expressive handcrafted fantasy architecture, painterly color, physically coherent light, sharp HD fine detail. No UI or lettering.\nComposition: The large intact timber watermill occupies the LEFT middle third, from x=18 to 43 percent, y=32 to 70 percent. Its heavy wooden vertical waterwheel is clearly visible on the camera-facing side at x=31 percent y=62 percent, almost face-on with only slight perspective, dark wet paddles, circular rim and spokes. Mill roof is red clay tile, walls honey oak and cream plaster on worn river stone, grain sacks at its door. A winding CLEAR BLUE river comes from distant center, runs past the mill toward the lower left. White current breaks around rocks; coherent banks, small cascades, transparent shallows. A wooden footbridge crosses it in the middle distance. To the RIGHT of the mill a pale ochre unoccupied bread road bends from x=52 percent y=73 percent toward x=86 percent y=58 percent, then climbs back into the valley. Leave that near road EMPTY for a separately animated bread cart. Golden wheat fields with planted rows, small footpaths, rustic fences and workers harvesting in tiny groups at field edges. Several timber cottages with tiled roofs. A great living tree watchtower is on the right middle hill. Far upper right stands Hearthvale's small ornate hat-roofed timber hall with curved gold eaves and a feather finial, following reference identity, never a generic stone castle.\nDepth: rich layered hill silhouettes across a wide distance, blue-green atmospheric perspective, thin cool river mist, bright morning sky and distant cloud edges. In the near bottom fifth only rolling field, low grasses and a few rocks, suitable for later wheat foreground layer; keep important mill, wheel, road and people above y=79 percent. Do NOT paint large foreground branches, opaque clouds, or carts in this plate.\nLighting/materials: low sun from upper LEFT, luminous gold rims on roof and wheat, long soft natural shadows toward lower right, soft blue skylight in shadows. Volumetric light through distant thin mist, controlled highlights, distinct blues and greens, no uniform gold filter. Real weathered wood grain, chipped stone mortar, worn wheel paddles and wet sheen, individual wheat heads and cloth grain sacks. Peaceful present day, intact roofs, NO fire, NO war, NO smoke disaster.\nAvoid: top-down game map, miniature diorama, isometric view, generic castle, warped bridge or buildings, meaningless tiny flame stickers, deformed close faces, cartoon low-detail flat textures, lens flare, captions, borders, logos, text, Hero. Main action and architecture read clearly at 1920x1080.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03-art-wheel.txt",
+      "sha256": "353be2ceaedff619f588ace7c9b3befa9212a3fd208e0f4462b5f1a23716e3b2",
+      "text": "Use case: stylized-concept\nAsset type: isolated functional waterwheel overlay for an animated mill in the reference image. True transparent background, exactly one wheel.\nReference image: the supplied Hearthvale mill valley gives the exact wood grain, sun direction, detail and cinematic fantasy realism. Make a replacement wheel face only, no mill.\nPrimary request: One massive circular oak waterwheel viewed exactly face-on, full circle centered in a square canvas with a small margin around all sides. A coherent continuous wheel with a thick worn outer rim, ten radial raised timber spokes, a bronze iron-banded central hub and actual waterwheel paddles projecting a little around the circumference. The heavy wheel has a SOLID dark oak radial-plank side board behind its raised spokes, so there are NO see-through spaces inside its circular face. The solid side board is dark charcoal brown wet oak, with subtle grain. Raised rim and spokes are honey oak with worn edges, iron bolts and water-worn sheen.\nLighting/materials: photorealistic coarse wood grain, believable joins and rusty ironwork, warm upper-left morning sunlight gives controlled gold rim, cool blue ambient shadow, crisp detailed fantasy film concept art. No bright magical effects. No water painted over the wood, no spray, no stone, no support, no hub pedestal, no ground, no mill, no background, no text. Exactly one wheel, axis precisely in its geometric center. Keep the whole wheel opaque; outside its outer silhouette must be truly alpha zero. No checkerboard, no white halo. The solid-planked dark back face is essential so a rotating overlay can cover the old wheel cleanly.\n"
+    }
+  ],
+  "reference_only": [
+    "apps/web/public/battle/hearthvale-region.webp",
+    "apps/web/public/dungeons/stop-3.webp",
+    "apps/web/public/creature/orc/tusk-brute.webp"
+  ],
+  "renderer": {
+    "path": "scripts/campaign-opening-gifs/hearthvale/opening-03.py",
+    "sha256": "ff966c8069caae7d6ab3369188ea075db3b5a59bb328142f0b3e9c8aea126eeb",
+    "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "static_poster_webp_codec": "1.6.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "new_dependencies": []
+  },
+  "camera": {
+    "design": "Measured 0-8 second descending approach and lateral arc. Depth mesh gives sky 0.18 travel, hills intermediate travel, near mill full travel. Hold 8-9.75; reset behind opaque generated cloud at 9.75-10.",
+    "scale_range": [1.035, 1.14],
+    "pan_end_px": [-28, -43],
+    "mill_hub_screen_at_1_and_7": [
+      [529.7276844157184, 641.4753260019411],
+      [483.18525904345336, 629.7379077168081]
+    ]
+  },
+  "depth_layers": [
+    "generated distant sky/hills via low-travel mesh",
+    "generated village/mill/river via near mesh",
+    "moving cart and attached shadow",
+    "river/chimney mist",
+    "three independent generated wheat/oak foreground parts",
+    "generated close cloud bank with independent travel"
+  ],
+  "action": {
+    "cart": "Four generated horse walk poses at five changes/s. Cart advances only forward along the drawn road; actual textured wheel turns 205 degrees/s. Contact shadow travels with cart.",
+    "cart_start_end_unprojected_xy_width": [
+      [1211.038352664145, 827.8906824800911, 238.40314136125653],
+      [1503.2300408326862, 727.6947241162753, 212.0157068062827]
+    ],
+    "waterwheel": "Separately generated solid-planked oak wheel turns one revolution/10 s. Real alpha silhouette includes paddles. Stationary stone bearing is restored above it.",
+    "river": "Water-only mask, traveling texture waves, foam streaks advect downstream. No land glitter.",
+    "wind": "Independent wheat and leaf patch deformation anchored at roots.",
+    "birds": "Five generated feathered birds, staggered wing pose changes and different sizes, forward crossing.",
+    "atmosphere": "Rising textured chimney puffs, river mist, broad softly drifting cloud shadows and close cloud veil."
+  },
+  "subject_checks_without_camera": {
+    "cart_region_3_01_to_3_21": {
+      "mean_absolute_rgb": 13.285084,
+      "changed_pixels": 28291,
+      "maximum_channel_delta": 247
+    },
+    "waterwheel_region_3_01_to_3_21": {
+      "mean_absolute_rgb": 25.289265,
+      "changed_pixels": 59424,
+      "maximum_channel_delta": 239
+    },
+    "horse_pose_local_0_to_1": {
+      "mean_absolute_rgb": 12.67235,
+      "changed_pixels": 274357,
+      "maximum_channel_delta": 240
+    },
+    "note": "Camera and cloud veil disabled for the region checks. Horse pose check is in actor-local coordinates, independent of travel."
+  },
+  "loop_seam": {
+    "last_to_first_decoded": {
+      "mean_absolute_rgb": 3.956503,
+      "changed_pixels": 1187459,
+      "maximum_channel_delta": 94
+    },
+    "continuous_t0_t10": {
+      "mean_absolute_rgb": 0.0,
+      "changed_pixels": 0,
+      "maximum_channel_delta": 0
+    },
+    "neighbour_median_mean_absolute_rgb": 6.712939,
+    "neighbour_max_mean_absolute_rgb": 19.820535,
+    "seam_inside_neighbour_range": true,
+    "design": "Opaque close cloud hides camera/cart/bird reset; the cloud itself follows a closed smooth path."
+  },
+  "encoding": {
+    "format": "GIF",
+    "color": "Original RGB renders quantized to the shared encoder's stable trained palette.",
+    "source": "Original render(t) RGB; no animated WebP transcode.",
+    "helper": "scripts/campaign-opening-gifs/hearthvale/gif_delivery.py",
+    "lossy_palette_quantization": true,
+    "compression": "GIF LZW; exact encoding metrics below.",
+    "streaming": "Shared bounded-memory encoder; no retained set of RGB frames.",
+    "metrics": {
+      "encoder": "Pillow GifImagePlugin incremental GIF89a / LZW",
+      "input": "Original RGB renders sampled at cumulative presentation delays",
+      "palette": {
+        "type": "stable scene-global median-cut",
+        "colors": 256,
+        "sample_indices": [
+          0, 16, 31, 47, 63, 79, 94, 105, 110, 126, 142, 157, 173, 189, 205,
+          220, 236, 252, 268, 283, 299
+        ],
+        "sample_times_seconds": [
+          0.0, 0.53, 1.03, 1.56, 2.1, 2.63, 3.13, 3.5, 3.66, 4.2, 4.73, 5.23,
+          5.76, 6.3, 6.83, 7.33, 7.86, 8.4, 8.93, 9.43, 9.96
+        ],
+        "training_thumbnail_size": [320, 180],
+        "sha256": "17635840f153ff808d91ba90f5c81bbd37181eee57d7f173500354e37bcb0ef4"
+      },
+      "dither": "Floyd-Steinberg: retain smoke and sky gradients; fine moving grain is visible",
+      "dither_comparison_sample_mae": {
+        "0": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 3.159046
+          },
+          "none": {
+            "mean_absolute_rgb": 2.595606
+          }
+        },
+        "105": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 7.05899
+          },
+          "none": {
+            "mean_absolute_rgb": 5.665446
+          }
+        },
+        "225": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 7.075964
+          },
+          "none": {
+            "mean_absolute_rgb": 5.678054
+          }
+        }
+      },
+      "compression": {
+        "method": "GIF lossless LZW with opaque changed-bounding-box frames",
+        "spatial_or_temporal_reduction": false,
+        "local_palettes": false,
+        "frame_merging": false,
+        "disposal": 1,
+        "raw_rgb_bytes": 1866240000,
+        "encoded_bytes": 436838826,
+        "encoded_to_raw_ratio": 0.234074,
+        "mean_frame_rectangle_fraction": 0.999991
+      },
+      "memory_strategy": "One original RGB frame, current/previous indexed frame, small training atlas and bounded decoder state; no retained 300-frame RGB list",
+      "unique_quantized_frames": 300,
+      "independent_decode": {
+        "format": "GIF",
+        "decoded_frames": 300,
+        "unique_decoded_frames": 300,
+        "dimensions": [[1920, 1080]],
+        "all_delays_ms": [
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+        ],
+        "total_ms": 10000,
+        "loop": 0,
+        "bytes": 436838826,
+        "sha256": "e46bd78362c7a4b1c9fdc091fe90702f11d609acc90889c31a059d6342f194ef"
+      },
+      "elapsed_seconds": 148.072,
+      "limits": [
+        "GIF has at most 256 colors per scene. Palette quantization loses color detail.",
+        "Dithering reduces broad gradient bands but adds fine grain and temporal shimmer.",
+        "Full camera and subject motion is retained. Broad motion limits lossless delta compression."
+      ]
+    }
+  },
+  "compression": {
+    "raw_rgb_bytes": 1866240000,
+    "raw_palette_index_bytes": 622080000,
+    "gif_bytes": 436838826,
+    "gif_to_raw_rgb_ratio": 0.234074,
+    "raw_rgb_reduction_percent": 76.5926,
+    "gif_to_raw_palette_index_ratio": 0.702223,
+    "raw_palette_index_reduction_percent": 29.7777,
+    "note": "RGB reduction includes lossy palette quantization. Palette-index comparison measures LZW and frame rectangle savings against full-frame 8-bit indices, excluding container headers. No comparison to lossy v4 WebP."
+  },
+  "palette_quality": {
+    "decoded_rgb_color_counts": {
+      "0": 93,
+      "75": 256,
+      "150": 256,
+      "225": 256,
+      "299": 92
+    },
+    "sample_frames": [0, 75, 150, 225, 299],
+    "reference": "Original RGB render at each cumulative presentation time.",
+    "limitation": "GIF permits at most 256 palette colors per frame. Smooth cloud and mist gradients and fine wheat may show bands or dither texture."
+  },
+  "compression_quality_sample_rgb_differences": {
+    "0": {
+      "mean_absolute_rgb": 3.159046,
+      "changed_pixels": 2062387,
+      "maximum_channel_delta": 36,
+      "rmse_rgb": 4.479321,
+      "psnr_db": 35.10656
+    },
+    "75": {
+      "mean_absolute_rgb": 7.057573,
+      "changed_pixels": 2072842,
+      "maximum_channel_delta": 98,
+      "rmse_rgb": 9.506238,
+      "psnr_db": 28.57063
+    },
+    "150": {
+      "mean_absolute_rgb": 7.069852,
+      "changed_pixels": 2072894,
+      "maximum_channel_delta": 98,
+      "rmse_rgb": 9.521942,
+      "psnr_db": 28.556293
+    },
+    "225": {
+      "mean_absolute_rgb": 7.075964,
+      "changed_pixels": 2072889,
+      "maximum_channel_delta": 99,
+      "rmse_rgb": 9.525139,
+      "psnr_db": 28.553377
+    },
+    "299": {
+      "mean_absolute_rgb": 3.160333,
+      "changed_pixels": 2062380,
+      "maximum_channel_delta": 37,
+      "rmse_rgb": 4.482633,
+      "psnr_db": 35.100141
+    }
+  },
+  "review": {
+    "decoded_frames": [0, 75, 150, 225, 299],
+    "directory": "out/story-scenes/cinematic/opening-03-gif-v5",
+    "sheets": [
+      "decoded-contact.png",
+      "last-first.png",
+      "cart-motion-strip.png",
+      "wheel-motion-strip.png",
+      "decoded-cart-sequence.png",
+      "rgb-gif-quality.png"
+    ],
+    "visual_inspection": {
+      "status": "Inspected the final decoded contact, loop boundary, cart sequence, original subject strips, and native-size RGB/GIF crops with image tools.",
+      "animation_sha256": "e46bd78362c7a4b1c9fdc091fe90702f11d609acc90889c31a059d6342f194ef",
+      "sheets": [
+        "decoded-contact.png",
+        "last-first.png",
+        "decoded-cart-sequence.png",
+        "cart-motion-strip.png",
+        "wheel-motion-strip.png",
+        "palette-native-crops.png"
+      ],
+      "observations": [
+        "The mill, river, road, cart and valley remain clear in the decoded contact samples.",
+        "The decoded cart sequence retains forward travel and distinct horse poses. The original wheel strip confirms the retained rotation path.",
+        "The first and last frames show the same close cloud cover. Camera, cart and bird resets stay behind that cover.",
+        "The native-size GIF samples have visible fine dither grain in sky, clouds and distant blue hills. Wheat and small figures lose color detail.",
+        "Dithering retains gradual cloud shading but adds grain. It is not full-color delivery.",
+        "Static image samples do not measure perceived real-time playback or temporal dither shimmer; shared player checks remain with the parent."
+      ]
+    },
+    "poster_time_seconds": 5.1
+  },
+  "limits": [
+    "Source main art is 1672x941; final output is a high-quality upscale to 1920x1080.",
+    "This is 2.5D generated key art, not full 3D footage. The depth mesh has no newly revealed hidden building surfaces.",
+    "Four horse poses provide readable walk motion but do not equal continuous skeletal animation.",
+    "Wheel rotation uses a generated painted texture; its painted shading rotates with the material. The stone bearing stays fixed.",
+    "Small painted field workers remain static; horse, wheels, water, birds and near plants provide the physical action.",
+    "The loop uses a close cloud passage; it briefly hides the village at the boundary.",
+    "GIF palette quantization reduces color to at most 256 colors per frame. Cloud and mist gradients can show bands; dither can add texture to wheat and water."
+  ],
+  "reproduce": "rtk proxy out/story-scenes/venv/bin/python scripts/campaign-opening-gifs/hearthvale/opening-03.py"
+}

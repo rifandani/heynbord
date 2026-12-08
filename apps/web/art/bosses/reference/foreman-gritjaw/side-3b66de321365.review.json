@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/foreman-gritjaw/side-3b66de321365.png",
+  "sha256": "3b66de32136530807ec6253519e5ca9f0ed56544ef464b0bebab9cabad2b6abc",
+  "export": "apps/web/art/bosses/reference/foreman-gritjaw/side-3b66de321365.webp",
+  "exportSha256": "a00ecedd437919a43cc15244cf54d82f040ead741c1490ba3f7c99800720d3d1",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/side-3b66de321365.prompt.txt",
+  "promptSha256": "8c3e1b05f2ae343c845185f3f7d4934798379af985b64a8d182d5e16b041d55e",
+  "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "3b66de32136530807ec6253519e5ca9f0ed56544ef464b0bebab9cabad2b6abc",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

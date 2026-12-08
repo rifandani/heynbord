@@ -1,205 +1,32 @@
 {
   "region": "hearthvale",
   "version": 2,
+  "format": "poster",
   "width": 1280,
   "height": 720,
-  "fps": 30,
-  "frameCount": 4050,
   "locales": ["en-us", "id-id"],
   "playback": {
     "autoAdvance": false,
     "continueBeforeEnd": true,
-    "readingHold": "loop-from-loopStartSeconds-until-player-action",
-    "loopStartSeconds": 5.0,
     "back": "restart-moment",
-    "reducedMotion": "poster",
-    "videoFailure": "poster",
     "audioFailure": "silent",
     "textAndControls": "external",
     "stopEffectsOnLeave": true,
-    "profileMutations": false
+    "profileMutations": false,
+    "imageFailure": "region-map"
   },
   "listeningReview": "pending",
   "moments": [
-    {
-      "id": "OpeningFire",
-      "text": {
-        "en-us": "Long ago, the peoples of Heynbord went to war. The war burned for so long that the world almost turned to ash.",
-        "id-id": "Dahulu kala, bangsa-bangsa Heynbord saling berperang. Perang itu berkobar begitu lama hingga dunia nyaris menjadi abu."
-      },
-      "startFrame": 0,
-      "endFrame": 270,
-      "sceneKind": "opening",
-      "momentOrder": 1,
-      "clip": "opening-01.mp4",
-      "poster": "opening-01.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 1000833,
-      "posterBytes": 37986,
-      "clipSha256": "ea20625c68bd7b053faee099b58d88307d94e0bcfa318aca5f61d474d6ba885e",
-      "posterRgbRmse": 4.466,
-      "effectCues": [
-        {
-          "file": "audio/fire.mp3",
-          "atSeconds": 0.0,
-          "gainDb": -4.0
-        },
-        {
-          "file": "audio/boom.mp3",
-          "atSeconds": 3.55,
-          "gainDb": 0.0
-        }
-      ]
-    },
-    {
-      "id": "OpeningAccord",
-      "text": {
-        "en-us": "Then the Lanekeepers drew three lanes of light and wrote the Accord. Since that day, every war is fought in the lanes, by the same rules.",
-        "id-id": "Lalu para Lanekeeper menggambar tiga jalur cahaya dan menulis Accord. Sejak hari itu, setiap perang terjadi di jalur, dengan aturan yang sama."
-      },
-      "startFrame": 270,
-      "endFrame": 540,
-      "sceneKind": "opening",
-      "momentOrder": 2,
-      "clip": "opening-02.mp4",
-      "poster": "opening-02.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 664301,
-      "posterBytes": 26104,
-      "clipSha256": "41486d0d7bbe9e34fc5de889cbc3b675456775696d4d84385225e0031c7cf897",
-      "posterRgbRmse": 3.936,
-      "effectCues": [
-        {
-          "file": "audio/shimmer.mp3",
-          "atSeconds": 0.4,
-          "gainDb": -3.0
-        },
-        {
-          "file": "audio/boom.mp3",
-          "atSeconds": 3.35,
-          "gainDb": -2.0
-        }
-      ]
-    },
-    {
-      "id": "OpeningValley",
-      "text": {
-        "en-us": "The first lane battle was fought in Hearthvale. Today, its roads carry bread to every town in Heynbord.",
-        "id-id": "Pertempuran jalur pertama terjadi di Hearthvale. Kini, jalan-jalannya membawa roti ke setiap kota di Heynbord."
-      },
-      "startFrame": 540,
-      "endFrame": 810,
-      "sceneKind": "opening",
-      "momentOrder": 3,
-      "clip": "opening-03.mp4",
-      "poster": "opening-03.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 870995,
-      "posterBytes": 96768,
-      "clipSha256": "cf522d49e72e28ef85033c537205e8770bbc0f82fd82cd52c96f1885201154ae",
-      "posterRgbRmse": 7.012,
-      "effectCues": [
-        {
-          "file": "audio/wind.mp3",
-          "atSeconds": 0.0,
-          "gainDb": -2.0
-        }
-      ]
-    },
-    {
-      "id": "OpeningBaron",
-      "text": {
-        "en-us": "Now Baron Brassbelly holds those roads. His outlaws and Orc sellswords stop every cart. He pays them in gold. Where does he get it?",
-        "id-id": "Kini Baron Brassbelly menguasai jalan-jalan itu. Bandit dan tentara bayaran Orc miliknya menghadang setiap kereta. Ia membayar mereka dengan emas. Dari mana emas itu?"
-      },
-      "startFrame": 810,
-      "endFrame": 1080,
-      "sceneKind": "opening",
-      "momentOrder": 4,
-      "clip": "opening-04.mp4",
-      "poster": "opening-04.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 1040627,
-      "posterBytes": 52286,
-      "clipSha256": "ac113bb639f6cb8c14f726134316c8777341ff0a7270618e508741ecf9bd041c",
-      "posterRgbRmse": 5.19,
-      "effectCues": [
-        {
-          "file": "audio/thunder.mp3",
-          "atSeconds": 2.85,
-          "gainDb": 0.0
-        },
-        {
-          "file": "audio/drum.mp3",
-          "atSeconds": 3.05,
-          "gainDb": -2.0
-        }
-      ]
-    },
-    {
-      "id": "OpeningRoad",
-      "text": {
-        "en-us": "You are a new Hero. Start at the Muddy Ford, and take the road back one battle at a time.",
-        "id-id": "Kamu adalah Hero baru. Mulailah dari Muddy Ford, dan rebut kembali jalan itu, satu pertempuran demi satu pertempuran."
-      },
-      "startFrame": 1080,
-      "endFrame": 1350,
-      "sceneKind": "opening",
-      "momentOrder": 5,
-      "clip": "opening-05.mp4",
-      "poster": "opening-05.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 971884,
-      "posterBytes": 107718,
-      "clipSha256": "83d42c140f13fcdcb28cfcdb75e03cebab18279a374fdb56fbc1ea200a8d7655",
-      "posterRgbRmse": 7.689,
-      "effectCues": [
-        {
-          "file": "audio/boom.mp3",
-          "atSeconds": 0.55,
-          "gainDb": -9.0
-        },
-        {
-          "file": "audio/shimmer.mp3",
-          "atSeconds": 1.0,
-          "gainDb": -6.0
-        }
-      ]
-    },
     {
       "id": "BossHall",
       "text": {
         "en-us": "At the end of the road stands Brassbelly Hall. Its torches light one by one. Someone expects you. / Baron: Open the gates! Our famous guest has walked a long way to see me.",
         "id-id": "Di ujung jalan berdiri Brassbelly Hall. Obor-obornya menyala satu per satu. Seseorang sudah menunggumu. / Baron: Buka gerbangnya! Tamu terkenal kita sudah berjalan jauh untuk menemuiku."
       },
-      "startFrame": 1350,
-      "endFrame": 1620,
       "sceneKind": "boss",
       "momentOrder": 1,
-      "clip": "boss-01.mp4",
       "poster": "boss-01.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 867780,
       "posterBytes": 22860,
-      "clipSha256": "8fbdc8e746e8fd57c776cb7b74f9ed57bf8f109fa6c5c31b0a207543076b70be",
       "posterRgbRmse": 3.243,
       "effectCues": [
         {
@@ -230,19 +57,10 @@
         "en-us": "Baron: So you are the Hero who broke my toll gates, burned my camp and scared off my Orcs. Do you know what that cost me? / You: Less than you took from Hearthvale.",
         "id-id": "Baron: Jadi kamu Hero yang merusak gerbang tolku, membakar kemahku, dan menakuti Orc-Orc-ku. Kamu tahu berapa kerugianku? / You: Masih lebih sedikit daripada yang kamu ambil dari Hearthvale."
       },
-      "startFrame": 1620,
-      "endFrame": 1890,
       "sceneKind": "boss",
       "momentOrder": 2,
-      "clip": "boss-02.mp4",
       "poster": "boss-02.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 581984,
       "posterBytes": 28358,
-      "clipSha256": "cc534b4fe691ec40fd857740c43d9d7767fa3b89830d704579f2981b4140d798",
       "posterRgbRmse": 4.35,
       "effectCues": [
         {
@@ -273,19 +91,10 @@
         "en-us": "Baron: Hearthvale feeds all of Heynbord. Every loaf rolls out on my roads, and what rolls back to me? Crumbs! / Baron: So now every cart pays the Baron. Fair is fair. / You: The bread belongs to the people who bake it, Baron. The roads belong to everyone.",
         "id-id": "Baron: Hearthvale memberi makan seluruh Heynbord. Setiap roti melintas di jalanku, dan apa yang kembali padaku? Remah-remah! / Baron: Jadi sekarang setiap kereta membayar sang Baron. Adil, kan? / You: Roti itu milik orang yang memanggangnya, Baron. Jalan itu milik semua orang."
       },
-      "startFrame": 1890,
-      "endFrame": 2160,
       "sceneKind": "boss",
       "momentOrder": 3,
-      "clip": "boss-03.mp4",
       "poster": "boss-03.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 846346,
       "posterBytes": 86154,
-      "clipSha256": "6847795a75204919a926e1feca0926ecb57805a824fc5b3bd4944a97072d53ea",
       "posterRgbRmse": 6.978,
       "effectCues": [
         {
@@ -326,19 +135,10 @@
         "en-us": "You: Orc sellswords cost a fortune. Where does a bandit get so much gold? / Baron: From a friend with deep pockets. No name, no face. Just good, heavy gold, delivered at night. / Baron: My friend wants the roads closed. I want to be rich. Everybody wins!",
         "id-id": "You: Tentara bayaran Orc itu mahal. Dari mana seorang bandit mendapat emas sebanyak itu? / Baron: Dari seorang teman yang kaya raya. Tanpa nama, tanpa wajah. Hanya emas yang bagus dan berat, dikirim pada malam hari. / Baron: Temanku ingin jalan-jalan ditutup. Aku ingin kaya. Semua senang!"
       },
-      "startFrame": 2160,
-      "endFrame": 2430,
       "sceneKind": "boss",
       "momentOrder": 4,
-      "clip": "boss-04.mp4",
       "poster": "boss-04.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 312393,
       "posterBytes": 8146,
-      "clipSha256": "1a266bee1508166302a45d3778309322bf5f105745e3884d0a3e5562bc46bb6d",
       "posterRgbRmse": 2.36,
       "effectCues": [
         {
@@ -364,19 +164,10 @@
         "en-us": "Baron: Enough talk! Shieldbearer, show our guest the way out! / You: Hearthvale's roads open today. Starting with your door.",
         "id-id": "Baron: Cukup bicaranya! Shieldbearer, tunjukkan jalan keluar kepada tamu kita! / You: Jalan-jalan Hearthvale terbuka hari ini. Dimulai dari pintumu."
       },
-      "startFrame": 2430,
-      "endFrame": 2700,
       "sceneKind": "boss",
       "momentOrder": 5,
-      "clip": "boss-05.mp4",
       "poster": "boss-05.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 598329,
       "posterBytes": 34274,
-      "clipSha256": "b1f8c694055dc9d38423bca9643816e7f743f7a7798f6e7bd88ff5b4e077547c",
       "posterRgbRmse": 4.271,
       "effectCues": [
         {
@@ -407,19 +198,10 @@
         "en-us": "Brassbelly's banner falls. The roads are open, and the carts roll again. For once, the Baron has nothing to say.",
         "id-id": "Panji Brassbelly jatuh. Jalan-jalan kembali terbuka, dan kereta-kereta kembali melaju. Untuk sekali ini, sang Baron kehabisan kata-kata."
       },
-      "startFrame": 2700,
-      "endFrame": 2970,
       "sceneKind": "ending",
       "momentOrder": 1,
-      "clip": "ending-01.mp4",
       "poster": "ending-01.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 1210882,
       "posterBytes": 110242,
-      "clipSha256": "d1d3c70ac25381e46b9f9a55cce052982d4dedcb0398a477b069996461eacc22",
       "posterRgbRmse": 7.95,
       "effectCues": [
         {
@@ -445,19 +227,10 @@
         "en-us": "In his vault, you find the sellswords' pay: chests of new gold coins. But one coin feels too light.",
         "id-id": "Di ruang hartanya, kamu menemukan upah para tentara bayaran: peti-peti berisi koin emas baru. Tetapi satu koin terasa terlalu ringan."
       },
-      "startFrame": 2970,
-      "endFrame": 3240,
       "sceneKind": "ending",
       "momentOrder": 2,
-      "clip": "ending-02.mp4",
       "poster": "ending-02.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 390122,
       "posterBytes": 14750,
-      "clipSha256": "488c75b7ebff4c731a34a13780ff071ce788260034b2c0e3943639e2d638391a",
       "posterRgbRmse": 3.366,
       "effectCues": [
         {
@@ -478,19 +251,10 @@
         "en-us": "Under the gold paint is red stone. Stone like this comes from only one place: the Red Mesas.",
         "id-id": "Di balik cat emas itu ada batu merah. Batu seperti ini hanya berasal dari satu tempat: Red Mesas."
       },
-      "startFrame": 3240,
-      "endFrame": 3510,
       "sceneKind": "ending",
       "momentOrder": 3,
-      "clip": "ending-03.mp4",
       "poster": "ending-03.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 449718,
       "posterBytes": 12628,
-      "clipSha256": "3ca39f5b26e84986d80b1a7f75d710615782561c4a1f3549b4e5ecb8d4538071",
       "posterRgbRmse": 3.063,
       "effectCues": [
         {
@@ -511,19 +275,10 @@
         "en-us": "The Baron never met the one who paid him. Each order came at night, under a seal of three lanes cut through.",
         "id-id": "Sang Baron tidak pernah bertemu orang yang membayarnya. Setiap perintah datang pada malam hari, dengan segel tiga jalur yang terpotong."
       },
-      "startFrame": 3510,
-      "endFrame": 3780,
       "sceneKind": "ending",
       "momentOrder": 4,
-      "clip": "ending-04.mp4",
       "poster": "ending-04.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 313233,
       "posterBytes": 17728,
-      "clipSha256": "4e94f3ec73f824cdb7769261dbeddb7c443504cd12c2a5f46f92c1316c14b46b",
       "posterRgbRmse": 3.145,
       "effectCues": [
         {
@@ -544,19 +299,10 @@
         "en-us": "Someone wants to break the Accord. The trail of painted gold leads to the Red Mesas.",
         "id-id": "Seseorang ingin menghancurkan Accord. Jejak emas palsu itu mengarah ke Red Mesas."
       },
-      "startFrame": 3780,
-      "endFrame": 4050,
       "sceneKind": "ending",
       "momentOrder": 5,
-      "clip": "ending-05.mp4",
       "poster": "ending-05.webp",
-      "frameCount": 270,
-      "durationSeconds": 9.0,
-      "loopStartSeconds": 5.0,
-      "posterFrame": 269,
-      "clipBytes": 857867,
       "posterBytes": 51656,
-      "clipSha256": "534e06376f26cff778ae77d4109cc4a2826c29fda808b753ff2f695634b12512",
       "posterRgbRmse": 5.374,
       "effectCues": [
         {
@@ -768,20 +514,19 @@
     }
   ],
   "budgets": {
-    "opening": {
-      "videoBytes": 4548640,
-      "posterBytes": 320862,
-      "audioBytes": 765587
-    },
     "boss": {
-      "videoBytes": 3206832,
       "posterBytes": 179792,
       "audioBytes": 757339
     },
     "ending": {
-      "videoBytes": 3221822,
       "posterBytes": 207004,
       "audioBytes": 710212
     }
+  },
+  "openingDelivery": "/story/hearthvale/v5/manifest.json",
+  "retiredAnimation": {
+    "format": "mp4",
+    "deletedOn": "2026-11-11",
+    "note": "The MP4 clips were deleted. The posters, text, audio and effect cues stay. The game shows the poster of each moment with its sound."
   }
 }

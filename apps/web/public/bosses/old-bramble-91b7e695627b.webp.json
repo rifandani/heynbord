@@ -1,0 +1,9 @@
+{
+  "bossId": "oldBramble",
+  "source": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.png",
+  "sourceSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+  "sha256": "91b7e695627ba5d2827b3edfc39bea82bdc9507962f005fadf12f5da44cf7793",
+  "prompt": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending"
+}

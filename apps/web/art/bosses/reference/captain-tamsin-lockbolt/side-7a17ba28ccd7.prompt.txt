@@ -1,0 +1,22 @@
+Paint ONE full-body fantasy character in ONE view. Exactly one figure in the image. No lineup, no extra heads, no other angles, no inset panels, no detail sheet and no contact sheet.
+
+The attached approved main illustration of Captain Tamsin Lockbolt is the identity and style reference. Keep the same face, body, costume, palette and proportions. Do not copy its pose, its scene or its held items.
+
+Character: Captain Tamsin Lockbolt. Dungeon Boss. Race: Human. Class: Ranger.
+Subject: A lean older Human woman with a long narrow face, sharp grey eyes, a short silver braid and a dry, confident expression.
+Costume: A practical blue captain's coat with cream panels and small brass fasteners, a brown leather shoulder guard, fitted trousers and worn tall boots. No hat or crown.
+Props: A large mechanical crossbow held low in both hands, and a ring of oversized vault keys at her left hip.
+Palette: Clear blue, cream, warm brown, worn brass and silver hair.
+Identity note: A new character. Keep her lean shape, silver braid, blue coat and key ring distinct from Brassbelly's round body, red coat and giant feathered hat. She guards the vault supplies.
+
+Do not show these held items: mechanical crossbow. Each one has its own Prop Sheet. The Props row above describes the illustration, not this image.
+
+View: side. An orthographic view: no perspective. The subject faces the right of the image. Pose: a T-pose. The arms go straight out to the sides at shoulder height, palms down, with empty hands and open fingers. The legs are straight, with the feet at shoulder width, flat on the ground. The near arm hides the far arm. The figure has empty hands.
+
+- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

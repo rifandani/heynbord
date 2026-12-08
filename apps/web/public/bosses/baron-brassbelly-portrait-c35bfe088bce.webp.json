@@ -1,0 +1,15 @@
+{
+  "bossId": "baronBrassbelly",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.png",
+  "sourceSha256": "38dfc2e15eedc2322c0901e51189a9ba82411ce4c8774b7f21b0612de3fc2c39",
+  "sha256": "c35bfe088bce5a9b37e1c9556dee4514ccfb4b96aeeafe7ec7604165eb123d5a",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-38dfc2e15eed.prompt.txt",
+  "generator": "Codex gpt-6.1-sol built-in image tool, masked edit composited on the approved illustration",
+  "humanApproval": "approved",
+  "crop": {
+    "left": 386,
+    "top": 170,
+    "width": 282,
+    "height": 282
+  }
+}

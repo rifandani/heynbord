@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/foreman-gritjaw/three-quarter-022e7328e4ce.png",
+  "sha256": "022e7328e4ce2fec4acf1d0cca83e575b0244f64473ccfb3513225e24e5e2291",
+  "export": "apps/web/art/bosses/reference/foreman-gritjaw/three-quarter-022e7328e4ce.webp",
+  "exportSha256": "403b4c8146a152afd5925b9becab3fe77735b17199200512789025a7def02a2a",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/foreman-gritjaw/three-quarter-022e7328e4ce.prompt.txt",
+  "promptSha256": "d6a5d0ce4951369d332274dd9af0634975fe3647c66a4cd30eb199f8a88583f2",
+  "illustrationSha256": "853007722ea60067a748e11535f9fd76aacaa50ad5dff4ded9312cbda5cd2721",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "022e7328e4ce2fec4acf1d0cca83e575b0244f64473ccfb3513225e24e5e2291",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

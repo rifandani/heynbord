@@ -1,0 +1,47 @@
+{
+  "id": "pale-cantor-ysolde",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.969,
+      "offPalette": 0.093,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.96,
+      "offPalette": 0.068,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.97,
+      "offPalette": 0.081,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.97,
+      "offPalette": 0.069,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.079,
+      "fill": 0.78
+    },
+    "silver hymn book front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.063,
+      "fill": 0.635
+    },
+    "silver hymn book side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.094,
+      "fill": 0.64
+    },
+    "silver hymn book back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.058,
+      "fill": 0.64
+    }
+  }
+}

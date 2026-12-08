@@ -1,0 +1,32 @@
+{
+  "id": "bramble-nest",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.937,
+      "offPalette": 0.095,
+      "fill": 0.955
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.973,
+      "offPalette": 0.081,
+      "fill": 0.95
+    },
+    "side": {
+      "backgroundEdge": 0.988,
+      "offPalette": 0.03,
+      "fill": 0.92
+    },
+    "back": {
+      "backgroundEdge": 0.954,
+      "offPalette": 0.079,
+      "fill": 0.945
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.062,
+      "fill": 0.78
+    }
+  }
+}

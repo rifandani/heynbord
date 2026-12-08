@@ -2,14 +2,14 @@
 
 Status: version 1, a draft. It continues the story of the [Red Mesas storyboard](./red-mesas-storyboard.md) and uses the same format: an opening, a Boss scene and an ending, with 5 Story Moments each. The text, lore and shots need the owner's review, the human listening review and the Player checks at the end of this page. The trial design is in [Region Story Scenes](../23-region-story-scenes.md).
 
-Each moment is one 9-second fframes clip. The action finishes at 5 seconds. Seconds 5 to 9 are a seamless 4-second loop, so the picture stays alive while the Player reads. The Player controls reading time. Proper names keep their spelling in both Locales.
+Each moment is one still image with its sound. The Player controls reading time. Proper names keep their spelling in both Locales.
 
 ## Story spine
 
 The Region tells one local adventure and opens one mystery.
 
 - **Local adventure:** You come out of the deep tunnel into the Glowcap Hollows. Lady Glimmerbough, the grove warden, hired goblin diggers to wall her grove, and she pays them in glowcaps. You came out of a goblin tunnel, so the Elves think that you are one more digger. You climb to her Grove Hall and fight her. After the Battle, she sees that you are not a digger, and she sends Lethiel, First Gardener, with you.
-- **Mystery:** Glimmerbough is not the buyer of Snikkit's painted gold. She is one more pawn. A "friend of the grove" writes to her up the deep tunnel. The friend warned her that diggers will take her grove, and the friend buys her glowcaps with amber. Those glowcaps paid Snikkit, and Snikkit's gold paid the Baron. The friend's letters have the seal of three lanes cut through. Each drop of the amber holds a small black thorn, and amber with black thorns comes only from the old trees of the Thornwood.
+- **Mystery:** Glimmerbough is not the buyer of Gilda's painted gold. She is one more pawn. A "friend of the grove" writes to her up the deep tunnel. The friend warned her that diggers will take her grove, and the friend buys her glowcaps with amber. Those glowcaps paid Gilda, and Gilda's gold paid the Baron. The friend's letters have the seal of three lanes cut through. Each drop of the amber holds a small black thorn, and amber with black thorns comes only from the old trees of the Thornwood.
 
 The pattern repeats on purpose. In each Region, the enemy of the Accord pays with something that comes from the next Region: painted red stone in Hearthvale, glowcaps in the Red Mesas, and Thornwood amber in the Glowcap Hollows. The Red Mesas made the Player suspect Lady Glimmerbough. The Boss scene turns that suspicion around: she is a victim of the same trick as Grukka. The clue does not name the friend, and the seal owner stays unknown.
 
@@ -19,13 +19,13 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 
 | Fact | Where it appears | Note |
 | --- | --- | --- |
-| The deep tunnel from Snikkit's mines comes out in the Glowcap Hollows. | Opening 1 | Continues the Red Mesas ending. Agrees with [Campaign Stages 4](../14-campaign-stages.md#4-region-3-the-glowcap-hollows). |
+| The deep tunnel from Gilda's mines comes out in the Glowcap Hollows. | Opening 1 | Continues the Red Mesas ending. Agrees with [Campaign Stages 4](../14-campaign-stages.md#4-region-3-the-glowcap-hollows). |
 | The glowcaps light up at dusk. | Opening 2 | From [Region Concepts 2.3](../12-region-concepts.md#23-the-glowcap-hollows): the hollows are in soft shade, so the mushrooms glow. |
 | Elf wounds close, their arrows carry poison, and their roots hold fast. | Opening 2 | Introduces the Elf Debut: Regenerate, Poison and Entangle. |
 | Glimmerbough hired goblin diggers to build walls and set traps, and she pays them in glowcaps. | Opening 3, Boss 3 | From [Campaign Stages 4](../14-campaign-stages.md#4-region-3-the-glowcap-hollows). |
 | The Elves think that the Hero is one more digger. | Opening 4, Boss 1, 2 | From [Campaign Stages 4](../14-campaign-stages.md#4-region-3-the-glowcap-hollows). |
 | A "friend of the grove" writes to Glimmerbough. The friend told her that the Accord is failing and that diggers will take her grove. | Boss 2, 3 | Explains why she built the walls. She never met the friend. |
-| Glimmerbough sends glowcaps down the deep tunnel, and the friend pays in amber. | Boss 4 | Answers where Snikkit's glowcaps came from. The friend is the buyer of the Red Mesas. |
+| Glimmerbough sends glowcaps down the deep tunnel, and the friend pays in amber. | Boss 4 | Answers where Gilda's glowcaps came from. The friend is the buyer of the Red Mesas. |
 | The friend's letters have the seal of three lanes cut through. | Ending 2 | The same mark as in Hearthvale and the Red Mesas. It is still unexplained. |
 | Each drop of the friend's amber holds a small black thorn. | Ending 3 | The concrete clue. |
 | Amber with black thorns comes only from the old trees of the Thornwood. | Ending 4, 5 | Points to Region 4. It does not say that the Old Bramble or the Thornwood Elves are the enemy. |
@@ -93,9 +93,9 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 
 ### 5. Your road
 
-**English:** Climb to Glimmerbough's Grove Hall. The glowcaps that paid Snikkit grew in her grove, and you must learn who buys them.
+**English:** Climb to Glimmerbough's Grove Hall. The glowcaps that paid Gilda grew in her grove, and you must learn who buys them.
 
-**Indonesian:** Dakilah sampai ke Grove Hall milik Glimmerbough. Glowcap yang membayar Snikkit tumbuh di hutannya, dan kamu harus mencari tahu siapa pembelinya.
+**Indonesian:** Dakilah sampai ke Grove Hall milik Glimmerbough. Glowcap yang membayar Gilda tumbuh di hutannya, dan kamu harus mencari tahu siapa pembelinya.
 
 **Shot:** The map at dusk. A wisp of cyan light comes out of the tunnel and flies along the Trail. It leaves a ribbon of light, and each of the ten clearings blooms as it passes. The camera cranes up with it, over the shelf-fungus steps, to the Grove Hall. The windows of the hall flare.
 
@@ -149,9 +149,9 @@ In the lines below, `Glimmerbough:`, `Lethiel:` and `You:` are speaker labels. T
 
 ### 4. The trade
 
-**English:** You: Who buys your glowcaps? / Glimmerbough: My friend. I send glowcaps down the deep tunnel, and amber comes back up. Good amber, like drops of sunlight. / You: Your glowcaps paid for Snikkit's painted gold, and that gold paid the Baron's sellswords. Your friend is using you.
+**English:** You: Who buys your glowcaps? / Glimmerbough: My friend. I send glowcaps down the deep tunnel, and amber comes back up. Good amber, like drops of sunlight. / You: Your glowcaps paid for Gilda's painted gold, and that gold paid the Baron's sellswords. Your friend is using you.
 
-**Indonesian:** You: Siapa yang membeli glowcap-mu? / Glimmerbough: Sahabatku. Aku mengirim glowcap ke bawah lewat terowongan dalam, lalu amber datang kembali ke atas. Amber yang bagus, seperti tetesan cahaya matahari. / You: Glowcap-mu membayar emas palsu Snikkit, dan emas itu membayar tentara bayaran sang Baron. Sahabatmu memanfaatkanmu.
+**Indonesian:** You: Siapa yang membeli glowcap-mu? / Glimmerbough: Sahabatku. Aku mengirim glowcap ke bawah lewat terowongan dalam, lalu amber datang kembali ke atas. Amber yang bagus, seperti tetesan cahaya matahari. / You: Glowcap-mu membayar emas palsu Gilda, dan emas itu membayar tentara bayaran sang Baron. Sahabatmu memanfaatkanmu.
 
 **Shot:** A deep shaft under the grove, with roots on its walls. A basket full of glowcaps goes down on a vine rope, and its cyan light gets small in the dark. Far below, a warm light answers. The basket comes back up full of amber drops that shine like small suns. Drops spill over its rim and fall away into the dark in slow motion.
 
@@ -187,11 +187,11 @@ In the lines below, `Glimmerbough:`, `Lethiel:` and `You:` are speaker labels. T
 
 ### 2. Two seals
 
-**English:** You show her the cracked coin and the letter from Snikkit's vault. Her friend's letters have the same seal: three lanes, cut through.
+**English:** You show her the cracked coin and the letter from Gilda's vault. Her friend's letters have the same seal: three lanes, cut through.
 
-**Indonesian:** Kamu menunjukkan koin yang retak dan surat dari ruang harta Snikkit. Surat-surat sahabatnya memiliki segel yang sama: tiga jalur yang terpotong.
+**Indonesian:** Kamu menunjukkan koin yang retak dan surat dari ruang harta Gilda. Surat-surat sahabatnya memiliki segel yang sama: tiga jalur yang terpotong.
 
-**Shot:** A table of root wood, lit by a small glowcap. The cracked coin of painted stone drops onto it and rocks. Snikkit's letter slides in from the left. Then a second letter slides in from the right, and a third. Their violet seals light one after another, and a pulse of violet runs between them. They are the same.
+**Shot:** A table of root wood, lit by a small glowcap. The cracked coin of painted stone drops onto it and rocks. Gilda's letter slides in from the left. Then a second letter slides in from the right, and a third. Their violet seals light one after another, and a pulse of violet runs between them. They are the same.
 
 **Loop:** The seals glow in turn, violet smoke rises, the glowcap breathes.
 

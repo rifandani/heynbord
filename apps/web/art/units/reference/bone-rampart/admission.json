@@ -1,0 +1,32 @@
+{
+  "id": "bone-rampart",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.973,
+      "offPalette": 0.066,
+      "fill": 0.925
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.994,
+      "offPalette": 0.071,
+      "fill": 0.915
+    },
+    "side": {
+      "backgroundEdge": 0.977,
+      "offPalette": 0.079,
+      "fill": 0.92
+    },
+    "back": {
+      "backgroundEdge": 0.975,
+      "offPalette": 0.061,
+      "fill": 0.925
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.077,
+      "fill": 0.78
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "chattering-cohort",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.993,
+      "offPalette": 0.009,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.991,
+      "offPalette": 0.006,
+      "fill": 0.965
+    },
+    "side": {
+      "backgroundEdge": 0.949,
+      "offPalette": 0.02,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.993,
+      "offPalette": 0.022,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.009,
+      "fill": 0.8
+    },
+    "oversized sword front": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.78
+    },
+    "oversized sword side": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.78
+    },
+    "oversized sword back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.78
+    }
+  }
+}

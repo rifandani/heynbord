@@ -2,26 +2,13 @@ import type { ClassId, Side } from "@workspace/rules";
 import { getStarterDeck } from "@workspace/rules";
 import { describe, expect, it } from "vitest";
 
-import {
-  CAST_COLOR,
-  DAMAGE_COLORS,
-  FX_ANCHORS,
-} from "@/core/components/game/tokens";
+import { DAMAGE_COLORS, FX_ANCHORS } from "@/core/components/game/tokens";
 import { startSession } from "@/features/battle/battle-session";
 import { eventDuration } from "@/features/battle/battle-timeline";
 import { heroOf } from "@/features/battle/battle-view";
 import type { BattleView, UnitView } from "@/features/battle/battle-view";
-import { currentCast } from "@/features/battle/cast";
 import type { Fx } from "@/features/battle/scene/fx";
-import {
-  fxByKind,
-  fxForEvent,
-  fxLifetime,
-  projectileAt,
-  projectileParticles,
-  spellBoltAt,
-  spellBoltParticles,
-} from "@/features/battle/scene/fx";
+import { fxByKind, fxForEvent, fxLifetime } from "@/features/battle/scene/fx";
 import { CRIT_SCALE, FX_PRESETS } from "@/features/battle/scene/fx-presets";
 import { heroX, laneZ, squareX, worldOf } from "@/features/battle/scene/layout";
 import { BURST_DURATION } from "@/features/battle/scene/particles";
@@ -195,22 +182,28 @@ describe("fxForEvent for the Mage cards of #65", () => {
     cardId: "mage.wildfire",
     lane: 0,
     position: 6,
-    lanes: 2,
-    columns: 2,
     damageType: "fire" as const,
     turns: 2,
   };
-  const withField: BattleView = { ...view, fieldEffects: [field] };
+  // One Field Effect on each Square of a 2 by 2 area (ADR-0061).
+  const fields = [
+    field,
+    { ...field, id: 6, position: 7 },
+    { ...field, id: 7, lane: 1 },
+    { ...field, id: 8, lane: 1, position: 7 },
+  ];
+  const withField: BattleView = { ...view, fieldEffects: fields };
 
-  it("puts a ring of the Damage Type color on each Square of a Field Effect when it is placed and when it strikes", () => {
+  it("puts a ring of the Damage Type color on each Square of a Field Effect when it is placed, and on its Square when it strikes", () => {
     const placed = fxForEvent(
       {
         _tag: "FieldEffectPlaced",
-        field: {
-          ...field,
+        fields: fields.map((each) => ({
+          ...each,
           card: { instanceId: 1, cardId: "mage.wildfire", rank: "rare" },
           amount: 2,
-        },
+        })),
+        turns: 2,
       },
       view,
       withField,
@@ -233,7 +226,7 @@ describe("fxForEvent for the Mage cards of #65", () => {
         0,
         1
       )
-    ).toHaveLength(4);
+    ).toHaveLength(1);
     expect(
       fxForEvent(
         { _tag: "FieldEffectEnded", fieldId: 5 },
@@ -389,7 +382,7 @@ describe("fxForEvent for Statuses", () => {
 
 /** The duration of an effect that has one. */
 const durationOf = (fx: Fx | undefined) =>
-  fx && "duration" in fx ? fx.duration : Number.NaN;
+  fx && "duration" in fx ? fx.duration : fx ? fxLifetime(fx) : Number.NaN;
 
 describe("fxForEvent for attacks and hits (web ADR-0008)", () => {
   // The view has one Unit: it attacks the player Hero, and it takes the hits.
@@ -425,27 +418,36 @@ describe("fxForEvent for attacks and hits (web ADR-0008)", () => {
       hp: 4,
     }) as const;
 
-  it("shows a slash at the target of a melee attack, in the color of the attacker", () => {
+  it("shows a melee attack from the attacker to its target, for the time of the attack", () => {
     expect(attacker).toBeDefined();
-    const [slash] = fxForEvent(attack, view, view, 10, 1);
-    const end = 10 + eventDuration(attack, 1, view) / 1000;
-    expect(slash).toMatchObject({
-      kind: "billboard",
-      slot: "slash",
-      color: DAMAGE_COLORS[attacker?.damageType ?? "physical"],
-      x: heroX("player"),
+    const [fx] = fxForEvent(attack, view, view, 10, 1);
+    expect(fx).toMatchObject({
+      kind: "attack",
+      tier: "melee",
+      damageType: attacker?.damageType,
+      dir: attacker?.owner === "player" ? 1 : -1,
+      to: { x: heroX("player") },
+      start: 10,
     });
-    // It starts at the impact of the lunge, and ends with the attack.
-    expect(slash?.start).toBeGreaterThan(10);
-    expect(slash?.start).toBeLessThan(end);
-    expect(
-      (slash?.start ?? 0) + (slash?.kind === "billboard" ? slash.duration : 0)
-    ).toBeCloseTo(end);
+    expect(fx?.kind === "attack" && fx.event).toBeCloseTo(
+      eventDuration(attack, 1, view) / 1000
+    );
   });
 
-  it("gives a ranged attack no listed effect: the projectile flies in each frame", () => {
-    expect(fxForEvent({ ...attack, ranged: true }, view, view, 0, 1)).toEqual(
-      []
+  it("gives a ranged attack the look of the Range of the attacker", () => {
+    const [fx] = fxForEvent({ ...attack, ranged: true }, view, view, 0, 1);
+    expect(fx?.kind).toBe("attack");
+    expect(fx?.kind === "attack" && fx.tier).not.toBe("melee");
+  });
+
+  it("keeps the impact of an attack after its event, shorter at speed ×2", () => {
+    const [slow] = fxForEvent(attack, view, view, 0, 1);
+    const [fast] = fxForEvent(attack, view, view, 0, 2);
+    expect(slow && fxLifetime(slow)).toBeGreaterThan(
+      eventDuration(attack, 1, view) / 1000
+    );
+    expect(fast && fxLifetime(fast)).toBeCloseTo(
+      (slow ? fxLifetime(slow) : 0) / 2
     );
   });
 
@@ -575,16 +577,16 @@ const played = (cardId: string, side: Side = "enemy") =>
 
 describe("fxForEvent for Skill Card casts (web ADR-0008)", () => {
   it.each(["warrior", "ranger", "mage", "priest"] as const)(
-    "starts a %s cast with the same wind-up at the feet of the caster",
+    "starts a %s cast with the charge of its Class at the caster",
     (classId) => {
       const before = withEnemyClass(classId);
       expect(fxForEvent(played("mage.fireball"), before, before, 3, 1)).toEqual(
         [
           expect.objectContaining({
-            kind: "particles",
-            burst: "windup",
-            x: heroX("enemy"),
-            z: 0,
+            kind: "skill",
+            caster: "mage",
+            look: { delivery: "missile", element: "fire" },
+            feet: { x: heroX("enemy"), z: 0 },
             start: 3,
           }),
         ]
@@ -592,16 +594,55 @@ describe("fxForEvent for Skill Card casts (web ADR-0008)", () => {
     }
   );
 
-  it("fits the wind-up inside the cast, and plays it twice as fast at speed ×2", () => {
-    const event = played("warrior.spearThrow", "player");
+  it("hits the middle of the target Squares, and keeps the impact after the cast, shorter at speed ×2", () => {
+    const event = played("mage.fireball", "player");
     for (const speed of [1, 2] as const) {
-      const [windup] = fxForEvent(event, view, view, 0, speed);
+      const [fx] = fxForEvent(event, view, view, 0, speed);
       const cast = eventDuration(event, speed, view) / 1000;
-      expect(durationOf(windup)).toBeLessThan(cast);
-      expect(durationOf(windup) * 1000 * speed).toBeGreaterThanOrEqual(
-        FX_PRESETS.windup.time
-      );
+      expect(fx?.kind === "skill" && fx.reveal).toBeCloseTo(cast);
+      expect(durationOf(fx)).toBeGreaterThan(cast);
+      expect(durationOf(fx)).toBeCloseTo(cast * 0.9 + 1 / speed);
     }
+    const [fx] = fxForEvent(event, view, view, 0, 1);
+    // The area of a player Fireball goes from Square 4 toward the enemy Hero.
+    expect(fx?.kind === "skill" && fx.to.x).toBeCloseTo(
+      (squareX(4) + squareX(5)) / 2
+    );
+    expect(fx?.kind === "skill" && fx.to.z).toBeCloseTo(laneZ(0, view.lanes));
+  });
+
+  it("aims a Hero target at the Hero, and a cast with no target at the caster", () => {
+    const [shot] = fxForEvent(
+      {
+        ...played("ranger.longShot"),
+        target: { _tag: "Hero", side: "player", hero: 0 },
+      },
+      view,
+      view,
+      0,
+      1
+    );
+    expect(shot?.kind === "skill" && shot.to.x).toBeCloseTo(heroX("player"));
+    const [drums] = fxForEvent(
+      { ...played("warrior.warDrums"), target: { _tag: "NoTarget" } },
+      view,
+      view,
+      0,
+      1
+    );
+    expect(drums?.kind === "skill" && drums.to.x).toBeCloseTo(heroX("enemy"));
+  });
+
+  it("shows no cast effect for a Creature Card", () => {
+    expect(
+      fxForEvent(
+        { ...played("human.militiaRecruit"), target: { _tag: "NoTarget" } },
+        view,
+        view,
+        0,
+        1
+      )
+    ).toEqual([]);
   });
 
   it("shows the hit of the Damage Type of the cast on each target", () => {
@@ -840,165 +881,6 @@ describe("fxByKind", () => {
       number: [number],
       ring: [first, second],
     });
-  });
-});
-
-describe("projectileAt", () => {
-  const [attacker] = view.units;
-  const shot = (
-    progress: number,
-    overrides: { ranged?: boolean; unitId?: number } = {}
-  ) =>
-    projectileAt(
-      {
-        event: {
-          _tag: "UnitAttacked",
-          unitId: overrides.unitId ?? attacker?.id ?? 0,
-          ranged: overrides.ranged ?? true,
-          target: { _tag: "Hero", side: "player", hero: 0 },
-        },
-        duration: 500,
-        before: view,
-      },
-      progress
-    );
-
-  it("flies from the attacker to the target in a ranged attack", () => {
-    expect(attacker).toBeDefined();
-    const from = worldOf(view, { _tag: "Unit", unitId: attacker?.id ?? 0 });
-    const start = shot(0.2);
-    expect(start).toEqual({
-      x: from?.x,
-      y: 0.8,
-      z: from?.z,
-      color: DAMAGE_COLORS[attacker?.damageType ?? "physical"],
-      size: 1,
-    });
-    expect(shot(1)?.x).toBeCloseTo(heroX("player"));
-  });
-
-  it("flies only in a ranged attack, after it starts, from a Unit on the Board", () => {
-    expect(projectileAt(null, 0.5)).toBeNull();
-    expect(projectileAt(undefined, 0.5)).toBeNull();
-    expect(
-      projectileAt(
-        {
-          event: { _tag: "TurnEnded", side: "player" },
-          duration: 1,
-          before: view,
-        },
-        0.5
-      )
-    ).toBeNull();
-    expect(shot(0.5, { ranged: false })).toBeNull();
-    expect(shot(0.1)).toBeNull();
-    expect(shot(0.5, { unitId: 999 })).toBeNull();
-  });
-});
-
-describe("projectileParticles", () => {
-  const [attacker] = view.units;
-  const current = {
-    event: {
-      _tag: "UnitAttacked",
-      unitId: attacker?.id ?? 0,
-      ranged: true,
-      target: { _tag: "Hero", side: "player", hero: 0 },
-    },
-    duration: 500,
-    before: view,
-  } as const;
-
-  it("draws a trail from the last positions to a glow head, in the color of the attacker", () => {
-    const head = projectileAt(current, 0.6);
-    const [trail, glow] = projectileParticles(current, 0.6);
-    const color = DAMAGE_COLORS[attacker?.damageType ?? "physical"];
-    expect(glow).toMatchObject({ slot: "glow", x: head?.x, y: head?.y, color });
-    expect(trail).toMatchObject({ slot: "trail", color });
-    // The projectile flies toward the player Hero on the left, so the trail is
-    // to its right, and wider than high.
-    expect(trail?.x).toBeGreaterThan(head?.x ?? 0);
-    expect(trail?.stretch).toBeGreaterThan(1);
-  });
-
-  it("flies only the head with reduced motion, and nothing before the shot", () => {
-    expect(
-      projectileParticles(current, 0.6, true).map((quad) => quad.slot)
-    ).toEqual(["glow"]);
-    expect(projectileParticles(current, 0.1)).toEqual([]);
-  });
-});
-
-const cast = (cardId: string) =>
-  currentCast(
-    [
-      {
-        _tag: "CardPlayed",
-        side: "enemy",
-        hero: { side: "enemy", hero: 0 },
-        handIndex: 0,
-        card: { instanceId: 1, cardId, rank: "common" },
-        target:
-          cardId === "warrior.warDrums"
-            ? { _tag: "NoTarget" }
-            : cardId === "ranger.longShot"
-              ? { _tag: "Hero", side: "player", hero: 0 }
-              : { _tag: "Square", lane: 0, position: 4 },
-      },
-    ],
-    true
-  );
-
-describe("spellBoltAt", () => {
-  it("flies from the caster Hero to the target Squares in the second half of the reveal", () => {
-    const fireball = cast("mage.fireball");
-    expect(spellBoltAt(fireball, view, 0.3)).toBeNull();
-    const start = spellBoltAt(fireball, view, 0.5);
-    expect(start?.x).toBeCloseTo(heroX("enemy"));
-    expect(start?.color).toBe(DAMAGE_COLORS.fire);
-    expect(start?.size).toBeGreaterThan(1);
-    // The area of an enemy Fireball goes from Square 4 toward the player Hero.
-    const end = spellBoltAt(fireball, view, 0.92);
-    expect(end?.x).toBeCloseTo((squareX(4) + squareX(3)) / 2);
-    expect(end?.z).toBeCloseTo(laneZ(0, view.lanes));
-    expect(spellBoltAt(fireball, view, 0.95)).toBeNull();
-  });
-
-  it("flies to the target Hero of a Hero target", () => {
-    const end = spellBoltAt(cast("ranger.longShot"), view, 0.92);
-    expect(end?.x).toBeCloseTo(heroX("player"));
-    expect(end?.z).toBeCloseTo(0);
-    // A Hero damage Skill shows the neutral cast color, not its Damage Type.
-    expect(end?.color).toBe(CAST_COLOR);
-  });
-
-  it("does not fly for a cast with no target, or outside the reveal", () => {
-    expect(spellBoltAt(cast("warrior.warDrums"), view, 0.7)).toBeNull();
-    expect(spellBoltAt(null, view, 0.7)).toBeNull();
-  });
-});
-
-describe("spellBoltParticles", () => {
-  it("draws a trail and a glow head at the bolt, in the color of the effect", () => {
-    const fireball = cast("mage.fireball");
-    const head = spellBoltAt(fireball, view, 0.75);
-    const [trail, glow] = spellBoltParticles(fireball, view, 0.75);
-    expect(glow).toMatchObject({
-      slot: "glow",
-      x: head?.x,
-      y: head?.y,
-      color: DAMAGE_COLORS.fire,
-    });
-    expect(trail).toMatchObject({ slot: "trail", color: DAMAGE_COLORS.fire });
-    // The enemy casts toward the left, so the trail is to the right of the head.
-    expect(trail?.x).toBeGreaterThan(head?.x ?? 0);
-  });
-
-  it("is hidden with reduced motion, and before and after the flight", () => {
-    const fireball = cast("mage.fireball");
-    expect(spellBoltParticles(fireball, view, 0.75, true)).toEqual([]);
-    expect(spellBoltParticles(fireball, view, 0.3)).toEqual([]);
-    expect(spellBoltParticles(fireball, view, 0.95)).toEqual([]);
   });
 });
 

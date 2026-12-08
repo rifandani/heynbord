@@ -1,0 +1,18 @@
+{
+  "status": "needs-revision",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-93c702801c31.png",
+  "sha256": "93c702801c31e8f14d4acd9c54755d9102372a33487c8bc11eaf34c912341a63",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-93c702801c31.webp",
+  "exportSha256": "0f76d325d66a36dfbd17e079d46249c1bc8c88487b67adc17a20b7640f806ec9",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-93c702801c31.prompt.txt",
+  "promptSha256": "82695f1504cedfd8106c05aba6ec51c9615e8afeb0448ded54b68af5f2a15d4d",
+  "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+  "visualReview": {
+    "status": "needs-revision",
+    "notes": "Combined views instead of the requested single view."
+  }
+}

@@ -11,7 +11,7 @@ import { RankGems } from "@/core/components/game/rank-gems";
 import { GlyphIcon } from "@/features/battle/components/glyph-icon";
 import { useGameText } from "@/features/battle/use-game-text";
 import { CoinPrice } from "@/features/packs/components/pack-art";
-import { PACKS_RATE_CHECK } from "@/features/packs/tokens";
+import { PACKS_NO_SCROLLBAR, PACKS_RATE_CHECK } from "@/features/packs/tokens";
 import { useGuaranteeText } from "@/features/packs/use-guarantee-text";
 
 /** The Pack rules of Economy 3.1, in the order that a Pack uses them. */
@@ -184,6 +184,7 @@ export const DropRatesDialog = ({
         closeTestId="drop-rates-close"
         size="lg"
         className="w-[min(720px,96vw)] text-left"
+        bodyClassName={PACKS_NO_SCROLLBAR}
         testId="drop-rates-dialog"
       >
         <div className="mt-3 [@media(max-height:500px)]:grid [@media(max-height:500px)]:grid-cols-[1.1fr_1fr] [@media(max-height:500px)]:gap-4">

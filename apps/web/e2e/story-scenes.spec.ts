@@ -138,6 +138,12 @@ for (const locale of ["en-us", "id-id"] as const) {
         phone ? { width: 667, height: 375 } : { width: 1440, height: 900 }
       );
       await page.emulateMedia({ reducedMotion: "reduce" });
+      const openingRequests: string[] = [];
+      page.on("request", (request) => {
+        if (request.url().includes("/story/hearthvale/v5/")) {
+          openingRequests.push(request.url());
+        }
+      });
       await page.goto("/play");
       await ready(page);
       expect(
@@ -151,6 +157,10 @@ for (const locale of ["en-us", "id-id"] as const) {
       const player = page.getByTestId("story-player");
       await expect(player).toBeVisible();
       await expect(page.locator("video")).toHaveCount(0);
+      await expect(player.getByTestId("story-poster")).toHaveAttribute(
+        "src",
+        "/story/hearthvale/v5/opening-01.poster.webp"
+      );
       await expect(page.getByTestId("story-text")).toContainText(
         locale === "en-us"
           ? "the peoples of Heynbord went to war"
@@ -209,34 +219,59 @@ for (const locale of ["en-us", "id-id"] as const) {
       await expect(page.getByTestId("town")).toBeVisible();
       await page.getByTestId("building-townGate").click();
       await expect(player).toBeHidden();
+      expect(openingRequests.filter((url) => url.endsWith(".gif"))).toEqual([]);
     });
   }
 }
 
-test("interruption, early Continue, reading hold, Skip, and the Battle Tutorial", async ({
+test("interruption, early Continue, reading time, Skip, and the Battle Tutorial", async ({
   page,
 }) => {
-  test.setTimeout(45_000);
+  test.setTimeout(120_000);
   await page.emulateMedia({ reducedMotion: "no-preference" });
+  const openingRequests: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().includes("/story/hearthvale/v5/")) {
+      openingRequests.push(request.url());
+    }
+  });
   await page.goto("/play");
   await ready(page);
   await page.getByTestId("building-townGate").click();
-  await expect(page.locator("video")).toBeVisible();
+  // Every Story Moment is a still image. No video element is used.
+  await expect(page.locator("video")).toHaveCount(0);
+  await expect(
+    page.locator('img[src="/story/hearthvale/v5/opening-01.poster.webp"]')
+  ).toBeVisible();
   await page.getByTestId("story-continue").click();
   await awaitSaved(page);
   await page.reload();
   await ready(page);
   await page.getByTestId("building-townGate").click();
   await expect(page.getByTestId("story-text")).toContainText("Long ago");
-  // After its action the clip loops its calm tail; a clip that cannot play keeps its poster.
-  await page.waitForTimeout(11_000);
-  expect(
-    await page.evaluate(() => {
-      const video = document.querySelector("video");
-      return !video || (!video.paused && video.currentTime >= 4.5);
-    })
-  ).toBe(true);
+  // Reading time does not advance the Player's story position.
+  await page.waitForTimeout(2000);
+  await expect(page.getByTestId("story-text")).toContainText("Long ago");
   await expect(page.getByTestId("story-player")).toBeVisible();
+  for (let moment = 2; moment <= 5; moment += 1) {
+    await page.getByTestId("story-continue").click();
+    await expect(
+      page.locator(
+        `img[src="/story/hearthvale/v5/opening-0${moment}.poster.webp"]`
+      )
+    ).toBeVisible();
+  }
+  expect(
+    await page.evaluate(() =>
+      performance
+        .getEntriesByType("resource")
+        .filter(
+          (entry) =>
+            entry.name.includes("/story/") && entry.name.endsWith(".mp4")
+        )
+    )
+  ).toEqual([]);
+  expect(openingRequests.filter((url) => url.endsWith(".gif"))).toEqual([]);
   await page.getByTestId("story-skip").click();
   await page.getByTestId("stage-1-1").click();
   await page.getByTestId("start-battle").click();
@@ -560,7 +595,7 @@ for (const locale of ["en-us", "id-id"] as const) {
         ? "The coins of bone lead you"
         : "Koin-koin tulang menuntunmu"
     );
-    // Reduced motion shows the poster of the moment, loaded, and no clip.
+    // The still image of the moment is loaded, and no video is shown.
     const poster = player.locator(
       'img[src="/story/hollow-marches/v1/opening-01.webp"]'
     );
@@ -726,7 +761,36 @@ test("old saves get replay access without automatic scenes", async ({
 
 test.describe("failed Story media", () => {
   test.use({ expectedHttpErrors: [/\/story\//u] });
-  test("keeps text and controls usable when clips, posters and audio fail", async ({
+  test("the opening requests only its still image", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+    const openingRequests: string[] = [];
+    page.on("request", (request) => {
+      if (request.url().includes("/story/hearthvale/v5/")) {
+        openingRequests.push(request.url());
+      }
+    });
+    await page.goto("/play");
+    await ready(page);
+    await page.getByTestId("building-townGate").click();
+    await expect(page.locator("video")).toHaveCount(0);
+    const poster = page.getByTestId("story-poster");
+    await expect(poster).toHaveAttribute(
+      "src",
+      "/story/hearthvale/v5/opening-01.poster.webp"
+    );
+    await expect
+      .poll(() =>
+        poster.evaluate((image: HTMLImageElement) => image.naturalWidth)
+      )
+      .toBe(1920);
+    await expect(page.getByTestId("story-text")).toContainText("Long ago");
+    await page.getByTestId("story-continue").click();
+    await expect(page.getByTestId("story-text")).toContainText(
+      "three lanes of light"
+    );
+    expect(openingRequests.filter((url) => url.endsWith(".gif"))).toEqual([]);
+  });
+  test("keeps text and controls usable when posters and audio fail", async ({
     page,
   }) => {
     await page.route("**/story/**", (route) =>

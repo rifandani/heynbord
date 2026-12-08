@@ -27,7 +27,3 @@ The source list with file URLs is `apps/web/art/campaign/raw/glowcap-hollows/sto
 - Cards: the existing card art `bramble-nest`, `canopy-vinewarden` and `lethiel-first-gardener` in `apps/web/public/creature/elf/`.
 - Lady Glimmerbough, the dusk forest of mushrooms, the tunnel timbers, the arrow, the walls, the trap, the vision, the shaft and basket, the roots, the letters, the coin, the amber, the thorns, the vines and the cut Accord Seal are drawn in code. Some props come from the Red Mesas and Hearthvale toolkits.
 - The title font is [Cinzel](https://github.com/NDISCOVER/Cinzel) (the game's display face), SIL Open Font License 1.1, as a static weight-900 instance. The review text uses the repository's Lato.
-
-## Software
-
-The runtime and renderer are [fframes 1.3.0](https://github.com/dmtrKovalenko/fframes), under its [MIT license](https://github.com/dmtrKovalenko/fframes/blob/main/LICENSE.txt). The export uses H.264 through the GPL-enabled FFmpeg build selected by the fframes dependency. This project does not redistribute the renderer binary.

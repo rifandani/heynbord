@@ -1,0 +1,47 @@
+{
+  "id": "bramble-duelist",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.02,
+      "fill": 0.965
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.949,
+      "offPalette": 0.034,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.028,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.96,
+      "offPalette": 0.02,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.075,
+      "fill": 0.76
+    },
+    "thorn rapier front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.008,
+      "fill": 0.465
+    },
+    "thorn rapier side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.006,
+      "fill": 0.47
+    },
+    "thorn rapier back": {
+      "backgroundEdge": 1,
+      "offPalette": 0,
+      "fill": 0.455
+    }
+  }
+}

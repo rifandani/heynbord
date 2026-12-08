@@ -45,6 +45,14 @@
     {
       "file": "apps/web/src/features/hero/components/hero-model-preview.tsx",
       "exports": ["HeroModelPreview"]
+    },
+    {
+      "file": "scripts/boss-art/concepts.ts",
+      "exports": ["*"]
+    },
+    {
+      "file": "scripts/unit-model/turnaround/turnaround.ts",
+      "exports": ["*"]
     }
   ],
   "ignorePatterns": ["repos/**", "apps/web/public/**"],
@@ -111,7 +119,9 @@
     "@stryker-mutator/vitest-runner",
     "msw",
     "postcss-load-config",
+    "oxlint-plugin-react-doctor",
     "workbox-core",
-    "babel-plugin-react-compiler"
+    "babel-plugin-react-compiler",
+    "tailwindcss"
   ]
 }

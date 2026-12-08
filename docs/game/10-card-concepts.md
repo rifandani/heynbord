@@ -274,7 +274,7 @@ Purpose: a premium Wall that damages the nearest enemy Unit ahead when it leaves
 
 ### 2.15 Marshal Elian Voss (draft)
 
-`human.marshalElianVoss` · Epic · Countdown 6 · Attack 1 · HP 6 · Holy · Mid-range · Bulwark 2 · Rally 2 · Unique
+`human.marshalElianVoss` · Epic · Countdown 6 · Attack 1 · HP 6 · Holy · Mid-range · Bulwark 2 · Rally 2
 
 > Hold the line. I have six more reasons.
 
@@ -434,7 +434,7 @@ Purpose: the Orc Pivot Unit, and a trade that still hits. Power 15, budget 20, d
 
 ### 3.8 Warchief Grukka
 
-`orc.warchiefGrukka` · Epic · Countdown 6 · Attack 3 · HP 5 · Physical · Swift · Charge 2 at Epic, 3 at Legendary · Heroic 3 at Epic, 4 at Legendary · Unique
+`orc.warchiefGrukka` · Epic · Countdown 6 · Attack 3 · HP 5 · Physical · Swift · Charge 2 at Epic, 3 at Legendary · Heroic 3 at Epic, 4 at Legendary
 
 > "Lunch first. Then glory."
 
@@ -443,7 +443,7 @@ Purpose: the Orc Pivot Unit, and a trade that still hits. Power 15, budget 20, d
 | Subject | Grukka, the warchief: a huge, old, happy orc woman. She is the leader of all the tribes. See the character sheet in 3.8.1. |
 | Pose | She jumps down from a high rock ledge to charge, in the air above the battle. Her lead foot points right. Her axe is high above her head. She bites a roast leg in her other hand. Her long cloak opens behind her like a banner. |
 | Props | A big double axe with gold inlay, a roast leg, a beast-skull helmet with two curved horns, a long dark red war cloak with a fur mantle, a necklace of gold-ringed trophy tusks. |
-| Gameplay cues | Charge: she jumps into battle, and dust and small rocks fall from the ledge. Heroic: she looks far ahead to the right, at the next fight. Unique: she is the only orc with a horned skull helmet and a trophy-tusk necklace. Epic: a heroic scene. Her warband cheers on the cliff behind her, with tall tribe banners and big war drums. |
+| Gameplay cues | Charge: she jumps into battle, and dust and small rocks fall from the ledge. Heroic: she looks far ahead to the right, at the next fight. Champion: she is the only orc with a horned skull helmet and a trophy-tusk necklace. Epic: a heroic scene. Her warband cheers on the cliff behind her, with tall tribe banners and big war drums. |
 | Silhouette hook | The two horns, the high axe, the roast leg and the open cloak, in the air against the sky. |
 | Humor note | She is in the middle of a heroic charge, and she still eats her lunch. Her warriors below hold out more food for her. |
 | Setting | The top of a badland cliff at sunset, with a big orange sky. |
@@ -623,7 +623,7 @@ Purpose: an Elf Lane anchor. Power 18, budget 19, deviation −5.3%.
 | --- | --- |
 | Subject | A broad old plant guardian in bark armor. |
 | Pose | It stands rooted behind a leaf shield. |
-| Props | Leaf shield, branch spear and boot-shaped training post. |
+| Props | Leaf shield, branch spear, bark armor and boot-shaped training post. |
 | Gameplay cues | Roots in the ground show Regenerate; bark cuirass shows Bulwark. |
 | Silhouette hook | Square trunk and broad shield. |
 | Humor note | A snail uses it as a milestone. |
@@ -631,11 +631,11 @@ Purpose: an Elf Lane anchor. Power 18, budget 19, deviation −5.3%.
 
 ### 4.2 Bramble Duelist
 
-`elf.brambleDuelist` · Common · Countdown 2 · Attack 5 · HP 5 · Physical
+`elf.brambleDuelist` · Common · Countdown 1 · Attack 5 · HP 4 · Physical
 
 > One cut for honor. Two because the hedge was rude.
 
-Purpose: a simple Elf attacker. Power 15, budget 16, deviation −6.3%.
+Purpose: a simple, cheap Elf attacker. Power 14, budget 13, deviation +7.7%.
 
 | Field | Brief |
 | --- | --- |
@@ -749,7 +749,7 @@ Purpose: reliable ranged Poison. Power 19, budget 23.8, deviation −20.0%. HP 4
 | --- | --- |
 | Subject | An elf man archer. |
 | Pose | He makes a composed standing shot. |
-| Props | Recurved thorn bow with amber trim and a poisoned arrow. |
+| Props | Recurved thorn bow with amber trim, a poisoned arrow, a leaf mantle and a quiver of arrows. |
 | Gameplay cues | Green sap on the arrow shows Poison. |
 | Silhouette hook | Hooked bow shape. |
 | Humor note | A flower on his training post has wilted. |
@@ -865,7 +865,7 @@ Purpose: the archetypal Elf Epic: approach denial, and one of the 2 Elf cards wi
 
 ### 4.15 Lethiel, First Gardener (draft)
 
-`elf.lethielFirstGardener` · Epic · Countdown 5 · Attack 1 · HP 6 · Holy · Mid-range · Unique · Entangle · Regenerate 2
+`elf.lethielFirstGardener` · Epic · Countdown 5 · Attack 1 · HP 6 · Holy · Mid-range · Entangle · Regenerate 2
 
 > The forest grew wild. Lethiel called it adequate.
 
@@ -875,7 +875,7 @@ Purpose: the named Elf Epic and a durable healer. She has Entangle, the Elf Race
 | --- | --- |
 | Subject | An ancient elf gardener. |
 | Pose | Lethiel touches the ground with a luminous staff. |
-| Props | Leaf mantle, seed crown, silver pruning hook and tiny ruler. |
+| Props | Luminous staff, leaf mantle, seed crown, silver pruning hook and tiny ruler. |
 | Gameplay cues | Holy light closing a split in the bark shows Regenerate. For the next art pass: roots rise around her staff to show Entangle. The current art does not change. |
 | Silhouette hook | Seed crown and tall staff. |
 | Humor note | Lethiel measures a colossal tree and approves. |
@@ -893,7 +893,7 @@ Purpose: the Elf Specialist. She punishes the enemy summon: Spawnbane 2 hits eac
 | --- | --- |
 | Subject | A tall Elf warden with a braided dark braid and a leaf-shaped mask on her belt. |
 | Pose | She draws a longbow on a root bridge and aims down at a summoning circle. |
-| Props | Longbow, green and amber arrow, root bridge, a broken summoning circle below. |
+| Props | Longbow, green and amber arrow, a leaf-shaped gold mask on her belt, root bridge, a broken summoning circle below. |
 | Gameplay cues | The long shot shows Long-range. The arrow splits the circle to show Spawnbane. A green glow around a hurt ally shows Heal 2. Legendary: an orange gem and a heroic scene. |
 | Silhouette hook | The drawn longbow and the high braid. |
 | Humor note | A small sign on the bridge says "No summoning. Yes, we mean you." |
@@ -1141,11 +1141,13 @@ Purpose: Frost support that creates a mobile second threat. Power 17.5, budget 2
 
 ### 5.14 Sir Odo, the Last Taxman
 
-`undead.sirOdoLastTaxman` · Epic · Countdown 4 · Attack 2 · HP 4 · Physical · Unique · Charge 2 at Epic, 3 at Legendary · Rebirth
+`undead.sirOdoLastTaxman` · Epic · Countdown 4 · Attack 2 · HP 4 · Physical · Regenerate 1 · Charge 2 at Epic, 3 at Legendary · Rebirth
 
 > Death excuses neither payment nor the late fee.
 
 Purpose: the named Undead Epic and a large finisher that comes back slowly. Charge gives him a fast first Turn. Rebirth brings him back at 1 HP, and the reborn Odo does not get Charge again. Power 22, budget 36.4, deviation −39.5%.
+
+He had Unique. Now Regenerate 1 replaces it, and his Common HP went from 8 to 7 to pay for it. Regenerate heals the reborn Odo from 1 HP. Power 39, budget 36.4, deviation +7.2% ([ADR-0059](../adr/0059-only-a-specialist-has-unique.md)).
 
 He had Speed 2 before, and then Speed 1 (issue #35). Now he has the Base Speed 2 and no Speed Keyword, the same as most Units ([ADR-0029](../adr/0029-keywords-set-speed-and-range-and-there-are-no-roles.md)).
 
@@ -1455,11 +1457,13 @@ Purpose: the archetypal Goblin Epic. Sabotage 2 makes the enemy's next card 2 Tu
 
 ### 6.15 Boss Snikkit
 
-`goblin.bossSnikkit` · Epic · Countdown 5 · Attack 2 · HP 4 · Fire · Unique · Sabotage 1 · Last Breath 3
+`goblin.bossSnikkit` · Epic · Countdown 5 · Attack 2 · HP 4 · Fire · Bulwark 1 · Sabotage 1 · Last Breath 3
 
 > "Everything down here is mine. That is the joke. Laugh."
 
 Purpose: the named Goblin Epic. He delays an enemy card when he comes in, Burns what he hits, and explodes when he falls. Power 25, budget 41.3, deviation −39.5%.
+
+He had Unique. Now Bulwark 1 replaces it: his mine cart is his armor. His Common HP went from 10 to 9 to pay for it. Power 43, budget 41.3, deviation +4.1% ([ADR-0059](../adr/0059-only-a-specialist-has-unique.md)).
 
 | Field | Brief |
 | --- | --- |
@@ -1493,15 +1497,15 @@ Purpose: the Goblin Specialist. Hero's Bane puts 1 Physical damage on the enemy 
 
 Identity: wild creatures of the peaks and the deep caves. They serve no people. Under the Accord, a wild creature that comes onto a marked lane field fights for the Hero who called it, for that one Battle. They are few, huge and slow: high Countdown, high Attack and HP. They Trample, regenerate and bring the cold. All values in this section are **provisional**. The 7 cards of the Wild Hunt Archetype got their values in issue #80 ([08 — Archetypes, 3.1](./08-archetypes.md#31-balance-changes)).
 
-Feral cards have no Countdown 1. Commons are Countdown 2 to 3, Uncommons 3 to 4, Rares 4 to 5 and Epics 6. A Feral figure wears no armor and carries no tools of a people. The art can show the lure that called it: bait, a horn or a torch.
+Bristleback Boar is the only Feral card with Countdown 1. The other Commons are Countdown 2 to 3, Uncommons 3 to 4, Rares 4 to 5 and Epics 6. A Feral figure wears no armor and carries no tools of a people. The art can show the lure that called it: bait, a horn or a torch.
 
 ### 7.1 Bristleback Boar
 
-`feral.bristlebackBoar` · Common · Countdown 2 · Attack 3 · HP 6 · Physical · Swift · Trample
+`feral.bristlebackBoar` · Common · Countdown 1 · Attack 3 · HP 3 · Physical · Swift · Trample
 
 > It does not go around things.
 
-Purpose: the only fast Feral Unit. Trample lets a kill also hit the Unit behind. Power 17, budget 16, deviation +6.3%.
+Purpose: the only fast Feral Unit, and the only Feral card for Turn 1. Trample lets a kill also hit the Unit behind. Power 14, budget 13, deviation +7.7%. The Rare HP is 5, not 4, so that the Combine from Uncommon to Rare raises a value (ADR-0058).
 
 | Field | Brief |
 | --- | --- |
@@ -1749,11 +1753,13 @@ Purpose: the archetypal Feral Epic: a huge front that heals and Tramples. Power 
 
 ### 7.15 Old Frostmaw (draft)
 
-`feral.oldFrostmaw` · Epic · Countdown 6 · Attack 3 · HP 6 · Frost · Unique · Trample · Bleed 2
+`feral.oldFrostmaw` · Epic · Countdown 6 · Attack 3 · HP 6 · Frost · Bulwark 1 · Trample · Bleed 2
 
 > Every village has a story about it. Every story is too small.
 
 Purpose: the named Feral Epic: a huge Frost attacker that Tramples, and its bite makes the target Bleeding. Bleed is 2 at Epic and 3 at Legendary ([ADR-0019](../adr/0019-bleed-is-a-feral-keyword-on-two-cards.md)). Its Common HP went from 14 to 13 to pay for Bleed. Then ADR-0020 lowered its Common Attack and HP. Power 29, budget 46.3, deviation −37.3%.
+
+It had Unique. Now Bulwark 1 replaces it: its hide is thick with old ice. Its Common HP went from 12 to 10 to pay for it, and its Attack stays 5 for Trample. Power 47, budget 46.3, deviation +1.6%. Gorehorn Red Maw (48) still has more Power Points ([ADR-0059](../adr/0059-only-a-specialist-has-unique.md)).
 
 | Field | Brief |
 | --- | --- |
@@ -1996,7 +2002,7 @@ Identity: area damage. The palette is the Damage Type color.
 
 ### 10.1 Fireball
 
-`mage.fireball` · Mage · Common · Countdown 3 · An enemy Unit · Deal 3 Fire damage to an enemy Unit and the next Square behind it.
+`mage.fireball` · Mage · Common · Countdown 3 · An enemy Unit · Deal 3 Fire damage at Common, 4 at Uncommon, 5 at Rare, 6 at Epic and 7 at Legendary to an enemy Unit and the next Square behind it.
 
 > A warm welcome.
 
@@ -2010,7 +2016,7 @@ Identity: area damage. The palette is the Damage Type color.
 
 ### 10.2 Frost Bolt
 
-`mage.frostBolt` · Mage · Common · Countdown 2 · An enemy Unit · Deal 3 Frost damage to an enemy Unit.
+`mage.frostBolt` · Mage · Common · Countdown 2 · An enemy Unit · Deal 5 Frost damage at Common, 6 at Uncommon, 7 at Rare, 8 at Epic and 10 at Legendary to an enemy Unit.
 
 > Stay a while.
 
@@ -2038,7 +2044,7 @@ Identity: area damage. The palette is the Damage Type color.
 
 ### 10.4 Frost Shards
 
-`mage.frostShards` · Mage · Common · Countdown 2 · An enemy Unit · Deal 2 Frost damage to an enemy Unit and the next Square behind it.
+`mage.frostShards` · Mage · Common · Countdown 2 · An enemy Unit · Deal 2 Frost damage at Common, 3 at Uncommon, 4 at Rare, 5 at Epic and 6 at Legendary to an enemy Unit and the next Square behind it.
 
 > Small, sharp and very cold.
 
@@ -2066,7 +2072,7 @@ Identity: area damage. The palette is the Damage Type color.
 
 ### 10.6 Spark
 
-`mage.spark` · Mage · Common · Countdown 1 · An enemy Unit · Deal 2 Lightning damage to an enemy Unit. Lightning makes it Paralyzed: it does not attack in its next action.
+`mage.spark` · Mage · Common · Countdown 1 · An enemy Unit · Deal 2 Lightning damage at Common, 3 at Uncommon, 4 at Rare, 5 at Epic and 6 at Legendary to an enemy Unit. Lightning makes it Paralyzed: it does not attack in its next action.
 
 > Hold still. You have no choice.
 

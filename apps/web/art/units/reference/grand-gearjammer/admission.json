@@ -1,0 +1,32 @@
+{
+  "id": "grand-gearjammer",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.975,
+      "offPalette": 0.074,
+      "fill": 0.93
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.994,
+      "offPalette": 0.087,
+      "fill": 0.9
+    },
+    "side": {
+      "backgroundEdge": 0.999,
+      "offPalette": 0.068,
+      "fill": 0.88
+    },
+    "back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.076,
+      "fill": 0.875
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.086,
+      "fill": 0.77
+    }
+  }
+}

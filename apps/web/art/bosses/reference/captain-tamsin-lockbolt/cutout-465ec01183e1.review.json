@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-465ec01183e1.png",
+  "sha256": "465ec01183e11a9fe585ed05b23037ac068608bb8bdec6311a5fb662e6c34d62",
+  "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-465ec01183e1.png",
+  "exportSha256": "465ec01183e11a9fe585ed05b23037ac068608bb8bdec6311a5fb662e6c34d62",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/cutout-465ec01183e1.prompt.txt",
+  "promptSha256": "f65c99fa03fbb1a20cc3b9b9196d2633463aae0927d46e773a0952c6f28c7b43",
+  "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "465ec01183e11a9fe585ed05b23037ac068608bb8bdec6311a5fb662e6c34d62",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order. Inspected native-resolution crossbow crops for cutout, front, three-quarter, side and back; checked the complete detail sheet.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate. Both limbs and the two joined strings are visible where the view exposes them; the rear view permits body and hand occlusion."
+  }
+}

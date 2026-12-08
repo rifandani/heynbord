@@ -1,0 +1,333 @@
+{
+  "bossId": "gildaGleamgrab",
+  "name": "Gilda Gleamgrab",
+  "role": "Region Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "none",
+  "styleReference": "apps/web/art/bosses/raw/style/goblin.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "approved",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/illustration-b90bd9ae15af.png",
+      "sha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/illustration-b90bd9ae15af.webp",
+      "exportSha256": "e55479eb4154b09c0bf4c03cfc4cbbb5275e541a0470637e61a16156498d2c83",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/illustration-b90bd9ae15af.prompt.txt",
+      "promptSha256": "5febfb2094ddbf77e76ac9c1cc1993cbe7c99edfe4049840562e116326f8b4e2",
+      "illustrationSha256": null,
+      "approvedBy": "rifandani",
+      "approvedDate": "2026-12-08",
+      "approvalNote": "The maintainer chose candidate 2 of 3 in the #221 session (ADR-0062: a new character, not Creature Card goblin.bossSnikkit).",
+      "visualReview": {
+        "status": "accepted-by-orchestrator",
+        "reviewer": "orchestrator (Claude)",
+        "date": "2026-12-08",
+        "notes": "Viewed at 100% with the two other candidates. Full figure, two arms, brush and sling complete, sling cords join the pouch, tall rock crown, gold teeth, no text or mark. Skin is a warm yellow-green; the background has more gate and rail detail than the brief asks."
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/cutout-7fa7c9a7116c.png",
+      "sha256": "7fa7c9a7116c819c824d67753f52c0a8ffb9921db96985d8090635f96197d58a",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/cutout-7fa7c9a7116c.webp",
+      "exportSha256": "e18d991b1b91f0a705d4af82b05ec5727979eb9426b3774521bb9e7c6ade5bee",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/cutout-7fa7c9a7116c.prompt.txt",
+      "promptSha256": "ce1b80e7daabfa9331c68413fe38888ae7d80269b67ba7fe378b4eef2eab15ce",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "7fa7c9a7116c819c824d67753f52c0a8ffb9921db96985d8090635f96197d58a",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/front-4ebde8f83621.png",
+      "sha256": "4ebde8f83621e5bc184c560a07c5f104a262cdd358995d4effcf289842bd7608",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/front-4ebde8f83621.webp",
+      "exportSha256": "3a6532a7708d10e22ebb9ccb0e46d154af7da37a822cdb75bf4a619a997e77c8",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/front-4ebde8f83621.prompt.txt",
+      "promptSha256": "e389a04df01ba37097823c87e4c87230f227a716a1872765212cbe32eaecf0a7",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "4ebde8f83621e5bc184c560a07c5f104a262cdd358995d4effcf289842bd7608",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/three-quarter-ad953b1401f7.png",
+      "sha256": "ad953b1401f7cffde2ea4412cf4e5e5170ebf981a901060adb352bef3e799f47",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/three-quarter-ad953b1401f7.webp",
+      "exportSha256": "7b96485e0abd1345500f59afb212e5cca4470f76df8768b7633f306e1f6f6d10",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/three-quarter-ad953b1401f7.prompt.txt",
+      "promptSha256": "3914b15df77bce47fb2177fbe996b307c5eb67da9c235ea3c1fa6b4c42ee7547",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "ad953b1401f7cffde2ea4412cf4e5e5170ebf981a901060adb352bef3e799f47",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/side-093c7481e03c.png",
+      "sha256": "093c7481e03cc8548c45d716cffdc01f34290f708d6843d2b6b15a454ff1759c",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/side-093c7481e03c.webp",
+      "exportSha256": "755b30f0f3ec7714be3a79c7ec3024f55347ff5992db26d60ae145b2cc408cc1",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/side-093c7481e03c.prompt.txt",
+      "promptSha256": "31f3a75104d7afd00440a2617dc6b21e0f602924149cf6fe57c12223af8b1d7e",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "093c7481e03cc8548c45d716cffdc01f34290f708d6843d2b6b15a454ff1759c",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/back-5fb2f17d5808.png",
+      "sha256": "5fb2f17d5808390545d5d886e5f95b651f49a8be08f78bcb6daab1a03a2dfcd2",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/back-5fb2f17d5808.webp",
+      "exportSha256": "5194dfce2eea81853534d826068a81c5a8472fe4425e7462ba3c0b4d1f54fd65",
+      "width": 1254,
+      "height": 1254,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/back-5fb2f17d5808.prompt.txt",
+      "promptSha256": "39ac134aac8f0a32c29f76b004cf7c07b0accf7caed2995de4b526f6df6f89a2",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "5fb2f17d5808390545d5d886e5f95b651f49a8be08f78bcb6daab1a03a2dfcd2",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/details-f9c2b3ac82c9.png",
+      "sha256": "f9c2b3ac82c98d0f7475837169182398b93093804a5625f1a74c754e9ced4342",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/details-f9c2b3ac82c9.webp",
+      "exportSha256": "1f57caea2ef1e8fdfdb9d4e4e8f48c3b3efbdc437790d31ca38bc3ef193ec3a5",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/details-f9c2b3ac82c9.prompt.txt",
+      "promptSha256": "5fa2ba62791b06fe1052db1ba0f223d2d5c4c0cb46ae344ed73e711449bdafae",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "f9c2b3ac82c98d0f7475837169182398b93093804a5625f1a74c754e9ced4342",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-paint-brush-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-front-bac0410380b6.png",
+      "sha256": "bac0410380b65b38e1aed5661565150be7d6223dfa03185c06a42521bf623617",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-front-bac0410380b6.webp",
+      "exportSha256": "ce22b0954793bb3a016b175cecbdb51ede7612f17bb2d2f50bea51156c5d539f",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-front-bac0410380b6.prompt.txt",
+      "promptSha256": "c65e23a28a8aaf72e2c3b4e03d32785a265231347143db78a8d9f44442348350",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "bac0410380b65b38e1aed5661565150be7d6223dfa03185c06a42521bf623617",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-paint-brush-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-side-5a915e92d504.png",
+      "sha256": "5a915e92d50447bbf131f359bf0068a8d927db6f0f03cad45eacedbcfccc83a7",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-side-5a915e92d504.webp",
+      "exportSha256": "97971ba5b94639d5f968337e6622bc2e520391c3356b8c18ced6577217ffe1d7",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-side-5a915e92d504.prompt.txt",
+      "promptSha256": "319fc767268cfec8e9ea9b00f1c3470c0f2b35a797e2a3cd9be6bf725bc25d67",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "5a915e92d50447bbf131f359bf0068a8d927db6f0f03cad45eacedbcfccc83a7",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-paint-brush-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-back-2abcce503ddf.png",
+      "sha256": "2abcce503ddfa98c14cc9d4c659569c115f24604147adaa8d1000be004cd8cb9",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-back-2abcce503ddf.webp",
+      "exportSha256": "3ee49fbdd84d46b970deb2d4a3077cf66f5a2c74783871047ab2b1bac351389b",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-paint-brush-back-2abcce503ddf.prompt.txt",
+      "promptSha256": "71965bbc7da22dbde4533a73f83721330bc9ed8b998d8c9ffd8678eca7a51cb7",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "2abcce503ddfa98c14cc9d4c659569c115f24604147adaa8d1000be004cd8cb9",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-sling-front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-front-9748a3ee3ec2.png",
+      "sha256": "9748a3ee3ec2384aacb96fc00926ab32ef7f31564032e90f413971de8f115864",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-front-9748a3ee3ec2.webp",
+      "exportSha256": "a742055f394bd3559c9d46a234ee7d6300a6538424735233e468f1afd6982017",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-front-9748a3ee3ec2.prompt.txt",
+      "promptSha256": "5685cdd8d8daed43cc47d19f8d009ad63b2566997a66b2fb211f0eb0659533d2",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "9748a3ee3ec2384aacb96fc00926ab32ef7f31564032e90f413971de8f115864",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-sling-side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-side-99e3603a0397.png",
+      "sha256": "99e3603a03979320498db8961001745b1a6fbc7159709f2ca5375333512d7766",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-side-99e3603a0397.webp",
+      "exportSha256": "d9c0c26a38cdcef6181afcdb8066f99055423bace7711f91390597280e93889d",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-side-99e3603a0397.prompt.txt",
+      "promptSha256": "c55bbd069a27071a5ab3110775dfc88ac4d877357447d75755315c6c0ea60b1a",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "99e3603a03979320498db8961001745b1a6fbc7159709f2ca5375333512d7766",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    },
+    "prop-sling-back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-back-9834169f973f.png",
+      "sha256": "9834169f973f69641dc0c59fc7f8fab92c0b3d3aee4414c605a6d2bd24f1658b",
+      "export": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-back-9834169f973f.webp",
+      "exportSha256": "b3f1a680377e0d508ac06ff4c47b1831cfec4a24376d2bfda0d9ffcc59539f3f",
+      "width": 1536,
+      "height": 1536,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/prop-sling-back-9834169f973f.prompt.txt",
+      "promptSha256": "b90fe130c7f937a3ed0784f907d7160be06b76335c7529c1ba14f04097b906b0",
+      "illustrationSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+      "visualReview": {
+        "date": "2026-12-08",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "9834169f973f69641dc0c59fc7f8fab92c0b3d3aee4414c605a6d2bd24f1658b",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Accepted. Identity agrees with the illustration: rock crown, gold teeth and chin drip, ear rings, apron with gold handprints, belt with gold buckle, paint pot on her right hip (near side of the side view), gold-tipped gloves, bare feet. T-pose with open hands, palms down, 5 digits each in front, three-quarter and back. The back apron bow and the dark brown hair (black in the illustration) are inferred or small drifts. Brush and sling Prop Sheets agree with their crops; flat background. Palette limit set per Boss (max 0.15, propMax 0.16) for the sunlit illustration.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": [
+    {
+      "item": "paint brush",
+      "stance": "upright",
+      "scale": "From the end of the handle to the tip of the bristles, it is a little taller than she is. The head of bristles is about as wide as her head. The handle fits one gloved hand.",
+      "views": {
+        "front": "prop-paint-brush-front",
+        "side": "prop-paint-brush-side",
+        "back": "prop-paint-brush-back"
+      }
+    },
+    {
+      "item": "sling",
+      "stance": "upright",
+      "scale": "From the end of one cord to the end of the other cord, it is about as long as her arm. The pouch holds one rock about as large as her fist.",
+      "views": {
+        "front": "prop-sling-front",
+        "side": "prop-sling-side",
+        "back": "prop-sling-back"
+      }
+    }
+  ]
+}

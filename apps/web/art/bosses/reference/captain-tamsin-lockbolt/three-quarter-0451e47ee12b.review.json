@@ -1,0 +1,18 @@
+{
+  "status": "needs-revision",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/three-quarter-0451e47ee12b.png",
+  "sha256": "0451e47ee12b13d0446fe2e478bfc220b4e043a83339196d597b8b4bdfc5baaf",
+  "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/three-quarter-0451e47ee12b.webp",
+  "exportSha256": "33c6182d74a647a4b7440b26b039db8028de4e7c9045be86c383e2023f1c29fa",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/three-quarter-0451e47ee12b.prompt.txt",
+  "promptSha256": "1c794680f575d2f4f804f9b5d7f0aa8320131871175dbd561c3e5929d3b0a4ad",
+  "illustrationSha256": "d26863dfa5da86bd5b69a783fa67186e15b958c06825a2ffcf7c015ef7a88cbb",
+  "visualReview": {
+    "status": "needs-revision",
+    "notes": "Combined views instead of the requested single view."
+  }
+}

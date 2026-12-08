@@ -29,7 +29,3 @@ The source list with page URLs is `apps/web/art/campaign/raw/hollow-marches/stor
 - Cut-outs of the existing card art: the court (Lantern Widow, Hushbow, Coffin Lancer, Chattering Cohort), the dead of the marsh (Graveyard Drudge, Rattleknife), the frost beasts (Woolly Mammoth, Avalanche Yeti, Frost Elk Matriarch, Frostfang Lynx, Old Frostmaw) and the Mountain Colossus, made with [rembg](https://github.com/danielgatis/rembg) and its `birefnet-general-lite` model by `cutout.py`, then cleaned by `prepare.py`. They are re-lit in code.
 - Queen Marrow, her throne, the hall, the ribs, the Bone Ferry and its ferryman, the frost, the ice, the reeds, the chains, the wisp, the coin of tower stone and Heynspire are drawn in code. The coins of bone and the purse come from the Thornwood toolkit, and other props from the Hearthvale, Red Mesas and Glowcap Hollows toolkits.
 - The title font is [Cinzel](https://github.com/NDISCOVER/Cinzel) (the game's display face), SIL Open Font License 1.1, as a static weight-900 instance. The review text uses the repository's Lato.
-
-## Software
-
-The runtime and renderer are [fframes 1.3.0](https://github.com/dmtrKovalenko/fframes), under its [MIT license](https://github.com/dmtrKovalenko/fframes/blob/main/LICENSE.txt). The cut-outs use [rembg](https://github.com/danielgatis/rembg) (MIT) with the BiRefNet model (MIT). The export uses H.264 through the GPL-enabled FFmpeg build selected by the fframes dependency. This project does not redistribute the renderer binary.

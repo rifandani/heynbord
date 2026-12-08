@@ -29,7 +29,7 @@ import {
   STARTER_DECKS,
 } from "./decks";
 import { DUNGEON_REWARDS, DUNGEONS, getDungeon } from "./dungeons";
-import { FLOORS } from "./floors";
+import { BOSS_FLOOR_TEMPLATES, FLOORS } from "./floors";
 import {
   isRangedRange,
   keywordRange,
@@ -39,6 +39,7 @@ import {
 } from "./keywords";
 import { firstTryPathLevel } from "./player-levels";
 import {
+  creatureStats,
   isRankAtLeast,
   RANKS,
   rankPips,
@@ -98,6 +99,29 @@ const checkDeck = (deck: readonly DeckEntry[]) => {
 const creatures = CARDS.flatMap((card) =>
   card.kind === "creature" ? [card] : []
 );
+
+/** A Creature Card, for a test that reads its Creature fields. */
+const creatureCard = (id: string): CreatureCardDefinition => {
+  const card = creatures.find((creature) => creature.id === id);
+  if (card === undefined) {
+    throw new Error(`${id} is not a Creature Card`);
+  }
+  return card;
+};
+
+/** The Attack, the HP and each Keyword value of a copy, in a fixed order. */
+const combineValues = (
+  card: CreatureCardDefinition,
+  rank: RankId
+): readonly number[] => {
+  const { attack, hp } = creatureStats(card, rank);
+  const keywordValues = Object.values(card.keywords).flatMap((amount) =>
+    Predicate.isBoolean(amount) || Predicate.isString(amount)
+      ? []
+      : [keywordValue(amount, rank)]
+  );
+  return [attack, hp, ...keywordValues];
+};
 
 /** Range 2 or more from the Range Keywords (ADR-0029). */
 const isRanged = (card: CreatureCardDefinition): boolean =>
@@ -213,18 +237,6 @@ const effectValues = (card: SkillCardDefinition, rank: RankId): number[] =>
   });
 
 /**
- * The Common to Uncommon steps with no effect change. The Common and Uncommon
- * values did not change with ADR-0057, because the sim checks are sensitive to
- * them. A separate issue fixes these steps.
- */
-const FLAT_FIRST_COMBINE: ReadonlySet<string> = new Set([
-  "mage.fireball:uncommon",
-  "mage.frostBolt:uncommon",
-  "mage.frostShards:uncommon",
-  "mage.spark:uncommon",
-]);
-
-/**
  * The cards above the maximum Rank Growth, because no smaller rising line of
  * whole numbers exists (ADR-0057).
  */
@@ -234,6 +246,7 @@ const NEAREST_STEP_CARDS: ReadonlySet<string> = new Set([
   "warrior.groundSlam",
   "warrior.exposeWeakness",
   "mage.flameWave",
+  "mage.frostShards",
   "mage.frostWave",
 ]);
 
@@ -315,12 +328,13 @@ const pairwiseViolations = (): readonly PairwiseViolation[] => {
 
 /**
  * The cards that are outside the fitted Base Rank budget or the pairwise
- * rule (ADR-0055). The full rebalance of issue #189 emptied this set, so a
- * card that leaves the budget or the pairwise rule now fails the test at
- * once. The set stays as the one place where a later tuning pass can write a
- * temporary exception.
+ * rule (ADR-0055). A card that leaves the budget or the pairwise rule fails
+ * the test at once, unless it is here with a written reason.
+ *
+ * `mage.fireball`: Common 3 is not its nearest step, because a higher line
+ * fails the pairwise rule for 6 other cards (ADR-0057).
  */
-const POWER_BUDGET_EXCEPTIONS = new Set<string>();
+const POWER_BUDGET_EXCEPTIONS: ReadonlySet<string> = new Set(["mage.fireball"]);
 
 describe("card content (CRD-01, technical design 3.5)", () => {
   it("passes the card schema and has unique IDs", () => {
@@ -369,7 +383,7 @@ describe("card content (CRD-01, technical design 3.5)", () => {
       target: "enemyUnit",
       effect: { type: "damageUnit", damageType: "lightning" },
     });
-    expect(skillAmounts("mage.spark")).toEqual([2, 2, 3, 5, 6]);
+    expect(skillAmounts("mage.spark")).toEqual([2, 3, 4, 5, 6]);
     expect(getCard("mage.arcLightning")).toMatchObject({
       target: "enemyUnit",
       effect: { type: "damageArc", damageType: "lightning" },
@@ -615,6 +629,12 @@ describe("card content (CRD-01, technical design 3.5)", () => {
     }
   });
 
+  it("gives Fireball, Frost Bolt and Frost Shards a rising first Combine (ADR-0057)", () => {
+    expect(skillAmounts("mage.fireball")).toEqual([3, 4, 5, 6, 7]);
+    expect(skillAmounts("mage.frostBolt")).toEqual([5, 6, 7, 8, 10]);
+    expect(skillAmounts("mage.frostShards")).toEqual([2, 3, 4, 5, 6]);
+  });
+
   it("changes the effect of each Skill Card with each Combine, and no value goes down (ADR-0057)", () => {
     for (const card of CARDS) {
       if (card.kind !== "skill") {
@@ -625,10 +645,7 @@ describe("card content (CRD-01, technical design 3.5)", () => {
         const lower = effectValues(card, ranks[index] ?? rank);
         const higher = effectValues(card, rank);
         const rises = higher.some((value, at) => value > (lower[at] ?? 0));
-        expect(
-          rises || FLAT_FIRST_COMBINE.has(`${card.id}:${rank}`),
-          `${card.id} at ${rank}`
-        ).toBe(true);
+        expect(rises, `${card.id} at ${rank}`).toBe(true);
         for (const [at, value] of higher.entries()) {
           expect(value, `${card.id} at ${rank}`).toBeGreaterThanOrEqual(
             lower[at] ?? 0
@@ -956,7 +973,7 @@ describe("card content (CRD-01, technical design 3.5)", () => {
   it("gives Sabotage N × 4, Trample 3 and Rally N × 3 power points (GDD 13)", () => {
     expect(power("goblin.tunnelSaboteur")).toBe(17);
     expect(power("goblin.grandGearjammer")).toBe(40);
-    expect(power("feral.bristlebackBoar")).toBe(17);
+    expect(power("feral.bristlebackBoar")).toBe(14);
     expect(power("feral.webSpitter")).toBe(19);
     expect(power("feral.frostElkMatriarch")).toBe(24);
     // Unique and Wall use 0 points.
@@ -1121,7 +1138,7 @@ describe("card content (CRD-01, technical design 3.5)", () => {
     expect(power("undead.hushbow")).toBe(15);
     // Summon Restless Wisp: 2/8 at Rare. 2 × 2 + 8 + Frost 3 + 0.5 × 13.
     expect(power("undead.lanternWidow")).toBe(27.5);
-    // Rebirth and Charge 2 at Epic: 5/8. 5 × 2 + 8 + 5 + 2.
+    // Rebirth, Charge 2 and Regenerate 1 at Epic: 5/7 (ADR-0059).
     expect(power("undead.sirOdoLastTaxman")).toBe(39);
     // Wall: 0/12 at Epic. 12 + Bulwark 2 × 3 + Rebirth 5.
     expect(power("undead.boneRampart")).toBe(32);
@@ -1223,10 +1240,12 @@ describe("Race shape (GDD 12, ADR-0013)", () => {
     });
   });
 
-  it("gives Feral no card with Countdown 1", () => {
-    expect(raceCards("feral").filter((card) => card.countdown === 1)).toEqual(
-      []
-    );
+  it("gives Feral only Bristleback Boar with Countdown 1", () => {
+    expect(
+      raceCards("feral")
+        .filter((card) => card.countdown === 1)
+        .map((card) => card.id)
+    ).toEqual(["feral.bristlebackBoar"]);
   });
 
   it("gives each Race exactly one Race Keyword, and no two Races the same (ADR-0025)", () => {
@@ -1247,11 +1266,11 @@ describe("Race shape (GDD 12, ADR-0013)", () => {
   });
 
   it.each(FULL_RACES)(
-    "gives %s one Unique card in its Epic pair and one Unique Specialist (ADR-0048)",
+    "gives %s no Unique card in its Epic pair and one Unique Specialist (ADR-0059)",
     (race) => {
       const epics = raceCards(race).filter((card) => card.baseRank === "epic");
       expect(epics).toHaveLength(2);
-      expect(epics.filter((card) => card.keywords.unique)).toHaveLength(1);
+      expect(epics.filter((card) => card.keywords.unique)).toEqual([]);
       const legendary = raceCards(race).filter(
         (card) => card.baseRank === "legendary"
       );
@@ -1259,10 +1278,7 @@ describe("Race shape (GDD 12, ADR-0013)", () => {
       expect(legendary[0]?.keywords.unique).toBe(true);
       expect(
         creatures.filter(
-          (card) =>
-            card.keywords.unique &&
-            card.baseRank !== "epic" &&
-            card.baseRank !== "legendary"
+          (card) => card.keywords.unique && card.baseRank !== "legendary"
         )
       ).toEqual([]);
     }
@@ -1424,6 +1440,50 @@ describe("Ranks (GDD 5.3)", () => {
     expect(ranksOf(getCard("human.militiaRecruit"))).toEqual(RANKS);
     // A Specialist (Base Rank Legendary) has only the Legendary Rank (ADR-0048).
     expect(ranksOf({ baseRank: "legendary" })).toEqual(["legendary"]);
+  });
+
+  it("uses an override only at the Rank that it names (ADR-0058)", () => {
+    const card = creatureCard("goblin.ankleSnatcher");
+    expect(RANKS.map((rank) => creatureStats(card, rank))).toEqual([
+      { attack: 3, hp: 3 },
+      { attack: 4, hp: 4 },
+      { attack: 4, hp: 5 },
+      { attack: 5, hp: 5 },
+      { attack: 6, hp: 6 },
+    ]);
+    expect(
+      RANKS.map((rank) =>
+        creatureStats(creatureCard("elf.fernwingCourier"), rank)
+      )
+    ).toEqual(RANKS.map((rank) => creatureStats(card, rank)));
+  });
+
+  it("has no override below the Base Rank of a card (ADR-0058)", () => {
+    for (const card of creatures) {
+      for (const rank of RANKS) {
+        if (!isRankAtLeast(rank, card.baseRank)) {
+          expect(card.overrides?.[rank], `${card.id} ${rank}`).toBeUndefined();
+        }
+      }
+    }
+  });
+
+  it("raises a value on each Combine of a Creature Card, and lowers none (ADR-0058)", () => {
+    for (const card of creatures) {
+      const ranks = ranksOf(card);
+      for (const [index, rank] of ranks.entries()) {
+        const lower = ranks[index - 1];
+        if (lower === undefined) {
+          continue;
+        }
+        const before = combineValues(card, lower);
+        const after = combineValues(card, rank);
+        const step = `${card.id} ${lower} to ${rank}`;
+        const changes = after.map((value, at) => value - (before[at] ?? 0));
+        expect(Math.min(...changes), step).toBeGreaterThanOrEqual(0);
+        expect(Math.max(...changes), step).toBeGreaterThan(0);
+      }
+    }
   });
 });
 
@@ -1922,32 +1982,60 @@ describe("Dungeons (GDD 8.4)", () => {
     }
   });
 
-  it("gives Dungeon 3 the Campaign Bosses of Regions 1, 4 and 5 (Fronts 1 + 2 + 1), with 3 different Classes and 1 Boss Rule each", () => {
+  it("makes every Boss a different character from every Creature Card (ADR-0062)", () => {
+    const creatureNames = new Set(
+      CARDS.filter((card) => card.kind === "creature").map(
+        (card) => card.id.split(".")[1]
+      )
+    );
+    const bossIds = [
+      ...BOSS_FLOOR_TEMPLATES.map((boss) => boss.id),
+      ...DUNGEONS.flatMap((entry) => entry.bosses.map((boss) => boss.id)),
+    ];
+    expect(bossIds).toContain("gildaGleamgrab");
+    for (const bossId of bossIds) {
+      expect(creatureNames, bossId).not.toContain(bossId);
+    }
+  });
+
+  it("gives Dungeon 3 its own Bosses (Fronts 1 + 2 + 1), with 3 different Classes and 1 Boss Rule each", () => {
     const dungeon = getDungeon("dungeon-3");
     expect(dungeon.unlockLevel).toBe(UNLOCK_LEVELS.dungeon3);
     expect(dungeon.bosses.map((boss) => boss.id)).toEqual([
-      "baronBrassbelly",
-      "oldBramble",
-      "queenMarrow",
+      "captainTamsinLockbolt",
+      "rootkeeperTorv",
+      "archivistNeraQuill",
     ]);
     expect(dungeon.bosses.map((boss) => boss.front)).toEqual([
       [0],
       [1, 2],
       [3],
     ]);
-    // Baron Brassbelly is a Warrior in Stage 1-10, but a Ranger here, so
-    // the 3 Bosses have 3 different Classes.
+    // The three vault keepers have different Classes.
     expect(dungeon.bosses.map((boss) => boss.classId)).toEqual([
       "ranger",
-      getStage("4-10").enemy.classId,
-      getStage("5-10").enemy.classId,
+      "warrior",
+      "mage",
     ]);
+    const dungeonBossIds = DUNGEONS.flatMap((entry) =>
+      entry.bosses.map((boss) => boss.id)
+    );
+    expect(new Set(dungeonBossIds).size).toBe(7);
+    for (const regionBoss of [
+      "baronBrassbelly",
+      "gildaGleamgrab",
+      "ladyGlimmerbough",
+      "oldBramble",
+      "queenMarrow",
+    ]) {
+      expect(dungeonBossIds).not.toContain(regionBoss);
+    }
     expect(new Set(dungeon.bosses.map((boss) => boss.classId)).size).toBe(3);
-    const [brassbelly, bramble, marrow] = dungeon.bosses;
-    // The Old Bramble holds the 2 center Lanes, so it is the easiest to hit
+    const [tamsin, torv, nera] = dungeon.bosses;
+    // Torv holds the 2 center Lanes, so he is the easiest to hit
     // and has the most HP.
-    expect(bramble?.heroHp).toBeGreaterThan(brassbelly?.heroHp ?? 0);
-    expect(bramble?.heroHp).toBeGreaterThan(marrow?.heroHp ?? 0);
+    expect(torv?.heroHp).toBeGreaterThan(tamsin?.heroHp ?? 0);
+    expect(torv?.heroHp).toBeGreaterThan(nera?.heroHp ?? 0);
     for (const boss of dungeon.bosses) {
       expect(boss.bossRules, `${boss.id} Boss Rules`).toHaveLength(1);
       expect(boss.startUnits.length, `${boss.id} bodyguard`).toBeGreaterThan(0);

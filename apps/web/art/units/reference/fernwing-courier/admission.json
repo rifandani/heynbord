@@ -1,0 +1,47 @@
+{
+  "id": "fernwing-courier",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.023,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.95,
+      "offPalette": 0.035,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.052,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.038,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.053,
+      "fill": 0.74
+    },
+    "official parcel front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.084,
+      "fill": 0.75
+    },
+    "official parcel side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.049,
+      "fill": 0.755
+    },
+    "official parcel back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.048,
+      "fill": 0.755
+    }
+  }
+}

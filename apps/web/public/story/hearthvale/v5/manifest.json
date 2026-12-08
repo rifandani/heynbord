@@ -1,0 +1,61 @@
+{
+  "region": "hearthvale",
+  "sceneKind": "opening",
+  "version": 5,
+  "format": "poster",
+  "width": 1920,
+  "height": 1080,
+  "playback": {
+    "loop": "none",
+    "autoAdvance": false,
+    "continueBeforeEnd": true,
+    "reducedMotion": "poster",
+    "imageFailure": "poster",
+    "textAndControls": "external",
+    "audioRoot": "/story/hearthvale/v2/audio"
+  },
+  "moments": [
+    {
+      "name": "The burning age",
+      "poster": "opening-01.poster.webp",
+      "posterBytes": 921462,
+      "posterSha256": "3e0ae2a9accae296286731dbbe53421aead3d098738091eb2f2e598781bbd34c",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01.txt"
+    },
+    {
+      "name": "The Accord",
+      "poster": "opening-02.poster.webp",
+      "posterBytes": 794120,
+      "posterSha256": "ce833dadf11c0dcea2ad4cd74ab115f785ea8e5ed4345cd26807b84c683cf6c0",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-02.txt"
+    },
+    {
+      "name": "Hearthvale",
+      "poster": "opening-03.poster.webp",
+      "posterBytes": 1142124,
+      "posterSha256": "aa06eadb6c3d19aba59d597927b12aa6949c11e399328f65b9a5ceff59c17d6a",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-03.txt"
+    },
+    {
+      "name": "The Baron",
+      "poster": "opening-04.poster.webp",
+      "posterBytes": 3123510,
+      "posterSha256": "d7911444e8c8119618a2079835de15cccf571a0712f9c8483f99e6059f567e49",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-04.txt"
+    },
+    {
+      "name": "Your road",
+      "poster": "opening-05.poster.webp",
+      "posterBytes": 831148,
+      "posterSha256": "7a6ea797d1ea9e3fcebf9feeb6e073b9fef80c14f1d4356ad8f1c051a25b77c7",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-05.txt"
+    }
+  ],
+  "posterBytes": 6812364,
+  "retiredAnimation": {
+    "format": "gif",
+    "animationBytes": 2512339027,
+    "deletedOn": "2026-11-11",
+    "note": "The five GIF files were deleted. The prompt text and the source art stay, so a new export can be made."
+  }
+}

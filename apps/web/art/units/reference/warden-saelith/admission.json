@@ -1,0 +1,62 @@
+{
+  "id": "warden-saelith",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.973,
+      "offPalette": 0.061,
+      "fill": 0.96
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.961,
+      "offPalette": 0.072,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.078,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.972,
+      "offPalette": 0.094,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.077,
+      "fill": 0.77
+    },
+    "longbow front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.105,
+      "fill": 0.78
+    },
+    "longbow side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.075,
+      "fill": 0.78
+    },
+    "longbow back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.083,
+      "fill": 0.775
+    },
+    "green and amber arrow front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.084,
+      "fill": 0.775
+    },
+    "green and amber arrow side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.101,
+      "fill": 0.775
+    },
+    "green and amber arrow back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.096,
+      "fill": 0.775
+    }
+  }
+}

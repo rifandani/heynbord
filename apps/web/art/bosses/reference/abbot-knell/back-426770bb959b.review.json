@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/abbot-knell/back-426770bb959b.png",
+  "sha256": "426770bb959bcc0e76658412f6da8be9090104205d8be33d8556e5d6e5a5945e",
+  "export": "apps/web/art/bosses/reference/abbot-knell/back-426770bb959b.webp",
+  "exportSha256": "63f4da607bb4f3da15e730af7a40c6b8924beae73ef4b7ea96a3d71349e38e8e",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/abbot-knell/back-426770bb959b.prompt.txt",
+  "promptSha256": "e8574cff0ebe7ae062ca455782a4537e5734b635736eb8f71d688755d88ce1c0",
+  "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "426770bb959bcc0e76658412f6da8be9090104205d8be33d8556e5d6e5a5945e",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

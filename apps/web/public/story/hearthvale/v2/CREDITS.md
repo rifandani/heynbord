@@ -31,7 +31,7 @@ All recordings are [CC0 1.0 Universal](https://creativecommons.org/publicdomain/
 | `drums.mp3` | William Hector, [Horde war drums loop](https://opengameart.org/content/horde-war-drums-loop) | First 2.4 s; exit fade; peak level. |
 | `paper.mp3` | Luckius, [Various Paper Sound Effects](https://opengameart.org/content/various-paper-sound-effects), `paper_sound_-_1.mp3` | First 0.48 s; fades; peak level. Luckius asks for credit where possible. |
 
-The source list with file URLs is `apps/web/art/campaign/raw/hearthvale/story/source/audio-v2/SOURCES.md`.
+The source list with file URLs is [SOURCES.md](./SOURCES.md).
 
 ## Images and fonts
 
@@ -43,7 +43,3 @@ The source list with file URLs is `apps/web/art/campaign/raw/hearthvale/story/so
 - Cards: the existing Orc card art `tusk-brute`, `scrap-raider`, `warhowler-drummer` and `howling-charger` in `apps/web/public/creature/orc/`.
 - Armies, Accord Seal, coins, banners, letter, wax seals, candle, curtains, torches, carts, sack, lanes and the hooded figure are drawn in code.
 - The title font is [Cinzel](https://github.com/NDISCOVER/Cinzel) (the game's display face), SIL Open Font License 1.1, as a static weight-900 instance. The review text uses the repository's Lato.
-
-## Software
-
-The runtime and renderer are [fframes 1.3.0](https://github.com/dmtrKovalenko/fframes), under its [MIT license](https://github.com/dmtrKovalenko/fframes/blob/main/LICENSE.txt). The export uses H.264 through the GPL-enabled FFmpeg build selected by the fframes dependency. This project does not redistribute the renderer binary.

@@ -2,7 +2,7 @@
 
 Status: version 2, a cinematic remake of the trial. The text, lore and shots below replace version 1. They need the owner's review, the human listening review and the Player checks at the end of this page. The trial design is in [Region Story Scenes](../23-region-story-scenes.md).
 
-The opening, the Boss scene and the ending each have 5 Story Moments. Each moment is one 9-second fframes clip. The action finishes at 5 seconds. Seconds 5 to 9 are a seamless 4-second loop, so the picture stays alive while the Player reads. The Player controls reading time. Proper names keep their spelling in both Locales.
+The opening, the Boss scene and the ending each have 5 Story Moments. The opening shows five static posters at 1920 × 1080. Its removed GIF delivery had five 10-second scenes at an average of 30 fps. The Boss and ending moments are static posters at 1280 × 720, with their sound. The Player controls reading time. Proper names keep their spelling in both Locales.
 
 ## Story spine
 
@@ -11,7 +11,7 @@ The Region tells one local adventure and opens one mystery.
 - **Local adventure:** Baron Brassbelly closes the roads of Hearthvale. You open them again, from the Muddy Ford to Brassbelly Hall.
 - **Mystery:** The Baron pays his sellswords with gold coins. The coins are red stone under gold paint, and the orders came under a seal that nobody knows: three lanes, cut through. Someone wants to break the Accord. The painted stone points to the Red Mesas.
 
-The Red Mesas plot already has Boss Snikkit, who pays Orcs with rocks that he paints gold ([Campaign Stages](../14-campaign-stages.md)). The clue therefore points to a real place and a real habit in the next Region. It does not say that Snikkit is the patron. The seal owner stays unknown.
+The Red Mesas plot already has Gilda Gleamgrab, who pays Orcs with rocks that she paints gold ([Campaign Stages](../14-campaign-stages.md)). The clue therefore points to a real place and a real habit in the next Region. It does not say that Gilda is the patron. The seal owner stays unknown.
 
 ## Lore added in version 2 (draft)
 
@@ -24,7 +24,7 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 | The first lane battle under the Accord was in Hearthvale. | Opening 3 | Makes the Region the symbolic start of the journey. |
 | Hearthvale's roads carry bread to every town in Heynbord. | Opening 3 | Gives the closed roads a cost for everybody. |
 | The Baron pays his sellswords in gold, and nobody knows its source. | Opening 4 | Plants the mystery before the first Battle. |
-| The coins are red stone with gold paint. | Ending 2, 3 | Connects to Snikkit's painted rocks in the Red Mesas. |
+| The coins are red stone with gold paint. | Ending 2, 3 | Connects to Gilda's painted rocks in the Red Mesas. |
 | The orders came at night under a seal of three lanes cut through. | Ending 4 | The mark of the unknown enemy of the Accord. Keep it unexplained until a later Region. |
 
 ## Shared direction
@@ -32,10 +32,14 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 - Address the Hero as "you" and "kamu". The Hero stays outside the frame.
 - Keep the narration and dialogue outside the video, so both Locales use the same clips. The only words in the video are the proper names HEARTHVALE and BARON BRASSBELLY.
 - Use the existing paintings and card art: the Hearthvale and Red Mesas Region Maps, Orc card art, and the Baron's figure from the Dungeon 3 painting. Graded light, fog, fire, particles and drawn props are made in code.
-- One focal movement at a time. Each moment has its own motion idea; no moment reuses the camera move of the moment before it.
+- One focal movement at a time. The opening uses new cinematic art, layered camera movement and scene action. The Boss and ending moments keep their camera directions below.
 - With reduced motion, show the final poster of each moment and the same text.
 
 ## Opening
+
+The renderers, clean visual prompts and measured checks are in
+[`scripts/campaign-opening-gifs/hearthvale/`](../../../scripts/campaign-opening-gifs/hearthvale/README.md).
+Narration, names and controls stay outside the animations. Existing audio remains separate.
 
 ### 1. The burning age
 
@@ -43,9 +47,9 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 
 **Indonesian:** Dahulu kala, bangsa-bangsa Heynbord saling berperang. Perang itu berkobar begitu lama hingga dunia nyaris menjadi abu.
 
-**Shot:** Black. Embers rise. The Hearthvale map burns into view under a red sky, with smoke and heat haze. Two walls of spear and banner silhouettes march in from the left and the right. They meet at 3.6 s in a white flash and a shock ring.
+**Shot:** A low camera tracks past a foreground shield toward a damaged, burning watermill. Exposed rafters, rolling fire, rising smoke and reflected orange light establish the damage. Human and Orc soldiers fight near the bridge. Foreground action, mill and distant ridge move at separate depths.
 
-**Loop:** Rising embers, smoke, flickering firelight.
+**Loop:** Camera arc, turbulent fire, rising smoke, sparks and battle action.
 
 **Sound:** Fire bed and low drums. One deep impact on the flash.
 
@@ -55,9 +59,9 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 
 **Indonesian:** Lalu para Lanekeeper menggambar tiga jalur cahaya dan menulis Accord. Sejak hari itu, setiap perang terjadi di jalur, dengan aturan yang sama.
 
-**Shot:** The ash goes dark. Three golden lines cut across the dark, each led by a spark. A seal of rings and runes draws itself around them. At 3.4 s the seal flashes and ash turns to golden light.
+**Shot:** The camera follows a gold spark through a carved stone groove, then rises to reveal three lanes of light across a ruined field. Lanekeepers stand near a monumental stone and bronze Accord Seal. Golden light strikes carved surfaces and lifts ash through turning rings.
 
-**Loop:** The rune rings turn; golden motes drift up.
+**Loop:** Camera arc, lane sparks, dust, light and ring movement.
 
 **Sound:** Rising shimmer, then a bright impact on the flash.
 
@@ -67,9 +71,9 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 
 **Indonesian:** Pertempuran jalur pertama terjadi di Hearthvale. Kini, jalan-jalannya membawa roti ke setiap kota di Heynbord.
 
-**Shot:** The camera dives through clouds into a golden morning over the Hearthvale map. Birds cross the valley, the river glitters and sun rays fall on the fields. The title HEARTHVALE settles in gold.
+**Shot:** The camera moves through morning clouds into an inhabited valley, then approaches the river and bread road. The intact mill, wheat fields, bridge, villagers and bread cart show the present-day life of Hearthvale. Sunlight and morning mist separate near and far layers.
 
-**Loop:** Sun rays, river glints, drifting clouds at the edges.
+**Loop:** Camera arc, clouds, river, wheat and village motion.
 
 **Sound:** Wind whoosh through the clouds, then the main theme.
 
@@ -79,9 +83,9 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 
 **Indonesian:** Kini Baron Brassbelly menguasai jalan-jalan itu. Bandit dan tentara bayaran Orc miliknya menghadang setiap kereta. Ia membayar mereka dengan emas. Dari mana emas itu?
 
-**Shot:** A storm rolls over the valley and the light turns cold. The Baron deals his cards from the hall: four Orc sellsword cards fly down to the road, flip and burn red. Lightning. The Baron rises in the foreground with a red rim light, and his name plate appears.
+**Shot:** A low camera moves along a wet toll barrier and reveals Baron Brassbelly with Orc guards and a halted bread cart. The Baron is drawn into the scene with the same identity as the Dungeon 3 painting. Rain, moving cloth, coin light and storm light support the threat.
 
-**Loop:** Rain, far lightning, red card glow.
+**Loop:** Camera arc, character motion, rain, cloth and practical light.
 
 **Sound:** Thunder, a card whoosh for each card, a war-drum hit when the Baron appears.
 
@@ -91,9 +95,9 @@ These facts are story text only. They add no item, currency, reward or Battle ru
 
 **Indonesian:** Kamu adalah Hero baru. Mulailah dari Muddy Ford, dan rebut kembali jalan itu, satu pertempuran demi satu pertempuran.
 
-**Shot:** The storm thins. A gold banner drops onto the Muddy Ford with a ring of dust. A line of gold fire runs up the Trail; the ten clearings light one by one while the camera follows it to Brassbelly Hall, which pulses red.
+**Shot:** The camera starts near the stones of Muddy Ford, moves past a large gold cloth banner and reveals the climbing road toward Brassbelly Hall. Cloth, wheat, water, mist and ground light move in separate layers. The distant hall remains the clear goal.
 
-**Loop:** The banner waves; the clearings pulse; the hall glows.
+**Loop:** Camera arc, pinned cloth, wheat, river currents, mist and road light.
 
 **Sound:** Banner impact, rising run, a short heroic phrase.
 

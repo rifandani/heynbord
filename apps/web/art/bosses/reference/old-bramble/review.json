@@ -1,0 +1,192 @@
+{
+  "bossId": "oldBramble",
+  "name": "Old Bramble",
+  "role": "Region Boss",
+  "brief": "docs/game/25-boss-illustrations.md",
+  "identityReference": "apps/web/art/bosses/reference/legacy/stop-3.webp",
+  "styleReference": "apps/web/art/bosses/raw/style/feral.png",
+  "assets": {
+    "illustration": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.png",
+      "sha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+      "export": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.webp",
+      "exportSha256": "91b7e695627ba5d2827b3edfc39bea82bdc9507962f005fadf12f5da44cf7793",
+      "width": 1086,
+      "height": 1448,
+      "generator": "built-in image_gen",
+      "prompt": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.prompt.txt",
+      "promptSha256": "e38c5cc067a2684c9ff5b7d0789d065602c324ad1048e2ca2306f2bcd3ae35bb",
+      "illustrationSha256": null,
+      "visualReview": {
+        "status": "ready-for-maintainer-review",
+        "reviewer": "implementation agent",
+        "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+      },
+      "referenceSelection": {
+        "status": "selected",
+        "sha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+        "by": "implementation agent",
+        "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+      },
+      "slopAudit": {
+        "date": "2026-12-07",
+        "ticket": "#219",
+        "reviewer": "orchestrator (Claude)",
+        "rubric": "#206",
+        "result": "kept",
+        "reason": "A tree giant with complete branch hands and root feet; bark face, moss beard, branch crown and red leaves are clear. Both eyes are narrowed, where the brief asks for one half-open eye: an identity note, not slop.",
+        "faceCrop": "unchanged",
+        "dungeon3": "no visible change"
+      }
+    },
+    "cutout": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/old-bramble/cutout-ce5721644657.png",
+      "sha256": "ce5721644657260c5e72e847ffbfc7c2bcd35b5131c169cea5e7c19a76a6c97d",
+      "export": "apps/web/art/bosses/reference/old-bramble/cutout-ce5721644657.webp",
+      "exportSha256": "9797333415b0647fc8efe7a7a6ceabf93806079d9794b8d739ec621cb7d31f21",
+      "width": 1426,
+      "height": 1426,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/old-bramble/cutout-ce5721644657.prompt.txt",
+      "promptSha256": "1df1784aa40bd72bd0f58d0b3076baa0fb0b24104de23f5c555f30604c84b071",
+      "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+      "handChanges": {
+        "date": "2026-12-07",
+        "by": "orchestrator (Claude)",
+        "change": "Opaque groups of the flat background grey (204 to 224, neutral, 200 px or more at 2048) that were caught between hair locks, fur tufts or branches were set to transparent, with a half-alpha ring of 1 px, in the raw PNG and in the 2048 x 2048 WebP (lossless again). The RGB is unchanged.",
+        "reason": "The matte of the child left closed background gaps opaque. The orchestrator found them on a dark background."
+      },
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "ce5721644657260c5e72e847ffbfc7c2bcd35b5131c169cea5e7c19a76a6c97d",
+        "method": "Viewed the cutout on a dark background at 100% and measured opaque background-grey groups before and after the change.",
+        "notes": "The front view figure on genuine alpha, with no opaque background gap left.",
+        "humanApproval": "pending"
+      }
+    },
+    "front": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/old-bramble/front-0cfec9f01608.png",
+      "sha256": "0cfec9f016089a20eab55cdbd30be2386281f8a7a2bc2369eab226e278c107a5",
+      "export": "apps/web/art/bosses/reference/old-bramble/front-0cfec9f01608.webp",
+      "exportSha256": "3dc746815728d9badde1a20e3b78f8ee84e3ad07c1159547a77a30257b6a947e",
+      "width": 1426,
+      "height": 1426,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/old-bramble/front-0cfec9f01608.prompt.txt",
+      "promptSha256": "47752c71a6a69df11ac9a043c5ca1f52cccce9bb8bdaa92320dc3f25cc39a93a",
+      "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "0cfec9f016089a20eab55cdbd30be2386281f8a7a2bc2369eab226e278c107a5",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Tree giant in a T-pose with the proportions of the Boss Illustration: the branch arms straight out, the great wooden hands open and palms down with 4 thick fingers and a thumb, the root feet flat at shoulder width. The bark face, the amber eyes, the long moss beard, the branch crown with red leaves and the brambles around the trunk agree in all views. He holds nothing, so he has no Prop Sheet. Known differences: the eye opening varies between the front view and the detail sheet (the detail sheet shows the half-open eye of the brief); some branch tips have a small pale fringe on a dark background in the cutout.",
+        "humanApproval": "pending"
+      }
+    },
+    "three-quarter": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/old-bramble/three-quarter-cc6b27cb9fab.png",
+      "sha256": "cc6b27cb9fab272a2c8d9f515f376995ff7c8e2f96bbc5d13a1daa120b2cebb3",
+      "export": "apps/web/art/bosses/reference/old-bramble/three-quarter-cc6b27cb9fab.webp",
+      "exportSha256": "68f0e8b2cb0ec73980a48191f4e6a2bf26905230c9ef08402389245a80d5a14d",
+      "width": 1426,
+      "height": 1426,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/old-bramble/three-quarter-cc6b27cb9fab.prompt.txt",
+      "promptSha256": "78e268ca86c6526a2f6bfec73745bc8169e36c92597890e16d3f48310d86b0f2",
+      "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "cc6b27cb9fab272a2c8d9f515f376995ff7c8e2f96bbc5d13a1daa120b2cebb3",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Tree giant in a T-pose with the proportions of the Boss Illustration: the branch arms straight out, the great wooden hands open and palms down with 4 thick fingers and a thumb, the root feet flat at shoulder width. The bark face, the amber eyes, the long moss beard, the branch crown with red leaves and the brambles around the trunk agree in all views. He holds nothing, so he has no Prop Sheet. Known differences: the eye opening varies between the front view and the detail sheet (the detail sheet shows the half-open eye of the brief); some branch tips have a small pale fringe on a dark background in the cutout.",
+        "humanApproval": "pending"
+      }
+    },
+    "side": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/old-bramble/side-ff98366515bb.png",
+      "sha256": "ff98366515bb0cb0625763f6a24cfc05b5a4b8486865b123394627a6f0c249ea",
+      "export": "apps/web/art/bosses/reference/old-bramble/side-ff98366515bb.webp",
+      "exportSha256": "89fd643a4b0312f8559ba3052028192bb79324cfe3a10797eec6140d9f6d13e0",
+      "width": 1426,
+      "height": 1426,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/old-bramble/side-ff98366515bb.prompt.txt",
+      "promptSha256": "3297086852cc2995f5de0a7cab473f81e95653845515c7a6b0717290105d0b39",
+      "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "ff98366515bb0cb0625763f6a24cfc05b5a4b8486865b123394627a6f0c249ea",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Tree giant in a T-pose with the proportions of the Boss Illustration: the branch arms straight out, the great wooden hands open and palms down with 4 thick fingers and a thumb, the root feet flat at shoulder width. The bark face, the amber eyes, the long moss beard, the branch crown with red leaves and the brambles around the trunk agree in all views. He holds nothing, so he has no Prop Sheet. Known differences: the eye opening varies between the front view and the detail sheet (the detail sheet shows the half-open eye of the brief); some branch tips have a small pale fringe on a dark background in the cutout.",
+        "humanApproval": "pending"
+      }
+    },
+    "back": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/old-bramble/back-22f4b60292e0.png",
+      "sha256": "22f4b60292e0e51d76352e660e5e9de1e8bfa0ddfe5d661cee29018a401cc6c0",
+      "export": "apps/web/art/bosses/reference/old-bramble/back-22f4b60292e0.webp",
+      "exportSha256": "73c6580e934c0b657cecb8e549271efd4ab631037aacff6669a9f78189d35f4c",
+      "width": 1426,
+      "height": 1426,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/old-bramble/back-22f4b60292e0.prompt.txt",
+      "promptSha256": "3dcd81dd39853e0a6af298157572fb06083ebe8069d0f2151304ec87749c6151",
+      "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "22f4b60292e0e51d76352e660e5e9de1e8bfa0ddfe5d661cee29018a401cc6c0",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Tree giant in a T-pose with the proportions of the Boss Illustration: the branch arms straight out, the great wooden hands open and palms down with 4 thick fingers and a thumb, the root feet flat at shoulder width. The bark face, the amber eyes, the long moss beard, the branch crown with red leaves and the brambles around the trunk agree in all views. He holds nothing, so he has no Prop Sheet. Known differences: the eye opening varies between the front view and the detail sheet (the detail sheet shows the half-open eye of the brief); some branch tips have a small pale fringe on a dark background in the cutout.",
+        "humanApproval": "pending"
+      }
+    },
+    "details": {
+      "status": "generated",
+      "approval": "pending",
+      "source": "apps/web/art/bosses/reference/old-bramble/details-ecec6ea92e9f.png",
+      "sha256": "ecec6ea92e9f7e80495f02e4940889a82d7916f369d85d94a15812ce59be0c04",
+      "export": "apps/web/art/bosses/reference/old-bramble/details-ecec6ea92e9f.webp",
+      "exportSha256": "9a4758de121e129ba15a3e0d0a84b096cb0049fce99477f981eb5e5f24ecc6fb",
+      "width": 1350,
+      "height": 1350,
+      "generator": "Codex gpt-6.1-sol image tool, Real-ESRGAN x4plus upscale",
+      "prompt": "apps/web/art/bosses/reference/old-bramble/details-ecec6ea92e9f.prompt.txt",
+      "promptSha256": "66b9c09bba20d1c99004704d04ff0f161476a36b5144d623a023df624ab92d86",
+      "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+      "visualReview": {
+        "date": "2026-12-07",
+        "reviewer": "orchestrator (Claude), not the generating child",
+        "status": "accepted-by-orchestrator",
+        "sha256": "ecec6ea92e9f7e80495f02e4940889a82d7916f369d85d94a15812ce59be0c04",
+        "method": "Viewed the raw PNG of each view and Prop Sheet against the Boss Illustration, 100% crops of the hands and the face, and the 100% bicubic and Real-ESRGAN crop pairs of the child. Slop rubric of #206.",
+        "notes": "Tree giant in a T-pose with the proportions of the Boss Illustration: the branch arms straight out, the great wooden hands open and palms down with 4 thick fingers and a thumb, the root feet flat at shoulder width. The bark face, the amber eyes, the long moss beard, the branch crown with red leaves and the brambles around the trunk agree in all views. He holds nothing, so he has no Prop Sheet. Known differences: the eye opening varies between the front view and the detail sheet (the detail sheet shows the half-open eye of the brief); some branch tips have a small pale fringe on a dark background in the cutout.",
+        "humanApproval": "pending"
+      }
+    }
+  },
+  "turnaround": "ADR-0023",
+  "pose": "biped",
+  "propSheets": []
+}

@@ -136,7 +136,7 @@ It uses only information that the active side can see (`visibleTo`): the Hand of
 | Assets for one Battle | Less than 50,000,000 published bytes before HTTP compression. Count both Decks, start Units, possible Tokens, appearance, cosmetics, original card art, every Unit Model, decoder assets, painting, FX, music and the larger result sting. Shared URLs count once; a warm cache gives no credit. |
 | Selected Hero appearance | At most 10,000,000 published bytes before HTTP compression for body, textures, animations and selected Gear, including shared files. The whole-Battle asset budget still applies; this ceiling is not an extra allowance. |
 | Draw calls in a Battle | Less than 150 |
-| Texture size | Card art 600 × 800 WebP at quality 80 (larger than the largest view of a card at device pixel ratio 2). For other textures, use KTX2 (Basis) or WebP. |
+| Texture size | Card art 600 × 800 WebP at quality 80 (larger than the largest view of a card at device pixel ratio 2). The 16 Human Creature Cards and the 10 Warrior Skill Cards are 1200 × 1600 WebP (about 160 to 500 KB each). For other textures, use KTX2 (Basis) or WebP. |
 | Frame time | 16.7 ms on desktop. 33 ms on a mid-range phone. |
 | Device pixel ratio | Maximum 2. Lower it when the frame rate drops. |
 | Rigged Unit model | 8,000 triangles or fewer, at most 30 bones, 1 material and 1,572,864 bytes (1.5 MiB) for each published GLB. Require Draco or Meshopt compression. Model textures use KTX2, at most one image of 1024 × 1024; vertex-colored models need no image. |

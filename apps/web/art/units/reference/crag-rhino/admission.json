@@ -1,0 +1,52 @@
+{
+  "id": "crag-rhino",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.949,
+      "offPalette": 0.023,
+      "fill": 0.945
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.908,
+      "offPalette": 0.03,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.93,
+      "offPalette": 0.034,
+      "fill": 0.965
+    },
+    "back": {
+      "backgroundEdge": 0.943,
+      "offPalette": 0.057,
+      "fill": 0.955
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.052,
+      "fill": 0.76
+    },
+    "broken shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.082,
+      "fill": 0.735
+    },
+    "broken shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.027,
+      "fill": 0.735
+    },
+    "broken shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.102,
+      "fill": 0.73
+    }
+  }
+}

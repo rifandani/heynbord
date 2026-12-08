@@ -26,7 +26,7 @@ export const DUNGEON_ART_FILE: Readonly<Record<DungeonArt, string>> = {
   liftLocked: "/dungeons/lift-locked.webp",
   "stop-1": "/dungeons/stop-1.webp",
   "stop-2": "/dungeons/stop-2.webp",
-  "stop-3": "/dungeons/stop-3.webp",
+  "stop-3": "/dungeons/stop-3-v2.webp",
 };
 
 /** The size of each WebP file in pixels. */
@@ -129,8 +129,8 @@ export interface BossMark {
 
 /**
  * The Bosses of each stop, in Boss order, so Boss 1 is at the left (13.3). The
- * Old Bramble of the Broken Vault stands behind the other 2, so its mark is
- * the tallest and the most inward.
+ * Rootkeeper Torv of the Broken Vault stands behind the other 2, so his mark
+ * is the tallest.
  */
 const STOP_BOSSES = {
   1: [
@@ -142,9 +142,9 @@ const STOP_BOSSES = {
     { x: 57, top: 36, bottom: 78 },
   ],
   3: [
-    { x: 40, top: 32, bottom: 78 },
-    { x: 50, top: 12, bottom: 78 },
-    { x: 56, top: 36, bottom: 79 },
+    { x: 32.5, top: 37.5, bottom: 77.5 },
+    { x: 42.5, top: 30.5, bottom: 77.5 },
+    { x: 55, top: 38.5, bottom: 77.5 },
   ],
 } satisfies Readonly<Record<number, readonly BossMark[]>>;
 

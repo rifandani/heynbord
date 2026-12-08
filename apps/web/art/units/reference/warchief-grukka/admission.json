@@ -1,0 +1,62 @@
+{
+  "id": "warchief-grukka",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.941,
+      "offPalette": 0.031,
+      "fill": 0.99
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.948,
+      "offPalette": 0.036,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.957,
+      "offPalette": 0.033,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.94,
+      "offPalette": 0.031,
+      "fill": 0.99
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.795
+    },
+    "big double axe front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.097,
+      "fill": 0.69
+    },
+    "big double axe side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.089,
+      "fill": 0.685
+    },
+    "big double axe back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.07,
+      "fill": 0.69
+    },
+    "roast leg front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.046,
+      "fill": 0.2
+    },
+    "roast leg side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.052,
+      "fill": 0.2
+    },
+    "roast leg back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.044,
+      "fill": 0.2
+    }
+  }
+}

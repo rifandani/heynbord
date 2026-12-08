@@ -1,71 +1,23 @@
 import { useAtomValue } from "@effect/atom-react";
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { Dialog, Heading, Modal, ModalOverlay } from "react-aria-components";
 
 import { GameButton } from "@/core/components/game/game-button";
-import { useReducedMotion } from "@/features/battle/scene/reduced-motion";
+import { useBodyMark } from "@/core/hooks/use-body-mark";
 import { useGameText } from "@/features/battle/use-game-text";
 import type { StoryKind, StorySpeaker } from "@/features/campaign/story-scenes";
 import {
-  STORY_LOOP_START,
   STORY_MOMENTS as MOMENTS,
   storyLineKey,
   storyLines,
   storyMap,
-  storyMedia,
+  storyPoster,
 } from "@/features/campaign/story-scenes";
 import { useStoryAudio } from "@/features/campaign/use-story-audio";
 import { activeDeckClassAtom } from "@/features/deck/deck.atoms";
 import { HeroPortrait } from "@/features/hero/components/hero-portrait";
 
-/** The clip plays its action once, then loops its calm tail while the Player reads. */
-const holdLoop = async (element: HTMLVideoElement): Promise<void> => {
-  element.currentTime = STORY_LOOP_START;
-  try {
-    await element.play();
-  } catch {
-    // A blocked restart keeps the last frame, like the poster.
-    element.pause();
-  }
-};
-
-/** Each mounted clip owns its media request, also after a motion-setting change. */
-const StoryMotion = ({
-  media,
-  onHold,
-}: {
-  readonly media: string;
-  readonly onHold: () => void;
-}) => {
-  const video = useRef<HTMLVideoElement>(null);
-  useEffect(() => {
-    const element = video.current;
-    if (!element) {
-      return;
-    }
-    element.src = `${media}.mp4`;
-    return () => {
-      element.pause();
-      element.removeAttribute("src");
-      element.load();
-    };
-  }, [media]);
-  return (
-    <video
-      ref={video}
-      poster={`${media}.webp`}
-      autoPlay
-      muted
-      playsInline
-      preload="auto"
-      onEnded={(event) => holdLoop(event.currentTarget)}
-      onError={onHold}
-      className="absolute inset-0 size-full object-cover"
-    />
-  );
-};
-
-/** A poster remains behind the silent video; a failed load keeps the poster. */
+/** The still image of a Story Moment over its Region Map. The sound plays from the cues. */
 const StoryPainting = ({
   region,
   kind,
@@ -74,31 +26,21 @@ const StoryPainting = ({
   readonly region: number;
   readonly kind: StoryKind;
   readonly moment: number;
-}) => {
-  const still = useReducedMotion();
-  const [held, setHeld] = useState(false);
-  const media = storyMedia(region, kind, moment);
-  return (
-    <div
-      className="bg-night-plate absolute inset-0 overflow-hidden"
-      aria-hidden
-    >
-      <img
-        src={storyMap(region)}
-        alt=""
-        className="absolute inset-0 size-full object-cover"
-      />
-      <img
-        src={`${media}.webp`}
-        alt=""
-        className="absolute inset-0 size-full object-cover"
-      />
-      {still || held ? null : (
-        <StoryMotion media={media} onHold={() => setHeld(true)} />
-      )}
-    </div>
-  );
-};
+}) => (
+  <div className="bg-night-plate absolute inset-0 overflow-hidden" aria-hidden>
+    <img
+      src={storyMap(region)}
+      alt=""
+      className="absolute inset-0 size-full object-cover"
+    />
+    <img
+      src={storyPoster(region, kind, moment)}
+      data-testid="story-poster"
+      alt=""
+      className="absolute inset-0 size-full object-cover"
+    />
+  </div>
+);
 
 /** The name plate over a spoken line; narration has none. */
 const SpeakerPlate = ({ speaker }: { readonly speaker: StorySpeaker }) => {
@@ -135,7 +77,7 @@ const SpeakerPlate = ({ speaker }: { readonly speaker: StorySpeaker }) => {
  * Player-paced Story Moments. The scene fills the screen; the title, Skip,
  * text and controls float over it on dark scrims. Closing or Esc is Skip;
  * media never gates text. A moment can have several lines: Continue shows the
- * next line over the same looping clip. With `toBattle`, the last Continue is
+ * next line over the same still image. With `toBattle`, the last Continue is
  * Fight.
  */
 export const StoryPlayer = ({
@@ -151,6 +93,7 @@ export const StoryPlayer = ({
 }) => {
   const { tr } = useGameText();
   const [place, setPlace] = useState({ moment: 0, line: 0 });
+  useBodyMark("data-story");
   const { moment, line } = place;
   useStoryAudio(region, kind, moment);
   const lines = storyLines(region, kind, moment);

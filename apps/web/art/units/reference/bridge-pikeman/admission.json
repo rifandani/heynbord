@@ -1,0 +1,47 @@
+{
+  "id": "bridge-pikeman",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.956,
+      "offPalette": 0.046,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.945,
+      "offPalette": 0.064,
+      "fill": 0.975
+    },
+    "side": {
+      "backgroundEdge": 0.951,
+      "offPalette": 0.105,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.954,
+      "offPalette": 0.071,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.048,
+      "fill": 0.825
+    },
+    "long pike front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.072,
+      "fill": 0.78
+    },
+    "long pike side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.055,
+      "fill": 0.775
+    },
+    "long pike back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.084,
+      "fill": 0.78
+    }
+  }
+}

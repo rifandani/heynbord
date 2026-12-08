@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-11",
+  "status": "blocked",
+  "generator": "built-in image_gen",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-b97d9bd2b500.png",
+  "sourceSha256": "b97d9bd2b500f87149cc4daa08a944cc31bed4af647d16e16c9cc2ad4ac1a17b",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/crossbow-correction.prompt.txt",
+  "referenceFrames": "scrawl capture 1794404544708.scrawl",
+  "attempts": [
+    {
+      "requestId": "36c85f04-4bc7-4806-84d0-0022b365702d",
+      "result": "HTTP 400 moderation_blocked",
+      "category": "violence"
+    },
+    {
+      "requestId": "4286e04f-5959-4e78-9741-b264a2d698f7",
+      "result": "HTTP 400 moderation_blocked",
+      "category": "violence"
+    }
+  ],
+  "output": null,
+  "notes": "No corrected image was generated. The original sample remains rejected."
+}

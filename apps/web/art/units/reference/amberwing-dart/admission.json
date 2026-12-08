@@ -1,0 +1,47 @@
+{
+  "id": "amberwing-dart",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.974,
+      "offPalette": 0.041,
+      "fill": 0.97
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.978,
+      "offPalette": 0.025,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.988,
+      "offPalette": 0.03,
+      "fill": 0.935
+    },
+    "back": {
+      "backgroundEdge": 0.973,
+      "offPalette": 0.005,
+      "fill": 0.98
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.87
+    },
+    "thorn lance front": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.025,
+      "fill": 0.91
+    },
+    "thorn lance side": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.008,
+      "fill": 0.89
+    },
+    "thorn lance back": {
+      "backgroundEdge": 0.998,
+      "offPalette": 0.012,
+      "fill": 0.92
+    }
+  }
+}

@@ -300,24 +300,23 @@ export interface UnitState {
 }
 
 /**
- * A Field Effect on the Board (GDD 4.8). The area is `lanes` Lanes from
- * `lane` down, and `columns` Squares from `position` toward the enemy Hero of
- * `owner`. In each End Phase of `owner`, it deals `amount` damage to each
- * enemy Unit in the area, then `turns` goes down by 1. It ends at 0.
+ * A Field Effect on one Square of the Board (GDD 4.8, ADR-0061). A Field
+ * Effect card puts one on each Square of its area. In each End Phase of
+ * `owner`, it deals `amount` damage to the enemy Unit on its Square, then
+ * `turns` goes down by 1. It ends at 0. When the same Hero plays the same
+ * card on a Square that has its Field Effect, the turns stack.
  */
 export interface FieldEffect {
   readonly id: number;
   readonly owner: Side;
   /** The index of the Hero of `owner` that played the card. */
   readonly hero: number;
-  /** The Skill Card that made it. */
-  readonly card: CardInstance;
+  /** The Skill Card that made it. A stack with a higher amount changes it. */
+  card: CardInstance;
   readonly lane: number;
   readonly position: number;
-  readonly lanes: number;
-  readonly columns: number;
-  /** The damage of each hit, at the Rank of the card. */
-  readonly amount: number;
+  /** The damage of each hit, at the Rank of the card. A stack keeps the higher amount. */
+  amount: number;
   readonly damageType: DamageType;
   /** The End Phases of the owner that are left. */
   turns: number;
@@ -634,8 +633,16 @@ export type BattleEvent = Data.TaggedEnum<{
    * the Battle seed picked. The other Debuffs stay.
    */
   DebuffRemoved: { readonly unitId: number };
-  /** A Skill Card put a Field Effect on the Board (GDD 4.8). */
-  FieldEffectPlaced: { readonly field: Readonly<FieldEffect> };
+  /**
+   * A Skill Card put a Field Effect on each Square of its area (GDD 4.8,
+   * ADR-0061). `fields` has the Field Effect of each Square after the play,
+   * in the order of the area: a new one, or one with stacked turns. `turns`
+   * is the number of hits that the play added to each Square.
+   */
+  FieldEffectPlaced: {
+    readonly fields: readonly Readonly<FieldEffect>[];
+    readonly turns: number;
+  };
   /**
    * The Field Effect hits in the End Phase of its owner. The `DamageDealt`
    * events of its hits come next. `turns` is the number of hits that are left

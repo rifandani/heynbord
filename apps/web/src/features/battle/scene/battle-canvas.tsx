@@ -15,13 +15,13 @@ import { Environment } from "@/features/battle/scene/environment";
 import { FieldEffects } from "@/features/battle/scene/field-effects";
 import { Heroes } from "@/features/battle/scene/heroes";
 import { KeywordPlateLayer } from "@/features/battle/scene/keyword-plate-layer";
-import { ParticleLayer } from "@/features/battle/scene/particle-layer";
 import { PlaybackDriver } from "@/features/battle/scene/playback-driver";
 import { SceneReady } from "@/features/battle/scene/scene-ready";
 import { TargetMarkers } from "@/features/battle/scene/target-markers";
 import { TutorialMarks } from "@/features/battle/scene/tutorial-marks";
 import { UnitInspector } from "@/features/battle/scene/unit-inspector";
 import { FallenMarks, Units } from "@/features/battle/scene/units";
+import { VfxLayer } from "@/features/battle/scene/vfx/vfx-layer";
 import { VictoryLayer } from "@/features/battle/scene/victory-layer";
 import { useGameText } from "@/features/battle/use-game-text";
 
@@ -87,7 +87,7 @@ const BattleCanvas = ({
         <CastMarks />
         <EffectsLayer />
         <KeywordPlateLayer />
-        <ParticleLayer />
+        <VfxLayer />
         <VictoryLayer />
         <DefeatLayer />
         <TutorialMarks />

@@ -1,0 +1,15 @@
+{
+  "status": "generated",
+  "approval": "rejected",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-f3ee08fa8c83.png",
+  "sha256": "f3ee08fa8c83b05ca080912f7840c678332fd90f3989c80cfe8b075bccd7b999",
+  "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-f3ee08fa8c83.webp",
+  "exportSha256": "3faabfface7b76757a62ef1d723d49539a28083d137cdcf82bdfe9abc196a65d",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-f3ee08fa8c83.prompt.txt",
+  "promptSha256": "f12121d3a1ab69ff465bfa6babe2f6590e1d0a62fc7f45e2720520193069ffb8",
+  "illustrationSha256": null,
+  "reviewNotes": "Rejected by the maintainer: missing near string segment between the near bow tip and the rear latch. See scrawl capture 1794404544708.scrawl, frames 3 and 4."
+}

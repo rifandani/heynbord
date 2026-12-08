@@ -1,0 +1,62 @@
+{
+  "id": "ser-aldric-stonewall",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.968,
+      "offPalette": 0.145,
+      "fill": 0.94
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.969,
+      "offPalette": 0.171,
+      "fill": 0.92
+    },
+    "side": {
+      "backgroundEdge": 0.972,
+      "offPalette": 0.173,
+      "fill": 0.93
+    },
+    "back": {
+      "backgroundEdge": 0.962,
+      "offPalette": 0.169,
+      "fill": 0.94
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.153,
+      "fill": 0.705
+    },
+    "tower shield front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.025,
+      "fill": 0.76
+    },
+    "tower shield side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.76
+    },
+    "tower shield back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.078,
+      "fill": 0.76
+    },
+    "short steel sword front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.589,
+      "fill": 0.375
+    },
+    "short steel sword side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.444,
+      "fill": 0.36
+    },
+    "short steel sword back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.589,
+      "fill": 0.37
+    }
+  }
+}

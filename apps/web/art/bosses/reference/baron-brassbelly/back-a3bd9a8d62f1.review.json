@@ -1,0 +1,18 @@
+{
+  "status": "needs-revision",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/back-a3bd9a8d62f1.png",
+  "sha256": "a3bd9a8d62f1c486af1e822bb0491e46008ead1ea904d3fc2f2e971dbedf6603",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/back-a3bd9a8d62f1.webp",
+  "exportSha256": "20e8fb0757845aa08bbe45b8c821b8d99dd8af54a31fd4b5c4603610b7c74fc4",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/back-a3bd9a8d62f1.prompt.txt",
+  "promptSha256": "01521ded03d1294e4325ba6dea8630a3a7ae54fc422fe91fb0203c2c4b5d23be",
+  "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+  "visualReview": {
+    "status": "needs-revision",
+    "notes": "Combined views instead of the requested single view."
+  }
+}

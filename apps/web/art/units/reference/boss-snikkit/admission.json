@@ -1,0 +1,72 @@
+{
+  "id": "boss-snikkit",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.934,
+      "offPalette": 0.08,
+      "fill": 0.975
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.924,
+      "offPalette": 0.074,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.953,
+      "offPalette": 0.075,
+      "fill": 0.97
+    },
+    "back": {
+      "backgroundEdge": 0.939,
+      "offPalette": 0.071,
+      "fill": 0.965
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.073,
+      "fill": 0.755
+    },
+    "scepter front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.06,
+      "fill": 0.8
+    },
+    "scepter side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.054,
+      "fill": 0.8
+    },
+    "scepter back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.05,
+      "fill": 0.8
+    },
+    "mount front": {
+      "backgroundEdge": 0.943,
+      "offPalette": 0.051,
+      "fill": 0.98
+    },
+    "mount three-quarter": {
+      "backgroundEdge": 0.908,
+      "offPalette": 0.049,
+      "fill": 0.98
+    },
+    "mount side": {
+      "backgroundEdge": 0.9,
+      "offPalette": 0.09,
+      "fill": 0.965
+    },
+    "mount back": {
+      "backgroundEdge": 0.943,
+      "offPalette": 0.069,
+      "fill": 0.985
+    },
+    "mount details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.066,
+      "fill": 0.81
+    }
+  }
+}

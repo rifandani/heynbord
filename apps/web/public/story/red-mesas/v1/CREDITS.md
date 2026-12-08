@@ -38,7 +38,3 @@ The source list with file URLs is `apps/web/art/campaign/raw/red-mesas/story/sou
 - Cards: the existing card art `tusk-brute`, `pyreaxe-ravager`, `mesa-pit-fighter` and `warchief-grukka` in `apps/web/public/creature/orc/`, and `junk-barricade` in `apps/web/public/creature/goblin/`.
 - The cut-away rock, tunnels, carts, goblins, coins, stones, lens, paint works, bucket crown, banners, glowcaps, crate, letter, wax seal and the cut Accord Seal are drawn in code.
 - The title font is [Cinzel](https://github.com/NDISCOVER/Cinzel) (the game's display face), SIL Open Font License 1.1, as a static weight-900 instance. The review text uses the repository's Lato.
-
-## Software
-
-The runtime and renderer are [fframes 1.3.0](https://github.com/dmtrKovalenko/fframes), under its [MIT license](https://github.com/dmtrKovalenko/fframes/blob/main/LICENSE.txt). The export uses H.264 through the GPL-enabled FFmpeg build selected by the fframes dependency. This project does not redistribute the renderer binary.

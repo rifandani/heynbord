@@ -1,0 +1,37 @@
+{
+  "id": "crag-lizard",
+  "passed": false,
+  "problems": [
+    {
+      "code": "approval",
+      "detail": "The approval is pending, by \"\", on \"\". A person must approve."
+    }
+  ],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.947,
+      "offPalette": 0.011,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.965,
+      "offPalette": 0.009,
+      "fill": 0.97
+    },
+    "side": {
+      "backgroundEdge": 0.98,
+      "offPalette": 0.013,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.959,
+      "offPalette": 0.009,
+      "fill": 0.97
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.017,
+      "fill": 0.71
+    }
+  }
+}

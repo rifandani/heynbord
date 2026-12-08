@@ -45,6 +45,42 @@
         "value": "11px",
         "createdAt": "2026-10-05T17:10:52.935Z",
         "reason": "Town Bar shortcut name is 11px, the label size in DESIGN.md"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "files": [
+          "apps/web/src/core/styles/globals.css"
+        ],
+        "createdAt": "2026-11-11T15:56:57.965Z",
+        "reason": "DESIGN.md typography.body sets Inter as the body face. Pre-existing import."
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist mono",
+        "files": [
+          "apps/web/src/core/styles/globals.css"
+        ],
+        "createdAt": "2026-11-11T15:56:58.022Z",
+        "reason": "Pre-existing code face import in globals.css. Not part of the human-blue change."
+      },
+      {
+        "rule": "design-system-font",
+        "value": "geist mono",
+        "files": [
+          "apps/web/src/core/styles/globals.css"
+        ],
+        "createdAt": "2026-11-11T15:56:58.068Z",
+        "reason": "Pre-existing code face import in globals.css. Not part of the human-blue change."
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "13px",
+        "files": [
+          "apps/web/src/core/styles/globals.css"
+        ],
+        "createdAt": "2026-11-11T15:56:58.126Z",
+        "reason": "Pre-existing health number size in globals.css. Not part of the human-blue change."
       }
     ]
   }

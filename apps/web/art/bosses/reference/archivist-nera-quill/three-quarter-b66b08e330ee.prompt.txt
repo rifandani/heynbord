@@ -1,0 +1,20 @@
+Paint ONE full-body fantasy character in ONE view. Exactly one figure in the image. No lineup, no extra heads, no other angles, no inset panels, no detail sheet and no contact sheet.
+
+The attached approved main illustration of Archivist Nera Quill is the identity and style reference. Keep the same face, costume, props, palette and proportions. Only the camera and neutral pose can change.
+
+Character: Archivist Nera Quill. Dungeon Boss. Race: Undead. Class: Mage.
+Subject: A slim Undead woman with a pale friendly bone face, small round spectacles and an exact, patient expression.
+Costume: Ink-blue archivist robes with parchment-colored trim, a practical leather belt and soft shoes. No crown.
+Props: A large floating closed ledger with blank covers, a quill-tipped staff and a little sealed ink bottle on her belt.
+Palette: Ink blue, parchment ochre, bone white, warm brown and small brass details.
+Identity note: A new character with no royal symbols, violet gown or green staff light. She guards the vault records. Keep all pages and covers free of letters or symbols.
+
+Three-quarter view matching the main illustration. The chest and lead foot point to the right of the image.
+
+Keep every prop complete and identical to the attached painting. Keep the correct string lines on a bow or crossbow. Show only the parts visible from this camera; do not add duplicate parts.
+
+A flat, plain pale-grey background. No scene, floor line, gradient, cast shadow or scene companions. Show only what this character wears, carries or is made from. Do not add a prop.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

@@ -1,0 +1,62 @@
+{
+  "id": "grease-trapper",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.909,
+      "offPalette": 0.072,
+      "fill": 0.98
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.916,
+      "offPalette": 0.054,
+      "fill": 0.98
+    },
+    "side": {
+      "backgroundEdge": 0.937,
+      "offPalette": 0.038,
+      "fill": 0.975
+    },
+    "back": {
+      "backgroundEdge": 0.916,
+      "offPalette": 0.044,
+      "fill": 0.975
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.06,
+      "fill": 0.79
+    },
+    "mop front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.055,
+      "fill": 0.8
+    },
+    "mop side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.031,
+      "fill": 0.8
+    },
+    "mop back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.048,
+      "fill": 0.8
+    },
+    "bucket of black grease front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.024,
+      "fill": 0.715
+    },
+    "bucket of black grease side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.68
+    },
+    "bucket of black grease back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.035,
+      "fill": 0.715
+    }
+  }
+}

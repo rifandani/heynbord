@@ -1,0 +1,47 @@
+{
+  "id": "bomb-lobber",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 0.979,
+      "offPalette": 0.054,
+      "fill": 0.92
+    },
+    "three-quarter": {
+      "backgroundEdge": 0.98,
+      "offPalette": 0.05,
+      "fill": 0.915
+    },
+    "side": {
+      "backgroundEdge": 0.986,
+      "offPalette": 0.054,
+      "fill": 0.915
+    },
+    "back": {
+      "backgroundEdge": 0.982,
+      "offPalette": 0.044,
+      "fill": 0.91
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.075,
+      "fill": 0.76
+    },
+    "racket front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.007,
+      "fill": 0.79
+    },
+    "racket side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.037,
+      "fill": 0.795
+    },
+    "racket back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.03,
+      "fill": 0.79
+    }
+  }
+}

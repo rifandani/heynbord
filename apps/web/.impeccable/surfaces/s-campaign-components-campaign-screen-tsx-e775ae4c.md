@@ -12,6 +12,7 @@ Scope: the Campaign state of `/play` (GDD 11.5, 12 — Region Concepts, web ADR-
 - Audience: the returning fan and the strategy card player, desktop first, phone in landscape.
 - Task: find the Open Stage at a glance, read Done / Open / Locked and best Stars, open the Stage Panel, choose a Deck, Fight.
 - Content: Region 1 Hearthvale painting (`/battle/hearthvale-region.webp`), 10 Stages from `STAGES`, the Starter Decks, first-win cards.
+- Boss Stage panels show the full Boss painting beside the name, Class, HP and recommended level. Use the selected art in the Boss manifest and keep Fight visible on desktop and landscape phones. See `docs/game/25-boss-illustrations.md`.
 - Constraints: the painting is not 1.1 of doc 12. The user chose measured, per-Region positions. Progress is in memory (user choice), with a QA state that opens all Stages. Stage names are not on this screen (GDD 11.5).
 - Unresolved: Star chest rewards (no reward code); Regions 2 and 3 (no painting, no Stages).
 

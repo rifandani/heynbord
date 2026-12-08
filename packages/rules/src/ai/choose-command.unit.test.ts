@@ -348,8 +348,9 @@ describe("chooseCommand: Hold Rules (GDD 9)", () => {
   });
 
   it("keeps Fireball until it kills a Unit or hits 2 Units", () => {
-    expect(skillChoice("mage.fireball", [[5, 5]])).toEqual(Command.EndTurn());
-    expect(skillChoice("mage.fireball", [[5, 4]])).toEqual(playAt(5));
+    // Fireball deals 3 damage at Common.
+    expect(skillChoice("mage.fireball", [[5, 4]])).toEqual(Command.EndTurn());
+    expect(skillChoice("mage.fireball", [[5, 3]])).toEqual(playAt(5));
     expect(
       skillChoice("mage.fireball", [
         [5, 4],
@@ -568,11 +569,11 @@ describe("chooseCommand with Unique (GDD 5.4)", () => {
   it("does not play a Unique card while a friendly Unit from it is on the Board", () => {
     const state = emptyBattle();
     placeUnit(state, {
-      cardId: "human.marshalElianVoss",
+      cardId: "human.serAldricStonewall",
       owner: "player",
       position: 4,
     });
-    giveHand(state, "player", [["human.marshalElianVoss", 0]]);
+    giveHand(state, "player", [["human.serAldricStonewall", 0]]);
     expect(chooseCommand(state)).toEqual(Command.EndTurn());
   });
 });
@@ -1378,7 +1379,7 @@ const hobbleChoice = (
 describe("chooseCommand: Goblin Keywords (GDD 9, issue #84)", () => {
   it("gives Sabotage more value when the enemy Hand has a card that is Ready now or in the next Turn", () => {
     const cards = [
-      ["elf.brambleDuelist", 0, "uncommon"],
+      ["elf.brambleDuelist", 0, "rare"],
       ["goblin.tunnelSaboteur", 0],
     ] as const;
     // No enemy card: Sabotage does nothing, and the Bramble Duelist has more value.

@@ -1,0 +1,23 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-dc50b16bb513.png",
+  "sha256": "dc50b16bb513de2147d0ecda51a726d9b5022ca3c6537170f6bcd87c3b76d98e",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-dc50b16bb513.webp",
+  "exportSha256": "d5f3a5935a7b3fe442d03b201447a3a0e3c0b001de2a019f4afefd8b5321ba3d",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-dc50b16bb513.prompt.txt",
+  "promptSha256": "29e7e94bd0c4e531420c7a58f77f515478aeb82556dc7a9838281f233381ee4a",
+  "illustrationSha256": null,
+  "inputSource": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4bf379dcd322.png",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "needs-revision",
+    "humanApproval": "pending",
+    "limbs": "Both complete curved limbs remain.",
+    "strings": "The two main cord lines now meet at one rear fitting. A thin stray line remains in the small opening beneath the upper curved limb. A focused removal is running."
+  }
+}

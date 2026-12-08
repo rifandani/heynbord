@@ -1,0 +1,32 @@
+{
+  "id": "town-barricade",
+  "passed": true,
+  "problems": [],
+  "measures": {
+    "front": {
+      "backgroundEdge": 1,
+      "offPalette": 0.083,
+      "fill": 0.81
+    },
+    "three-quarter": {
+      "backgroundEdge": 1,
+      "offPalette": 0.118,
+      "fill": 0.805
+    },
+    "side": {
+      "backgroundEdge": 1,
+      "offPalette": 0.053,
+      "fill": 0.76
+    },
+    "back": {
+      "backgroundEdge": 1,
+      "offPalette": 0.045,
+      "fill": 0.77
+    },
+    "details": {
+      "backgroundEdge": 1,
+      "offPalette": 0.104,
+      "fill": 0.79
+    }
+  }
+}
