@@ -25,7 +25,7 @@ import {
   pendingBossStory,
   pendingStory,
   seenStory,
-  storyMedia,
+  storyPoster,
 } from "@/features/campaign/story-scenes";
 import { profileAtom } from "@/features/profile/profile.atoms";
 
@@ -182,7 +182,11 @@ export const RegionStory = ({
                         >
                           <span className="border-frame-wood bg-night-plate shadow-piece relative block w-28 shrink-0 overflow-hidden rounded-lg border-2 [@media(max-height:500px)]:w-20">
                             <img
-                              src={`${storyMedia(region, scene, MENU_STILL[scene])}.webp`}
+                              src={storyPoster(
+                                region,
+                                scene,
+                                MENU_STILL[scene]
+                              )}
                               alt=""
                               draggable={false}
                               className="aspect-video w-full object-cover transition-[filter] duration-150 group-data-[hovered]:brightness-105"

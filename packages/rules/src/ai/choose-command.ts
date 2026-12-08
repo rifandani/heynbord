@@ -1335,6 +1335,52 @@ const scoreLaterHits = (
   );
 
 /**
+ * True when the Unit of `hit` stands on a Square that already has a Field
+ * Effect of `card` from the Hero `hero` of `side`. A new play there only
+ * stacks turns (ADR-0061): it gives no extra hit in this End Phase.
+ */
+const onStack = (
+  state: BattleState,
+  side: Side,
+  hero: number,
+  card: HandCard,
+  hit: SkillHit
+): boolean =>
+  state.fieldEffects.some(
+    (field) =>
+      field.owner === side &&
+      field.hero === hero &&
+      field.card.cardId === card.cardId &&
+      field.lane === hit.unit.lane &&
+      field.position === hit.unit.position
+  );
+
+/**
+ * The score of a Field Effect: the first hit and the later hits on the Units
+ * that survive, at their place now. On a Square with a stack (ADR-0061), all
+ * hits of the play come later.
+ */
+const scoreFieldEffect = (
+  state: BattleState,
+  side: Side,
+  hero: number,
+  card: HandCard,
+  hits: readonly SkillHit[],
+  effect: Extract<MageEffect, { readonly type: "fieldEffect" }>
+): number => {
+  const stacked: SkillHit[] = [];
+  const fresh: SkillHit[] = [];
+  for (const hit of hits) {
+    (onStack(state, side, hero, card, hit) ? stacked : fresh).push(hit);
+  }
+  return (
+    scoreDamage(fresh, effect.damageType) +
+    scoreLaterHits(fresh, effect.damageType, effect.turns - 1) +
+    scoreLaterHits(stacked, effect.damageType, effect.turns)
+  );
+};
+
+/**
  * The score of a Mage card with its own target (GDD 9): the damage score of
  * its hits. *Thunderstorm* weighs each enemy Unit by the chance that the
  * random choice hits it. A Field Effect adds its later hits on the Units that
@@ -1343,6 +1389,7 @@ const scoreLaterHits = (
 const scoreMageSkill = (
   state: BattleState,
   side: Side,
+  hero: number,
   card: HandCard,
   effect: MageEffect,
   target: Target
@@ -1359,7 +1406,7 @@ const scoreMageSkill = (
         : (damage * effect.units) / hits.length;
     }
     case "fieldEffect": {
-      return damage + scoreLaterHits(hits, effect.damageType, effect.turns - 1);
+      return scoreFieldEffect(state, side, hero, card, hits, effect);
     }
     default: {
       return absurd(effect);
@@ -1663,7 +1710,7 @@ const scoreSkill = (
     return scoreDamageSkill(state, side, card, effect, target);
   }
   if (isMageEffect(effect)) {
-    return scoreMageSkill(state, side, card, effect, target);
+    return scoreMageSkill(state, side, hero, card, effect, target);
   }
   switch (effect.type) {
     case "damageHero": {

@@ -1,8 +1,562 @@
 {
-  "measuredAt": "2026-10-31T07:48:58.759Z",
-  "commit": "0fb375fc998780afdba2b042a89611876c8736af",
-  "dirty": false,
-  "workingTree": [],
+  "measuredAt": "2026-11-16T08:19:36.228Z",
+  "commit": "37ba1e9533a0ca82e37f6d03b204762b69827dcb",
+  "dirty": true,
+  "workingTree": [
+    "A  .agents/skills/upkeep-storage-space/SKILL.md",
+    "A  .agents/skills/upkeep-storage-space/agents/openai.yaml",
+    "D  .cargo/config.toml",
+    "A  .claude/skills/upkeep-storage-space",
+    " M .gitignore",
+    "M  .impeccable/config.json",
+    "M  .impeccable/design.json",
+    "D  .impeccable/review/desktop-1-empty.png",
+    "D  .impeccable/review/desktop-2-chooser.png",
+    "D  .impeccable/review/desktop-3-ready.png",
+    "D  .impeccable/review/desktop-4-reveal.png",
+    "D  .impeccable/review/desktop-5-result.png",
+    "D  .impeccable/review/desktop-slots-zoom.png",
+    "D  .impeccable/review/hero-gear-desktop.png",
+    "D  .impeccable/review/hero-gear-phone-bottom.png",
+    "D  .impeccable/review/hero-gear-phone.png",
+    "D  .impeccable/review/laptop-1-empty.png",
+    "D  .impeccable/review/laptop-2-chooser.png",
+    "D  .impeccable/review/laptop-3-ready.png",
+    "D  .impeccable/review/laptop-4-reveal.png",
+    "D  .impeccable/review/laptop-5-result.png",
+    "D  .impeccable/review/laptop-slots-zoom.png",
+    "D  .impeccable/review/mobile-1-empty.png",
+    "D  .impeccable/review/mobile-2-chooser.png",
+    "D  .impeccable/review/mobile-3-ready.png",
+    "D  .impeccable/review/mobile-4-reveal.png",
+    "D  .impeccable/review/mobile-5-result.png",
+    "D  .impeccable/review/turn-check.json",
+    "D  .impeccable/review/turn-counter-check.json",
+    "D  .impeccable/review/turn-counter-desktop-enemy-detail.png",
+    "D  .impeccable/review/turn-counter-desktop-enemy.png",
+    "D  .impeccable/review/turn-counter-desktop-player-detail.png",
+    "D  .impeccable/review/turn-counter-desktop-player.png",
+    "D  .impeccable/review/turn-counter-mobile-enemy-detail.png",
+    "D  .impeccable/review/turn-counter-mobile-enemy.png",
+    "D  .impeccable/review/turn-counter-mobile-id-enemy-detail.png",
+    "D  .impeccable/review/turn-counter-mobile-id-enemy.png",
+    "D  .impeccable/review/turn-counter-mobile-id-player-detail.png",
+    "D  .impeccable/review/turn-counter-mobile-id-player.png",
+    "D  .impeccable/review/turn-counter-mobile-player-detail.png",
+    "D  .impeccable/review/turn-counter-mobile-player.png",
+    "D  .impeccable/review/turn-desktop-enemy-detail.png",
+    "D  .impeccable/review/turn-desktop-enemy.png",
+    "D  .impeccable/review/turn-desktop-player-detail.png",
+    "D  .impeccable/review/turn-desktop-player.png",
+    "D  .impeccable/review/turn-mobile-enemy-detail.png",
+    "D  .impeccable/review/turn-mobile-enemy.png",
+    "D  .impeccable/review/turn-mobile-player-detail.png",
+    "D  .impeccable/review/turn-mobile-player.png",
+    " M DESIGN.md",
+    "D  apps/web/.impeccable/review/achievements/desktop-cosmetic.png",
+    "D  apps/web/.impeccable/review/achievements/desktop-flight.png",
+    "D  apps/web/.impeccable/review/achievements/desktop-new.png",
+    "D  apps/web/.impeccable/review/achievements/desktop.png",
+    "D  apps/web/.impeccable/review/achievements/laptop-1280.png",
+    "D  apps/web/.impeccable/review/achievements/mobile-feats.png",
+    "D  apps/web/.impeccable/review/achievements/mobile.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop-claim-flight.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop-claimed.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop-open-mid-2.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop-open-mid.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop-switch-mid-2.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop-switch-mid.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop-switch.png",
+    "D  apps/web/.impeccable/review/achievements/royal/desktop.png",
+    "D  apps/web/.impeccable/review/achievements/royal/laptop-1280.png",
+    "D  apps/web/.impeccable/review/achievements/royal/phone-landscape.png",
+    "D  apps/web/.impeccable/review/achievements/royal/short-1280x500.png",
+    "D  apps/web/.impeccable/review/achievements/town-16x9.png",
+    "D  apps/web/.impeccable/review/achievements/town-21x9.png",
+    "D  apps/web/.impeccable/review/achievements/town-4x3.png",
+    "D  apps/web/.impeccable/review/achievements/town-hint-handbook.png",
+    "D  apps/web/.impeccable/review/achievements/town-hint.png",
+    "D  apps/web/.impeccable/review/achievements/town-phone.png",
+    "D  apps/web/.impeccable/review/desktop-21x9.png",
+    "D  apps/web/.impeccable/review/desktop-4x3.png",
+    "D  apps/web/.impeccable/review/desktop-back.png",
+    "D  apps/web/.impeccable/review/desktop-battle.png",
+    "D  apps/web/.impeccable/review/desktop-boss-panel.png",
+    "D  apps/web/.impeccable/review/desktop-boss.png",
+    "D  apps/web/.impeccable/review/desktop-climbed.png",
+    "D  apps/web/.impeccable/review/desktop-loss-result.png",
+    "D  apps/web/.impeccable/review/desktop-new-player.png",
+    "D  apps/web/.impeccable/review/desktop-panel.png",
+    "D  apps/web/.impeccable/review/desktop-result-again.png",
+    "D  apps/web/.impeccable/review/desktop-result.png",
+    "D  apps/web/.impeccable/review/desktop-stage-panel.png",
+    "D  apps/web/.impeccable/review/desktop-stowed.png",
+    "D  apps/web/.impeccable/review/desktop-ten.png",
+    "D  apps/web/.impeccable/review/desktop-town-locked.png",
+    "D  apps/web/.impeccable/review/desktop-victory.png",
+    "D  apps/web/.impeccable/review/desktop-won-panel.png",
+    "D  apps/web/.impeccable/review/desktop-workshop.png",
+    "D  apps/web/.impeccable/review/desktop-zero.png",
+    "D  apps/web/.impeccable/review/desktop.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-board.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-hover.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-locked.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-panel.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-stop-3.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-two-board.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-two-panel.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-wide.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop-won.png",
+    "D  apps/web/.impeccable/review/dungeons/desktop.png",
+    "D  apps/web/.impeccable/review/dungeons/laptop-board.png",
+    "D  apps/web/.impeccable/review/dungeons/laptop-panel.png",
+    "D  apps/web/.impeccable/review/dungeons/mobile.png",
+    "D  apps/web/.impeccable/review/dungeons/motion-early.png",
+    "D  apps/web/.impeccable/review/dungeons/motion-mid.png",
+    "D  apps/web/.impeccable/review/dungeons/phone-board.png",
+    "D  apps/web/.impeccable/review/dungeons/phone-panel.png",
+    "D  apps/web/.impeccable/review/dungeons/user-1280.png",
+    "D  apps/web/.impeccable/review/hero/desktop.png",
+    "D  apps/web/.impeccable/review/hero/detector.json",
+    "D  apps/web/.impeccable/review/hero/handbook-gear.png",
+    "D  apps/web/.impeccable/review/hero/hero-1280.png",
+    "D  apps/web/.impeccable/review/hero/hero-focus-change-deck.png",
+    "D  apps/web/.impeccable/review/hero/hero-focus-keyboard.png",
+    "D  apps/web/.impeccable/review/hero/hero-new-desktop.png",
+    "D  apps/web/.impeccable/review/hero/hero-new-mobile.png",
+    "D  apps/web/.impeccable/review/hero/mobile.png",
+    "D  apps/web/.impeccable/review/hero/town-level4-desktop.png",
+    "D  apps/web/.impeccable/review/hero/town-level5-4x3.png",
+    "D  apps/web/.impeccable/review/mobile-battle.png",
+    "D  apps/web/.impeccable/review/mobile-boss-panel.png",
+    "D  apps/web/.impeccable/review/mobile-boss.png",
+    "D  apps/web/.impeccable/review/mobile-climbed.png",
+    "D  apps/web/.impeccable/review/mobile-loss-result.png",
+    "D  apps/web/.impeccable/review/mobile-panel-nohint.png",
+    "D  apps/web/.impeccable/review/mobile-panel.png",
+    "D  apps/web/.impeccable/review/mobile-result.png",
+    "D  apps/web/.impeccable/review/mobile-stage-panel.png",
+    "D  apps/web/.impeccable/review/mobile-stowed.png",
+    "D  apps/web/.impeccable/review/mobile-town-locked.png",
+    "D  apps/web/.impeccable/review/mobile-won-panel.png",
+    "D  apps/web/.impeccable/review/mobile.png",
+    "D  apps/web/.impeccable/review/workshop/desktop-combine.png",
+    "D  apps/web/.impeccable/review/workshop/desktop-craft-drops.png",
+    "D  apps/web/.impeccable/review/workshop/desktop-craft-forming.png",
+    "D  apps/web/.impeccable/review/workshop/desktop-craft-ready.png",
+    "D  apps/web/.impeccable/review/workshop/desktop-craft.png",
+    "D  apps/web/.impeccable/review/workshop/desktop-extract.png",
+    "D  apps/web/.impeccable/review/workshop/laptop-combine.png",
+    "D  apps/web/.impeccable/review/workshop/laptop-craft.png",
+    "D  apps/web/.impeccable/review/workshop/laptop-extract.png",
+    "D  apps/web/.impeccable/review/workshop/phone-combine.png",
+    "D  apps/web/.impeccable/review/workshop/phone-craft.png",
+    "D  apps/web/.impeccable/review/workshop/phone-extract.png",
+    "D  apps/web/.impeccable/review/workshop/phone-id-combine.png",
+    "D  apps/web/.impeccable/review/workshop/phone-id-craft.png",
+    "D  apps/web/.impeccable/review/workshop/phone-id-extract.png",
+    "M  apps/web/.impeccable/surfaces/s-campaign-components-campaign-screen-tsx-e775ae4c.md",
+    "M  apps/web/.impeccable/surfaces/s-dungeons-components-dungeons-screen-tsx-b66bbce1.md",
+    " M apps/web/GLOSSARY.md",
+    " M apps/web/README.md",
+    " M apps/web/e2e/dungeon.spec.ts",
+    " M apps/web/e2e/packs.spec.ts",
+    " M apps/web/e2e/play.spec.ts",
+    " M apps/web/e2e/story-scenes.spec.ts",
+    " M apps/web/package.json",
+    " M apps/web/public/battle/dungeon-cave.webp",
+    " M apps/web/public/battle/glowcap-hollows-region.webp",
+    " M apps/web/public/battle/glowcap-hollows.webp",
+    " M apps/web/public/battle/hearthvale-region.webp",
+    " M apps/web/public/battle/hearthvale.webp",
+    " M apps/web/public/battle/heynspire.webp",
+    " M apps/web/public/battle/hollow-marches-region.webp",
+    " M apps/web/public/battle/hollow-marches.webp",
+    " M apps/web/public/battle/red-mesas-region.webp",
+    " M apps/web/public/battle/red-mesas.webp",
+    " M apps/web/public/battle/thornwood-region.webp",
+    " M apps/web/public/battle/thornwood.webp",
+    " M apps/web/public/card-thumbs/creature/human/banner-chaplain.webp",
+    " M apps/web/public/card-thumbs/creature/human/bridge-pikeman.webp",
+    " M apps/web/public/card-thumbs/creature/human/crossbow-guard.webp",
+    " M apps/web/public/card-thumbs/creature/human/dawn-cleric.webp",
+    " M apps/web/public/card-thumbs/creature/human/dawn-reliquary.webp",
+    " M apps/web/public/card-thumbs/creature/human/gate-warden.webp",
+    " M apps/web/public/card-thumbs/creature/human/halberdier.webp",
+    " M apps/web/public/card-thumbs/creature/human/iron-bulwark.webp",
+    " M apps/web/public/card-thumbs/creature/human/kings-courier.webp",
+    " M apps/web/public/card-thumbs/creature/human/marshal-elian-voss.webp",
+    " M apps/web/public/card-thumbs/creature/human/militia-recruit.webp",
+    " M apps/web/public/card-thumbs/creature/human/pavise-arbalist.webp",
+    " M apps/web/public/card-thumbs/creature/human/river-knight.webp",
+    " M apps/web/public/card-thumbs/creature/human/ser-aldric-stonewall.webp",
+    " M apps/web/public/card-thumbs/creature/human/shieldbearer.webp",
+    " M apps/web/public/card-thumbs/creature/human/town-barricade.webp",
+    " M apps/web/public/creature/human/banner-chaplain.webp",
+    " M apps/web/public/creature/human/bridge-pikeman.webp",
+    " M apps/web/public/creature/human/crossbow-guard.webp",
+    " M apps/web/public/creature/human/dawn-cleric.webp",
+    " M apps/web/public/creature/human/dawn-reliquary.webp",
+    " M apps/web/public/creature/human/gate-warden.webp",
+    " M apps/web/public/creature/human/halberdier.webp",
+    " M apps/web/public/creature/human/iron-bulwark.webp",
+    " M apps/web/public/creature/human/kings-courier.webp",
+    " M apps/web/public/creature/human/marshal-elian-voss.webp",
+    " M apps/web/public/creature/human/militia-recruit.webp",
+    " M apps/web/public/creature/human/pavise-arbalist.webp",
+    " M apps/web/public/creature/human/river-knight.webp",
+    " M apps/web/public/creature/human/ser-aldric-stonewall.webp",
+    " M apps/web/public/creature/human/shieldbearer.webp",
+    " M apps/web/public/creature/human/town-barricade.webp",
+    " M apps/web/public/dungeons/lift-locked.webp",
+    " M apps/web/public/dungeons/lift.webp",
+    " M apps/web/public/dungeons/shaft-rock.webp",
+    " M apps/web/public/dungeons/stop-1.webp",
+    " M apps/web/public/dungeons/stop-2.webp",
+    " M apps/web/public/dungeons/stop-3.webp",
+    " M apps/web/public/favicon.svg",
+    " M apps/web/public/heynspire/base.webp",
+    " M apps/web/public/heynspire/boss-storey.webp",
+    " M apps/web/public/heynspire/sky.webp",
+    " M apps/web/public/heynspire/storey.webp",
+    " M apps/web/public/heynspire/summit.webp",
+    " M apps/web/public/heynspire/tower-stone.webp",
+    " M apps/web/public/story/glowcap-hollows/v1/CREDITS.md",
+    " D apps/web/public/story/glowcap-hollows/v1/boss-01.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/boss-02.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/boss-03.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/boss-04.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/boss-05.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/ending-01.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/ending-02.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/ending-03.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/ending-04.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/ending-05.mp4",
+    " M apps/web/public/story/glowcap-hollows/v1/manifest.json",
+    " D apps/web/public/story/glowcap-hollows/v1/opening-01.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/opening-02.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/opening-03.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/opening-04.mp4",
+    " D apps/web/public/story/glowcap-hollows/v1/opening-05.mp4",
+    " M apps/web/public/story/hearthvale/v2/CREDITS.md",
+    " D apps/web/public/story/hearthvale/v2/boss-01.mp4",
+    " D apps/web/public/story/hearthvale/v2/boss-02.mp4",
+    " D apps/web/public/story/hearthvale/v2/boss-03.mp4",
+    " D apps/web/public/story/hearthvale/v2/boss-04.mp4",
+    " D apps/web/public/story/hearthvale/v2/boss-05.mp4",
+    " D apps/web/public/story/hearthvale/v2/ending-01.mp4",
+    " D apps/web/public/story/hearthvale/v2/ending-02.mp4",
+    " D apps/web/public/story/hearthvale/v2/ending-03.mp4",
+    " D apps/web/public/story/hearthvale/v2/ending-04.mp4",
+    " D apps/web/public/story/hearthvale/v2/ending-05.mp4",
+    " M apps/web/public/story/hearthvale/v2/manifest.json",
+    " D apps/web/public/story/hearthvale/v2/opening-01.mp4",
+    " D apps/web/public/story/hearthvale/v2/opening-01.webp",
+    " D apps/web/public/story/hearthvale/v2/opening-02.mp4",
+    " D apps/web/public/story/hearthvale/v2/opening-02.webp",
+    " D apps/web/public/story/hearthvale/v2/opening-03.mp4",
+    " D apps/web/public/story/hearthvale/v2/opening-03.webp",
+    " D apps/web/public/story/hearthvale/v2/opening-04.mp4",
+    " D apps/web/public/story/hearthvale/v2/opening-04.webp",
+    " D apps/web/public/story/hearthvale/v2/opening-05.mp4",
+    " D apps/web/public/story/hearthvale/v2/opening-05.webp",
+    " M apps/web/public/story/hollow-marches/v1/CREDITS.md",
+    " D apps/web/public/story/hollow-marches/v1/boss-01.mp4",
+    " D apps/web/public/story/hollow-marches/v1/boss-02.mp4",
+    " D apps/web/public/story/hollow-marches/v1/boss-03.mp4",
+    " D apps/web/public/story/hollow-marches/v1/boss-04.mp4",
+    " D apps/web/public/story/hollow-marches/v1/boss-05.mp4",
+    " D apps/web/public/story/hollow-marches/v1/ending-01.mp4",
+    " D apps/web/public/story/hollow-marches/v1/ending-02.mp4",
+    " D apps/web/public/story/hollow-marches/v1/ending-03.mp4",
+    " D apps/web/public/story/hollow-marches/v1/ending-04.mp4",
+    " D apps/web/public/story/hollow-marches/v1/ending-05.mp4",
+    " M apps/web/public/story/hollow-marches/v1/manifest.json",
+    " D apps/web/public/story/hollow-marches/v1/opening-01.mp4",
+    " D apps/web/public/story/hollow-marches/v1/opening-02.mp4",
+    " D apps/web/public/story/hollow-marches/v1/opening-03.mp4",
+    " D apps/web/public/story/hollow-marches/v1/opening-04.mp4",
+    " D apps/web/public/story/hollow-marches/v1/opening-05.mp4",
+    " M apps/web/public/story/red-mesas/v1/CREDITS.md",
+    " D apps/web/public/story/red-mesas/v1/boss-01.mp4",
+    " D apps/web/public/story/red-mesas/v1/boss-02.mp4",
+    " D apps/web/public/story/red-mesas/v1/boss-03.mp4",
+    " D apps/web/public/story/red-mesas/v1/boss-04.mp4",
+    " D apps/web/public/story/red-mesas/v1/boss-05.mp4",
+    " D apps/web/public/story/red-mesas/v1/ending-01.mp4",
+    " D apps/web/public/story/red-mesas/v1/ending-02.mp4",
+    " D apps/web/public/story/red-mesas/v1/ending-03.mp4",
+    " D apps/web/public/story/red-mesas/v1/ending-04.mp4",
+    " D apps/web/public/story/red-mesas/v1/ending-05.mp4",
+    " M apps/web/public/story/red-mesas/v1/manifest.json",
+    " D apps/web/public/story/red-mesas/v1/opening-01.mp4",
+    " D apps/web/public/story/red-mesas/v1/opening-02.mp4",
+    " D apps/web/public/story/red-mesas/v1/opening-03.mp4",
+    " D apps/web/public/story/red-mesas/v1/opening-04.mp4",
+    " D apps/web/public/story/red-mesas/v1/opening-05.mp4",
+    " M apps/web/public/story/thornwood/v1/CREDITS.md",
+    " D apps/web/public/story/thornwood/v1/boss-01.mp4",
+    " D apps/web/public/story/thornwood/v1/boss-02.mp4",
+    " D apps/web/public/story/thornwood/v1/boss-03.mp4",
+    " D apps/web/public/story/thornwood/v1/boss-04.mp4",
+    " D apps/web/public/story/thornwood/v1/boss-05.mp4",
+    " D apps/web/public/story/thornwood/v1/ending-01.mp4",
+    " D apps/web/public/story/thornwood/v1/ending-02.mp4",
+    " D apps/web/public/story/thornwood/v1/ending-03.mp4",
+    " D apps/web/public/story/thornwood/v1/ending-04.mp4",
+    " D apps/web/public/story/thornwood/v1/ending-05.mp4",
+    " M apps/web/public/story/thornwood/v1/manifest.json",
+    " D apps/web/public/story/thornwood/v1/opening-01.mp4",
+    " D apps/web/public/story/thornwood/v1/opening-02.mp4",
+    " D apps/web/public/story/thornwood/v1/opening-03.mp4",
+    " D apps/web/public/story/thornwood/v1/opening-04.mp4",
+    " D apps/web/public/story/thornwood/v1/opening-05.mp4",
+    " M apps/web/public/town/barracks-inside.webp",
+    " M apps/web/public/town/bazaar-inside.webp",
+    " M apps/web/public/town/card-shop-inside.webp",
+    " M apps/web/public/town/cave-inside.webp",
+    " M apps/web/public/town/heynspire-inside.webp",
+    " M apps/web/public/town/seaport-inside.webp",
+    " M apps/web/public/town/town.webp",
+    " M apps/web/public/town/workshop-inside.webp",
+    " M apps/web/src/core/audio/audio-sounds.ts",
+    " M apps/web/src/core/audio/audio-sounds.unit.test.ts",
+    " M apps/web/src/core/components/game/game-dialog.tsx",
+    " M apps/web/src/core/components/game/tokens.ts",
+    " M apps/web/src/core/libs/i18n/locales/en-US.ts",
+    " M apps/web/src/core/libs/i18n/locales/id-ID.ts",
+    " M apps/web/src/core/styles/globals.css",
+    " M apps/web/src/features/achievements/components/achievement-row.tsx",
+    " M apps/web/src/features/battle/battle-log-text.ts",
+    " M apps/web/src/features/battle/battle-log-text.unit.test.ts",
+    " M apps/web/src/features/battle/battle-log.ts",
+    " M apps/web/src/features/battle/battle-log.unit.test.ts",
+    " M apps/web/src/features/battle/battle-timeline.ts",
+    " M apps/web/src/features/battle/battle-view.ts",
+    " M apps/web/src/features/battle/battle-view.unit.test.ts",
+    " M apps/web/src/features/battle/card-art.unit.test.ts",
+    " M apps/web/src/features/battle/card-text.unit.test.ts",
+    " M apps/web/src/features/battle/cast.ts",
+    " M apps/web/src/features/battle/components/card-frame.tsx",
+    " M apps/web/src/features/battle/components/glyph-icon.tsx",
+    " M apps/web/src/features/battle/components/hand-input.unit.test.ts",
+    " M apps/web/src/features/battle/dungeon-battle.unit.test.ts",
+    " M apps/web/src/features/battle/scene/battle-canvas.tsx",
+    " M apps/web/src/features/battle/scene/effects-layer.tsx",
+    " M apps/web/src/features/battle/scene/field-effects.tsx",
+    " M apps/web/src/features/battle/scene/field-tiles.ts",
+    " M apps/web/src/features/battle/scene/field-tiles.unit.test.ts",
+    " M apps/web/src/features/battle/scene/fx-atlas.ts",
+    " M apps/web/src/features/battle/scene/fx-presets.ts",
+    " M apps/web/src/features/battle/scene/fx-presets.unit.test.ts",
+    " M apps/web/src/features/battle/scene/fx.ts",
+    " M apps/web/src/features/battle/scene/fx.unit.test.ts",
+    " M apps/web/src/features/battle/scene/markers.ts",
+    " M apps/web/src/features/battle/scene/markers.unit.test.ts",
+    "D  apps/web/src/features/battle/scene/particle-layer.tsx",
+    " M apps/web/src/features/battle/scene/particles.ts",
+    "D  apps/web/src/features/battle/scene/particles.unit.test.ts",
+    " M apps/web/src/features/battle/scene/target-markers.tsx",
+    " M apps/web/src/features/battle/scene/unit-pose.ts",
+    " M apps/web/src/features/battle/scene/units.tsx",
+    " M apps/web/src/features/campaign/components/region-story.tsx",
+    " M apps/web/src/features/campaign/components/stage-panel.tsx",
+    " M apps/web/src/features/campaign/components/story-player.tsx",
+    " M apps/web/src/features/campaign/story-scenes.ts",
+    " M apps/web/src/features/campaign/story-scenes.unit.test.ts",
+    " M apps/web/src/features/dungeons/components/boss-dossier.tsx",
+    " M apps/web/src/features/dungeons/dungeon-art.ts",
+    " M apps/web/src/features/handbook/components/entry-icon.tsx",
+    " M apps/web/src/features/handbook/handbook.ts",
+    " M apps/web/src/features/handbook/handbook.unit.test.ts",
+    " M apps/web/src/features/packs/components/drop-rates-dialog.tsx",
+    " M apps/web/src/features/packs/components/pack-reveal.tsx",
+    " M apps/web/src/features/packs/components/packs-screen.tsx",
+    " M apps/web/src/features/packs/tokens.ts",
+    " M apps/web/src/master-design/catalog.unit.test.ts",
+    " M apps/web/src/master-design/registry.ts",
+    " M apps/web/src/master-design/showcases/game-rank-gems.tsx",
+    " M apps/web/src/master-design/showcases/game-stat-plates.tsx",
+    " M apps/web/src/master-design/showcases/unit-model.tsx",
+    " M apps/web/src/master-design/use-scroll-spy.ts",
+    " M apps/web/src/master-design/variant.tsx",
+    " M apps/web/src/sw.ts",
+    " M bun.lock",
+    " M docs/adr/0013-v1-has-90-creature-cards.md",
+    " M docs/game/03-game-design.md",
+    " M docs/game/05-art-direction.md",
+    " M docs/game/06-technical-design.md",
+    " M docs/game/07-economy.md",
+    " M docs/game/10-card-concepts.md",
+    " M docs/game/11-town-concepts.md",
+    " M docs/game/12-region-concepts.md",
+    " M docs/game/14-campaign-stages.md",
+    " M docs/game/23-region-story-scenes.md",
+    " M docs/game/README.md",
+    " M docs/game/scenes/glowcap-hollows-storyboard.md",
+    " M docs/game/scenes/hearthvale-storyboard.md",
+    " M docs/game/scenes/hollow-marches-storyboard.md",
+    " M docs/game/scenes/red-mesas-storyboard.md",
+    " M docs/game/scenes/thornwood-storyboard.md",
+    " M package.json",
+    " M packages/rules/GLOSSARY.md",
+    " M packages/rules/src/ai/choose-command.ts",
+    " M packages/rules/src/ai/choose-command.unit.test.ts",
+    " M packages/rules/src/battle/heroes.unit.test.ts",
+    " M packages/rules/src/battle/mage-cards.unit.test.ts",
+    " M packages/rules/src/battle/play.ts",
+    " M packages/rules/src/battle/play.unit.test.ts",
+    " M packages/rules/src/battle/turn.ts",
+    " M packages/rules/src/battle/types.ts",
+    " M packages/rules/src/content/cards.ts",
+    " M packages/rules/src/content/content.unit.test.ts",
+    " M packages/rules/src/content/dungeons.ts",
+    " M packages/rules/src/content/stages.ts",
+    " M packages/rules/src/index.ts",
+    " D scripts/campaign-art/hearthvale-story-prompts.md",
+    " M scripts/campaign-art/write-prompts.ts",
+    " D scripts/campaign-story/glowcap-hollows/CREDITS.md",
+    " D scripts/campaign-story/glowcap-hollows/Cargo.lock",
+    " D scripts/campaign-story/glowcap-hollows/Cargo.toml",
+    " D scripts/campaign-story/glowcap-hollows/README.md",
+    " D scripts/campaign-story/glowcap-hollows/audio.py",
+    " D scripts/campaign-story/glowcap-hollows/prepare.py",
+    " D scripts/campaign-story/glowcap-hollows/produce.py",
+    " D scripts/campaign-story/glowcap-hollows/requirements.txt",
+    " D scripts/campaign-story/glowcap-hollows/src/audio.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/boss.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/ending.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/hollows.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/lib.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/main.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/opening.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/script.rs",
+    " D scripts/campaign-story/glowcap-hollows/src/shaders/caustic.sksl",
+    " D scripts/campaign-story/hearthvale/CREDITS.md",
+    " D scripts/campaign-story/hearthvale/Cargo.lock",
+    " D scripts/campaign-story/hearthvale/Cargo.toml",
+    " D scripts/campaign-story/hearthvale/README.md",
+    " D scripts/campaign-story/hearthvale/audio.py",
+    " D scripts/campaign-story/hearthvale/prepare.py",
+    " D scripts/campaign-story/hearthvale/produce.py",
+    " D scripts/campaign-story/hearthvale/requirements.txt",
+    " D scripts/campaign-story/hearthvale/src/audio.rs",
+    " D scripts/campaign-story/hearthvale/src/boss.rs",
+    " D scripts/campaign-story/hearthvale/src/ending.rs",
+    " D scripts/campaign-story/hearthvale/src/fx.rs",
+    " D scripts/campaign-story/hearthvale/src/lib.rs",
+    " D scripts/campaign-story/hearthvale/src/main.rs",
+    " D scripts/campaign-story/hearthvale/src/opening.rs",
+    " D scripts/campaign-story/hearthvale/src/script.rs",
+    " D scripts/campaign-story/hearthvale/src/shaders/fog.sksl",
+    " D scripts/campaign-story/hearthvale/src/shaders/grade.sksl",
+    " D scripts/campaign-story/hearthvale/src/shaders/noise.sksl",
+    " D scripts/campaign-story/hearthvale/src/shaders/rays.sksl",
+    " D scripts/campaign-story/hearthvale/src/shaders/stone.sksl",
+    " D scripts/campaign-story/hollow-marches/CREDITS.md",
+    " D scripts/campaign-story/hollow-marches/Cargo.lock",
+    " D scripts/campaign-story/hollow-marches/Cargo.toml",
+    " D scripts/campaign-story/hollow-marches/README.md",
+    " D scripts/campaign-story/hollow-marches/audio.py",
+    " D scripts/campaign-story/hollow-marches/cutout.py",
+    " D scripts/campaign-story/hollow-marches/prepare.py",
+    " D scripts/campaign-story/hollow-marches/produce.py",
+    " D scripts/campaign-story/hollow-marches/requirements.txt",
+    " D scripts/campaign-story/hollow-marches/src/audio.rs",
+    " D scripts/campaign-story/hollow-marches/src/boss.rs",
+    " D scripts/campaign-story/hollow-marches/src/cutouts.rs",
+    " D scripts/campaign-story/hollow-marches/src/ending.rs",
+    " D scripts/campaign-story/hollow-marches/src/lib.rs",
+    " D scripts/campaign-story/hollow-marches/src/main.rs",
+    " D scripts/campaign-story/hollow-marches/src/marsh.rs",
+    " D scripts/campaign-story/hollow-marches/src/opening.rs",
+    " D scripts/campaign-story/hollow-marches/src/script.rs",
+    " D scripts/campaign-story/hollow-marches/src/shaders/bonewall.sksl",
+    " D scripts/campaign-story/hollow-marches/src/shaders/ice.sksl",
+    " D scripts/campaign-story/red-mesas/CREDITS.md",
+    " D scripts/campaign-story/red-mesas/Cargo.lock",
+    " D scripts/campaign-story/red-mesas/Cargo.toml",
+    " D scripts/campaign-story/red-mesas/README.md",
+    " D scripts/campaign-story/red-mesas/audio.py",
+    " D scripts/campaign-story/red-mesas/cutout.py",
+    " D scripts/campaign-story/red-mesas/prepare.py",
+    " D scripts/campaign-story/red-mesas/produce.py",
+    " D scripts/campaign-story/red-mesas/requirements.txt",
+    " D scripts/campaign-story/red-mesas/src/audio.rs",
+    " D scripts/campaign-story/red-mesas/src/boss.rs",
+    " D scripts/campaign-story/red-mesas/src/ending.rs",
+    " D scripts/campaign-story/red-mesas/src/lib.rs",
+    " D scripts/campaign-story/red-mesas/src/main.rs",
+    " D scripts/campaign-story/red-mesas/src/mesa.rs",
+    " D scripts/campaign-story/red-mesas/src/opening.rs",
+    " D scripts/campaign-story/red-mesas/src/script.rs",
+    " D scripts/campaign-story/red-mesas/src/shaders/strata.sksl",
+    " D scripts/campaign-story/thornwood/CREDITS.md",
+    " D scripts/campaign-story/thornwood/Cargo.lock",
+    " D scripts/campaign-story/thornwood/Cargo.toml",
+    " D scripts/campaign-story/thornwood/README.md",
+    " D scripts/campaign-story/thornwood/audio.py",
+    " D scripts/campaign-story/thornwood/prepare.py",
+    " D scripts/campaign-story/thornwood/produce.py",
+    " D scripts/campaign-story/thornwood/requirements.txt",
+    " D scripts/campaign-story/thornwood/src/audio.rs",
+    " D scripts/campaign-story/thornwood/src/boss.rs",
+    " D scripts/campaign-story/thornwood/src/ending.rs",
+    " D scripts/campaign-story/thornwood/src/lib.rs",
+    " D scripts/campaign-story/thornwood/src/main.rs",
+    " D scripts/campaign-story/thornwood/src/opening.rs",
+    " D scripts/campaign-story/thornwood/src/script.rs",
+    " D scripts/campaign-story/thornwood/src/shaders/bark.sksl",
+    " D scripts/campaign-story/thornwood/src/wood.rs",
+    " M scripts/town-art/prompts.ts",
+    " M skills-lock.json",
+    "?? apps/web/art/bosses/",
+    "?? apps/web/art/creature/",
+    "?? apps/web/art/keyword-icons/",
+    "?? apps/web/art/town/dungeons/stop-3-v2-first.png",
+    "?? apps/web/art/town/dungeons/stop-3-v2-layout-correction.prompt.txt",
+    "?? apps/web/art/town/dungeons/stop-3-v2-layout.png",
+    "?? apps/web/art/town/dungeons/stop-3-v2-layout.svg",
+    "?? apps/web/art/town/dungeons/stop-3-v2.png",
+    "?? apps/web/art/town/dungeons/stop-3-v2.prompt.txt",
+    "?? apps/web/art/town/dungeons/stop-3-v2.review.json",
+    "?? apps/web/docs/adr/0020-unit-specs-control-unit-model-builds.md",
+    "?? apps/web/docs/adr/0021-battle-effects-are-procedural-shaders-and-quarks-particles.md",
+    "?? apps/web/docs/adr/0022-published-paintings-are-neural-upscaled-and-checked-at-100-percent.md",
+    "?? apps/web/public/achievements/",
+    "?? apps/web/public/bosses/",
+    "?? apps/web/public/class/",
+    "?? apps/web/public/damage/",
+    "?? apps/web/public/dungeons/stop-3-v2.webp",
+    "?? apps/web/public/dungeons/stop-3-v2.webp.json",
+    "?? apps/web/public/keywords/",
+    "?? apps/web/public/race/",
+    "?? apps/web/public/stat/",
+    "?? apps/web/public/story/hearthvale/v2/SOURCES.md",
+    "?? apps/web/public/story/hearthvale/v5/",
+    "?? apps/web/src/features/achievements/components/achievement-badge.tsx",
+    "?? apps/web/src/features/battle/boss-art.manifest.json",
+    "?? apps/web/src/features/battle/boss-art.ts",
+    "?? apps/web/src/features/battle/scene/attack-tiers.ts",
+    "?? apps/web/src/features/battle/scene/focus-ring.tsx",
+    "?? apps/web/src/features/battle/scene/skill-cast.ts",
+    "?? apps/web/src/features/battle/scene/vfx/",
+    "?? apps/web/src/features/packs/ceremony.ts",
+    "?? apps/web/src/features/packs/ceremony.unit.test.ts",
+    "?? apps/web/src/features/packs/components/pack-ceremony.tsx",
+    "?? apps/web/src/features/packs/components/pack-ritual.tsx",
+    "?? apps/web/src/master-design/showcases/fx-lab-showcase.tsx",
+    "?? apps/web/src/master-design/showcases/fx-lab-shows.ts",
+    "?? apps/web/src/master-design/showcases/fx-lab.tsx",
+    "?? apps/web/src/master-design/use-in-browser.ts",
+    "?? docs/adr/0059-only-a-specialist-has-unique.md",
+    "?? docs/adr/0060-region-and-dungeon-bosses-have-separate-identities.md",
+    "?? docs/adr/0061-a-field-effect-is-on-one-square-and-stacks.md",
+    "?? docs/game/25-boss-illustrations.md",
+    "?? scripts/boss-art/",
+    "?? scripts/campaign-opening-gifs/",
+    "?? scripts/keyword-icons/"
+  ],
   "build": "bun web build (Vite production / Nitro node-server)",
   "buildConfiguration": {
     "mode": "production",
@@ -10,9 +564,9 @@
     "e2e": ""
   },
   "node": "v26.3.0",
-  "bun": "1.4.2",
-  "buildGraphSha256": "803d411a398b0606908ee3b56fdf06bc6f4c841290b6abbb3a9841733fd45347",
-  "playHtmlSha256": "af013b935c008b53d5b85bdd32d6c4ece86434b9b059f29bbb168b59000b779e",
+  "bun": "1.4.4",
+  "buildGraphSha256": "515440e23a6cc06b39e079a7ed798faa45a530ab47403d76348d61afa236f461",
+  "playHtmlSha256": "0f0f5e5db6d68a0e50a71b832b2640c6daf2cd90b5fb8f484fcd57e560b08d09",
   "rules": [
     "Decimal bytes. Assets < 50,000,000 published bytes before HTTP compression; warm cache gives no credit.",
     "Both Decks, each start Unit, possible Tokens and Boss Rule summons, selected appearance/cosmetics, original card art, every Unit Model, painting, FX and music; shared URLs count once.",
@@ -95,38 +649,38 @@
           {
             "url": "/battle/hearthvale.webp",
             "category": "painting",
-            "bytes": 206150,
-            "sha256": "45e76e0f92a9524161f6c3a488a605099cb49f5c18fa59555defe79d19c025e0"
+            "bytes": 545590,
+            "sha256": "8c2f48c52a9a24ebd3850b9d654a579606980865850efaf011ff2b753ab55f4a"
           },
           {
             "url": "/creature/human/crossbow-guard.webp",
             "category": "original card art",
-            "bytes": 63684,
-            "sha256": "eeb6cb0870adda7c6085d1d02ea023af8610615c012210b97f582e1c1dd8e6e8"
+            "bytes": 328306,
+            "sha256": "c726c022832ae49893418c4117a35c3fac6c1f670750611b1918dbaf66f9e6c9"
           },
           {
             "url": "/creature/human/halberdier.webp",
             "category": "original card art",
-            "bytes": 61600,
-            "sha256": "2472e6f04615d8cf931e4a386abd73bdb63cba749fd82160af9f7c2b4dbaaaf9"
+            "bytes": 224688,
+            "sha256": "b4a3dba887e81c39f2302ad7b8068c4cbb260bb534a8a1eb36e44ee416fb2e85"
           },
           {
             "url": "/creature/human/militia-recruit.webp",
             "category": "original card art",
-            "bytes": 83598,
-            "sha256": "343d1370681f39b568d3c5fd36b6ce801657fbdfb783d056c02fbfaf6ab903cc"
+            "bytes": 327032,
+            "sha256": "1d0b8f39751d0bb3434af03236a1a82f37ccd14d5ba82ec0fd9ba9cca50c072f"
           },
           {
             "url": "/creature/human/river-knight.webp",
             "category": "original card art",
-            "bytes": 88962,
-            "sha256": "deec0bea695fcad9f1e483e4bb1a990048586efada665e6de6626a610cc1993b"
+            "bytes": 301770,
+            "sha256": "3b54b5d431b4ec1d1835bc7f8d3fcf58ee9c39df00a63ac97e66d578b9f503e9"
           },
           {
             "url": "/creature/human/shieldbearer.webp",
             "category": "original card art",
-            "bytes": 71952,
-            "sha256": "6fcb890510d3149ce9334be183f79dc0e023deb9a791a75c9060b28d9c13e434"
+            "bytes": 293634,
+            "sha256": "f9cb3714befc8c5debc976e8fd3ee503dc9af9b574959334b40227ab0b0bd684"
           },
           {
             "url": "/creature/orc/badland-runt.webp",
@@ -179,8 +733,8 @@
           {
             "url": "/models/units/shieldbearer.glb",
             "category": "Unit Model",
-            "bytes": 188052,
-            "sha256": "405947ec13c9fbe1f41112981f71da5f98f5213baa59e23bbc7c70c5d10d6728"
+            "bytes": 190868,
+            "sha256": "fb255dc1d6a7a6825a0470627b452c37099b0e57886a81d3b21c678ecc535b33"
           },
           {
             "url": "/music/defeat.ogg",
@@ -221,10 +775,16 @@
           }
         ],
         "heroBytes": 0,
-        "total": 3507253
+        "total": 4955143
       },
       "javascript": {
         "files": [
+          {
+            "url": "/assets/BufferGeometryUtils-B7tLG3_J.js",
+            "bytes": 4752,
+            "gzip": 1399,
+            "sha256": "1d46dd66951d15291b19fe7a6b45de0f45419d989401655dd850d5a117c363e8"
+          },
           {
             "url": "/assets/SkeletonUtils-CHxfGqZJ.js",
             "bytes": 449,
@@ -232,70 +792,58 @@
             "sha256": "b3f9946f6bb79fffc2a4f9a6f2bf71fbb6e5453dbb9596f42ff385741a9843bc"
           },
           {
-            "url": "/assets/battle-canvas-DlLJ1_b-.js",
-            "bytes": 129986,
-            "gzip": 49916,
-            "sha256": "f66e779bc39d3e3204b1aca62f7464647a63300ed4663d95efd28f4822b10271"
+            "url": "/assets/battle-canvas-Ck3Lqkwf.js",
+            "bytes": 132412,
+            "gzip": 51904,
+            "sha256": "67d8b8bc883563a0535259b560957d6c207046a90f7e673353fa396c8b7b78a8"
           },
           {
-            "url": "/assets/battle-painting-D9nCdkE0.js",
-            "bytes": 355,
-            "gzip": 245,
-            "sha256": "f561eb33a68a26f3412e4bd07bc11f88a02feeb95f537c3b4579b007dc642c21"
+            "url": "/assets/battle-stage-DP3iUO5L.js",
+            "bytes": 131045,
+            "gzip": 42179,
+            "sha256": "0224fe4f4a246835e106832652b4ae0427bd18e631080697651a3eedb2733464"
           },
           {
-            "url": "/assets/battle-preload-aSdtuMxU.js",
-            "bytes": 492,
-            "gzip": 317,
-            "sha256": "28f2be873d12005823d4236ccbad424cb50279281d063d2ecdc76f6bd99bdb78"
+            "url": "/assets/board-skin-art-Dx7sVedb.js",
+            "bytes": 752,
+            "gzip": 428,
+            "sha256": "b9b933a9959bcfad0787ba9a6fd7d42f22bbdb8dfe620fb0af64e94be2cf731c"
           },
           {
-            "url": "/assets/battle-stage-Dz1U7kEV.js",
-            "bytes": 121399,
-            "gzip": 38552,
-            "sha256": "1b956177aed33fa5da614981a3719c291a37586686460320e7a97a9620b8ad5a"
+            "url": "/assets/card-back-BTJ23dWJ.js",
+            "bytes": 2631,
+            "gzip": 1203,
+            "sha256": "21dbf0fd5bc5c21b799a9e3e7bf03fccaf04b942d28563d7215b876df424d951"
           },
           {
-            "url": "/assets/board-skin-art-Bpl72NkI.js",
-            "bytes": 749,
-            "gzip": 427,
-            "sha256": "b02a0af2a494b23e2fab788e39a491e32991404de73ca8188c5182e3db5e5dbe"
+            "url": "/assets/cast-DmwqyTJR.js",
+            "bytes": 2035,
+            "gzip": 954,
+            "sha256": "e4ac86eafdf83ec519c568d318356f3c37c21fecb826f118aaaa12ea7cbc36be"
           },
           {
-            "url": "/assets/card-art-kOREXFAF.js",
-            "bytes": 1169,
-            "gzip": 627,
-            "sha256": "95b2a2b6cdc9c322e2e289beda6e18460140f3c3948f279132ce09754bedb13a"
+            "url": "/assets/environment-BkqacDRM.js",
+            "bytes": 18381,
+            "gzip": 7033,
+            "sha256": "2b19d6fcd84a781ef3dd871ba089d5b8a96aec3b5d6258d0c06925d8bac0fc18"
           },
           {
-            "url": "/assets/card-back-BKW24Y3L.js",
-            "bytes": 2594,
-            "gzip": 1184,
-            "sha256": "9c22f6b32fddbecbf0856884cc350489efe34188a3f252db138cd752688a6d5c"
-          },
-          {
-            "url": "/assets/card-frame-CFEc1TUA.js",
-            "bytes": 31291,
-            "gzip": 10634,
-            "sha256": "344eb4da7dc1aef68d17f4927af0e395d86712eddee04558c9df1c3baa813bda"
-          },
-          {
-            "url": "/assets/forge-stone-icon-CQqnrIgD.js",
+            "url": "/assets/forge-stone-icon-bhhOQSE2.js",
             "bytes": 2239,
-            "gzip": 1104,
-            "sha256": "7c2c21641af0b7a3ceee22adefcdaa7b89e049996c959fd7b31725d423b8fbb9"
+            "gzip": 1103,
+            "sha256": "5084c3974c1ab2e73e6516b34be1a77ab06253a48ddef78474838bd43261c3f1"
           },
           {
-            "url": "/assets/game-dialog-B8hfjJC-.js",
-            "bytes": 5585,
-            "gzip": 1805,
-            "sha256": "451b4799064b090a3a27e15605efbc649253235957ca39ffdafcc91f11ba46ac"
+            "url": "/assets/game-dialog-DTMHFRss.js",
+            "bytes": 5629,
+            "gzip": 1811,
+            "sha256": "4012a858924e5ae0dfcb17df27a30bca3b3a42a454b32cc1d17155ce932e41cb"
           },
           {
-            "url": "/assets/gltf-loader-Bj5S_nGh.js",
-            "bytes": 71543,
-            "gzip": 20511,
-            "sha256": "361d41a9610dc445abbacdf85406439d3016c002cd3fb5767ecf7fb9c7ccbdeb"
+            "url": "/assets/gltf-loader-CNt06DoD.js",
+            "bytes": 70602,
+            "gzip": 20234,
+            "sha256": "ddfe55a957972dde6b21cca4952e624bd08a027111030255cfab2f8196eb61cb"
           },
           {
             "url": "/assets/graveyard-icon-DdIir9Qe.js",
@@ -310,34 +858,22 @@
             "sha256": "d8b60581e0b72be7b9aa56b19f0c08615debe069742dce83c9402e6140722151"
           },
           {
-            "url": "/assets/hero-model-body-C0YtptkH.js",
-            "bytes": 3516,
-            "gzip": 1797,
-            "sha256": "f2c68b143fd3cbec5a6e2ecb8f3218837409a0c79c729e176ac756e1e6797e2b"
+            "url": "/assets/hero-model-body-Bv3EZWi-.js",
+            "bytes": 3814,
+            "gzip": 1901,
+            "sha256": "f4e7370039e744909dee0dca5ceb67f512103d32b6a2f38bb80268a965a1069d"
           },
           {
-            "url": "/assets/hero-model-loader-D_N1lOzc.js",
-            "bytes": 983,
-            "gzip": 572,
-            "sha256": "622f8aa290de537e0c092135dee24e0ed99becfb23a3591bb717aadedb6ffd3d"
+            "url": "/assets/hero-model-loader-CHsztaWX.js",
+            "bytes": 1021,
+            "gzip": 592,
+            "sha256": "57a03865171ad594c1aef12a4deaaef8f30ade285bbdf62a58b5cc4cfb9b49e2"
           },
           {
-            "url": "/assets/hero-portrait-CknwtTlL.js",
-            "bytes": 1866,
-            "gzip": 1005,
-            "sha256": "71e8be3d15a743958f445e5032d3a374bc46b3568da7375b2b7780f9e9e0b8c9"
-          },
-          {
-            "url": "/assets/hero-portrait-art-C5maVh9d.js",
-            "bytes": 546,
-            "gzip": 241,
-            "sha256": "5cc4e205b8e5055d2113d55ab209bc8be78f5a53a7091c70f8bf48ab51db91aa"
-          },
-          {
-            "url": "/assets/heynspire.atoms-ByrELkoc.js",
+            "url": "/assets/heynspire.atoms-bqIJ59lD.js",
             "bytes": 110,
             "gzip": 105,
-            "sha256": "4cf3620e9d98e1729a10b9e2acb9a8dd229b3a10d6b838f61471b1ec7b718ad6"
+            "sha256": "5f3d355f2ce00856a6c467d49657ede698011777204d644a2d4f42402de37e16"
           },
           {
             "url": "/assets/model-error-boundary-2xUi5_y7.js",
@@ -346,16 +882,16 @@
             "sha256": "c5dcb8b8d9dc7024e3ffc115e7e3381cd783a80ea32e2c428bb2ca03f83a405e"
           },
           {
-            "url": "/assets/react-three-fiber.esm-D25HElLj.js",
-            "bytes": 540819,
-            "gzip": 142874,
-            "sha256": "9b0e172016e1c13f0d873240e33cf3815365d92b6eb4c518278950fa4d48192c"
+            "url": "/assets/react-three-fiber.esm-wINFJAf8.js",
+            "bytes": 540831,
+            "gzip": 142892,
+            "sha256": "e72d0c1bcf4aa38bc5c2f64d908b485eb1e113711819ef15afb6e62516ad91c7"
           },
           {
-            "url": "/assets/result-rewards-BNaCYt3K.js",
-            "bytes": 14533,
-            "gzip": 5248,
-            "sha256": "d91b994c2f6309b94f31b99716491a9f8ef66d1fc4d9b12b182cf1df8587d436"
+            "url": "/assets/result-rewards-CSX7T0qg.js",
+            "bytes": 17039,
+            "gzip": 5932,
+            "sha256": "6dad6b4a69e96a56f8826f779a99d957e1f495107a5819a603d3da7819f22598"
           },
           {
             "url": "/assets/status-visuals-RcqeGPSm.js",
@@ -364,10 +900,10 @@
             "sha256": "52db0c5081ef3ead700a0cf24fce344a7cd2439149b1615e48350a071b8f08d5"
           },
           {
-            "url": "/assets/three.core-Dp-eO7LC.js",
-            "bytes": 377285,
-            "gzip": 99557,
-            "sha256": "10ce628f40c24012f66cb3aeb5fe1533a45dfc4e43d8a4eebfda5f554c9fb7cd"
+            "url": "/assets/three.core-CVy_Bt7O.js",
+            "bytes": 377282,
+            "gzip": 99540,
+            "sha256": "491f893597386bdbe6b47b5cb00b09cc3f9e868760a3332d5c580ad9cf59ecfc"
           },
           {
             "url": "/assets/unit-clips-LDA7XKXT.js",
@@ -376,31 +912,37 @@
             "sha256": "63291fbb845b32bbb208023d07a1178e5e312b75256ca1cebdc3753f914ad902"
           },
           {
-            "url": "/assets/unit-models-DaF9pJ34.js",
-            "bytes": 9208,
-            "gzip": 2773,
-            "sha256": "6d6db7060fefdadece4375756561205ed0e9d1404a64af1faa05fe588b6e9308"
+            "url": "/assets/unit-models-DGKQ7f0s.js",
+            "bytes": 9673,
+            "gzip": 3076,
+            "sha256": "0a9626440bd8ba58f0d4c914733ee887ba26fb9506238b100c3d33a10a41bcce"
           },
           {
-            "url": "/assets/unit-rig-DwDF19NV.js",
-            "bytes": 19954,
-            "gzip": 7890,
-            "sha256": "f02b59104f6c3ac9fa0c85588885f1a6b64b0aa09a9fc8b326339bf03787582e"
+            "url": "/assets/unit-rig-DNgm-AT4.js",
+            "bytes": 2869,
+            "gzip": 1498,
+            "sha256": "54bae0ac3c521e6942f28acaedef6a6f640a6dd8df79249cab4c48db23659f13"
           },
           {
-            "url": "/assets/use-card-peek-Czfzbr_b.js",
-            "bytes": 34341,
-            "gzip": 12232,
-            "sha256": "263f9b98063070443519afb996492000275a6582cb0db136cbce3b0a695d735d"
+            "url": "/assets/use-card-peek-BkjrHQ36.js",
+            "bytes": 34588,
+            "gzip": 12267,
+            "sha256": "078ea0e798a35c206eb8ad8b517a90f8142729900ab163ea297b9dfe0d5cf9d6"
           },
           {
             "url": "/assets/useMediaQuery-BRutXKoe.js",
             "bytes": 781,
             "gzip": 433,
             "sha256": "a3008f1348b7a579021004da28c405b4de0f077eeb88a4da9088e144db08dce2"
+          },
+          {
+            "url": "/assets/vfx-layer-TSIGlRVz.js",
+            "bytes": 322572,
+            "gzip": 89612,
+            "sha256": "a73e39680a8048557861618f63004098426c6ad6a8b36f91b1fd59e532d343fc"
           }
         ],
-        "gzip": 401989
+        "gzip": 488036
       },
       "pass": true
     },
@@ -497,8 +1039,8 @@
           {
             "url": "/battle/hollow-marches.webp",
             "category": "painting",
-            "bytes": 277148,
-            "sha256": "4360f5490a3598071fd190b8ff82da119b414100dfe44efecc385e6b541dbd25"
+            "bytes": 588908,
+            "sha256": "32281a38f112b039aca4454eadc00057564e310030c1df6778a94116ac455dee"
           },
           {
             "url": "/board-skins/hollow-moon.webp",
@@ -511,6 +1053,12 @@
             "category": "card back",
             "bytes": 43510,
             "sha256": "d038138c7bbc361df5e06783a7468395692394f44b25c22d7a560a985c201b2c"
+          },
+          {
+            "url": "/creature/feral/cave-bear.webp",
+            "category": "original card art",
+            "bytes": 115186,
+            "sha256": "6c599cfb914e983357691e7b801acb93b2ff89ee25aee47566f51e1d2d9247ec"
           },
           {
             "url": "/creature/feral/frostfang-lynx.webp",
@@ -527,56 +1075,56 @@
           {
             "url": "/creature/human/crossbow-guard.webp",
             "category": "original card art",
-            "bytes": 63684,
-            "sha256": "eeb6cb0870adda7c6085d1d02ea023af8610615c012210b97f582e1c1dd8e6e8"
+            "bytes": 328306,
+            "sha256": "c726c022832ae49893418c4117a35c3fac6c1f670750611b1918dbaf66f9e6c9"
           },
           {
             "url": "/creature/human/dawn-cleric.webp",
             "category": "original card art",
-            "bytes": 69866,
-            "sha256": "3e23e6e9c21afcc81a13353aabcca19f0ca31799487d1799f2d51d6983836257"
+            "bytes": 360770,
+            "sha256": "2c022e400c9238a4ddce464288df49ff48084ad2f69f3905a7a53beb1b2d2580"
           },
           {
             "url": "/creature/human/gate-warden.webp",
             "category": "original card art",
-            "bytes": 66700,
-            "sha256": "5749a363937480561df244b10f1e252e562597aac146afc5dc609dd6baafc512"
+            "bytes": 370564,
+            "sha256": "679cf515564c5ea32c5c6de6716e621c0d493552e1590612d6b69dc444a084b3"
           },
           {
             "url": "/creature/human/halberdier.webp",
             "category": "original card art",
-            "bytes": 61600,
-            "sha256": "2472e6f04615d8cf931e4a386abd73bdb63cba749fd82160af9f7c2b4dbaaaf9"
+            "bytes": 224688,
+            "sha256": "b4a3dba887e81c39f2302ad7b8068c4cbb260bb534a8a1eb36e44ee416fb2e85"
           },
           {
             "url": "/creature/human/iron-bulwark.webp",
             "category": "original card art",
-            "bytes": 82084,
-            "sha256": "a30225a5d1cd61dbb43dffe77dec8deeb4c5a3676e8a12221d66793ec36e9531"
+            "bytes": 357704,
+            "sha256": "b6d828970415079c4a7f771651a4326798ab786f62d5304db05f75cf71862203"
           },
           {
             "url": "/creature/human/militia-recruit.webp",
             "category": "original card art",
-            "bytes": 83598,
-            "sha256": "343d1370681f39b568d3c5fd36b6ce801657fbdfb783d056c02fbfaf6ab903cc"
+            "bytes": 327032,
+            "sha256": "1d0b8f39751d0bb3434af03236a1a82f37ccd14d5ba82ec0fd9ba9cca50c072f"
           },
           {
             "url": "/creature/human/river-knight.webp",
             "category": "original card art",
-            "bytes": 88962,
-            "sha256": "deec0bea695fcad9f1e483e4bb1a990048586efada665e6de6626a610cc1993b"
+            "bytes": 301770,
+            "sha256": "3b54b5d431b4ec1d1835bc7f8d3fcf58ee9c39df00a63ac97e66d578b9f503e9"
           },
           {
             "url": "/creature/human/shieldbearer.webp",
             "category": "original card art",
-            "bytes": 71952,
-            "sha256": "6fcb890510d3149ce9334be183f79dc0e023deb9a791a75c9060b28d9c13e434"
+            "bytes": 293634,
+            "sha256": "f9cb3714befc8c5debc976e8fd3ee503dc9af9b574959334b40227ab0b0bd684"
           },
           {
             "url": "/creature/human/town-barricade.webp",
             "category": "original card art",
-            "bytes": 92028,
-            "sha256": "9169166cc454a7a752bb86423d14206ec0758e84d92a3b7aacdf5e190761fc7b"
+            "bytes": 510654,
+            "sha256": "eb50f418180079f2b7950f56c14a89966e4a3a4a45cb68b6bd7accda9728b9ac"
           },
           {
             "url": "/creature/token/restless-wisp.webp",
@@ -677,8 +1225,14 @@
           {
             "url": "/models/units/bone-rampart.glb",
             "category": "Unit Model",
-            "bytes": 163148,
-            "sha256": "4eeb125b50d9d2188e170e70217da25f20776ff693e7fd5691b7fc79ab3739ad"
+            "bytes": 163200,
+            "sha256": "f4dcd24c6647d8b1b6bf6571678933fad1eed1b310ab5655429d31b263de2cdc"
+          },
+          {
+            "url": "/models/units/cave-bear.glb",
+            "category": "Unit Model",
+            "bytes": 179068,
+            "sha256": "a335199699f43e3f79b9a2c05845014503326f67a1a3138c882b3144c2961abe"
           },
           {
             "url": "/models/units/chattering-cohort.glb",
@@ -785,8 +1339,8 @@
           {
             "url": "/models/units/rimebreath-drake.glb",
             "category": "Unit Model",
-            "bytes": 183796,
-            "sha256": "fd265d9999f1ecb10b306a7ec0a637713a0bde835eabf51ca09b642445ae4eff"
+            "bytes": 187008,
+            "sha256": "94c8ece5fcec622f491178771eaafea64be8d4823708089ce46b35bc511c9e34"
           },
           {
             "url": "/models/units/river-knight.glb",
@@ -797,14 +1351,14 @@
           {
             "url": "/models/units/shieldbearer.glb",
             "category": "Unit Model",
-            "bytes": 188052,
-            "sha256": "405947ec13c9fbe1f41112981f71da5f98f5213baa59e23bbc7c70c5d10d6728"
+            "bytes": 190868,
+            "sha256": "fb255dc1d6a7a6825a0470627b452c37099b0e57886a81d3b21c678ecc535b33"
           },
           {
             "url": "/models/units/skeleton.glb",
             "category": "Unit Model",
-            "bytes": 196432,
-            "sha256": "399dc42ccadc917559ef92c38fc4f8b83193daef0364bf5189e9e5b2824a52fb"
+            "bytes": 196212,
+            "sha256": "1fc21a1fe7cc1eaed654f8b3427996ed9d2267a6f347a9b7b19f7b11bf4a661c"
           },
           {
             "url": "/models/units/town-barricade.glb",
@@ -829,12 +1383,6 @@
             "category": "larger result sting",
             "bytes": 135232,
             "sha256": "44124ba340b5c647fb8357bbf2a4d5e96b253c11184efb2fe5c463fe13c7fa50"
-          },
-          {
-            "url": "/skills/mage/blizzard.webp",
-            "category": "original card art",
-            "bytes": 119824,
-            "sha256": "593d32cdf6d23d08f100e74d5aab79224157ec765b08223d118c0cc821bc1eee"
           },
           {
             "url": "/skills/mage/frost-bolt.webp",
@@ -899,6 +1447,7 @@
           "undead.graveyardDrudge",
           "undead.hushbow",
           "undead.rimeEyeReaper",
+          "feral.caveBear",
           "undead.graveBellTender",
           "undead.rattleknife",
           "feral.frostfangLynx",
@@ -923,10 +1472,16 @@
           }
         ],
         "heroBytes": 0,
-        "total": 11693533
+        "total": 14580231
       },
       "javascript": {
         "files": [
+          {
+            "url": "/assets/BufferGeometryUtils-B7tLG3_J.js",
+            "bytes": 4752,
+            "gzip": 1399,
+            "sha256": "1d46dd66951d15291b19fe7a6b45de0f45419d989401655dd850d5a117c363e8"
+          },
           {
             "url": "/assets/SkeletonUtils-CHxfGqZJ.js",
             "bytes": 449,
@@ -934,70 +1489,58 @@
             "sha256": "b3f9946f6bb79fffc2a4f9a6f2bf71fbb6e5453dbb9596f42ff385741a9843bc"
           },
           {
-            "url": "/assets/battle-canvas-DlLJ1_b-.js",
-            "bytes": 129986,
-            "gzip": 49916,
-            "sha256": "f66e779bc39d3e3204b1aca62f7464647a63300ed4663d95efd28f4822b10271"
+            "url": "/assets/battle-canvas-Ck3Lqkwf.js",
+            "bytes": 132412,
+            "gzip": 51904,
+            "sha256": "67d8b8bc883563a0535259b560957d6c207046a90f7e673353fa396c8b7b78a8"
           },
           {
-            "url": "/assets/battle-painting-D9nCdkE0.js",
-            "bytes": 355,
-            "gzip": 245,
-            "sha256": "f561eb33a68a26f3412e4bd07bc11f88a02feeb95f537c3b4579b007dc642c21"
+            "url": "/assets/battle-stage-DP3iUO5L.js",
+            "bytes": 131045,
+            "gzip": 42179,
+            "sha256": "0224fe4f4a246835e106832652b4ae0427bd18e631080697651a3eedb2733464"
           },
           {
-            "url": "/assets/battle-preload-aSdtuMxU.js",
-            "bytes": 492,
-            "gzip": 317,
-            "sha256": "28f2be873d12005823d4236ccbad424cb50279281d063d2ecdc76f6bd99bdb78"
+            "url": "/assets/board-skin-art-Dx7sVedb.js",
+            "bytes": 752,
+            "gzip": 428,
+            "sha256": "b9b933a9959bcfad0787ba9a6fd7d42f22bbdb8dfe620fb0af64e94be2cf731c"
           },
           {
-            "url": "/assets/battle-stage-Dz1U7kEV.js",
-            "bytes": 121399,
-            "gzip": 38552,
-            "sha256": "1b956177aed33fa5da614981a3719c291a37586686460320e7a97a9620b8ad5a"
+            "url": "/assets/card-back-BTJ23dWJ.js",
+            "bytes": 2631,
+            "gzip": 1203,
+            "sha256": "21dbf0fd5bc5c21b799a9e3e7bf03fccaf04b942d28563d7215b876df424d951"
           },
           {
-            "url": "/assets/board-skin-art-Bpl72NkI.js",
-            "bytes": 749,
-            "gzip": 427,
-            "sha256": "b02a0af2a494b23e2fab788e39a491e32991404de73ca8188c5182e3db5e5dbe"
+            "url": "/assets/cast-DmwqyTJR.js",
+            "bytes": 2035,
+            "gzip": 954,
+            "sha256": "e4ac86eafdf83ec519c568d318356f3c37c21fecb826f118aaaa12ea7cbc36be"
           },
           {
-            "url": "/assets/card-art-kOREXFAF.js",
-            "bytes": 1169,
-            "gzip": 627,
-            "sha256": "95b2a2b6cdc9c322e2e289beda6e18460140f3c3948f279132ce09754bedb13a"
+            "url": "/assets/environment-BkqacDRM.js",
+            "bytes": 18381,
+            "gzip": 7033,
+            "sha256": "2b19d6fcd84a781ef3dd871ba089d5b8a96aec3b5d6258d0c06925d8bac0fc18"
           },
           {
-            "url": "/assets/card-back-BKW24Y3L.js",
-            "bytes": 2594,
-            "gzip": 1184,
-            "sha256": "9c22f6b32fddbecbf0856884cc350489efe34188a3f252db138cd752688a6d5c"
-          },
-          {
-            "url": "/assets/card-frame-CFEc1TUA.js",
-            "bytes": 31291,
-            "gzip": 10634,
-            "sha256": "344eb4da7dc1aef68d17f4927af0e395d86712eddee04558c9df1c3baa813bda"
-          },
-          {
-            "url": "/assets/forge-stone-icon-CQqnrIgD.js",
+            "url": "/assets/forge-stone-icon-bhhOQSE2.js",
             "bytes": 2239,
-            "gzip": 1104,
-            "sha256": "7c2c21641af0b7a3ceee22adefcdaa7b89e049996c959fd7b31725d423b8fbb9"
+            "gzip": 1103,
+            "sha256": "5084c3974c1ab2e73e6516b34be1a77ab06253a48ddef78474838bd43261c3f1"
           },
           {
-            "url": "/assets/game-dialog-B8hfjJC-.js",
-            "bytes": 5585,
-            "gzip": 1805,
-            "sha256": "451b4799064b090a3a27e15605efbc649253235957ca39ffdafcc91f11ba46ac"
+            "url": "/assets/game-dialog-DTMHFRss.js",
+            "bytes": 5629,
+            "gzip": 1811,
+            "sha256": "4012a858924e5ae0dfcb17df27a30bca3b3a42a454b32cc1d17155ce932e41cb"
           },
           {
-            "url": "/assets/gltf-loader-Bj5S_nGh.js",
-            "bytes": 71543,
-            "gzip": 20511,
-            "sha256": "361d41a9610dc445abbacdf85406439d3016c002cd3fb5767ecf7fb9c7ccbdeb"
+            "url": "/assets/gltf-loader-CNt06DoD.js",
+            "bytes": 70602,
+            "gzip": 20234,
+            "sha256": "ddfe55a957972dde6b21cca4952e624bd08a027111030255cfab2f8196eb61cb"
           },
           {
             "url": "/assets/graveyard-icon-DdIir9Qe.js",
@@ -1012,34 +1555,22 @@
             "sha256": "d8b60581e0b72be7b9aa56b19f0c08615debe069742dce83c9402e6140722151"
           },
           {
-            "url": "/assets/hero-model-body-C0YtptkH.js",
-            "bytes": 3516,
-            "gzip": 1797,
-            "sha256": "f2c68b143fd3cbec5a6e2ecb8f3218837409a0c79c729e176ac756e1e6797e2b"
+            "url": "/assets/hero-model-body-Bv3EZWi-.js",
+            "bytes": 3814,
+            "gzip": 1901,
+            "sha256": "f4e7370039e744909dee0dca5ceb67f512103d32b6a2f38bb80268a965a1069d"
           },
           {
-            "url": "/assets/hero-model-loader-D_N1lOzc.js",
-            "bytes": 983,
-            "gzip": 572,
-            "sha256": "622f8aa290de537e0c092135dee24e0ed99becfb23a3591bb717aadedb6ffd3d"
+            "url": "/assets/hero-model-loader-CHsztaWX.js",
+            "bytes": 1021,
+            "gzip": 592,
+            "sha256": "57a03865171ad594c1aef12a4deaaef8f30ade285bbdf62a58b5cc4cfb9b49e2"
           },
           {
-            "url": "/assets/hero-portrait-CknwtTlL.js",
-            "bytes": 1866,
-            "gzip": 1005,
-            "sha256": "71e8be3d15a743958f445e5032d3a374bc46b3568da7375b2b7780f9e9e0b8c9"
-          },
-          {
-            "url": "/assets/hero-portrait-art-C5maVh9d.js",
-            "bytes": 546,
-            "gzip": 241,
-            "sha256": "5cc4e205b8e5055d2113d55ab209bc8be78f5a53a7091c70f8bf48ab51db91aa"
-          },
-          {
-            "url": "/assets/heynspire.atoms-ByrELkoc.js",
+            "url": "/assets/heynspire.atoms-bqIJ59lD.js",
             "bytes": 110,
             "gzip": 105,
-            "sha256": "4cf3620e9d98e1729a10b9e2acb9a8dd229b3a10d6b838f61471b1ec7b718ad6"
+            "sha256": "5f3d355f2ce00856a6c467d49657ede698011777204d644a2d4f42402de37e16"
           },
           {
             "url": "/assets/model-error-boundary-2xUi5_y7.js",
@@ -1048,16 +1579,16 @@
             "sha256": "c5dcb8b8d9dc7024e3ffc115e7e3381cd783a80ea32e2c428bb2ca03f83a405e"
           },
           {
-            "url": "/assets/react-three-fiber.esm-D25HElLj.js",
-            "bytes": 540819,
-            "gzip": 142874,
-            "sha256": "9b0e172016e1c13f0d873240e33cf3815365d92b6eb4c518278950fa4d48192c"
+            "url": "/assets/react-three-fiber.esm-wINFJAf8.js",
+            "bytes": 540831,
+            "gzip": 142892,
+            "sha256": "e72d0c1bcf4aa38bc5c2f64d908b485eb1e113711819ef15afb6e62516ad91c7"
           },
           {
-            "url": "/assets/result-rewards-BNaCYt3K.js",
-            "bytes": 14533,
-            "gzip": 5248,
-            "sha256": "d91b994c2f6309b94f31b99716491a9f8ef66d1fc4d9b12b182cf1df8587d436"
+            "url": "/assets/result-rewards-CSX7T0qg.js",
+            "bytes": 17039,
+            "gzip": 5932,
+            "sha256": "6dad6b4a69e96a56f8826f779a99d957e1f495107a5819a603d3da7819f22598"
           },
           {
             "url": "/assets/status-visuals-RcqeGPSm.js",
@@ -1066,10 +1597,10 @@
             "sha256": "52db0c5081ef3ead700a0cf24fce344a7cd2439149b1615e48350a071b8f08d5"
           },
           {
-            "url": "/assets/three.core-Dp-eO7LC.js",
-            "bytes": 377285,
-            "gzip": 99557,
-            "sha256": "10ce628f40c24012f66cb3aeb5fe1533a45dfc4e43d8a4eebfda5f554c9fb7cd"
+            "url": "/assets/three.core-CVy_Bt7O.js",
+            "bytes": 377282,
+            "gzip": 99540,
+            "sha256": "491f893597386bdbe6b47b5cb00b09cc3f9e868760a3332d5c580ad9cf59ecfc"
           },
           {
             "url": "/assets/unit-clips-LDA7XKXT.js",
@@ -1078,31 +1609,37 @@
             "sha256": "63291fbb845b32bbb208023d07a1178e5e312b75256ca1cebdc3753f914ad902"
           },
           {
-            "url": "/assets/unit-models-DaF9pJ34.js",
-            "bytes": 9208,
-            "gzip": 2773,
-            "sha256": "6d6db7060fefdadece4375756561205ed0e9d1404a64af1faa05fe588b6e9308"
+            "url": "/assets/unit-models-DGKQ7f0s.js",
+            "bytes": 9673,
+            "gzip": 3076,
+            "sha256": "0a9626440bd8ba58f0d4c914733ee887ba26fb9506238b100c3d33a10a41bcce"
           },
           {
-            "url": "/assets/unit-rig-DwDF19NV.js",
-            "bytes": 19954,
-            "gzip": 7890,
-            "sha256": "f02b59104f6c3ac9fa0c85588885f1a6b64b0aa09a9fc8b326339bf03787582e"
+            "url": "/assets/unit-rig-DNgm-AT4.js",
+            "bytes": 2869,
+            "gzip": 1498,
+            "sha256": "54bae0ac3c521e6942f28acaedef6a6f640a6dd8df79249cab4c48db23659f13"
           },
           {
-            "url": "/assets/use-card-peek-Czfzbr_b.js",
-            "bytes": 34341,
-            "gzip": 12232,
-            "sha256": "263f9b98063070443519afb996492000275a6582cb0db136cbce3b0a695d735d"
+            "url": "/assets/use-card-peek-BkjrHQ36.js",
+            "bytes": 34588,
+            "gzip": 12267,
+            "sha256": "078ea0e798a35c206eb8ad8b517a90f8142729900ab163ea297b9dfe0d5cf9d6"
           },
           {
             "url": "/assets/useMediaQuery-BRutXKoe.js",
             "bytes": 781,
             "gzip": 433,
             "sha256": "a3008f1348b7a579021004da28c405b4de0f077eeb88a4da9088e144db08dce2"
+          },
+          {
+            "url": "/assets/vfx-layer-TSIGlRVz.js",
+            "bytes": 322572,
+            "gzip": 89612,
+            "sha256": "a73e39680a8048557861618f63004098426c6ad6a8b36f91b1fd59e532d343fc"
           }
         ],
-        "gzip": 401989
+        "gzip": 488036
       },
       "pass": true
     },
@@ -1199,8 +1736,8 @@
           {
             "url": "/battle/hollow-marches.webp",
             "category": "painting",
-            "bytes": 277148,
-            "sha256": "4360f5490a3598071fd190b8ff82da119b414100dfe44efecc385e6b541dbd25"
+            "bytes": 588908,
+            "sha256": "32281a38f112b039aca4454eadc00057564e310030c1df6778a94116ac455dee"
           },
           {
             "url": "/board-skins/hollow-moon.webp",
@@ -1213,6 +1750,12 @@
             "category": "card back",
             "bytes": 43510,
             "sha256": "d038138c7bbc361df5e06783a7468395692394f44b25c22d7a560a985c201b2c"
+          },
+          {
+            "url": "/creature/feral/cave-bear.webp",
+            "category": "original card art",
+            "bytes": 115186,
+            "sha256": "6c599cfb914e983357691e7b801acb93b2ff89ee25aee47566f51e1d2d9247ec"
           },
           {
             "url": "/creature/feral/frostfang-lynx.webp",
@@ -1229,56 +1772,56 @@
           {
             "url": "/creature/human/crossbow-guard.webp",
             "category": "original card art",
-            "bytes": 63684,
-            "sha256": "eeb6cb0870adda7c6085d1d02ea023af8610615c012210b97f582e1c1dd8e6e8"
+            "bytes": 328306,
+            "sha256": "c726c022832ae49893418c4117a35c3fac6c1f670750611b1918dbaf66f9e6c9"
           },
           {
             "url": "/creature/human/dawn-cleric.webp",
             "category": "original card art",
-            "bytes": 69866,
-            "sha256": "3e23e6e9c21afcc81a13353aabcca19f0ca31799487d1799f2d51d6983836257"
+            "bytes": 360770,
+            "sha256": "2c022e400c9238a4ddce464288df49ff48084ad2f69f3905a7a53beb1b2d2580"
           },
           {
             "url": "/creature/human/gate-warden.webp",
             "category": "original card art",
-            "bytes": 66700,
-            "sha256": "5749a363937480561df244b10f1e252e562597aac146afc5dc609dd6baafc512"
+            "bytes": 370564,
+            "sha256": "679cf515564c5ea32c5c6de6716e621c0d493552e1590612d6b69dc444a084b3"
           },
           {
             "url": "/creature/human/halberdier.webp",
             "category": "original card art",
-            "bytes": 61600,
-            "sha256": "2472e6f04615d8cf931e4a386abd73bdb63cba749fd82160af9f7c2b4dbaaaf9"
+            "bytes": 224688,
+            "sha256": "b4a3dba887e81c39f2302ad7b8068c4cbb260bb534a8a1eb36e44ee416fb2e85"
           },
           {
             "url": "/creature/human/iron-bulwark.webp",
             "category": "original card art",
-            "bytes": 82084,
-            "sha256": "a30225a5d1cd61dbb43dffe77dec8deeb4c5a3676e8a12221d66793ec36e9531"
+            "bytes": 357704,
+            "sha256": "b6d828970415079c4a7f771651a4326798ab786f62d5304db05f75cf71862203"
           },
           {
             "url": "/creature/human/militia-recruit.webp",
             "category": "original card art",
-            "bytes": 83598,
-            "sha256": "343d1370681f39b568d3c5fd36b6ce801657fbdfb783d056c02fbfaf6ab903cc"
+            "bytes": 327032,
+            "sha256": "1d0b8f39751d0bb3434af03236a1a82f37ccd14d5ba82ec0fd9ba9cca50c072f"
           },
           {
             "url": "/creature/human/river-knight.webp",
             "category": "original card art",
-            "bytes": 88962,
-            "sha256": "deec0bea695fcad9f1e483e4bb1a990048586efada665e6de6626a610cc1993b"
+            "bytes": 301770,
+            "sha256": "3b54b5d431b4ec1d1835bc7f8d3fcf58ee9c39df00a63ac97e66d578b9f503e9"
           },
           {
             "url": "/creature/human/shieldbearer.webp",
             "category": "original card art",
-            "bytes": 71952,
-            "sha256": "6fcb890510d3149ce9334be183f79dc0e023deb9a791a75c9060b28d9c13e434"
+            "bytes": 293634,
+            "sha256": "f9cb3714befc8c5debc976e8fd3ee503dc9af9b574959334b40227ab0b0bd684"
           },
           {
             "url": "/creature/human/town-barricade.webp",
             "category": "original card art",
-            "bytes": 92028,
-            "sha256": "9169166cc454a7a752bb86423d14206ec0758e84d92a3b7aacdf5e190761fc7b"
+            "bytes": 510654,
+            "sha256": "eb50f418180079f2b7950f56c14a89966e4a3a4a45cb68b6bd7accda9728b9ac"
           },
           {
             "url": "/creature/token/restless-wisp.webp",
@@ -1385,8 +1928,14 @@
           {
             "url": "/models/units/bone-rampart.glb",
             "category": "Unit Model",
-            "bytes": 163148,
-            "sha256": "4eeb125b50d9d2188e170e70217da25f20776ff693e7fd5691b7fc79ab3739ad"
+            "bytes": 163200,
+            "sha256": "f4dcd24c6647d8b1b6bf6571678933fad1eed1b310ab5655429d31b263de2cdc"
+          },
+          {
+            "url": "/models/units/cave-bear.glb",
+            "category": "Unit Model",
+            "bytes": 179068,
+            "sha256": "a335199699f43e3f79b9a2c05845014503326f67a1a3138c882b3144c2961abe"
           },
           {
             "url": "/models/units/chattering-cohort.glb",
@@ -1493,8 +2042,8 @@
           {
             "url": "/models/units/rimebreath-drake.glb",
             "category": "Unit Model",
-            "bytes": 183796,
-            "sha256": "fd265d9999f1ecb10b306a7ec0a637713a0bde835eabf51ca09b642445ae4eff"
+            "bytes": 187008,
+            "sha256": "94c8ece5fcec622f491178771eaafea64be8d4823708089ce46b35bc511c9e34"
           },
           {
             "url": "/models/units/river-knight.glb",
@@ -1505,14 +2054,14 @@
           {
             "url": "/models/units/shieldbearer.glb",
             "category": "Unit Model",
-            "bytes": 188052,
-            "sha256": "405947ec13c9fbe1f41112981f71da5f98f5213baa59e23bbc7c70c5d10d6728"
+            "bytes": 190868,
+            "sha256": "fb255dc1d6a7a6825a0470627b452c37099b0e57886a81d3b21c678ecc535b33"
           },
           {
             "url": "/models/units/skeleton.glb",
             "category": "Unit Model",
-            "bytes": 196432,
-            "sha256": "399dc42ccadc917559ef92c38fc4f8b83193daef0364bf5189e9e5b2824a52fb"
+            "bytes": 196212,
+            "sha256": "1fc21a1fe7cc1eaed654f8b3427996ed9d2267a6f347a9b7b19f7b11bf4a661c"
           },
           {
             "url": "/models/units/town-barricade.glb",
@@ -1537,12 +2086,6 @@
             "category": "larger result sting",
             "bytes": 135232,
             "sha256": "44124ba340b5c647fb8357bbf2a4d5e96b253c11184efb2fe5c463fe13c7fa50"
-          },
-          {
-            "url": "/skills/mage/blizzard.webp",
-            "category": "original card art",
-            "bytes": 119824,
-            "sha256": "593d32cdf6d23d08f100e74d5aab79224157ec765b08223d118c0cc821bc1eee"
           },
           {
             "url": "/skills/mage/frost-bolt.webp",
@@ -1607,6 +2150,7 @@
           "undead.graveyardDrudge",
           "undead.hushbow",
           "undead.rimeEyeReaper",
+          "feral.caveBear",
           "undead.graveBellTender",
           "undead.rattleknife",
           "feral.frostfangLynx",
@@ -1631,10 +2175,16 @@
           }
         ],
         "heroBytes": 536656,
-        "total": 12230067
+        "total": 15116765
       },
       "javascript": {
         "files": [
+          {
+            "url": "/assets/BufferGeometryUtils-B7tLG3_J.js",
+            "bytes": 4752,
+            "gzip": 1399,
+            "sha256": "1d46dd66951d15291b19fe7a6b45de0f45419d989401655dd850d5a117c363e8"
+          },
           {
             "url": "/assets/SkeletonUtils-CHxfGqZJ.js",
             "bytes": 449,
@@ -1642,70 +2192,58 @@
             "sha256": "b3f9946f6bb79fffc2a4f9a6f2bf71fbb6e5453dbb9596f42ff385741a9843bc"
           },
           {
-            "url": "/assets/battle-canvas-DlLJ1_b-.js",
-            "bytes": 129986,
-            "gzip": 49916,
-            "sha256": "f66e779bc39d3e3204b1aca62f7464647a63300ed4663d95efd28f4822b10271"
+            "url": "/assets/battle-canvas-Ck3Lqkwf.js",
+            "bytes": 132412,
+            "gzip": 51904,
+            "sha256": "67d8b8bc883563a0535259b560957d6c207046a90f7e673353fa396c8b7b78a8"
           },
           {
-            "url": "/assets/battle-painting-D9nCdkE0.js",
-            "bytes": 355,
-            "gzip": 245,
-            "sha256": "f561eb33a68a26f3412e4bd07bc11f88a02feeb95f537c3b4579b007dc642c21"
+            "url": "/assets/battle-stage-DP3iUO5L.js",
+            "bytes": 131045,
+            "gzip": 42179,
+            "sha256": "0224fe4f4a246835e106832652b4ae0427bd18e631080697651a3eedb2733464"
           },
           {
-            "url": "/assets/battle-preload-aSdtuMxU.js",
-            "bytes": 492,
-            "gzip": 317,
-            "sha256": "28f2be873d12005823d4236ccbad424cb50279281d063d2ecdc76f6bd99bdb78"
+            "url": "/assets/board-skin-art-Dx7sVedb.js",
+            "bytes": 752,
+            "gzip": 428,
+            "sha256": "b9b933a9959bcfad0787ba9a6fd7d42f22bbdb8dfe620fb0af64e94be2cf731c"
           },
           {
-            "url": "/assets/battle-stage-Dz1U7kEV.js",
-            "bytes": 121399,
-            "gzip": 38552,
-            "sha256": "1b956177aed33fa5da614981a3719c291a37586686460320e7a97a9620b8ad5a"
+            "url": "/assets/card-back-BTJ23dWJ.js",
+            "bytes": 2631,
+            "gzip": 1203,
+            "sha256": "21dbf0fd5bc5c21b799a9e3e7bf03fccaf04b942d28563d7215b876df424d951"
           },
           {
-            "url": "/assets/board-skin-art-Bpl72NkI.js",
-            "bytes": 749,
-            "gzip": 427,
-            "sha256": "b02a0af2a494b23e2fab788e39a491e32991404de73ca8188c5182e3db5e5dbe"
+            "url": "/assets/cast-DmwqyTJR.js",
+            "bytes": 2035,
+            "gzip": 954,
+            "sha256": "e4ac86eafdf83ec519c568d318356f3c37c21fecb826f118aaaa12ea7cbc36be"
           },
           {
-            "url": "/assets/card-art-kOREXFAF.js",
-            "bytes": 1169,
-            "gzip": 627,
-            "sha256": "95b2a2b6cdc9c322e2e289beda6e18460140f3c3948f279132ce09754bedb13a"
+            "url": "/assets/environment-BkqacDRM.js",
+            "bytes": 18381,
+            "gzip": 7033,
+            "sha256": "2b19d6fcd84a781ef3dd871ba089d5b8a96aec3b5d6258d0c06925d8bac0fc18"
           },
           {
-            "url": "/assets/card-back-BKW24Y3L.js",
-            "bytes": 2594,
-            "gzip": 1184,
-            "sha256": "9c22f6b32fddbecbf0856884cc350489efe34188a3f252db138cd752688a6d5c"
-          },
-          {
-            "url": "/assets/card-frame-CFEc1TUA.js",
-            "bytes": 31291,
-            "gzip": 10634,
-            "sha256": "344eb4da7dc1aef68d17f4927af0e395d86712eddee04558c9df1c3baa813bda"
-          },
-          {
-            "url": "/assets/forge-stone-icon-CQqnrIgD.js",
+            "url": "/assets/forge-stone-icon-bhhOQSE2.js",
             "bytes": 2239,
-            "gzip": 1104,
-            "sha256": "7c2c21641af0b7a3ceee22adefcdaa7b89e049996c959fd7b31725d423b8fbb9"
+            "gzip": 1103,
+            "sha256": "5084c3974c1ab2e73e6516b34be1a77ab06253a48ddef78474838bd43261c3f1"
           },
           {
-            "url": "/assets/game-dialog-B8hfjJC-.js",
-            "bytes": 5585,
-            "gzip": 1805,
-            "sha256": "451b4799064b090a3a27e15605efbc649253235957ca39ffdafcc91f11ba46ac"
+            "url": "/assets/game-dialog-DTMHFRss.js",
+            "bytes": 5629,
+            "gzip": 1811,
+            "sha256": "4012a858924e5ae0dfcb17df27a30bca3b3a42a454b32cc1d17155ce932e41cb"
           },
           {
-            "url": "/assets/gltf-loader-Bj5S_nGh.js",
-            "bytes": 71543,
-            "gzip": 20511,
-            "sha256": "361d41a9610dc445abbacdf85406439d3016c002cd3fb5767ecf7fb9c7ccbdeb"
+            "url": "/assets/gltf-loader-CNt06DoD.js",
+            "bytes": 70602,
+            "gzip": 20234,
+            "sha256": "ddfe55a957972dde6b21cca4952e624bd08a027111030255cfab2f8196eb61cb"
           },
           {
             "url": "/assets/graveyard-icon-DdIir9Qe.js",
@@ -1720,34 +2258,22 @@
             "sha256": "d8b60581e0b72be7b9aa56b19f0c08615debe069742dce83c9402e6140722151"
           },
           {
-            "url": "/assets/hero-model-body-C0YtptkH.js",
-            "bytes": 3516,
-            "gzip": 1797,
-            "sha256": "f2c68b143fd3cbec5a6e2ecb8f3218837409a0c79c729e176ac756e1e6797e2b"
+            "url": "/assets/hero-model-body-Bv3EZWi-.js",
+            "bytes": 3814,
+            "gzip": 1901,
+            "sha256": "f4e7370039e744909dee0dca5ceb67f512103d32b6a2f38bb80268a965a1069d"
           },
           {
-            "url": "/assets/hero-model-loader-D_N1lOzc.js",
-            "bytes": 983,
-            "gzip": 572,
-            "sha256": "622f8aa290de537e0c092135dee24e0ed99becfb23a3591bb717aadedb6ffd3d"
+            "url": "/assets/hero-model-loader-CHsztaWX.js",
+            "bytes": 1021,
+            "gzip": 592,
+            "sha256": "57a03865171ad594c1aef12a4deaaef8f30ade285bbdf62a58b5cc4cfb9b49e2"
           },
           {
-            "url": "/assets/hero-portrait-CknwtTlL.js",
-            "bytes": 1866,
-            "gzip": 1005,
-            "sha256": "71e8be3d15a743958f445e5032d3a374bc46b3568da7375b2b7780f9e9e0b8c9"
-          },
-          {
-            "url": "/assets/hero-portrait-art-C5maVh9d.js",
-            "bytes": 546,
-            "gzip": 241,
-            "sha256": "5cc4e205b8e5055d2113d55ab209bc8be78f5a53a7091c70f8bf48ab51db91aa"
-          },
-          {
-            "url": "/assets/heynspire.atoms-ByrELkoc.js",
+            "url": "/assets/heynspire.atoms-bqIJ59lD.js",
             "bytes": 110,
             "gzip": 105,
-            "sha256": "4cf3620e9d98e1729a10b9e2acb9a8dd229b3a10d6b838f61471b1ec7b718ad6"
+            "sha256": "5f3d355f2ce00856a6c467d49657ede698011777204d644a2d4f42402de37e16"
           },
           {
             "url": "/assets/model-error-boundary-2xUi5_y7.js",
@@ -1756,16 +2282,16 @@
             "sha256": "c5dcb8b8d9dc7024e3ffc115e7e3381cd783a80ea32e2c428bb2ca03f83a405e"
           },
           {
-            "url": "/assets/react-three-fiber.esm-D25HElLj.js",
-            "bytes": 540819,
-            "gzip": 142874,
-            "sha256": "9b0e172016e1c13f0d873240e33cf3815365d92b6eb4c518278950fa4d48192c"
+            "url": "/assets/react-three-fiber.esm-wINFJAf8.js",
+            "bytes": 540831,
+            "gzip": 142892,
+            "sha256": "e72d0c1bcf4aa38bc5c2f64d908b485eb1e113711819ef15afb6e62516ad91c7"
           },
           {
-            "url": "/assets/result-rewards-BNaCYt3K.js",
-            "bytes": 14533,
-            "gzip": 5248,
-            "sha256": "d91b994c2f6309b94f31b99716491a9f8ef66d1fc4d9b12b182cf1df8587d436"
+            "url": "/assets/result-rewards-CSX7T0qg.js",
+            "bytes": 17039,
+            "gzip": 5932,
+            "sha256": "6dad6b4a69e96a56f8826f779a99d957e1f495107a5819a603d3da7819f22598"
           },
           {
             "url": "/assets/status-visuals-RcqeGPSm.js",
@@ -1774,10 +2300,10 @@
             "sha256": "52db0c5081ef3ead700a0cf24fce344a7cd2439149b1615e48350a071b8f08d5"
           },
           {
-            "url": "/assets/three.core-Dp-eO7LC.js",
-            "bytes": 377285,
-            "gzip": 99557,
-            "sha256": "10ce628f40c24012f66cb3aeb5fe1533a45dfc4e43d8a4eebfda5f554c9fb7cd"
+            "url": "/assets/three.core-CVy_Bt7O.js",
+            "bytes": 377282,
+            "gzip": 99540,
+            "sha256": "491f893597386bdbe6b47b5cb00b09cc3f9e868760a3332d5c580ad9cf59ecfc"
           },
           {
             "url": "/assets/unit-clips-LDA7XKXT.js",
@@ -1786,31 +2312,37 @@
             "sha256": "63291fbb845b32bbb208023d07a1178e5e312b75256ca1cebdc3753f914ad902"
           },
           {
-            "url": "/assets/unit-models-DaF9pJ34.js",
-            "bytes": 9208,
-            "gzip": 2773,
-            "sha256": "6d6db7060fefdadece4375756561205ed0e9d1404a64af1faa05fe588b6e9308"
+            "url": "/assets/unit-models-DGKQ7f0s.js",
+            "bytes": 9673,
+            "gzip": 3076,
+            "sha256": "0a9626440bd8ba58f0d4c914733ee887ba26fb9506238b100c3d33a10a41bcce"
           },
           {
-            "url": "/assets/unit-rig-DwDF19NV.js",
-            "bytes": 19954,
-            "gzip": 7890,
-            "sha256": "f02b59104f6c3ac9fa0c85588885f1a6b64b0aa09a9fc8b326339bf03787582e"
+            "url": "/assets/unit-rig-DNgm-AT4.js",
+            "bytes": 2869,
+            "gzip": 1498,
+            "sha256": "54bae0ac3c521e6942f28acaedef6a6f640a6dd8df79249cab4c48db23659f13"
           },
           {
-            "url": "/assets/use-card-peek-Czfzbr_b.js",
-            "bytes": 34341,
-            "gzip": 12232,
-            "sha256": "263f9b98063070443519afb996492000275a6582cb0db136cbce3b0a695d735d"
+            "url": "/assets/use-card-peek-BkjrHQ36.js",
+            "bytes": 34588,
+            "gzip": 12267,
+            "sha256": "078ea0e798a35c206eb8ad8b517a90f8142729900ab163ea297b9dfe0d5cf9d6"
           },
           {
             "url": "/assets/useMediaQuery-BRutXKoe.js",
             "bytes": 781,
             "gzip": 433,
             "sha256": "a3008f1348b7a579021004da28c405b4de0f077eeb88a4da9088e144db08dce2"
+          },
+          {
+            "url": "/assets/vfx-layer-TSIGlRVz.js",
+            "bytes": 322572,
+            "gzip": 89612,
+            "sha256": "a73e39680a8048557861618f63004098426c6ad6a8b36f91b1fd59e532d343fc"
           }
         ],
-        "gzip": 401989
+        "gzip": 488036
       },
       "pass": true
     }

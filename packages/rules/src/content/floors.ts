@@ -459,9 +459,9 @@ export const BOSS_FLOOR_TEMPLATES: readonly BossFloorTemplate[] = [
       ...cards(1, "human.ironBulwark"),
     ],
   },
-  // Floor 20: the Goblin king of the Red Mesas, with his Orc warchief.
+  // Floor 20: the Goblin queen of the Red Mesas, with her Orc warchief.
   {
-    id: "bossSnikkit",
+    id: "gildaGleamgrab",
     stageId: "2-10",
     race: "goblin",
     classId: "ranger",
@@ -682,7 +682,7 @@ const HERO_HP_PER_TIER = 2;
 const BOSS_FLOOR_STRENGTH: readonly TierStrength[] = [
   // Floor 10: Baron Brassbelly.
   { rankSteps: 0, extraStepCopies: 13, heroHp: 64, gear: NO_GEAR },
-  // Floor 20: Boss Snikkit.
+  // Floor 20: Gilda Gleamgrab.
   { rankSteps: 0, extraStepCopies: 15, heroHp: 62, gear: NO_GEAR },
   // Floor 30: Lady Glimmerbough. Her Canopy Vinewarden is her power, so she
   // has less HP.

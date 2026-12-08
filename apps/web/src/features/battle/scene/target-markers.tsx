@@ -35,11 +35,8 @@ import {
   TARGET_EDGE_WIDTH,
   TARGET_FILL,
   TARGET_FILL_FOCUSED,
-  TARGET_RIM_STILL,
   TARGET_RIM_WIDTH,
 } from "@/features/battle/scene/markers";
-import { playback } from "@/features/battle/scene/playback";
-import { useReducedMotion } from "@/features/battle/scene/reduced-motion";
 import { scenePicker } from "@/features/battle/scene/scene-picker";
 import { unitUnder } from "@/features/battle/scene/unit-inspector";
 import { FOCUS_RING, TARGET_MARKER } from "@/features/battle/tokens";
@@ -161,7 +158,6 @@ export const TargetMarkers = ({
   }, [onPick]);
   const view = session?.view;
   const lanes = view?.lanes ?? 1;
-  const reducedMotion = useReducedMotion();
   const spots = useMemo(
     () => (view ? targets.map((target) => markerSpot(target, view)) : []),
     [targets, view]
@@ -260,10 +256,7 @@ export const TargetMarkers = ({
     }
     const children = group.current?.children ?? [];
     for (const [index, child] of children.entries()) {
-      paintMarker(
-        child,
-        markerPaint(index, focused, playback.time, { ringed, reducedMotion })
-      );
+      paintMarker(child, markerPaint(index, focused, { ringed }));
     }
   });
 
@@ -310,6 +303,7 @@ export const TargetMarkers = ({
                   and Board skin. It shows 0.02 on each side of the gold. */}
               <mesh
                 name="target-contrast-edge"
+                visible={index === focused}
                 position-z={0.001}
                 renderOrder={6}
               >
@@ -328,7 +322,7 @@ export const TargetMarkers = ({
                 <meshBasicMaterial
                   color={index === focused ? FOCUS_RING.halo : TARGET_MARKER}
                   transparent
-                  opacity={index === focused ? 1 : TARGET_RIM_STILL}
+                  opacity={index === focused ? 1 : 0}
                   depthWrite={false}
                   side={DoubleSide}
                   toneMapped={false}

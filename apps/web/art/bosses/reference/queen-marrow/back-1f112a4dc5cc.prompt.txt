@@ -1,0 +1,20 @@
+Paint ONE full-body fantasy character in ONE view. Exactly one figure in the image. No lineup, no extra heads, no other angles, no inset panels, no detail sheet and no contact sheet.
+
+The attached approved main illustration of Queen Marrow is the identity and style reference. Keep the same face, costume, props, palette and proportions. Only the camera and neutral pose can change.
+
+Character: Queen Marrow. Region Boss. Race: Undead. Class: Mage.
+Subject: A tall thin Undead queen with a pale face, high cheekbones, long light hair and a proud, calm expression.
+Costume: Long violet robes with gold and bone-white trim, a branching bone-white crown and a dark feathered collar.
+Props: A slender staff that holds a small soft green light.
+Palette: Violet, bone white, pale teal, old gold and soft green light.
+Identity note: Keep the tall violet-robed figure at the front right of the legacy painting, with the branching crown and green staff light.
+
+Orthographic back view in the same neutral pose as the front view. Show the back of all clothing and carried props.
+
+Keep every prop complete and identical to the attached painting. Keep the correct string lines on a bow or crossbow. Show only the parts visible from this camera; do not add duplicate parts.
+
+A flat, plain pale-grey background. No scene, floor line, gradient, cast shadow or scene companions. Show only what this character wears, carries or is made from. Do not add a prop.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

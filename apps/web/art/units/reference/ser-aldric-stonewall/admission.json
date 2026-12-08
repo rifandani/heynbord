@@ -4,24 +4,24 @@
   "problems": [],
   "measures": {
     "front": {
-      "backgroundEdge": 0.946,
-      "offPalette": 0.142,
-      "fill": 0.97
+      "backgroundEdge": 0.968,
+      "offPalette": 0.145,
+      "fill": 0.94
     },
     "three-quarter": {
-      "backgroundEdge": 0.945,
-      "offPalette": 0.167,
-      "fill": 0.97
+      "backgroundEdge": 0.969,
+      "offPalette": 0.171,
+      "fill": 0.92
     },
     "side": {
-      "backgroundEdge": 0.949,
-      "offPalette": 0.167,
-      "fill": 0.97
+      "backgroundEdge": 0.972,
+      "offPalette": 0.173,
+      "fill": 0.93
     },
     "back": {
-      "backgroundEdge": 0.946,
-      "offPalette": 0.164,
-      "fill": 0.97
+      "backgroundEdge": 0.962,
+      "offPalette": 0.169,
+      "fill": 0.94
     },
     "details": {
       "backgroundEdge": 1,

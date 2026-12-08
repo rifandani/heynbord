@@ -1,0 +1,15 @@
+{
+  "bossId": "seerVell",
+  "source": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.png",
+  "sourceSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+  "sha256": "88a29cf610b939de746fce672fd1b27508c00b915b2a7ed5bf0dfa50ec6d3792",
+  "prompt": "apps/web/art/bosses/reference/seer-vell/illustration-7993c9ec2692.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending",
+  "crop": {
+    "left": 293,
+    "top": 109,
+    "width": 304,
+    "height": 304
+  }
+}

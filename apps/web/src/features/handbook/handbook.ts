@@ -177,6 +177,7 @@ export type EntryIcon =
   | { readonly kind: "glyph"; readonly glyph: Glyph }
   | { readonly kind: "damage"; readonly damageType: DamageType }
   | { readonly kind: "status"; readonly status: Status }
+  | { readonly kind: "keyword"; readonly keyword: Keyword }
   | { readonly kind: "rank"; readonly rank: RankId }
   | { readonly kind: "star" }
   | { readonly kind: "coin" }
@@ -427,11 +428,30 @@ const activates = (keyword: Keyword): boolean =>
 const plateLine = (keyword: Keyword): TextRef[] =>
   activates(keyword) ? [{ key: "handbook.keywordPlate" }] : [];
 
+/**
+ * The Keywords that are also a Status. Their Entry shows the icon of the
+ * Status, so the game has one icon for the rule. Each other Keyword has art
+ * of its own in `public/keywords/`.
+ */
+const KEYWORD_STATUS: Partial<Record<Keyword, Status>> = {
+  bleed: "bleed",
+  entangle: "entangle",
+  hobble: "hobble",
+  poison: "poison",
+};
+
+/** The icon of a Keyword Entry. */
+export const keywordIcon = (keyword: Keyword): EntryIcon => {
+  const status = KEYWORD_STATUS[keyword];
+  return status ? { kind: "status", status } : { kind: "keyword", keyword };
+};
+
 const keywordEntry = (keyword: Keyword): Entry => {
   if (TOKEN_KEYWORDS.some((name) => name === keyword)) {
     return {
       id: keywordEntryId(keyword),
       chapter: "keywords",
+      icon: keywordIcon(keyword),
       name: { key: `keywords.${keyword}`, args: { token: X.name } },
       body: [
         { key: `keywordRules.${keyword}`, args: { token: X.rule } },
@@ -444,6 +464,7 @@ const keywordEntry = (keyword: Keyword): Entry => {
   return {
     id: keywordEntryId(keyword),
     chapter: "keywords",
+    icon: keywordIcon(keyword),
     name: { key: `keywords.${keyword}`, args: valueKeyword && { value: N } },
     body: [
       {

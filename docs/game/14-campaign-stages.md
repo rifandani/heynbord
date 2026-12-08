@@ -202,12 +202,12 @@ C, U, R and E are the Ranks Common, Uncommon, Rare and Epic.
 
 ## 3. Region 2: The Red Mesas
 
-The Orc tribes of the mesas and the Goblin mines under them (GDD 3.3). **Boss Snikkit**, the goblin mine king, pays the Orcs with rocks that he paints gold. The Orcs think that it is real gold, so they fight for him. Region 2 is the Debut of the Goblins: Sabotage and Hobble are new, because no Region 1 Deck has them.
+The Orc tribes of the mesas and the Goblin mines under them (GDD 3.3). **Gilda Gleamgrab**, the Gilt Queen of the goblin mines, pays the Orcs with rocks that she paints gold. The Orcs think that it is real gold, so they fight for her. Region 2 is the Debut of the Goblins: Sabotage and Hobble are new, because no Region 1 Deck has them.
 
 - **No ramp.** The ramp of Stages 1-1 to 1-3 is only in Region 1. The target of each normal Stage is 60% to 80%, and of the Boss Stage 30% to 50%, with no Gear and with the Expected Gear ([ADR-0033](../adr/0033-a-stage-hits-its-target-with-no-gear-and-with-the-expected-gear.md)).
 - **Skill Cards.** The enemy Decks can use the Skill Cards of all 4 Classes (see 1).
 - **First-win cards.** The cards are mixed, so that they help both Starter Decks: 2-1 Ankle Snatcher (C), 2-2 Tunnel Saboteur (C), 2-3 Fuse Runner (C), 2-4 Scrap Plate Guard (C), 2-5 Junk Slinger (C), 2-6 Mesa Pit Fighter (R), 2-7 Warhowler Drummer (U), 2-8 Grease Trapper (U), 2-9 Spyglass Sniper (R) and 2-10 Warchief Grukka (E). With Grukka, the Orc warchief shows that he respects the Player.
-- **No Boss card in the Boss Deck.** The Boss Snikkit card is not in the Deck of Stage 2-10. Thus the Boss Hero and a Unit of the same person are never on the Board together.
+- **The Boss is not a card.** Gilda Gleamgrab is a different character from every Creature Card, also from the Boss Snikkit card ([ADR-0062](../adr/0062-bosses-are-not-creature-cards.md)).
 
 ### 3.1 Stages
 
@@ -221,8 +221,8 @@ The Orc tribes of the mesas and the Goblin mines under them (GDD 3.3). **Boss Sn
 | 2-6 | The Fighting Pit | Pit Boss (Warrior) | An orc fighting pit with a crowd fence | **Fire goes through Armor** ([ADR-0030](../adr/0030-armor-reduces-only-physical-damage.md)): Pyreaxe Ravager, Cinderhorn Breakers, Ember Shamans and a Bomb Lobber. The Player now has Armor Gear. |
 | 2-7 | The War Drum Camp | Drum Shaman (Priest) | An orc camp with very big war drums | **Enemy Priest Skill Cards** for the first time, and Rally: the enemy heals and wards its Units. |
 | 2-8 | The Cave-in | Tunnel Foreman (Ranger) | A collapsed mine tunnel with rubble and props | **The middle Lane is closed:** Lane 2 opens on Turn 5. |
-| 2-9 | The Mine Mouth | Snikkit's Lookout (Mage) | A big mine entrance with rail tracks and smoke | **The final test:** all of the above together. |
-| 2-10 | Snikkit's Throne Hall | Boss Snikkit (Ranger) — **Boss** | A mine hall cut into the largest mesa, with a gate of scrap and a huge bucket crown on top | **The Boss rule:** Warchief Grukka (Epic), whom Snikkit pays in painted-rock "gold", is a Start Unit in the middle Lane. Junk Barricades are Start Units in Lanes 1 and 3. |
+| 2-9 | The Mine Mouth | Gilda's Lookout (Mage) | A big mine entrance with rail tracks and smoke | **The final test:** all of the above together. |
+| 2-10 | Gilda's Throne Hall | Gilda Gleamgrab (Ranger) — **Boss** | A mine hall cut into the largest mesa, with a gate of scrap and a huge bucket on top | **The Boss rule:** Warchief Grukka (Epic), whom Gilda pays in painted-rock "gold", is a Start Unit in the middle Lane. Junk Barricades are Start Units in Lanes 1 and 3. |
 
 ### 3.2 Numbers
 
@@ -264,7 +264,7 @@ Notes from the first tuning:
 - **No Epic card in a normal Stage.** No copy of a normal Stage goes above Rare. The only Epic cards of Region 2 are Warchief Grukka in the Boss Stage.
 - **2-6 (Fire).** The first Deck had 2 Pyreaxe Ravagers and 2 Ashspit Hunters (Rare), and Vanguard won only 24%. Now 1 Pyreaxe Ravager stays, and the other became a Tusk Brute. The Ashspit Hunters became a Cinderhorn Breaker and an Ember Shaman, and a second War Drums replaces the Spear Throw. The Spear Throw hit Vanguard the most: with it, Vanguard won only 53% with no Gear (500 Battles).
 - **2-8 (The Cave-in).** The Closed middle Lane makes the Stage easy (97% with each copy at its Base Rank). Thus almost each copy is one Rank above its Base Rank.
-- **2-10 (Boss).** Hero HP 50 keeps the Boss the largest of Region 2. The 2 Junk Barricade Start Units are in Column 10, one Column in front of Grukka. The Grukka card of the Deck cannot come to the Board while the Grukka Start Unit is on it, because Grukka is Unique.
+- **2-10 (Boss).** Hero HP 50 keeps the Boss the largest of Region 2. The 2 Junk Barricade Start Units are in Column 10, one Column in front of Grukka. Grukka had Unique, so the Grukka card of the Deck could not come to the Board while the Grukka Start Unit was on it. [ADR-0059](../adr/0059-only-a-specialist-has-unique.md) removed Unique from Grukka. A new run of `bun scripts/simulate.ts 1000 --check` gave the same win rates and 3★ shares for 2-10.
 
 ### 3.3 Enemy Decks
 
@@ -668,25 +668,25 @@ The Expected Gear at level 20 is 10, not 5 as in Dungeon 1. It adds about 14 poi
 
 ### 7.5 Dungeon 3: The Broken Vault
 
-An old Lanekeeper vault under the hills, where 3 Bosses of the Campaign join to take revenge on the Player. It is the final challenge, and it unlocks at Player level 30. Each Boss keeps its Campaign bodyguard (Stages 1-10, 4-10 and 5-10), and the Old Bramble holds the 2 center Lanes. The 3 Bosses have 3 different Classes. The Old Bramble and Queen Marrow keep their Campaign Classes, but Baron Brassbelly is a Ranger here: he leads his crossbows, not a sword.
+An old Lanekeeper vault under the hills. Captain Tamsin Lockbolt guards its supplies, Rootkeeper Torv guards its supporting roots, and Archivist Nera Quill guards its records. These Dungeon Bosses are separate characters from the Region Bosses ([ADR-0060](../adr/0060-region-and-dungeon-bosses-have-separate-identities.md)). The Dungeon unlocks at Player level 30. Torv holds the 2 center Lanes. The identity change keeps all battle values, bodyguards and rewards from the previous design.
 
 | Boss | Front | Class | Hero HP | Gear | Deck size | Start Units | Boss Rule |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Baron Brassbelly (Human) | Lane 1 | Ranger | 20 | 19 / 0 / 19 / 19 | 4 | Shieldbearer (Epic), Lane 1, Column 10 | At 50% HP: Summon a Gate Warden (Epic) in Lane 1, Column 11. |
-| The Old Bramble, the wide Boss | Lanes 2 and 3 | Warrior | 34 | 19 / 0 / 19 / 19 | 4 | Bramble Nest (Uncommon), Lane 2, Column 9 | At 50% HP: Summon a Mountain Colossus (Epic) in Lane 3, Column 11. |
-| Queen Marrow (Undead) | Lane 4 | Mage | 20 | 19 / 0 / 19 / 19 | 4 | Bone Rampart (Epic), Lane 4, Column 9 | At 50% HP: Summon a Winter Maw (Epic) in Lane 4, Column 11. |
+| Captain Tamsin Lockbolt (Human) | Lane 1 | Ranger | 20 | 19 / 0 / 19 / 19 | 4 | Shieldbearer (Epic), Lane 1, Column 10 | At 50% HP: Summon a Gate Warden (Epic) in Lane 1, Column 11. |
+| Rootkeeper Torv (Elf), the wide Boss | Lanes 2 and 3 | Warrior | 34 | 19 / 0 / 19 / 19 | 4 | Bramble Nest (Uncommon), Lane 2, Column 9 | At 50% HP: Summon a Mountain Colossus (Epic) in Lane 3, Column 11. |
+| Archivist Nera Quill (Undead) | Lane 4 | Mage | 20 | 19 / 0 / 19 / 19 | 4 | Bone Rampart (Epic), Lane 4, Column 9 | At 50% HP: Summon a Winter Maw (Epic) in Lane 4, Column 11. |
 
 | Boss | Deck |
 | --- | --- |
-| Baron Brassbelly | 2× Crossbow Guard (C), 1× Militia Recruit (C), 1× Pinning Shot (C) |
-| The Old Bramble | 1× Canopy Vinewarden (E), 1× Crag Lizard (C), 1× Bramble Duelist (C), 1× Cleave (U) |
-| Queen Marrow | 1× Sir Odo, the Last Taxman (E), 2× Rattleknife (C), 1× Graveyard Drudge (C) |
+| Captain Tamsin Lockbolt | 2× Crossbow Guard (C), 1× Militia Recruit (C), 1× Pinning Shot (C) |
+| Rootkeeper Torv | 1× Canopy Vinewarden (E), 1× Crag Lizard (C), 1× Bramble Duelist (C), 1× Cleave (U) |
+| Archivist Nera Quill | 1× Sir Odo, the Last Taxman (E), 2× Rattleknife (C), 1× Graveyard Drudge (C) |
 
 - **Higher power than in the Campaign.** Each Boss Deck is only its start Hand of 4 cards, because 3 Hands fill the Board fast. The power comes from Gear 19 on Weapon, Trinket and Banner, the Epic bodyguards and the Epic Boss Rule Summons. The first draft had Boss Decks of 10 cards at Uncommon and Rare, with Gear 10, and it won 0%.
-- **The Gear gap.** The Expected Gear at level 30 (16) adds about 14 points to the win rate, and the target is 20 points wide. With 4 cards in each Boss Deck, all 4 rows fit: 30% / 30% with no Gear, then 49% / 43% with the Expected Gear. The Pinning Shot of Baron Brassbelly makes the gap smaller in the sim.
-- **The Ranger card of the Baron.** The Warrior draft of the Baron had a Spear Throw (U). In the sim, each other Ranger card made the Raiders row with no Gear go below 30%: Quick Shot (U and C), Harrying Shot, Warning Shot, Long Shot and Barbed Arrow. Hunter's Focus made the Vanguard row with Expected Gear go above 50%. A lower Hero HP (18) did not help, because the Player loses when its Hero falls, not when the Baron lives. Pinning Shot (C) keeps all 4 rows on target.
+- **The Gear gap.** The Expected Gear at level 30 (16) adds about 14 points to the win rate, and the target is 20 points wide. With 4 cards in each Boss Deck, all 4 rows fit: 30% / 30% with no Gear, then 49% / 43% with the Expected Gear. Tamsin's Pinning Shot makes the gap smaller in the sim.
+- **The Ranger card.** The original Warrior draft of this slot had a Spear Throw (U). In the sim, each other Ranger card made the Raiders row with no Gear go below 30%: Quick Shot (U and C), Harrying Shot, Warning Shot, Long Shot and Barbed Arrow. Hunter's Focus made the Vanguard row with Expected Gear go above 50%. A lower Hero HP (18) did not help, because the Player loses when its Hero falls. Pinning Shot (C) keeps all 4 rows on target.
 - **The Bramble Nest holds Lane 2.** A Wall in front of the enemy Summon Zone stops the Units of its own Boss in that Lane, and a Heavy Unit cannot pass a Wall, because a Wall never moves. A Bramble Nest in both center Lanes made the Battle much easier, so only Lane 2 has one. The Mountain Colossus comes in Lane 3, next to the Wall, so it can move.
-- **First-win card:** Sir Odo, the Last Taxman (Epic), the Undead Epic. No Stage gives it. Canopy Vinewarden is in the Deck of the Old Bramble, but it is not a reward.
+- **First-win card:** Sir Odo, the Last Taxman (Epic), the Undead Epic. No Stage gives it. Canopy Vinewarden is in Torv's Deck, but it is not a reward.
 - **Results** (`bun run sim dungeon 1000`, level 30, no Closed Lanes):
 
 | Gear | Win rate (Vanguard / Raiders) | Average Turn (Vanguard / Raiders) | Bosses Defeated (Vanguard / Raiders) |
@@ -744,7 +744,7 @@ A template can also carry a small correction to the curve: `strength.heroHpOffse
 | 8 | Warboss Gnash | +14 | −10 | 64 | 2 |
 | 9 | Rimecaller Isolde | −21 | −14 | 29 | 0 |
 | 10 | Baron Brassbelly | −4 | +4 | 60 | 17 |
-| 20 | Boss Snikkit | −38 | −14 | 24 | 1 |
+| 20 | Gilda Gleamgrab | −38 | −14 | 24 | 1 |
 | 30 | Lady Glimmerbough | −36 | −10 | 5 | 0 |
 | 40 | The Old Bramble | −40 | −4 | 10 | 2 |
 | 50 | Queen Marrow | −40 | −10 | 16 | 2 |
@@ -790,7 +790,7 @@ The Deck of each template is in its order. The copies in **bold** get 1 Rank ste
 | Floor | Boss (Class) | Boss Stage | Start Units | Hero HP | Copies with 1 more Rank step |
 | --- | --- | --- | --- | --- | --- |
 | 10 | Baron Brassbelly (Warrior) | 1-10 | Shieldbearer (Epic), Lane 2, Column 11 | 60 | 17 |
-| 20 | Boss Snikkit (Ranger) | 2-10 | Warchief Grukka (Epic), Lane 2, Column 11 · Junk Barricade (Uncommon), Lane 1, Column 10 · Junk Barricade (Uncommon), Lane 3, Column 10 | 24 | 1 |
+| 20 | Gilda Gleamgrab (Ranger) | 2-10 | Warchief Grukka (Epic), Lane 2, Column 11 · Junk Barricade (Uncommon), Lane 1, Column 10 · Junk Barricade (Uncommon), Lane 3, Column 10 | 24 | 1 |
 | 30 | Lady Glimmerbough (Priest) | 3-10 | Canopy Vinewarden (Epic), Lane 2, Column 11 | 5 | 0 |
 | 40 | The Old Bramble (Warrior) | 4-10 | Mountain Colossus (Epic), Lane 3, Column 11 · Bramble Nest (Uncommon), Lane 1, Column 10 | 10 | 2 |
 | 50 | Queen Marrow (Mage) | 5-10 | Bone Rampart (Epic), Lane 2, Column 10 · Hushbow (Common), Lane 2, Column 11 | 16 | 2 |
@@ -803,7 +803,7 @@ The Deck of each template is in its order. The copies in **bold** get 1 Rank ste
 | Boss | Deck |
 | --- | --- |
 | 10. Baron Brassbelly | **1× Mesa Pit-Fighter (R)**, **2× Howling Charger (U)**, **1× Halberdier (C)**, **1× Shieldbearer (C)**, **1× Badland Runt (C)**, **1× River Knight (U)**, **1× Halberdier (C)**, **1× Crossbow Guard (C)**, **1× River Knight (U)**, **1× Shieldbearer (C)**, **1× Halberdier (C)**, **1× Tusk Brute (C)**, **1× Militia Recruit (C)**, **1× Crossbow Guard (C)**, **1× Militia Recruit (C)**, **1× Shieldbearer (C)**, 1× Shield Wall (C), 1× Dawn Cleric (U), 1× Gate Warden (U), 2× Scrap Raider (C), 1× Dawn Cleric (U), 1× War Drums (U), 1× Militia Recruit (C), 1× Scrap Raider (C), 1× Crossbow Guard (C), 1× Gate Warden (U), 1× Tusk Brute (C), 1× Iron Bulwark (E) |
-| 20. Boss Snikkit | **1× Tunnel Saboteur (C)**, 1× Pack Stalker (U), 1× Mine Sapper (R), 1× Rocket Barrel Rider (U), 1× Ember Shaman (C), 1× Junk Slinger (C), 1× Ankle Snatcher (C), 1× Mine Sapper (R), 2× Ankle Snatcher (C), 1× Pinning Shot (C), 1× Hunter's Focus (R), 1× Sidestep Shiv (U), 1× Skybreaker (U), 1× Grease Trapper (U), 1× Bomb Lobber (U), 1× Rocket Barrel Rider (U), 1× Junk Slinger (C), 2× Scrap-Plate Guard (C), 2× Howling Charger (U), 1× Sidestep Shiv (U), 1× Tunnel Saboteur (C), 1× Quick Shot (C), 2× Harrying Shot (C), 1× Sidestep Shiv (U), 1× Grease Trapper (U), 1× Barbed Arrow (U) |
+| 20. Gilda Gleamgrab | **1× Tunnel Saboteur (C)**, 1× Pack Stalker (U), 1× Mine Sapper (R), 1× Rocket Barrel Rider (U), 1× Ember Shaman (C), 1× Junk Slinger (C), 1× Ankle Snatcher (C), 1× Mine Sapper (R), 2× Ankle Snatcher (C), 1× Pinning Shot (C), 1× Hunter's Focus (R), 1× Sidestep Shiv (U), 1× Skybreaker (U), 1× Grease Trapper (U), 1× Bomb Lobber (U), 1× Rocket Barrel Rider (U), 1× Junk Slinger (C), 2× Scrap-Plate Guard (C), 2× Howling Charger (U), 1× Sidestep Shiv (U), 1× Tunnel Saboteur (C), 1× Quick Shot (C), 2× Harrying Shot (C), 1× Sidestep Shiv (U), 1× Grease Trapper (U), 1× Barbed Arrow (U) |
 | 30. Lady Glimmerbough | 1× Fuse Runner (C), 1× Acorn Tender (C), 1× Ankle Snatcher (C), 1× Fernwing Courier (C), 3× Bramble Duelist (C), 1× Mosspitcher Lookout (C), 1× Junk Slinger (C), 1× Mend (C), 2× Radiant Strike (C), 1× Acorn Tender (C), 1× Dewkeeper (U), 1× Ankle Snatcher (C), 1× Bomb Lobber (U), 1× Glade Turnblade (U), 1× Unbroken Vow (R), 1× Dewkeeper (U), 1× Mosspitcher Lookout (C), 1× Rootbound Guard (C), 1× Bramble Nest (U), 1× Glade Turnblade (U), 1× Bramble Nest (U), 1× Blessing of Light (C), 1× Fuse Runner (C), 1× Glade Turnblade (U), 1× Fernwing Courier (C), 1× Canopy Skirmisher (U), 1× Penance (U) |
 | 40. The Old Bramble | **1× Woolly Mammoth (R)**, **1× Avalanche Yeti (R)**, 1× Crag Rhino (U), 1× Amberwing Dart (R), 1× Cave Bear (C), 1× Rimebreath Drake (R), 2× Bristleback Boar (C), 1× Boulder Tortoise (U), 1× Crag Rhino (U), 1× Boulder Tortoise (U), 1× Cave Bear (C), 1× Shield Wall (C), 1× Crag Lizard (C), 1× Call to Arms (R), 1× Tailsweep Basilisk (U), 2× Cave Troll (U), 2× Bramble Duelist (C), 2× Thornline Archer (U), 2× Cleave (U), 1× Call to Arms (R), 1× Expose Weakness (R), 1× Crag Rhino (U), 1× Shield Bash (C), 1× Ground Slam (U), 1× Web Spitter (C) |
 | 50. Queen Marrow | **1× Pale Galloper (U)**, **1× Winter Maw (R)**, 1× Rime-Eye Reaper (U), 2× Lantern Widow (R), 2× Coffin Lancer (R), 1× Rimebreath Drake (R), 1× Woolly Mammoth (R), 1× Rime-Eye Reaper (U), 1× Winter Maw (R), 1× Rimebreath Drake (R), 1× Pale Galloper (U), 1× Grave Bell Tender (C), 1× Wildfire (R), 2× Graveyard Drudge (C), 2× Rattleknife (C), 2× Chattering Cohort (U), 1× Ossuary Piper (U), 2× Frost Bolt (C), 1× Frost Shards (C), 1× Arc Lightning (U), 1× Thunderstorm (R), 1× Rattleknife (C), 1× Arc Lightning (U), 1× Spark (C) |
@@ -831,7 +831,7 @@ The Deck of each template is in its order. The copies in **bold** get 1 Rank ste
 | 17 | Lightbearer Anselm | 24 | 20 | 67% / 70% | 14 / 13 / 13 / 13 | 78% / 78% |
 | 18 | Warboss Gnash | 24 | 66 | 65% / 61% | 14 / 14 / 13 / 13 | 78% / 75% |
 | 19 | Rimecaller Isolde | 24 | 31 | 61% / 67% | 14 / 14 / 13 / 13 | 73% / 77% |
-| 20 | Boss Snikkit (Boss) | 24 | 24 | 28% / 26% | 14 / 14 / 14 / 13 | 43% / 40% |
+| 20 | Gilda Gleamgrab (Boss) | 24 | 24 | 28% / 26% | 14 / 14 / 14 / 13 | 43% / 40% |
 | 21 | Spire Warden Holt | 24 | 28 | 67% / 67% | 14 / 14 / 14 / 13 | 76% / 76% |
 | 22 | Emberchief Razka | 24 | 26 | 63% / 65% | 14 / 14 / 14 / 13 | 79% / 77% |
 | 23 | Trapmaster Krink | 24 | 42 | 68% / 64% | 14 / 14 / 14 / 13 | 78% / 78% |

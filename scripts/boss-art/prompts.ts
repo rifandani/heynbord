@@ -9,7 +9,6 @@ import type {
   PropView,
 } from "../unit-model/turnaround/turnaround.ts";
 import {
-  mountFileOf,
   propFileOf,
   propViewsOf,
 } from "../unit-model/turnaround/turnaround.ts";
@@ -72,12 +71,6 @@ const heldItemsNoteOf = ({ heldItems }: BossTurnaround): string =>
     ? `Do not show these held items: ${heldItems.map(({ item }) => item).join(", ")}. Each one has its own Prop Sheet. The Props row above describes the illustration, not this image.`
     : "";
 
-/** The rider of a mounted Boss stands on the ground. The mount has its own Turnaround. */
-const mountNoteOf = ({ mount }: BossTurnaround): string =>
-  mount
-    ? `The rider stands on the ground, with no mount under her or him. Do not show the ${mount.item}: it has its own mount Turnaround.`
-    : "";
-
 const CAMERAS: Readonly<Record<Exclude<View, "details">, string>> = {
   front:
     "View: front. An orthographic view: no perspective. The subject faces the viewer.",
@@ -112,7 +105,6 @@ export const turnaroundPromptOf = (boss: BossConcept, view: View): string => {
     `The attached approved main illustration of ${boss.name} is the identity and style reference. Keep the same face, body, costume, palette and proportions. Do not copy its pose, its scene or its held items.`,
     identityOf(boss),
     heldItemsNoteOf(turnaround),
-    mountNoteOf(turnaround),
     viewBriefOf(turnaround, view),
     KEEP_RULES[turnaround.pose],
     BACKGROUND,
@@ -139,34 +131,6 @@ export const propPromptOf = (
   ]
     .filter(Boolean)
     .join("\n\n");
-
-/** The camera of each mount Turnaround view. The front of a mount is where its rider faces. */
-const MOUNT_CAMERAS: Readonly<Record<View, string>> = {
-  front:
-    "View: front. An orthographic view: no perspective. The front of the mount faces the viewer.",
-  "three-quarter":
-    "View: three-quarter. The same camera angle as the main illustration. The front of the mount turns to the right of the image.",
-  side: "View: side. An orthographic view: no perspective. The front of the mount points to the right of the image.",
-  back: "View: back. An orthographic view: no perspective. The viewer sees the back of the mount.",
-  details:
-    "View: detail sheet. One close-up for each identity feature of the mount in the main illustration, in a clean grid, with space between them. No labels or arrows.",
-};
-
-/** One view of the mount Turnaround of a mounted Boss (ADR-0023). */
-export const mountPromptOf = (boss: BossConcept, view: View): string => {
-  const { mount } = turnaroundOf(boss);
-  if (!mount) {
-    throw new Error(`${boss.name}: no mount in BOSS_TURNAROUNDS`);
-  }
-  return [
-    `Mount Turnaround: the ${mount.item} of ${boss.name}, as the attached approved main illustration shows it, with no rider. A neutral pose: the mount rests level and still. Keep each part that is built into the mount.`,
-    MOUNT_CAMERAS[view],
-    `Scale: ${mount.scale} Keep the same scale in the 5 views of the mount.`,
-    BACKGROUND,
-    STYLE,
-    SQUARE_FRAME,
-  ].join("\n\n");
-};
 
 /** The Illustration Cutout: the front view figure on transparent pixels (ADR-0023). */
 export const cutoutPromptOf = (boss: BossConcept): string =>
@@ -196,18 +160,6 @@ const turnaroundSectionsOf = (boss: BossConcept): readonly string[] => {
         "",
       ]),
     ]),
-    ...(turnaround.mount
-      ? [
-          `## Mount Turnaround: ${turnaround.mount.item}`,
-          "",
-          ...VIEWS.flatMap((view) => [
-            `### ${view} → ${mountFileOf(view)}.png`,
-            "",
-            promptBlock(mountPromptOf(boss, view)),
-            "",
-          ]),
-        ]
-      : []),
     "## Illustration Cutout → cutout.png",
     "",
     "Attach front.png, not the main illustration.",

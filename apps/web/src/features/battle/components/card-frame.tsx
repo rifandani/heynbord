@@ -14,11 +14,7 @@ import { useId, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
 import { RankGems } from "@/core/components/game/rank-gems";
-import {
-  DAMAGE_COLORS,
-  RACE_COLORS,
-  RANK_COLORS,
-} from "@/core/components/game/tokens";
+import { RACE_COLORS, RANK_COLORS } from "@/core/components/game/tokens";
 import {
   cardIllustration,
   cardThumbnail,
@@ -30,7 +26,7 @@ import { AttackPlate } from "@/features/battle/components/attack-plate";
 import { GlyphIcon } from "@/features/battle/components/glyph-icon";
 import { HeynbordEmblem } from "@/features/battle/components/heynbord-emblem";
 import type { Glyph } from "@/features/battle/glyphs";
-import { cardGlyph, classGlyph, raceGlyph } from "@/features/battle/glyphs";
+import { classGlyph, raceGlyph } from "@/features/battle/glyphs";
 import {
   CARD_ART_WELL,
   CARD_EMBLEM,
@@ -45,7 +41,6 @@ import {
   COUNTDOWN_RIVET,
   COUNTDOWN_SAND,
   COUNTDOWN_SHEEN,
-  DARK_PLATE,
   DROP_ART_GLYPH,
   DROP_COUNTDOWN,
   DROP_HEART,
@@ -511,33 +506,10 @@ const CreaturePlates = ({
   </>
 );
 
-const effectColor = (card: SkillCardDefinition) => {
-  if (card.effect.type === "damageHero") {
-    return CREAM;
-  }
-  const damageType =
-    "damageType" in card.effect ? card.effect.damageType : undefined;
-  return damageType ? DAMAGE_COLORS[damageType] : CREAM;
-};
-
-const SkillPlate = ({ card }: { readonly card: SkillCardDefinition }) => (
-  <span
-    className={cn(
-      badgeClassName,
-      "-bottom-[0.4em] left-1/2 size-[2.3em] -translate-x-1/2"
-    )}
-    style={{ color: effectColor(card), background: DARK_PLATE }}
-  >
-    <GlyphIcon glyph={cardGlyph(card)} className="size-[1.25em]" />
-  </span>
-);
-
 const BottomPlates = ({ face }: { readonly face: FrameFace }): ReactNode =>
   face.plates.kind === "creature" ? (
     <CreaturePlates plates={face.plates} />
-  ) : (
-    <SkillPlate card={face.plates.card} />
-  );
+  ) : null;
 
 /**
  * The art window. It has the same shape on all cards: the bottom plates show

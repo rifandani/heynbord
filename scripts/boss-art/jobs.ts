@@ -9,7 +9,6 @@ import {
   assetKeysOf,
   fieldOf,
   isView,
-  mountViewOf,
   RAW_DIR,
   readBosses,
   REFERENCE_DIR,
@@ -19,7 +18,6 @@ import {
 import {
   cutoutPromptOf,
   illustrationPromptOf,
-  mountPromptOf,
   propPromptOf,
   turnaroundPromptOf,
 } from "./prompts.ts";
@@ -59,16 +57,13 @@ const jobs = readBosses().flatMap((boss) => {
           propFileOf(item.item, view) === asset ? [{ item, view }] : []
         )
       );
-      const mountView = mountViewOf(asset);
       const prompt = main
         ? illustrationPromptOf(boss)
         : held
           ? propPromptOf(boss, held.item, held.view)
-          : mountView
-            ? mountPromptOf(boss, mountView)
-            : isView(asset)
-              ? turnaroundPromptOf(boss, asset)
-              : cutoutPromptOf(boss);
+          : isView(asset)
+            ? turnaroundPromptOf(boss, asset)
+            : cutoutPromptOf(boss);
       const references = main
         ? [
             ...pilots,

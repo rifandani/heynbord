@@ -1,0 +1,15 @@
+{
+  "bossId": "rootwardenSylla",
+  "source": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.png",
+  "sourceSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+  "sha256": "da623cce4489ec82a286ae5a1f3fadda62e3b4e4d6ae12c109f9475361479a46",
+  "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/illustration-e4e857384169.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending",
+  "crop": {
+    "left": 386,
+    "top": 85,
+    "width": 293,
+    "height": 293
+  }
+}

@@ -1,20 +1,12 @@
 import { describe, expect, test } from "bun:test";
 
 import {
-  mountFileOf,
   propFileOf,
   propViewsOf,
 } from "../unit-model/turnaround/turnaround.ts";
-import {
-  assetKeysOf,
-  mountViewOf,
-  readBosses,
-  turnaroundOf,
-  VIEWS,
-} from "./concepts.ts";
+import { assetKeysOf, readBosses, turnaroundOf, VIEWS } from "./concepts.ts";
 import {
   cutoutPromptOf,
-  mountPromptOf,
   promptFileOf,
   propPromptOf,
   turnaroundPromptOf,
@@ -123,25 +115,14 @@ describe("the Boss Turnaround prompts of ADR-0023", () => {
     expect(file).toContain("## Prop Sheet: root-wood blade");
   });
 
-  test("stand the rider of a mounted Boss on the ground, with a mount Turnaround", () => {
-    const snikkit = boss("boss-snikkit");
-    const file = promptFileOf(snikkit);
+  test("give Gilda Gleamgrab a Prop Sheet for each held item and no mount (ADR-0062)", () => {
+    const gilda = boss("gilda-gleamgrab");
+    const file = promptFileOf(gilda);
 
-    expect(turnaroundPromptOf(snikkit, "front")).toContain(
-      "stands on the ground"
-    );
-    expect(file).toContain("## Mount Turnaround: mine-cart throne");
-    for (const view of VIEWS) {
-      expect(file).toContain(`${mountFileOf(view)}.png`);
-    }
-  });
-
-  test("show only the mount in a mount view, with no rider", () => {
-    const prompt = mountPromptOf(boss("boss-snikkit"), "side");
-
-    expect(prompt).toContain("no rider");
-    expect(prompt).toContain("square image with a 1:1 aspect");
-    expect(prompt).toContain("The front of the mount points to the right");
+    expect(file).toContain("## Prop Sheet: paint brush");
+    expect(file).toContain("## Prop Sheet: sling");
+    expect(file).not.toContain("Mount Turnaround");
+    expect(turnaroundPromptOf(gilda, "front")).not.toContain("mine-cart");
   });
 });
 
@@ -157,27 +138,14 @@ describe("the assets of a Boss record", () => {
     ]);
   });
 
-  test("add the mount Turnaround views of a mounted Boss after its Prop Sheets", () => {
-    expect(assetKeysOf(boss("boss-snikkit"))).toEqual([
-      "illustration",
-      "cutout",
-      ...VIEWS,
-      "prop-scepter-front",
-      "prop-scepter-side",
-      "prop-scepter-back",
-      ...VIEWS.map(mountFileOf),
-    ]);
+  test("make the Red Mesas Boss a new character, with no Boss Snikkit record", () => {
+    const files = readBosses().map((each) => each.file);
+
+    expect(files).toContain("gilda-gleamgrab");
+    expect(files).not.toContain("boss-snikkit");
   });
 
-  test("map a mount asset to its mount view, and no other asset", () => {
-    expect(VIEWS.map((view) => mountViewOf(mountFileOf(view)))).toEqual([
-      ...VIEWS,
-    ]);
-    expect(mountViewOf("front")).toBeUndefined();
-    expect(mountViewOf("prop-scepter-front")).toBeUndefined();
-  });
-
-  test("stay at 7 for a Boss with no held item and no mount", () => {
+  test("stay at 7 for a Boss with no held item", () => {
     expect(assetKeysOf(boss("old-bramble"))).toEqual([
       "illustration",
       "cutout",

@@ -1,0 +1,474 @@
+{
+  "scene": "opening-01: The burning age",
+  "version": 5,
+  "format": "animated-gif",
+  "method": "Built-in imagegen key art, generated transparent actors/gear/smoke, layered Pillow code motion. Not generated video.",
+  "dimensions": [1920, 1080],
+  "decoded_frames": 300,
+  "unique_decoded_frames": 300,
+  "delay_pattern_ms": [30, 30, 40],
+  "delay_pattern_verified": true,
+  "all_delays_ms": [
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+    30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+    40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+    30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+  ],
+  "total_ms": 10000,
+  "loop": 0,
+  "sample_time": "Cumulative preceding presentation delays / 1000",
+  "animation": {
+    "path": "apps/web/public/story/hearthvale/v5/opening-01.gif",
+    "bytes": 539325672,
+    "sha256": "fe884d5c0c058e6f63b9cf04b28deda9707b0daa4ee6b0bc9c0354cc6a242f11"
+  },
+  "poster": {
+    "path": "apps/web/public/story/hearthvale/v5/opening-01.poster.webp",
+    "bytes": 921462,
+    "sha256": "3e0ae2a9accae296286731dbbe53421aead3d098738091eb2f2e598781bbd34c",
+    "time_seconds": 3.5,
+    "dimensions": [1920, 1080],
+    "static": true
+  },
+  "source_art": {
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/actor-sheet.png": {
+      "bytes": 2523105,
+      "sha256": "9dca2c22e18db56f87ccafee9de2fade31ef786dbd1e75284750a3709f1fa880"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/actor-sheet.webp": {
+      "bytes": 1296256,
+      "sha256": "b2990407c2b7c014abbfd5e2912b5bf85cd3aec2b8aa9f3d2be56e9aead69213"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/foreground-shield.png": {
+      "bytes": 1661231,
+      "sha256": "41fcdaac549b5e36cf4e12364b8e9c4d95b80ecf8991832881f23c7d9e69bc33"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/foreground-shield.webp": {
+      "bytes": 1137656,
+      "sha256": "a59954b3f37ad13ca231b4a928aca75b67aaa48d0a64470956f31b3fa29fc440"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/generation-manifest.json": {
+      "bytes": 1577,
+      "sha256": "3ae75da21d913472e4c35143d3d4702e66553b72cf6d01d18de59b56faf72ec0"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/human-body.webp": {
+      "bytes": 541848,
+      "sha256": "5bd7a3ea812150c37d3b9dd3ee25d4ff6cfb3a7bfe462150e97daf60619831d7"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/human-shield-mask.png": {
+      "bytes": 3805,
+      "sha256": "4d7d11e9a18d81109cbb529cd61f8eb2e8943cc3c329f89f8de388ac2af287d0"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/human-shield.webp": {
+      "bytes": 106932,
+      "sha256": "c29151a8c0653ccfe670695f1bcfe9d86a17d47361c34f5efc633528f54b858a"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/human.webp": {
+      "bytes": 642892,
+      "sha256": "edf3aa324ccc8f6b7392a7449c80a22c8d6bffb53334581db34f348246e322ec"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/mill-plate.png": {
+      "bytes": 3215553,
+      "sha256": "4a9a7e6def18e5e4ca72527ac9ce50e05ff2fbb330539881ae023233409a7e8a"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/mill-plate.webp": {
+      "bytes": 2372734,
+      "sha256": "6597871715674126ff7765617b65a0927666456dd9ea225739cedbbb8bcd0e97"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/orc-axe-arm-mask.png": {
+      "bytes": 2776,
+      "sha256": "edbe106abcecfcf7f35567a00d68d05d8e65cb78cb1162be62059416624632a6"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/orc-axe-arm.webp": {
+      "bytes": 84642,
+      "sha256": "3316d68293eaa350f27b53408f2f7949da613043cedbadbc800b54b9b849c9a9"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/orc-body.webp": {
+      "bytes": 587758,
+      "sha256": "4d2ac36d76e980057ce62d3ba326244be2e277b705105c884308e9f879476e02"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/orc.webp": {
+      "bytes": 667046,
+      "sha256": "0b6db2cff92ddf6f3e12b5f76728d7f0fb1b3fa19635da5f93edda698b550643"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/smoke-volume.png": {
+      "bytes": 1731837,
+      "sha256": "e81fb5cb3fa46d492a6be9d40e142b93a3bbb47903c381624573af33729721ac"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/smoke-volume.webp": {
+      "bytes": 1184354,
+      "sha256": "e5a380eb22e879e6b223d735ec4a7cdcef77246815d951b780f7f25339466221"
+    }
+  },
+  "exact_prompts": {
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-actors.txt": "Use case: stylized-concept.\nAsset type: transparent actor asset sheet for a layered cinematic animation. True transparent background; no scene or opaque checkerboard. Wide 3:2 canvas at the largest useful resolution.\nGenerate TWO separate full-body fantasy soldiers with clear empty transparent space between them, not touching or overlapping, each occupying nearly half the canvas height and width, feet at same baseline. LEFT HALF: armored human foot soldier in three-quarter SIDE VIEW facing RIGHT, kettle helm shadows face, worn steel mail, blue soot-stained woven tabard, battered leather boots. Both feet firmly planted in wide fighting stance, left foot forward. Round battered iron-bound wooden shield held OUT in front toward right at chest height, horizontal short sword in rear hand with readable grip. Shield is away from chest and is clearly separate silhouette, its RIGHT edge points toward opponent. No heraldic text. RIGHT HALF: one powerful green ochre ORC foot soldier in three-quarter SIDE VIEW facing LEFT, same broad-jawed tusked species as the reference tusk brute, rough dark hair, muscular proportions, worn dark iron shoulder plates and stitched oxblood leather with woven cloth skirt. Both feet planted, leftward fighting stance, ONE single-handed rough iron axe raised forward ABOVE the head, the forearm and axe well separated from torso silhouette; other arm holds a small dark round shield close to body. Clear anatomical shoulders, elbows, wrists and five-finger grips. No extra limbs, no malformed faces, no bent weapon blades.\nBoth are poised for a human shield block against an incoming Orc axe. They are isolated individually for later composition and joint animation, NOT currently contacting. No motion blur and no dust baked into alpha. Entire weapons and feet visible with 6% padding. Photorealistic weathered metal pitting, split oak shield grain and rivets, wet leather, chainmail links, cloth weave, soot and ash. High-end stylized fantasy feature-film design, not flat cartoon, no plastic. Lighting must match the attached burning-mill image: intense warm orange rim and key light FROM LEFT (the burning mill) and pale cold blue storm fill from upper right. Preserve natural shadow details, subtle contact shadow only beneath each foot, clean natural antialiased transparent edges without white or black fringe. Eye-level 28mm perspective. NO ground plane, background, letters, borders, captions, icons or decorative flourishes.",
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-foreground.txt": "Use case: stylized-concept.\nAsset type: foreground depth prop for a cinematic fantasy battle, TRUE transparent RGBA background. A single physically detailed battered medieval round shield with one broken spear leaning alongside it, isolated, no character, no hand, no ground or scenery. Landscape canvas, largest useful size.\nComposition: shield fills lower LEFT half of image, seen extremely close from behind/inside at a three-quarter angle, tilted slightly inward toward right; its dark broken oak planks, iron rim, leather arm straps, splintered upper edge and dozens of impact scratches are visible. The shield's lower edge may go beyond lower frame but keep whole top and side silhouette. Along its left side, a long ashwood spear shaft rises diagonally toward upper center, with a chipped iron spearhead catching a narrow hot orange rim light. The right HALF remains fully transparent, no objects. This is a field of view obstruction that will be composited close to the camera; it must look like real worn gear, not a black silhouette or abstract polygon. Rough charred timber grain, pitted metal, tight linen binding, rain beads, soot, slight burnt cloth caught at one rivet. Intense orange rim key from upper LEFT burning mill; dark blue storm ambient fill. Match the attached mill scene's premium fantasy feature-film production design, realistic wet materials mixed with stylized fantasy proportions. Natural antialiased alpha edges, no fringe, no haze or glow baked outside the silhouette. No checkerboard, no background, no text, logos or border.",
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-main.txt": "Use case: stylized-concept.\nAsset type: high-definition cinematic fantasy game opening, main environment plate, 16:9 widescreen, aim 2560x1440 or larger.\nReference images: the previously inspected Hearthvale region painting is WORLD DESIGN reference only: winding river, red-tile half-timber mill, wheat valley and distant whimsical broad hat-roof Brassbelly Hall. The Orc image is character species/material reference only. Do not copy the overhead map.\nGenerate a completely new low three-quarter, eye-level 28mm cinematic shot from a muddy riverbank inside a medieval battle, looking slightly upward and diagonally across the river toward a LARGE burning watermill which dominates the left and center. Roof occupies upper left-middle, wheel lower left, stone bridge recedes diagonally from lower center toward right middle. Camera near wet cobbles. Leave the lower-right middle bridge area with room for two foreground fighting actors to be composited later; only small background Human and Orc groups are already fighting deeper on the bridge, with planted legs, shields, swords, long spears and torn pennants. No large foreground actors in this plate. No visible player hero.\nCRITICAL DAMAGE: massive broken open roof cavity, several fully missing roof sections, exposed charred black rafters, sagging split beams, collapsed glowing terracotta tiles; a spectacular actual structural fire rolls INSIDE the cavity, white-yellow cores behind orange folding turbulent flames, embers caught beneath black beams. Two windows burst with orange flame. This is a destroyed burning building, not an intact roof with small flame icons. Huge gray-black smoke columns curl up and bend to upper right, with scattered areas of clear dark blue storm sky. Waterwheel recognizable at lower left, charred timber spokes wet and edge-lit. Churning river catches streaked reflections, broken stone riverbank, damp rubble. Scorched wheat fields, burnt palisades in middle distance; a SMALL unmistakable broad ochre hat-roofed hall stands on far right ridge, with blue-gray mountains behind. Coherent geography and scale.\nLook: premium fantasy feature-film environment art with photorealistic wet stone, split blackened wood grain, woven cloth, soot, pitted iron, rough masonry, realistic water and fire, combined with the stylized fantasy proportions and painterly color language of the references. Deep blue storm fill, intense orange fire key and dramatic rim light across wheel spokes, timber edges and helmets. Volumetric smoke and shafts; preserved shadow detail. Natural contact shadows, selective hot bloom, cinematic atmospheric depth, sharp material detail, restrained texture grain. Wide layered composition, strong clear roof fire and bridge silhouettes, important action above bottom fifth. Bottom fifth has naturally detailed wet ground and river, no empty caption panel. No captions, no text, no logos, no border, no interface, no abstract black polygons, no gore, no miniature map, no flat orange color wash, no symmetric flame icons.",
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-smoke.txt": "Use case: stylized-concept.\nAsset type: high-resolution transparent smoke volume element for layered cinematic animation, TRUE transparent RGBA background.\nOne enormous rising curling plume of dark gray wood-fire smoke viewed from the side, originating at bottom LEFT and bending toward upper RIGHT under wind. A natural complex irregular cluster of overlapping rolling three-dimensional billows, dense soot near origin, expanding torn wisps and translucent edges high up. Detailed photorealistic turbulent smoke, feature-film volumetric simulation look, not brush blobs or flat paint. Warm orange fire-light illuminates the UNDERSIDE of the lower billows; pale storm-blue scattered light catches the upper rims. Deep charcoal middle with preserved soft detail, no pure black wall. Shape asymmetrical, many scales of turbulence, no repeated round puffs. Entire plume contained within canvas with 5% padding; sparse translucent edges make natural compositing possible. No flame, no embers, no scene, no objects, no ground, no baked opaque background, no text, no border. This will drift and expand above the damaged mill in the attached scene.",
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01.txt": "Create an immersive opening shot for Hearthvale's age of war. The camera is among the battle at the river mill, close enough to see sparks, rain-dark stone, rough timber and damaged shields. This is a large burning building and an active battlefield, not an intact miniature map with a flame icon.\n\nWorld and composition\nA half-timbered medieval watermill fills the left middle ground. Its roof has a large broken opening, exposed charred rafters and collapsed glowing tiles. Fire rolls through the roof cavity and breaks out of two windows; the interior has white-hot cores, orange combustion folds and deep red embers beneath blackened beams. Heavy smoke curls from the structure and bends with the wind. The waterwheel, stone riverbank and churning river remain recognizable. Beyond the mill lie scorched wheat fields, palisades and the familiar hat-roofed Brassbelly Hall on a distant ridge. Keep the scene geographically coherent with the Hearthvale painting, while replacing its overhead game-map viewpoint with a dramatic low three-quarter view.\n\nBattle and motion\nTwo opposing groups of armored Human and Orc soldiers engage near the bridge. Show readable shields, distinct weapon silhouettes, planted feet, battered leather and cloth, and purposeful forward motion. A foreground shield and spear give the viewer a position inside the battle. Animate at least one clear clash or forward shield movement; secondary figures, torn banners and distant movement support it. No gore is needed. At about 3.5 seconds a shield impact sends a brief, local spray of sparks and dust, in time with the existing impact cue. Do not cover the scene with abstract black polygons. Smoke should rise, curl, expand and become less dense. Embers travel with buoyancy and wind, losing brightness as they cool. Fire must occupy the damaged roof cavity and lick around the beams. Use overlapping turbulent volumes and distinct white, yellow, orange and soot layers, never a row of identical teardrop shapes.\n\nCamera and timing\nBegin behind a near, out-of-focus shield or broken fence. Truck sideways and push toward the mill with foreground, battlefield and ridge moving at different speeds. The opening two seconds establish the scale of the burning building. Seconds two through six reveal the fight at the bridge; the camera then settles on the burning rafters and moving smoke. Maintain subtle camera inertia. Form a smooth 10-second cycle with a coherent closed camera path or a motivated smoke occlusion; never reverse the fire or use a visible zoom reset. Avoid constant shake. A very short impact response is enough.\n\nLook and lighting\nUse high-end fantasy feature-film production design: physically convincing, highly detailed surfaces within the stylized proportions and painted color language of Hearthvale. Wet cobbles carry broken orange reflections. Split and charred wood has distinct grain; metal has pitting and edge wear; cloth has woven texture and soot. Hot fire provides the key light, pale blue storm light provides separation, and orange rim light catches armor, wheel spokes and roof edges. Use layered atmospheric depth: sharp near debris, readable battle action, softer smoky buildings and a distant blue-gray ridge. Include restrained volumetric shafts, natural contact shadows, heat distortion above the fire and bloom only around the hottest light. Preserve dark detail rather than applying a flat orange filter. The viewer must immediately read a building on fire and a real battle.\n\nDelivery\nA silent full-color 1920x1080 animated WebP, 300 distinct frames in 10 seconds at an average of 30 fps, with [30,30,40]ms delays repeated 100 times and an infinite smooth loop. Encode from original RGB renders at quality 75-85. Save the static poster separately as opening-01.poster.webp. Keep the important action above the bottom fifth so external story text stays readable without making the whole foreground empty. No title, narration, captions, logo, interface, border or visible Player Hero. No static postcard treatment, sticker flames, hard cutout halos, tiled smoke, random light dots, or repeated large white flashes.\n"
+  },
+  "delivery_override": "Original detailed prompts are preserved as source history. The current delivery instruction replaces their WebP format/quality clause with GIF v5, 300 frames and unchanged timing.",
+  "renderer": {
+    "python": "3.14.7",
+    "Pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "script_sha256": "0c97fee513280fdcfc8acba46fd192455fca291f6808a8ace4f9b7d4461fe18a",
+    "gif_delivery_sha256": "15b09c77febc01aacb065eafb9498224ba5e21ade4f0fcf9791c470dec4c3123",
+    "memory_strategy": "One original RGB frame, current/previous indexed frame, small training atlas and bounded decoder state; no retained 300-frame RGB list",
+    "reproduce": "rtk proxy out/story-scenes/venv/bin/python scripts/campaign-opening-gifs/hearthvale/opening-01.py"
+  },
+  "camera": {
+    "path": "Closed smooth elliptical truck and push: 106px truck span before depth, zoom 1.046 to 1.094, 18px lift span. Short damped impact response.",
+    "depths": {
+      "ridge": 0.18,
+      "mill": 0.69,
+      "near_river": 1.1,
+      "fighters": 1.25,
+      "near_shield_truck_span_pixels": 360
+    },
+    "samples": [
+      {
+        "seconds": 0,
+        "truck_lift_zoom": [-53.0, 0.0, 1.046]
+      },
+      {
+        "seconds": 2,
+        "truck_lift_zoom": [
+          -16.377900701872214, 8.559508646656381, 1.0625835921350013
+        ]
+      },
+      {
+        "seconds": 3.5,
+        "truck_lift_zoom": [
+          31.15261837150107, 7.281152949374527, 1.0841068460550194
+        ]
+      },
+      {
+        "seconds": 5,
+        "truck_lift_zoom": [53.0, 1.102182119232618e-15, 1.094]
+      },
+      {
+        "seconds": 7.5,
+        "truck_lift_zoom": [9.735942053221457e-15, -9.0, 1.07]
+      },
+      {
+        "seconds": 10,
+        "truck_lift_zoom": [-53.0, 0.0, 1.046]
+      }
+    ],
+    "camera_only_environment_difference_2_8_to_3_5": {
+      "mean_absolute_rgb": 28.47101,
+      "changed_pixels": 2069647,
+      "max_channel_difference": 255
+    }
+  },
+  "action": {
+    "design": "Near-bank Human torso braces and shield advances; planted feet on wet stone. Orc elbow/axe arm rotates into shield at 3.5s, recoils and rearms. Real-art elbow cap closes moving joint. Cloth/torso deform locally. Bridge battle remains behind them.",
+    "state_samples": [
+      {
+        "seconds": 0,
+        "axe": 0.0,
+        "shield": 0.0,
+        "orc_lean": 0.0
+      },
+      {
+        "seconds": 2.6,
+        "axe": -13.0,
+        "shield": 3.888000000000001,
+        "orc_lean": 4.0
+      },
+      {
+        "seconds": 3.1,
+        "axe": 18.0,
+        "shield": 8.019204389574762,
+        "orc_lean": -7.6598079561042525
+      },
+      {
+        "seconds": 3.5,
+        "axe": 88.0,
+        "shield": 17.0,
+        "orc_lean": -16.0
+      },
+      {
+        "seconds": 3.65,
+        "axe": 80.0,
+        "shield": 8.34439242825158,
+        "orc_lean": -12.5
+      },
+      {
+        "seconds": 4.1,
+        "axe": 62.0,
+        "shield": 15.0,
+        "orc_lean": -7.032069970845484
+      },
+      {
+        "seconds": 5.8,
+        "axe": 0.0,
+        "shield": 0.0,
+        "orc_lean": 0.0
+      },
+      {
+        "seconds": 9.9,
+        "axe": 0.08746355685131135,
+        "shield": 0.0,
+        "orc_lean": 0.0
+      }
+    ],
+    "camera_disabled_actor_difference_3_05_to_3_5": {
+      "mean_absolute_rgb": 2.355958,
+      "changed_pixels": 176707,
+      "max_channel_difference": 252,
+      "actor_union_pixels": 173414,
+      "visible_actor_changed_pixels": 170100,
+      "changed_fraction_of_actor_union": 0.9808896628876561,
+      "method": "Camera disabled; opaque neutral background; visible fraction measured inside alpha>15 actor union."
+    },
+    "effects": "Generated smoke curls, rises, expands and thins on one-way fade paths; damaged-roof flame texture deformation and flicker; upward cooling embers; river flow, torn pennant and background combat sway; ballistic local sparks/dust at 3.5s.",
+    "fire_damage": "New plate: missing roof sections, exposed charred rafters, collapsed glowing tiles and fire inside cavity/windows."
+  },
+  "checks": {
+    "dimensions": true,
+    "count": true,
+    "unique": true,
+    "every_delay": true,
+    "total": true,
+    "infinite_loop": true,
+    "decoded_gif_timing_verified": true,
+    "decoded_key_frames": [0, 1, 75, 90, 99, 105, 111, 123, 150, 225, 298, 299],
+    "palette_unique_rgb": {
+      "0": 256,
+      "105": 256
+    },
+    "boundary_last_first": {
+      "mean_absolute_rgb": 4.875715,
+      "changed_pixels": 994606,
+      "max_channel_difference": 237
+    },
+    "render_0_vs_10": {
+      "mean_absolute_rgb": 0.0,
+      "changed_pixels": 0,
+      "max_channel_difference": 0
+    },
+    "original_rgb_vs_decoded_gif": {
+      "0": {
+        "mean_absolute_rgb": 4.90175,
+        "changed_pixels": 2068106,
+        "max_channel_difference": 99
+      },
+      "1": {
+        "mean_absolute_rgb": 4.938366,
+        "changed_pixels": 2068237,
+        "max_channel_difference": 99
+      },
+      "75": {
+        "mean_absolute_rgb": 4.946818,
+        "changed_pixels": 2068760,
+        "max_channel_difference": 99
+      },
+      "90": {
+        "mean_absolute_rgb": 5.150304,
+        "changed_pixels": 2068784,
+        "max_channel_difference": 100
+      },
+      "99": {
+        "mean_absolute_rgb": 4.950303,
+        "changed_pixels": 2068741,
+        "max_channel_difference": 98
+      },
+      "105": {
+        "mean_absolute_rgb": 4.971499,
+        "changed_pixels": 2068868,
+        "max_channel_difference": 100
+      },
+      "111": {
+        "mean_absolute_rgb": 5.194107,
+        "changed_pixels": 2068789,
+        "max_channel_difference": 99
+      },
+      "123": {
+        "mean_absolute_rgb": 5.097003,
+        "changed_pixels": 2068970,
+        "max_channel_difference": 98
+      },
+      "150": {
+        "mean_absolute_rgb": 5.134005,
+        "changed_pixels": 2068930,
+        "max_channel_difference": 99
+      },
+      "225": {
+        "mean_absolute_rgb": 5.073252,
+        "changed_pixels": 2068812,
+        "max_channel_difference": 99
+      },
+      "298": {
+        "mean_absolute_rgb": 4.820166,
+        "changed_pixels": 2068068,
+        "max_channel_difference": 98
+      },
+      "299": {
+        "mean_absolute_rgb": 4.850916,
+        "changed_pixels": 2068119,
+        "max_channel_difference": 98
+      }
+    },
+    "neighbor_mae": {
+      "min": 3.727766,
+      "median": 7.824454,
+      "max": 15.89237
+    },
+    "encoding": {
+      "encoder": "Pillow GifImagePlugin incremental GIF89a / LZW",
+      "input": "Original RGB renders sampled at cumulative presentation delays",
+      "palette": {
+        "type": "stable scene-global median-cut",
+        "colors": 256,
+        "sample_indices": [
+          0, 16, 31, 47, 63, 79, 94, 105, 110, 126, 142, 157, 173, 189, 205,
+          220, 236, 252, 268, 283, 299
+        ],
+        "sample_times_seconds": [
+          0.0, 0.53, 1.03, 1.56, 2.1, 2.63, 3.13, 3.5, 3.66, 4.2, 4.73, 5.23,
+          5.76, 6.3, 6.83, 7.33, 7.86, 8.4, 8.93, 9.43, 9.96
+        ],
+        "training_thumbnail_size": [320, 180],
+        "sha256": "8a7027730286397d6cac574a9fa5dd6c32d44cdb3e66677d50759d056cffea82"
+      },
+      "dither": "Floyd-Steinberg: retain smoke and sky gradients; fine moving grain is visible",
+      "dither_comparison_sample_mae": {
+        "0": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 4.90175
+          },
+          "none": {
+            "mean_absolute_rgb": 4.005157
+          }
+        },
+        "105": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 4.971499
+          },
+          "none": {
+            "mean_absolute_rgb": 4.039182
+          }
+        },
+        "225": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 5.073252
+          },
+          "none": {
+            "mean_absolute_rgb": 4.139056
+          }
+        }
+      },
+      "compression": {
+        "method": "GIF lossless LZW with opaque changed-bounding-box frames",
+        "spatial_or_temporal_reduction": false,
+        "local_palettes": false,
+        "frame_merging": false,
+        "disposal": 1,
+        "raw_rgb_bytes": 1866240000,
+        "encoded_bytes": 539325672,
+        "encoded_to_raw_ratio": 0.288991,
+        "mean_frame_rectangle_fraction": 1.0
+      },
+      "memory_strategy": "One original RGB frame, current/previous indexed frame, small training atlas and bounded decoder state; no retained 300-frame RGB list",
+      "unique_quantized_frames": 300,
+      "independent_decode": {
+        "format": "GIF",
+        "decoded_frames": 300,
+        "unique_decoded_frames": 300,
+        "dimensions": [[1920, 1080]],
+        "all_delays_ms": [
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+        ],
+        "total_ms": 10000,
+        "loop": 0,
+        "bytes": 539325672,
+        "sha256": "fe884d5c0c058e6f63b9cf04b28deda9707b0daa4ee6b0bc9c0354cc6a242f11"
+      },
+      "elapsed_seconds": 278.445,
+      "limits": [
+        "GIF has at most 256 colors per scene. Palette quantization loses color detail.",
+        "Dithering reduces broad gradient bands but adds fine grain and temporal shimmer.",
+        "Full camera and subject motion is retained. Broad motion limits lossless delta compression."
+      ]
+    },
+    "ffmpeg_independent_decode": {
+      "path": "out/story-scenes/cinematic/opening-01-gif-v5/ffmpeg-decoded-rgb.framemd5",
+      "sha256": "6aab3dbf6b87fed23f2d75f1e3287ffef2d3080b910423391b77989863337ac5",
+      "decoded_frames": 300,
+      "distinct_rgb24_frame_hashes": 300,
+      "dimensions": [1920, 1080],
+      "presentation_time_base": "1/100 second",
+      "presentation_delay_pattern_verified": true,
+      "last_frame_time_seconds": 9.96,
+      "command": "rtk proxy ffmpeg -v error -i apps/web/public/story/hearthvale/v5/opening-01.gif -map 0:v:0 -pix_fmt rgb24 -fps_mode passthrough -enc_time_base 1:100 -f framemd5 -y out/story-scenes/cinematic/opening-01-gif-v5/ffmpeg-decoded-rgb.framemd5"
+    },
+    "shared_encoder_smoke_check": {
+      "decoded_frames": 300,
+      "distinct_rgb_frames": 300,
+      "dimensions": [32, 18],
+      "cropped_frames_composite_correctly": true,
+      "exact_timing": true,
+      "interrupted_render_preserves_prior_delivery": true,
+      "interrupted_render_removes_partial_stage": true
+    },
+    "v4_preservation": {
+      "source_art_hashes_unchanged": true,
+      "exact_prompts_unchanged": true,
+      "camera_and_action_evidence_unchanged": true,
+      "independent_poster_hash_unchanged": true
+    }
+  },
+  "review": {
+    "decoded_contact_sheet": "out/story-scenes/cinematic/opening-01-gif-v5/decoded-contact-sheet.webp",
+    "actor_sequence": "out/story-scenes/cinematic/opening-01-gif-v5/decoded-clash-sequence.webp",
+    "boundary_onion": "out/story-scenes/cinematic/opening-01-gif-v5/decoded-boundary-onion.webp",
+    "dither_comparison": "out/story-scenes/cinematic/opening-01-gif-v5/dither-comparison.png",
+    "visually_inspected": [
+      "out/story-scenes/cinematic/opening-01-gif-v5/decoded-contact-sheet.webp",
+      "out/story-scenes/cinematic/opening-01-gif-v5/decoded-clash-sequence.webp",
+      "out/story-scenes/cinematic/opening-01-gif-v5/decoded-boundary-onion.webp",
+      "out/story-scenes/cinematic/opening-01-gif-v5/dither-comparison.png",
+      "out/story-scenes/cinematic/opening-01-gif-v5/decoded-105.png"
+    ],
+    "assessment": "Inspected decoded whole-shot samples, clash sequence, last/first onion and original/no-dither/decoded-dither crops. The burning mill, damaged rafters, Human shield movement and Orc axe sweep remain readable. Last and first composition align. No blank frame or persistent delta patch appears in these decoded samples. Dithering reduces broad smoke bands versus no dithering but adds visible fine grain. Hot yellow fire and bright blue sky retain visible palette bands; skin and wet stone lose fine color detail. These are GIF color limits, not full-color delivery.",
+    "dither_choice": "Kept Floyd-Steinberg after 1:1 crop inspection of smoke, fire and Orc skin/steel. No dither has lower per-channel MAE but stronger broad color bands. The dithered result has visible grain and some remaining fire/sky bands."
+  },
+  "quality_limits": [
+    "Main plate is 1672x941 and is resampled with Lanczos to 1920x1080.",
+    "Layered 2.5D animation with generated actor art and arm/body articulation; not full skeletal 3D or video-model motion.",
+    "Roof damage is present in the art but does not progressively collapse. Background extras have small local motion.",
+    "Fire texture deforms/flickers; it is not a combustion simulation. Smoke shapes recur with different phase, scale and distortion.",
+    "GIF has 256 colors per scene. Dithered smoke, sky, fire and skin lose fine color detail and can show grain or temporal shimmer. Full scene motion, dimensions and timing are preserved."
+  ]
+}

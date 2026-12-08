@@ -1,0 +1,9 @@
+{
+  "bossId": "abbotKnell",
+  "source": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.png",
+  "sourceSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+  "sha256": "4c4c64235077c9d041815dde702088579f61fd6714927aa1be9ee159a1e17d03",
+  "prompt": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending"
+}

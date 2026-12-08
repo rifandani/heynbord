@@ -241,7 +241,7 @@ html[data-reduced-motion="true"] {
   --color-rank-edge: #2a1a08;
 
   /* Races. */
-  --color-human-blue: #2f5bd3;
+  --color-human-blue: #2f5bc4;
   --color-elf-green: #4c9a3b;
   --color-undead-teal: #5fb3a8;
   --color-orc-orange: #d9661f;
@@ -1917,13 +1917,313 @@ html[data-reduced-motion="true"] {
   }
 }
 
-/* The face-down cards fan out of the Pack, from the center to their places. */
+/*
+ * The face-down cards fly out of the burst Pack and slam onto the counter in
+ * an arc: up and out from the center, down fast, a squash on the wood, one
+ * small rebound, then rest. `--arc-y` and `--arc-r` are the place of the card
+ * in the arc; the card keeps them after the flight.
+ */
 @keyframes pack-fan {
+  0% {
+    opacity: 0;
+    translate: var(--fan-x, 0) -3em;
+    rotate: var(--fan-spin, 0deg);
+    scale: 0.4;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  14% {
+    opacity: 1;
+  }
+  54% {
+    translate: 0 calc(var(--arc-y, 0em) - 2.4em);
+    rotate: calc(var(--arc-r, 0deg) * 1.8);
+    scale: 1.07;
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  72% {
+    translate: 0 calc(var(--arc-y, 0em) + 0.22em);
+    rotate: var(--arc-r, 0deg);
+    scale: 1.05 0.94;
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  86% {
+    translate: 0 calc(var(--arc-y, 0em) - 0.32em);
+    scale: 0.99 1.01;
+  }
+  100% {
+    opacity: 1;
+    translate: 0 var(--arc-y, 0em);
+    rotate: var(--arc-r, 0deg);
+    scale: 1;
+  }
+}
+
+/* The dust that a card raises when it lands on the counter. */
+@keyframes pack-dust {
+  0% {
+    opacity: 0;
+    scale: 0.3 0.5;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+    scale: 1.5 1;
+  }
+}
+
+/*
+ * The closed Pack on the counter waits for the Player. It breathes, and from
+ * time to time it trembles: more when the cards in it are better (`--quiver`).
+ */
+@keyframes pack-wait {
+  0%,
+  100% {
+    scale: 1;
+    translate: 0 0;
+  }
+  40% {
+    scale: 1.015;
+  }
+  78% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+  81% {
+    translate: calc(var(--quiver, 0) * -1px) 0;
+    rotate: calc(var(--quiver, 0) * -0.35deg);
+  }
+  84% {
+    translate: calc(var(--quiver, 0) * 1px) 0;
+    rotate: calc(var(--quiver, 0) * 0.35deg);
+  }
+  87% {
+    translate: calc(var(--quiver, 0) * -0.8px) 0;
+  }
+  90% {
+    translate: calc(var(--quiver, 0) * 0.6px) 0;
+    rotate: 0deg;
+  }
+  93% {
+    translate: 0 0;
+  }
+}
+
+/* The Pack under the pointer or the finger strains: a fast tremble. */
+@keyframes pack-strain {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  25% {
+    translate: calc(var(--strain, 0.6) * -1px) calc(var(--strain, 0.6) * 0.5px);
+  }
+  50% {
+    translate: calc(var(--strain, 0.6) * 1px) 0;
+  }
+  75% {
+    translate: calc(var(--strain, 0.6) * -0.5px)
+      calc(var(--strain, 0.6) * -0.5px);
+  }
+}
+
+/* The light that leaks out of the seam of a closed Pack. */
+@keyframes pack-seam {
+  0%,
+  100% {
+    opacity: var(--seam-low, 0.25);
+  }
+  50% {
+    opacity: var(--seam-high, 0.7);
+  }
+}
+
+/* The whole screen takes the color of the best card when the Pack bursts. */
+@keyframes pack-flash {
+  0% {
+    opacity: 0;
+  }
+  7% {
+    opacity: var(--flash, 1);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/*
+ * A mote of light that rises from a face-down card: a soft whisper for a
+ * Common card, a flame for a Legendary card.
+ */
+@keyframes pack-mote {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+    scale: 0.6;
+  }
+  20% {
+    opacity: var(--mote-alpha, 0.9);
+  }
+  60% {
+    translate: var(--mote-sway, 0.4em) calc(var(--mote-rise, 6em) * -0.6);
+  }
+  100% {
+    opacity: 0;
+    translate: calc(var(--mote-sway, 0.4em) * -0.5)
+      calc(var(--mote-rise, 6em) * -1);
+    scale: 0.2;
+  }
+}
+
+/* A Rare+ card back under the pointer rattles: the card wants out. */
+@keyframes pack-rattle {
+  0%,
+  100% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+  20% {
+    translate: calc(var(--rattle, 0.05em) * -1) 0;
+    rotate: calc(var(--rattle-turn, 1deg) * -1);
+  }
+  40% {
+    translate: var(--rattle, 0.05em) calc(var(--rattle, 0.05em) * -0.6);
+  }
+  60% {
+    translate: calc(var(--rattle, 0.05em) * -0.7) 0;
+    rotate: var(--rattle-turn, 1deg);
+  }
+  80% {
+    translate: calc(var(--rattle, 0.05em) * 0.5)
+      calc(var(--rattle, 0.05em) * 0.4);
+  }
+}
+
+/* A Rare card rises a little toward the Player for its slow turn. */
+@keyframes pack-rise {
+  0%,
+  100% {
+    scale: 1;
+    translate: 0 0;
+  }
+  28%,
+  78% {
+    scale: var(--hero-s, 1.18);
+    translate: 0 -0.6em;
+  }
+}
+
+/*
+ * An Epic or Legendary card leaves its place, comes to the center of the
+ * screen and stands up near the Player, turns there in slow motion, waits,
+ * then goes back to its place.
+ */
+@keyframes pack-hero {
+  0%,
+  100% {
+    translate: 0 0;
+    rotate: 0deg;
+    scale: 1;
+  }
+  20%,
+  80% {
+    translate: var(--hero-x, 0) var(--hero-y, 0);
+    rotate: var(--hero-r, 0deg);
+    scale: var(--hero-s, 1.4);
+  }
+}
+
+/* A shockwave in the Rank color goes across the full screen. */
+@keyframes pack-shockwave {
+  from {
+    opacity: 0.9;
+    scale: 0.6;
+  }
+  to {
+    opacity: 0;
+    scale: var(--wave, 14);
+  }
+}
+
+/* A column of light falls on a Legendary card, then thins and fades. */
+@keyframes pack-column {
+  0% {
+    opacity: 0;
+    scale: 0 1;
+  }
+  10% {
+    opacity: 1;
+    scale: 1 1;
+  }
+  45% {
+    opacity: 0.85;
+    scale: 0.6 1;
+  }
+  100% {
+    opacity: 0;
+    scale: 0.25 1;
+  }
+}
+
+/*
+ * The figure of a Legendary card breaks out of its frame: a light copy of its
+ * art grows out of the card, toward the Player, and goes up.
+ */
+@keyframes pack-echo {
+  0% {
+    opacity: 0;
+    scale: 1;
+    translate: 0 0;
+  }
+  12% {
+    opacity: 0.8;
+    scale: 1.12;
+  }
+  100% {
+    opacity: 0;
+    scale: 2.1;
+    translate: 0 -2.4em;
+  }
+}
+
+/* A spark that flies out of a Legendary card when its face shows. */
+@keyframes pack-spark {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+    scale: 1;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    translate: var(--spark-x, 0) var(--spark-y, 0);
+    scale: 0.2;
+  }
+}
+
+/* The idle light of a revealed Rare+ card: it comes in, then it breathes. */
+@keyframes pack-aura-in {
   from {
     opacity: 0;
-    translate: var(--fan-x, 0) -2.5em;
-    rotate: var(--fan-rotate, 0deg);
-    scale: 0.55;
+  }
+}
+
+@keyframes pack-aura-breathe {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes pack-aura-turn {
+  to {
+    rotate: 360deg;
   }
 }
 

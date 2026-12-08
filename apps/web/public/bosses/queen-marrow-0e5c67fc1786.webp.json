@@ -1,0 +1,9 @@
+{
+  "bossId": "queenMarrow",
+  "source": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.png",
+  "sourceSha256": "ae489c81b784d3352d8d5c71cf79802b08612b0a8a77e078cf69496bc926349a",
+  "sha256": "0e5c67fc17862876d8059cc2419ff1862259748a9287b42aff095b782686dcec",
+  "prompt": "apps/web/art/bosses/reference/queen-marrow/illustration-ae489c81b784.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending"
+}

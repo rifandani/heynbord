@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
+
 import type { CardDefinition, RaceId } from "@workspace/rules";
 import {
   CARDS,
@@ -36,6 +39,7 @@ import {
   firstTokenRank,
   getEntry,
   keywordEntryId,
+  keywordIcon,
   nameAliasKeys,
   openPlace,
   RANK_TABLE,
@@ -279,6 +283,32 @@ describe("Entries of Keywords, Statuses and Damage Types", () => {
       expect(entry.name.key).toBe(line.name.key);
       expect(entry.body.map((ref) => ref.key)).toEqual([line.rule.key]);
       expect(entry.icon).toEqual({ kind: "status", status: line.status });
+    }
+  });
+
+  it("gives each Keyword Entry an icon: the Status icon for a Keyword that is a Status, else its own art", () => {
+    const statusKeywords = new Set(["bleed", "entangle", "hobble", "poison"]);
+    for (const keyword of KEYWORDS) {
+      const entry = getEntry(keywordEntryId(keyword));
+      expect(entry.icon, keyword).toEqual(keywordIcon(keyword));
+      if (statusKeywords.has(keyword)) {
+        expect(entry.icon, keyword).toEqual({
+          kind: "status",
+          status: keyword,
+        });
+      } else {
+        expect(entry.icon, keyword).toEqual({ kind: "keyword", keyword });
+        expect(
+          existsSync(
+            path.join(
+              import.meta.dirname,
+              "../../../public/keywords",
+              `${keyword}.webp`
+            )
+          ),
+          keyword
+        ).toBe(true);
+      }
     }
   });
 

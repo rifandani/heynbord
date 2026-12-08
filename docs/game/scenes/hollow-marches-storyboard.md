@@ -2,7 +2,7 @@
 
 Status: version 1, a draft. It continues the story of the [Thornwood storyboard](./thornwood-storyboard.md) and uses the same format: an opening, a Boss scene and an ending, with 5 Story Moments each. The text, lore and shots need the owner's review, the human listening review and the Player checks at the end of this page. The trial design is in [Region Story Scenes](../23-region-story-scenes.md).
 
-Each moment is one 9-second fframes clip. The action finishes at 5 seconds. Seconds 5 to 9 are a seamless 4-second loop, so the picture stays alive while the Player reads. The Player controls reading time. Proper names keep their spelling in both Locales.
+Each moment is one still image with its sound. The Player controls reading time. Proper names keep their spelling in both Locales.
 
 ## Story spine
 

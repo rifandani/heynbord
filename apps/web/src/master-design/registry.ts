@@ -36,6 +36,7 @@ import { DropZoneShowcase } from "./showcases/drop-zone";
 import { DropdownShowcase } from "./showcases/dropdown";
 import { FieldShowcase } from "./showcases/field";
 import { FileTriggerShowcase } from "./showcases/file-trigger";
+import { FxLabShowcase } from "./showcases/fx-lab-showcase";
 import { GameBadgesShowcase } from "./showcases/game-badges";
 import { GameButtonsShowcase } from "./showcases/game-buttons";
 import { GameDialogShowcase } from "./showcases/game-dialog";
@@ -418,6 +419,19 @@ export const categories: Category[] = [
         description:
           "Use it to inspect a 3D unit model and play its clips outside a Battle.",
         Showcase: UnitModelShowcase,
+      },
+    ],
+  },
+  {
+    id: "experiments",
+    name: "Experiments",
+    entries: [
+      {
+        id: "battle-fx",
+        name: "Battle FX",
+        description:
+          "Use it to check the Status loops, Field Effects, attacks, bursts and Skill Card casts outside a Battle.",
+        Showcase: FxLabShowcase,
       },
     ],
   },

@@ -17,11 +17,18 @@ const ART_CACHE = "web-art-v1";
 /** Folders in `public/` with game art. The precache leaves them out (see `vite.config.ts`). */
 const ART_FOLDERS = [
   "/creature/",
+  "/bosses/",
+  "/dungeons/",
   "/card-thumbs/",
   "/models/units/",
   "/skills/",
   "/town/",
   "/battle/",
+  "/damage/",
+  "/race/",
+  "/class/",
+  "/stat/",
+  "/keywords/",
   "/models/heroes/",
   "/hero-portraits/",
   "/gear-looks/",

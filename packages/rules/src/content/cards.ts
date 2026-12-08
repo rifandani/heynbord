@@ -186,7 +186,7 @@ const creatures: readonly CreatureCardDefinition[] = [
     attack: 2,
     hp: 14,
     damageType: "holy",
-    keywords: { midRange: true, bulwark: 2, rally: 2, unique: true },
+    keywords: { midRange: true, bulwark: 2, rally: 2 },
   },
   // The Human Specialist (ADR-0048): a Warrior that holds the line and rallies it.
   {
@@ -300,7 +300,6 @@ const creatures: readonly CreatureCardDefinition[] = [
       swift: true,
       charge: { epic: 2, legendary: 3 },
       heroic: { epic: 3, legendary: 4 },
-      unique: true,
     },
   },
   {
@@ -565,9 +564,9 @@ const creatures: readonly CreatureCardDefinition[] = [
     baseRank: "epic",
     countdown: 5,
     attack: 4,
-    hp: 10,
+    hp: 9,
     damageType: "fire",
-    keywords: { unique: true, sabotage: 1, lastBreath: 3 },
+    keywords: { bulwark: 1, sabotage: 1, lastBreath: 3 },
   },
   // The Goblin Specialist (ADR-0048): a Ranger that chips the Hero and reads the Hand.
   {
@@ -750,10 +749,10 @@ const creatures: readonly CreatureCardDefinition[] = [
     baseRank: "epic",
     countdown: 6,
     attack: 5,
-    hp: 12,
+    hp: 10,
     damageType: "frost",
     keywords: {
-      unique: true,
+      bulwark: 1,
       trample: true,
       bleed: { epic: 2, legendary: 3 },
     },
@@ -941,7 +940,7 @@ const creatures: readonly CreatureCardDefinition[] = [
     attack: 2,
     hp: 15,
     damageType: "holy",
-    keywords: { midRange: true, unique: true, entangle: true, regenerate: 2 },
+    keywords: { midRange: true, entangle: true, regenerate: 2 },
   },
   // The Elf Specialist (ADR-0048): a Ranger warden that punishes a summon and mends.
   {
@@ -1112,10 +1111,10 @@ const creatures: readonly CreatureCardDefinition[] = [
     baseRank: "epic",
     countdown: 4,
     attack: 5,
-    hp: 8,
+    hp: 7,
     damageType: "physical",
     keywords: {
-      unique: true,
+      regenerate: 1,
       charge: { epic: 2, legendary: 3 },
       rebirth: true,
     },

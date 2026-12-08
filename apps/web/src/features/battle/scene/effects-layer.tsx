@@ -1,7 +1,6 @@
 import { useFrame } from "@react-three/fiber";
 import { useRef } from "react";
-import type { Mesh, Sprite } from "three";
-import { MeshBasicMaterial } from "three";
+import type { Sprite } from "three";
 
 import type { Fx } from "@/features/battle/scene/fx";
 import { fxByKind, fxLifetime, fxList } from "@/features/battle/scene/fx";
@@ -43,17 +42,6 @@ const showNumber = (sprite: Sprite, fx: FxOf<"number">, age: number) => {
   material.opacity = age < 0.75 ? 1 : 1 - (age - 0.75) / 0.25;
 };
 
-const showRing = (ring: Mesh, fx: FxOf<"ring">, age: number) => {
-  ring.visible = true;
-  ring.position.set(fx.x, 0.12, fx.z);
-  ring.scale.setScalar(0.3 + age * 0.9);
-  const { material } = ring;
-  if (material instanceof MeshBasicMaterial) {
-    material.color.set(fx.color);
-    material.opacity = 1 - age;
-  }
-};
-
 /** Hides the pool objects from `start` to the end of the pool. */
 const hideFrom = (
   objects: readonly ({ visible: boolean } | null)[],
@@ -82,16 +70,17 @@ const showPool = <Item extends { visible: boolean }, Shown extends Fx>(
   hideFrom(objects, effects.length);
 };
 
-/** Floating damage numbers and summon rings, from fixed object pools. */
+/**
+ * Floating damage numbers, from a fixed object pool. The rings and the other
+ * effects are in the effect layer (`vfx/vfx-layer.tsx`).
+ */
 export const EffectsLayer = () => {
   const numbers = useRef<(Sprite | null)[]>([]);
-  const rings = useRef<(Mesh | null)[]>([]);
 
   useFrame(() => {
     removeEndedFx();
     const pools = fxByKind(fxList, POOL);
     showPool(numbers.current, pools.number, showNumber);
-    showPool(rings.current, pools.ring, showRing);
   });
 
   return (
@@ -107,24 +96,6 @@ export const EffectsLayer = () => {
         >
           <spriteMaterial transparent depthTest={false} toneMapped={false} />
         </sprite>
-      ))}
-      {Array.from({ length: POOL }, (_, index) => (
-        <mesh
-          key={`ring-${index}`}
-          ref={(node) => {
-            rings.current[index] = node;
-          }}
-          rotation-x={-Math.PI / 2}
-          visible={false}
-          renderOrder={2}
-        >
-          <ringGeometry args={[0.7, 0.85, 32]} />
-          <meshBasicMaterial
-            transparent
-            depthWrite={false}
-            toneMapped={false}
-          />
-        </mesh>
       ))}
     </group>
   );

@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-32ac42f3fcac.png",
+  "sha256": "32ac42f3fcacb4f77c5c01834d2af090dd5c62efa0bf4a2527d7456d72f4a5c7",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-32ac42f3fcac.webp",
+  "exportSha256": "599eccf51cf3feb6e3d7d6e7ebe5cbb2c3ef18e5bd086f58e52896fddf44cb08",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/three-quarter-32ac42f3fcac.prompt.txt",
+  "promptSha256": "770efd92e5743a07c4ae60117c19b11a4b0e81c87d87762c47dea9b83c43b0b2",
+  "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "32ac42f3fcacb4f77c5c01834d2af090dd5c62efa0bf4a2527d7456d72f4a5c7",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

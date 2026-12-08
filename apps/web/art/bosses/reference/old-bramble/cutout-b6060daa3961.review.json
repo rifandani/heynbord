@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/old-bramble/cutout-b6060daa3961.png",
+  "sha256": "b6060daa39613f2b0faa20a1067fe1c5fbf880c7954dce4de22e22bd038ee6e5",
+  "export": "apps/web/art/bosses/reference/old-bramble/cutout-b6060daa3961.png",
+  "exportSha256": "b6060daa39613f2b0faa20a1067fe1c5fbf880c7954dce4de22e22bd038ee6e5",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/old-bramble/cutout-b6060daa3961.prompt.txt",
+  "promptSha256": "9bcb5fc6858adf961a043a665bca4df6289a9c943642c38c4b2fde09327d757b",
+  "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "b6060daa39613f2b0faa20a1067fe1c5fbf880c7954dce4de22e22bd038ee6e5",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

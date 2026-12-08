@@ -1,0 +1,15 @@
+{
+  "bossId": "oldBramble",
+  "source": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.png",
+  "sourceSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+  "sha256": "930f70fe6900d20d811d949d0cfb0715cadd80d1bed0e15f4916108a48e471d5",
+  "prompt": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending",
+  "crop": {
+    "left": 435,
+    "top": 178,
+    "width": 369,
+    "height": 369
+  }
+}

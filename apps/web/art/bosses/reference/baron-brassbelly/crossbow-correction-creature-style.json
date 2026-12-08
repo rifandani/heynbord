@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-11",
+  "status": "generated-needs-revision",
+  "generator": "built-in image_gen",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-b97d9bd2b500.png",
+  "sourceSha256": "b97d9bd2b500f87149cc4daa08a944cc31bed4af647d16e16c9cc2ad4ac1a17b",
+  "imageInputs": [
+    {
+      "path": "apps/web/art/bosses/reference/baron-brassbelly/illustration-b97d9bd2b500.png",
+      "sha256": "b97d9bd2b500f87149cc4daa08a944cc31bed4af647d16e16c9cc2ad4ac1a17b",
+      "role": "edit target"
+    }
+  ],
+  "markedInputs": [
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/contact-sheet.png",
+      "sha256": "2431242fd5d4c7e5016bcc58672e050122dafd204be6029519c0f660e39ff366",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-01.png",
+      "sha256": "b830ace9845dbd7257650982fe12860449092d0931bf3e619d04bf38303a427e",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-02.png",
+      "sha256": "f0b6e6102169436f3df93af2bcc8eccba24ca54717ea86ebeb28f0123e6c25fe",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-03.png",
+      "sha256": "3b953f7cd463a0ab71168033d577cece8efea77d95b0f2c8056d24ddc206fb35",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-04.png",
+      "sha256": "6d8085111808b0a67d5fbf8cf74948b11c69cc7b0709dccd5027b4ed3ef52a63",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    }
+  ],
+  "pipelineInputs": [
+    {
+      "path": "scripts/creature-art/subjects.ts",
+      "sha256": "8f2f741519bb7949f324231454a228f012da9bfaf809ad46c2a63623a219e443"
+    },
+    {
+      "path": "scripts/creature-art/prompts.ts",
+      "sha256": "2afb95c2218def920cc50308a2bb1d2d20f3f88836e57e9c25a38f646bddc45d"
+    },
+    {
+      "path": "scripts/creature-art/write-prompts.ts",
+      "sha256": "38572d13a672cd2b13eb9f18d8400e9c8b425307e0ebaf5472bfabd97237feca"
+    },
+    {
+      "path": "docs/game/10-card-concepts.md",
+      "sha256": "b2cb24c95657d207e8810a9c12bbad85b22f7929c2b8d9942c80c6248d44be0e"
+    }
+  ],
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/crossbow-correction-creature-style.prompt.txt",
+  "promptSha256": "3efb90752ab1a8c6d3edb048a84ec88ce1c05bbdf34f0d72a4da28e1f09d1503",
+  "exactPrompt": "Edit the attached full-body fantasy card painting of Baron Brassbelly.\n\nImage: round middle-aged man with a curled dark moustache and a smug smile, huge plum feathered hat, brass belly armor and red fur-trimmed coat, holding an ornate crossbow low in both hands at a sunny farm-road toll gate.\n\nComplete the painted crossbow: add the missing near/lower curved bow limb and its tan string line. Show both curved limbs and both complete string lines as one coherent prop in the existing perspective.\n\nKeep the exact character, face, expression, pose, hands, clothes, other props, background and portrait framing. Match the existing warm hand-painted fantasy style, brushwork, colors and light. Change only the missing painted parts. No text or marks.\n",
+  "approach": "Short character and prop description using the existing Creature Card art wording. The request names the crossbow and the missing painted parts. No functional construction instructions or safety bypass.",
+  "attempts": [
+    {
+      "result": "generated",
+      "builtInCalls": 1,
+      "toolError": null,
+      "generatedFile": "/Users/rizeki.rifandani/.codex/generated_images/01a1cae2-fa55-7d10-81e9-cd3c568abc31/exec-296494e0-2753-4bd9-af59-ca49c4807454.png",
+      "generatedSha256": "17139ef797ac687c66a2a30807f43af27e381bcc4825cee18d23fbe44e7d2e26"
+    }
+  ],
+  "previousAttempts": "apps/web/art/bosses/reference/baron-brassbelly/crossbow-correction.json",
+  "output": {
+    "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-17139ef797ac.png",
+    "sha256": "17139ef797ac687c66a2a30807f43af27e381bcc4825cee18d23fbe44e7d2e26",
+    "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-17139ef797ac.webp",
+    "exportSha256": "8a364f077f334970d6b880c519bb172be06ba22deaf98d0064b059c980d9e4c1",
+    "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-17139ef797ac.prompt.txt",
+    "promptSha256": "3efb90752ab1a8c6d3edb048a84ec88ce1c05bbdf34f0d72a4da28e1f09d1503",
+    "review": "apps/web/art/bosses/reference/baron-brassbelly/illustration-17139ef797ac.review.json",
+    "currentReview": "apps/web/art/bosses/reference/baron-brassbelly/review.json",
+    "width": 1086,
+    "height": 1448,
+    "approval": "pending"
+  },
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "needs-revision",
+    "humanApproval": "pending",
+    "method": "Viewed the full 1086 x 1448 PNG and a native-resolution crossbow crop with view_image, detail original. Compared with the inspected original and marked frames.",
+    "inspectionCrop": "apps/web/art/bosses/raw/baron-brassbelly/illustration-crossbow-review.png",
+    "inspectionBounds": {
+      "left": 500,
+      "top": 580,
+      "width": 500,
+      "height": 300
+    },
+    "limbs": "Both curved limbs are visible and joined to the front mount. The new lower limb has a complete tip.",
+    "strings": "Both main tan string lines are visible. The upper line meets the top rear fitting near (600, 646); the lower line meets a separate lower fitting near (555, 692). A short extra tan line also descends from the upper tip toward the rail. The two main lines do not form one clear V at a common rear point.",
+    "identityAndScene": "The same character identity, face, expression, full-body pose, clothing, other props and background composition remain recognizable. Small painted details and brushwork changed; exact pixel preservation is not established.",
+    "result": "The missing painted parts now exist, but the string layout is still not coherent. Do not describe this image as fully corrected or use it in the game."
+  },
+  "validation": {
+    "lint": "passed: bun lint",
+    "typecheck": "passed: bunx tsc --ignoreConfig --noEmit --target ESNext --module Preserve --moduleResolution Bundler --allowImportingTsExtensions --skipLibCheck --strict --typeRoots apps/web/node_modules/@types --types node scripts/boss-art/concepts.ts scripts/boss-art/prompts.ts scripts/boss-art/write-prompts.ts scripts/boss-art/export.ts",
+    "whitespace": "passed: git diff --check and explicit trailing-whitespace checks for the new text records",
+    "files": "passed: source and output SHA-256 values, exact saved prompt, 1086 x 1448 PNG, 600 x 800 WebP, original rejection retained and new approval pending",
+    "visual": "needs-revision: painted parts are present, but the string layout remains incoherent"
+  }
+}

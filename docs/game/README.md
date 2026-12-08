@@ -30,8 +30,9 @@ All documents use ASD-STE100 Simplified Technical English.
 | 20 | [Battle Budgets](./20-battle-budgets.md) | The counting rules, explicit fixtures, CI command and Battle music record. | Lead engineer |
 | 21 | [Hero Models](./21-hero-models.md) | The 22 accepted decisions for eight 3D Hero appearances, visible Gear, animations, previews, Replay appearance and release checks. | Lead engineer |
 | 22 | [Performance Records](./22-performance.md) | The dated measurements of the game: frame rate, First Load, bundle size and the pass or fail of each requirement. | Lead engineer |
-| 23 | [Region Story Scenes](./23-region-story-scenes.md) | The agreed MOD-07 trial, its [Hearthvale](./scenes/hearthvale-storyboard.md), [Red Mesas](./scenes/red-mesas-storyboard.md), [Glowcap Hollows](./scenes/glowcap-hollows-storyboard.md), [Thornwood](./scenes/thornwood-storyboard.md) and [Hollow Marches](./scenes/hollow-marches-storyboard.md) storyboards and its fframes production prompt. | Game designer and art director |
+| 23 | [Region Story Scenes](./23-region-story-scenes.md) | The agreed MOD-07 trial, its [Hearthvale](./scenes/hearthvale-storyboard.md), [Red Mesas](./scenes/red-mesas-storyboard.md), [Glowcap Hollows](./scenes/glowcap-hollows-storyboard.md), [Thornwood](./scenes/thornwood-storyboard.md) and [Hollow Marches](./scenes/hollow-marches-storyboard.md) storyboards. | Game designer and art director |
 | 24 | [Quests](./24-quests.md) | The rules for Daily Quests and Activity, the goal pool, the Objectives dialog and the Quest model of the economy sim. | Game designer |
+| 25 | [Boss Illustrations](./25-boss-illustrations.md) | The accepted scope for separate Region and Dungeon Boss characters, their image sets and their use in the game. | Game designer and art director |
 
 One person (the solo developer) has all the roles. The roles show which point of view each document has.
 

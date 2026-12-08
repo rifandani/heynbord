@@ -1,0 +1,18 @@
+{
+  "status": "needs-revision",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/cutout-994de0ae4a49.png",
+  "sha256": "994de0ae4a4925857ea75c5d57f54f652ca1cd1a6963f22ccafff6dbf34214be",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/cutout-994de0ae4a49.png",
+  "exportSha256": "994de0ae4a4925857ea75c5d57f54f652ca1cd1a6963f22ccafff6dbf34214be",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/cutout-994de0ae4a49.prompt.txt",
+  "promptSha256": "32eddf3ebfc2373cc495da3fc710898c486edc92cc8c6f3e85a7348b5e88d215",
+  "illustrationSha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+  "visualReview": {
+    "status": "needs-revision",
+    "notes": "Extremity touches the image edge; require transparent margin around the entire figure and props."
+  }
+}

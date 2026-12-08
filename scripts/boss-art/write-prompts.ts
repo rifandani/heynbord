@@ -3,7 +3,6 @@ import path from "node:path";
 
 import { writeImageGrid } from "../art-helpers.ts";
 import {
-  mountFileOf,
   propFileOf,
   propViewsOf,
 } from "../unit-model/turnaround/turnaround.ts";
@@ -21,7 +20,6 @@ import {
 import {
   cutoutPromptOf,
   illustrationPromptOf,
-  mountPromptOf,
   promptFileOf,
   propPromptOf,
   turnaroundPromptOf,
@@ -36,7 +34,7 @@ const GOLDEN = [
 ];
 const RACE_REFERENCE = new Map<string, readonly string[]>([
   ["human", []],
-  ["goblin", ["goblin/boss-snikkit", "goblin/scrap-plate-guard"]],
+  ["goblin", ["goblin/grix-ratwhistle", "goblin/scrap-plate-guard"]],
   ["elf", ["elf/rootbound-guard", "elf/dewkeeper"]],
   ["feral", ["feral/cave-bear", "feral/mountain-colossus"]],
   ["orc", ["orc/scrap-raider", "orc/tusk-brute"]],
@@ -101,14 +99,6 @@ for (const boss of bosses) {
       writeFileSync(
         path.join(raw, `${propFileOf(held.item, view)}-prompt.txt`),
         `${propPromptOf(boss, held, view)}\n`
-      );
-    }
-  }
-  if (turnaround.mount) {
-    for (const view of VIEWS) {
-      writeFileSync(
-        path.join(raw, `${mountFileOf(view)}-prompt.txt`),
-        `${mountPromptOf(boss, view)}\n`
       );
     }
   }

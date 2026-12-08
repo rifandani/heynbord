@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/abbot-knell/three-quarter-772277655cf3.png",
+  "sha256": "772277655cf35f635ce5f1490099e62d01869c504399201c398fcec053fb9f59",
+  "export": "apps/web/art/bosses/reference/abbot-knell/three-quarter-772277655cf3.webp",
+  "exportSha256": "8f999afc878ddab6a5a1eda6ae2695db4620e0f237671bf8620a69cc716c9305",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/abbot-knell/three-quarter-772277655cf3.prompt.txt",
+  "promptSha256": "92e5661f2db49188178fe8ada0e6c5009a5f385cc5b0955449648959bc4ae466",
+  "illustrationSha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "772277655cf35f635ce5f1490099e62d01869c504399201c398fcec053fb9f59",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

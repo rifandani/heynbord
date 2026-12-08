@@ -36,7 +36,3 @@ The source list with file URLs is `apps/web/art/campaign/raw/thornwood/story/sou
 - Cards: the existing card art `bristleback-boar` and `mountain-colossus` in `apps/web/public/creature/feral/`, and `bramble-nest` in `apps/web/public/creature/elf/`. The charging boar is the Bristleback Boar card art in a soft mask.
 - The face of the Old Bramble, its bark, the brambles, the song, the cuts, the amber, the cutters and their lanterns, the stakes, the roots, the jars, the knives, the purse, the coins of bone, Lethiel's staff, the stone frame and the birds are drawn in code. Some props come from the Glowcap Hollows, Red Mesas and Hearthvale toolkits.
 - The title font is [Cinzel](https://github.com/NDISCOVER/Cinzel) (the game's display face), SIL Open Font License 1.1, as a static weight-900 instance. The review text uses the repository's Lato.
-
-## Software
-
-The runtime and renderer are [fframes 1.3.0](https://github.com/dmtrKovalenko/fframes), under its [MIT license](https://github.com/dmtrKovalenko/fframes/blob/main/LICENSE.txt). The export uses H.264 through the GPL-enabled FFmpeg build selected by the fframes dependency. This project does not redistribute the renderer binary.

@@ -99,7 +99,7 @@ describe("pressAction", () => {
     });
     expect(press({ canAct: false })).toEqual({ _tag: "inspect" });
     expect(
-      press({ card: { ...card("human.marshalElianVoss"), blocked: true } })
+      press({ card: { ...card("human.serAldricStonewall"), blocked: true } })
     ).toEqual({ _tag: "inspect" });
   });
 

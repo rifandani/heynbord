@@ -1,0 +1,31 @@
+{
+  "status": "generated",
+  "approval": "approved",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.png",
+  "sha256": "4ea668fc933b75974fa8af802d13d184d817b9a939e7759363156b3ee754849e",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.webp",
+  "exportSha256": "9b000967ebd296b1864ed5f0a4d186c1e02bd4d951705f1737f913a77b1fc026",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b.prompt.txt",
+  "promptSha256": "add930c876abc8c6d69482a27f9764d535a7fdacec888bed2992503eeb944209",
+  "illustrationSha256": null,
+  "inputSource": "apps/web/art/bosses/reference/baron-brassbelly/illustration-dc50b16bb513.png",
+  "inputSha256": "dc50b16bb513de2147d0ecda51a726d9b5022ca3c6537170f6bcd87c3b76d98e",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "humanApproval": "approved",
+    "method": "Viewed the full PNG and a native-resolution crossbow crop after the final thin-cord removal.",
+    "inspectionCrop": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4ea668fc933b-crossbow.png",
+    "limbs": "Both complete curved bronze limbs and their tips are visible, joined to the front of the wooden body.",
+    "strings": "Exactly two main tan cord segments form one clear V at the small common gold rear fitting. Both outer ends connect to their respective limb tips. The stray thin cord inside the upper curved limb is removed.",
+    "identityAndScene": "Overall identity, face, pose, red coat, feathered hat, brass armor and toll-gate scene remain. Small painted details changed between edits; pixel identity is not claimed."
+  },
+  "reviewNotes": "Maintainer accepted the corrected pilot and authorized production on 2026-11-11.",
+  "approvedBy": "maintainer",
+  "approvedDate": "2026-11-11",
+  "approvalNote": "Maintainer accepted the corrected sample and said: cool, continue."
+}

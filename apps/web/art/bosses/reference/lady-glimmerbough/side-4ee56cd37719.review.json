@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/lady-glimmerbough/side-4ee56cd37719.png",
+  "sha256": "4ee56cd37719dbd6749da52ba31ea762cc9385bd928d5c07de13fa32dbdaa64d",
+  "export": "apps/web/art/bosses/reference/lady-glimmerbough/side-4ee56cd37719.webp",
+  "exportSha256": "fae446ec6060460c7acefb9edd90e620dadc7140eccf48a343d203a577ce8e38",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/side-4ee56cd37719.prompt.txt",
+  "promptSha256": "aa11f138de2d8f3bd7c84cb147d0b43985811a03d39273dcbe9c12a677ff9556",
+  "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "4ee56cd37719dbd6749da52ba31ea762cc9385bd928d5c07de13fa32dbdaa64d",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

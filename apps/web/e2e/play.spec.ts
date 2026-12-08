@@ -1214,6 +1214,34 @@ test.describe("Campaign", () => {
     const panel = page.getByTestId("stage-panel");
     await expect(panel).toContainText("Stage 1-10");
     await expect(panel).toContainText("Baron Brassbelly");
+    const bossPainting = panel.getByTestId("region-boss-illustration");
+    await expect(bossPainting).toBeVisible();
+    await expect
+      .poll(() =>
+        bossPainting.evaluate(
+          (image) =>
+            image instanceof HTMLImageElement &&
+            image.complete &&
+            image.naturalWidth === 600
+        )
+      )
+      .toBe(true);
+    await bossPainting.evaluate((image) =>
+      image instanceof HTMLImageElement ? image.decode() : undefined
+    );
+    await page.screenshot({
+      path: test.info().outputPath("boss-stage-desktop.png"),
+      animations: "disabled",
+      style: "[data-sonner-toaster] { visibility: hidden; }",
+    });
+    await page.setViewportSize({ width: 844, height: 390 });
+    await expect(page.getByTestId("start-battle")).toBeInViewport();
+    await page.screenshot({
+      path: test.info().outputPath("boss-stage-phone.png"),
+      animations: "disabled",
+      style: "[data-sonner-toaster] { visibility: hidden; }",
+    });
+    await page.setViewportSize({ width: 1280, height: 720 });
     await expect(page.getByTestId("stage-reward-card")).toHaveText(
       "Iron Bulwark"
     );

@@ -90,6 +90,23 @@ const line = (
   flags: readonly LogFlag[] = []
 ): LogLine => ({ key: `battleLog.line.${key}`, args, flags });
 
+/** "Blizzard stays on the Board. Hits: 2.": the hits that the play added to each Square (ADR-0061). */
+const fieldPlacedLine = (
+  event: Extract<BattleEvent, { readonly _tag: "FieldEffectPlaced" }>
+): LogLine | null => {
+  const [field] = event.fields;
+  return field
+    ? line("fieldPlaced", {
+        card: {
+          _tag: "Card",
+          cardId: field.card.cardId,
+          rank: field.card.rank,
+        },
+        turns: event.turns,
+      })
+    : null;
+};
+
 /** The Square of a Unit, from the view of the Player: Lane 1 is the far Lane, Column 1 is next to the Player's Hero. */
 const square = (lane: number, position: number): LogArg => ({
   _tag: "Text",
@@ -152,10 +169,12 @@ const fieldCards = (
   >();
   for (const event of events) {
     if (event._tag === "FieldEffectPlaced") {
-      fields.set(event.field.id, {
-        cardId: event.field.card.cardId,
-        rank: event.field.card.rank,
-      });
+      for (const field of event.fields) {
+        fields.set(field.id, {
+          cardId: field.card.cardId,
+          rank: field.card.rank,
+        });
+      }
     }
   }
   return fields;
@@ -537,14 +556,7 @@ const effectLine = (
       });
     }
     case "FieldEffectPlaced": {
-      return line("fieldPlaced", {
-        card: {
-          _tag: "Card",
-          cardId: event.field.card.cardId,
-          rank: event.field.card.rank,
-        },
-        turns: event.field.turns,
-      });
+      return fieldPlacedLine(event);
     }
     case "FieldEffectStruck": {
       const card = context.fields.get(event.fieldId);

@@ -70,6 +70,15 @@ describe("the Component Catalog", () => {
       "unit-model",
     ]);
   });
+
+  it("shows the Battle FX lab in the Experiments section", () => {
+    const experiments = categories.find(
+      (category) => category.id === "experiments"
+    );
+    expect(experiments?.entries.map((entry) => entry.id)).toStrictEqual([
+      "battle-fx",
+    ]);
+  });
 });
 
 describe("the game layer", () => {

@@ -88,10 +88,6 @@ export const TARGET_FILL = 0.22;
 /** The focused target gets a little more gold, and a cream rim. */
 export const TARGET_FILL_FOCUSED = 0.32;
 
-/** The rim pulse: 55% to 95%, and a still 75% with reduced motion. */
-export const TARGET_RIM_STILL = 0.75;
-const TARGET_RIM_SWING = 0.2;
-
 /** The alpha of the Night Plate hairline under the rim. */
 export const TARGET_EDGE = 0.65;
 
@@ -105,26 +101,21 @@ export interface MarkerPaint {
 const CLEAR: MarkerPaint = { fill: 0, rim: 0 };
 
 /**
- * The paint of a marker. The rim carries the mark, not the fill, so the Board
- * skin stays visible inside the Square. A focused target has a cream rim at
- * full strength and a little more gold. The other targets pulse the rim, and
- * hold it still with reduced motion. `time` is in scene seconds. When the
- * focus ring of a Unit marks the focused target, the marker is clear, because
- * the ring already shows the focus.
+ * The paint of a marker. Only the focused target has a rim: a cream rim at
+ * full strength and a little more gold. The other targets show only the weak
+ * gold inside, so the Board stays calm. When the focus ring of a Unit marks
+ * the focused target, the marker is clear, because the ring already shows
+ * the focus.
  */
 export const markerPaint = (
   index: number,
   focused: number,
-  time: number,
-  options: { readonly ringed?: boolean; readonly reducedMotion?: boolean } = {}
+  options: { readonly ringed?: boolean } = {}
 ): MarkerPaint => {
   if (index === focused) {
     return options.ringed ? CLEAR : { fill: TARGET_FILL_FOCUSED, rim: 1 };
   }
-  const rim = options.reducedMotion
-    ? TARGET_RIM_STILL
-    : TARGET_RIM_STILL + Math.sin(time * 6) * TARGET_RIM_SWING;
-  return { fill: TARGET_FILL, rim };
+  return { fill: TARGET_FILL, rim: 0 };
 };
 
 /** A point of a ring in the plane of the Board. */

@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-11",
+  "status": "generated-needs-revision",
+  "generator": "built-in image_gen",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-f3ee08fa8c83.png",
+  "sourceSha256": "f3ee08fa8c83b05ca080912f7840c678332fd90f3989c80cfe8b075bccd7b999",
+  "imageInputs": [
+    {
+      "path": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-f3ee08fa8c83.png",
+      "sha256": "f3ee08fa8c83b05ca080912f7840c678332fd90f3989c80cfe8b075bccd7b999",
+      "role": "edit target"
+    }
+  ],
+  "markedInputs": [
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/contact-sheet.png",
+      "sha256": "2431242fd5d4c7e5016bcc58672e050122dafd204be6029519c0f660e39ff366",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-01.png",
+      "sha256": "b830ace9845dbd7257650982fe12860449092d0931bf3e619d04bf38303a427e",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-02.png",
+      "sha256": "f0b6e6102169436f3df93af2bcc8eccba24ca54717ea86ebeb28f0123e6c25fe",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-03.png",
+      "sha256": "3b953f7cd463a0ab71168033d577cece8efea77d95b0f2c8056d24ddc206fb35",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    },
+    {
+      "path": "/Users/rizeki.rifandani/Library/Application Support/scrawl/captures/1794404544708.scrawl/frames/frame-04.png",
+      "sha256": "6d8085111808b0a67d5fbf8cf74948b11c69cc7b0709dccd5027b4ed3ef52a63",
+      "role": "User annotation inspected before editing; not sent as an image_gen input."
+    }
+  ],
+  "pipelineInputs": [
+    {
+      "path": "scripts/creature-art/subjects.ts",
+      "sha256": "8f2f741519bb7949f324231454a228f012da9bfaf809ad46c2a63623a219e443"
+    },
+    {
+      "path": "scripts/creature-art/prompts.ts",
+      "sha256": "2afb95c2218def920cc50308a2bb1d2d20f3f88836e57e9c25a38f646bddc45d"
+    },
+    {
+      "path": "scripts/creature-art/write-prompts.ts",
+      "sha256": "38572d13a672cd2b13eb9f18d8400e9c8b425307e0ebaf5472bfabd97237feca"
+    },
+    {
+      "path": "docs/game/10-card-concepts.md",
+      "sha256": "b2cb24c95657d207e8810a9c12bbad85b22f7929c2b8d9942c80c6248d44be0e"
+    }
+  ],
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/crossbow-correction-creature-style.prompt.txt",
+  "promptSha256": "35171beb48c25c3049dd7da6bddaad42769e830ce2db2cd6f0159017f99171c2",
+  "exactPrompt": "Edit the attached full-body fantasy card painting of Captain Tamsin Lockbolt.\n\nImage: lean older woman with sharp grey eyes and a silver braid, confident dry expression, blue captain's coat with cream panels, brown shoulder guard and worn boots, holding a large crossbow low in both hands, oversized brass keys at her hip, warm stone vault landing and round brass door behind her.\n\nComplete the painted crossbow: both curved bow limbs are already present; add the missing near/lower tan string line. Show both complete string lines and retain both curved limbs as one coherent prop in the existing perspective.\n\nKeep the exact character, face, expression, pose, hands, clothes, keys, other props, background and portrait framing. Match the existing warm hand-painted fantasy style, brushwork, colors and light. Change only the missing painted string. No text or marks.\n",
+  "approach": "Short character and prop description using the existing Creature Card art wording. The request names the crossbow and the missing painted parts. No functional construction instructions or safety bypass.",
+  "attempts": [
+    {
+      "result": "generated",
+      "builtInCalls": 1,
+      "toolError": null,
+      "generatedFile": "/Users/rizeki.rifandani/.codex/generated_images/01a1cae2-fa55-7d10-81e9-cd3c568abc31/exec-b8075b41-f87c-4587-a33f-548b15fab460.png",
+      "generatedSha256": "7a87d4b69548582407ac2cf89d7837ea130391f281a52eea7552e4676f9a1061"
+    }
+  ],
+  "previousAttempts": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/crossbow-correction.json",
+  "output": {
+    "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-7a87d4b69548.png",
+    "sha256": "7a87d4b69548582407ac2cf89d7837ea130391f281a52eea7552e4676f9a1061",
+    "export": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-7a87d4b69548.webp",
+    "exportSha256": "f76f67812aba9a92a1bcc57bcf791dc3f08fb94b3032c0f48ab89e009c54e48f",
+    "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-7a87d4b69548.prompt.txt",
+    "promptSha256": "35171beb48c25c3049dd7da6bddaad42769e830ce2db2cd6f0159017f99171c2",
+    "review": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-7a87d4b69548.review.json",
+    "currentReview": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/review.json",
+    "width": 1086,
+    "height": 1448,
+    "approval": "pending"
+  },
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "needs-revision",
+    "humanApproval": "pending",
+    "method": "Viewed the full 1086 x 1448 PNG and a native-resolution crossbow crop with view_image, detail original. Compared with the inspected original and marked frames.",
+    "inspectionCrop": "apps/web/art/bosses/raw/captain-tamsin-lockbolt/illustration-crossbow-review.png",
+    "inspectionBounds": {
+      "left": 480,
+      "top": 490,
+      "width": 530,
+      "height": 310
+    },
+    "limbs": "Both existing curved limbs remain visible with complete tips and a joined front mount.",
+    "strings": "The upper tan line remains, and a new lower tan line runs from the lower tip toward the rear underside near (530, 590). The upper line ends near (607, 544), so they do not meet at one clear rear point. An extra tan cord runs from the lower tip toward the front rail above the lower limb.",
+    "identityAndScene": "The same character identity, face, expression, full-body pose, clothing, other props and background composition remain recognizable. Small painted details and brushwork changed; exact pixel preservation is not established.",
+    "result": "The missing painted parts now exist, but the string layout is still not coherent. Do not describe this image as fully corrected or use it in the game."
+  },
+  "validation": {
+    "lint": "passed: bun lint",
+    "typecheck": "passed: bunx tsc --ignoreConfig --noEmit --target ESNext --module Preserve --moduleResolution Bundler --allowImportingTsExtensions --skipLibCheck --strict --typeRoots apps/web/node_modules/@types --types node scripts/boss-art/concepts.ts scripts/boss-art/prompts.ts scripts/boss-art/write-prompts.ts scripts/boss-art/export.ts",
+    "whitespace": "passed: git diff --check and explicit trailing-whitespace checks for the new text records",
+    "files": "passed: source and output SHA-256 values, exact saved prompt, 1086 x 1448 PNG, 600 x 800 WebP, original rejection retained and new approval pending",
+    "visual": "needs-revision: painted parts are present, but the string layout remains incoherent"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "bossId": "archivistNeraQuill",
+  "source": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.png",
+  "sourceSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+  "sha256": "f693aba3e9014526b07aaefbbcaf55c925d2388f14787b4fa553f478e3ead8dd",
+  "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/illustration-75cfc9374a6d.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "pending"
+}

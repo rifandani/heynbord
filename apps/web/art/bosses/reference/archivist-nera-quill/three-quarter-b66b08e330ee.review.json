@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/archivist-nera-quill/three-quarter-b66b08e330ee.png",
+  "sha256": "b66b08e330eec1028dfc800f0e78466c8feae47395e8d82deaa25e56aaa1aed6",
+  "export": "apps/web/art/bosses/reference/archivist-nera-quill/three-quarter-b66b08e330ee.webp",
+  "exportSha256": "6cfabb0c6ed9b6488f11418ada90af7dd0c51e0a2a8eba94c70e2119e15243ed",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/three-quarter-b66b08e330ee.prompt.txt",
+  "promptSha256": "30a07b414079a2033414cdff276e560db86dbcf2523eda26a13966bb586e3cfb",
+  "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "b66b08e330eec1028dfc800f0e78466c8feae47395e8d82deaa25e56aaa1aed6",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

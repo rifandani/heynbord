@@ -1,0 +1,419 @@
+{
+  "scene": "opening-02 \u2014 The Accord",
+  "method": "Built-in imagegen key art; layered Python/Pillow motion. No video model.",
+  "format": "Palette GIF animation plus a separate static WebP poster.",
+  "dimensions": [1920, 1080],
+  "decoded_frames": 300,
+  "unique_decoded_frames": 300,
+  "delay_pattern_ms": [30, 30, 40],
+  "delay_distribution_ms": {
+    "30": 200,
+    "40": 100
+  },
+  "total_ms": 10000,
+  "loop": 0,
+  "infinite_loop": true,
+  "sample_times": "Cumulative presentation delays, starting at zero seconds.",
+  "animation_path": "apps/web/public/story/hearthvale/v5/opening-02.gif",
+  "poster_path": "apps/web/public/story/hearthvale/v5/opening-02.poster.webp",
+  "animation_bytes": 502039147,
+  "poster_bytes": 794120,
+  "animation_sha256": "c8490e380712090956525849867c840b58e9ea7861c1fa78549c8226e0069d97",
+  "poster_sha256": "ce833dadf11c0dcea2ad4cd74ab115f785ea8e5ed4345cd26807b84c683cf6c0",
+  "source_artwork": {
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/accord-environment.png": {
+      "sha256": "2876f3bde1a38d8e6c3f777a4a34ee3e9ac3dec10c5b526bfa2e7e212a92b032",
+      "bytes": 2985116
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/ash-density.webp": {
+      "sha256": "5e286dbe9afef929b7d688544192438ae6844574cc51a11a7fcc34fe6605ff93",
+      "bytes": 48878
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/environment-hd.webp": {
+      "sha256": "c0db7b47a3be675115d52b59df6012889ac1fe4130b613aa5b99e9023c9ba356",
+      "bytes": 2710128
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/lanekeeper-1.webp": {
+      "sha256": "a699b3401e9efc4ae16c99828538e50322e88c16e8e3f752b07502505ca60435",
+      "bytes": 413654
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/lanekeeper-2.webp": {
+      "sha256": "b352aa9a49de972b52eae64762369c7a825b437664c5330c0eed662a003c95b9",
+      "bytes": 475998
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/lanekeeper-3.webp": {
+      "sha256": "8b689236861ab0e15b59d90cf27c440ab9c53ecd3922e62114e191b8161be68b",
+      "bytes": 435224
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/lanekeepers.png": {
+      "sha256": "7ea10b3f279c3735be5a6a689c1aae2bc3817919007f3997057fd75c02c33ca5",
+      "bytes": 2022184
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/near-rubble.png": {
+      "sha256": "001df810b36a5a26ded480b4632c215ea32962a13552c2f7afb558a021a79449",
+      "bytes": 2033662
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/ring-cycle.webp": {
+      "sha256": "e5c2a38e90af2916bec178cf36a8407b95a56182da70b3fac3eaaeef03e79744",
+      "bytes": 1196512
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/stone-fragment-1.webp": {
+      "sha256": "d24029f5b297dd6db9013d739b37386cc273a3cb6a6915c4c4fcb688e156c1f0",
+      "bytes": 4940
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/stone-fragment-2.webp": {
+      "sha256": "c11f62ff9a9f40d5e24650211a47b8240977599d10bf2095041ffdf1e6c9f130",
+      "bytes": 3578
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/stone-fragment-3.webp": {
+      "sha256": "a2920a33074aee7d1a32f9c16ce43057382e51290280a1f775bf695a55c7c28a",
+      "bytes": 3634
+    },
+    "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-02/suspended-ring.png": {
+      "sha256": "d9ab0995101ab02e80f19069a64845676d10d0bf90dc6cf153b1927acd46d8e1",
+      "bytes": 1720231
+    }
+  },
+  "source_alpha_checks": {
+    "lanekeepers.png": {
+      "minimum": 0,
+      "maximum": 255,
+      "transparent_pixels": 801427
+    },
+    "suspended-ring.png": {
+      "minimum": 0,
+      "maximum": 255,
+      "transparent_pixels": 959206
+    },
+    "near-rubble.png": {
+      "minimum": 0,
+      "maximum": 255,
+      "transparent_pixels": 766851
+    }
+  },
+  "prompts": {
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-02-art-actors.txt": {
+      "sha256": "3effb24c81b7d35a7cd5f62b4fe9b2f795cc848bb8b8892e68be779bcf76dd0c",
+      "exact_prompt": "Use case: stylized-concept. Asset type: transparent cinematic actor sheet for a layered fantasy animation, The Accord.\nCreate three SEPARATE full body cloaked Lanekeepers standing on the same baseline, in a wide landscape image. Each figure has generous transparent space around it, no overlap. Camera sees them from behind at a low three-quarter angle, facing away toward a monumental gold seal. Left figure faces slightly inward to the right, middle figure directly away, right figure slightly inward to the left. No faces visible; no named characters or Hero.\nEach figure has a different readable silhouette: left wears weathered charcoal blue woven wool with one arm reaching out, center wears muted slate-gray with both forearms raised in a calm invocation, right wears dark ash-brown with one sleeve opened outward. Strong sculptural folds, embroidered geometric borders WITHOUT letters, rough cloak fibers, worn leather boots, natural human anatomy under garments, realistic draped fabric. Robes slightly lifted by wind from in front. Warm molten-gold rim from in front and below traces shoulders, sleeves, hood and cloak hems, cold blue-gray dawn fill on the rear. Restrained real bounce lighting, no neon outline.\nStyle and light must match the attached environment reference: photorealistic textured materials mixed with premium stylized fantasy. These are ordinary anonymous human Lanekeepers, not armored warriors, no staffs, no weapons, no halos, no floating symbols, no scenery, no ground, no cast shadow plane. Entire bodies visible with room above heads and below boots.\nActual transparent alpha background. Clean finely detailed natural fabric edges with NO light-colored matte or cutout halo. Keep all three figures distinct and separated for later individual crops. High-definition production actor artwork, NOT stickers, NOT flat vector illustrations.\n"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-02-art-foreground.txt": {
+      "sha256": "181f236d705f40a2e979df8645aa9464544ad1c056a1ad3c01729ba89035d0c9",
+      "exact_prompt": "Use case: stylized-concept. Asset type: foreground depth element with genuine transparent alpha for The Accord cinematic.\nOne close group of shattered dark battlefield masonry, viewed from a low camera just above the stone. A heavy broken beveled stone slab leans diagonally across the lower-left of the image, a battered bronze-rimmed wooden round shield lies half buried against it, and a few fractured stones surround its base. Asymmetric cluster, isolated on transparent background, fully visible with generous empty margin. Wide landscape canvas. No second cluster. No people. No gold lanes or painted symbols.\nThe slab is large in the foreground with photorealistic stone pores, crushed corners, small clinging ash flecks, tiny damp soot stains. Shield has split wood planks, scratched metal rivets, bent bronze rim, honest physical damage. Cold blue-gray ambient dawn light and a strong warm gold rim from upper right and ground right, matching the attached environment. Near surfaces detailed and natural; deepest shadows retain texture. Premium stylized fantasy shape language mixed with physical cinematic material realism.\nNo background, no ground plane, no scenery, no text, no letters, no readable emblems, no flame, no floating particles, no UI, no matte halo. Actual transparent background with accurate broken-stone and shield edges. High-definition production depth-layer asset, not a sticker and not vector art.\n"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-02-art-main.txt": {
+      "sha256": "6ec43c4445bfdd9d01b0592879a9ca76dda94c07013c8649f94f4b984e92bc50",
+      "exact_prompt": "Use case: stylized-concept.\nAsset type: high-definition cinematic environment plate for The Accord, a fantasy game opening. Create genuinely new artwork, NOT a map, NOT a repaint of the references.\nReference roles: Hearthvale map is WORLD reference only for its European pastoral valley geography and chunky fantasy stone forms. Dungeon painting and Orc painting are STYLE references only for premium fantasy realism, material detail and dramatic rim lighting. Do not include the Baron, Orcs, buildings from the map, or any reference character.\nNew camera: epic low oblique 28 mm cinema lens across a ruined battlefield at cold dawn, slightly elevated enough to see the full ellipse of a monumental circular seal in the middle ground. Landscape 16:9, aim for 2560x1440 or higher. Deep perspective, near ground large, hazy valley small.\nComposition: horizon at about 30% height. ONE immense circular Accord seal, aged pale carved stone with a substantial scratched worked-bronze circular inset, center at 51% width and 58% height, ellipse spanning about 59% width and 26% height. Exactly THREE straight parallel gold-lit grooves pass through its ground plane from the near lower edge toward the same distant vanishing point at 53% width and 33% height. The lanes are separated, unbroken, narrow molten gold cores cut in stone, with soft bounced light, not neon tubes. In the foreground the three grooves come in at about 13%, 51%, and 89% of frame width. Ruined stone slabs, ash residue, crushed shields and scorched banner remains at the sides. NO people in this environment plate: three separate cloaked figures will be composited later, so leave space at both sides of the seal.\nMaterials: show stone pores, fractured edges, bronze scratches, golden reflections inside cracks, wet soot, shattered masonry, eroded grooves. Background valley has sparse devastated trees and far mountains, scorched fields, rolling blue-gray ash haze. A peaceful dawn begins to break beyond the former war. The distant valley has true atmospheric depth, no intact generic castle skyline.\nLighting: gold magic is warm key from below, blue-gray cold ambient, volumetric slanting dawn shafts, warm edge light on stones, controlled bright cores and deep detailed blacks, natural exposure, rich photographic texture mixed with sophisticated stylized fantasy concept art. Strong focal hierarchy around the seal; warm magic is not a flat yellow wash.\nDo not paint floating ring or foreground people; these are separate moving layers. Keep ash haze thin enough to read the stone seal. No lettering, no words, no readable runes, no decorative pseudo-language, no logo, no UI, no frame. Bottom fifth retains dark natural ground texture suitable for external captions. This is a physical place, not an abstract graphic.\n"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-02-art-ring.txt": {
+      "sha256": "81f0e656519b85740e883347f09cf51cf3568afcbe03f4875bfe8708cbc39e6a",
+      "exact_prompt": "Use case: stylized-concept. Asset type: genuinely transparent high-definition moving ring component for The Accord cinematic, matched to the attached ruined-battlefield scene.\nA SINGLE ancient monumental annulus of solid worked bronze and chipped dark stone, viewed directly from ABOVE, circular not elliptical in this source asset. Entire outer circle visible, centered, generous transparent margins, transparent hole through the middle. This is a heavy physical suspended ring, 8 meters in diameter, with real cast-metal volume and hand-wrought materials. Band width about 8 percent of diameter, not a large disc.\nMaterials: deeply scratched aged bronze, hammered bevels, stone chips in inset segments, angular nonlinguistic geometric cuts, worn relief, dark patina in cracks, thin molten gold seams shining within the carved grooves. Twelve repeated simple geometric bronze segments. NO letters, NO runes, NO words, NO clock numerals, NO symbols in center, no extra ring.\nLighting: luminous gold edge and fine warm veins, restrained natural highlights, cool blue-gray fill. Photorealistic detailed material textures with premium stylized fantasy form, match the environment reference. The ring is not neon tubing, not a line-drawn graphic, not a fiery circle. It should retain bronze body and fine scratches when viewed tilted down to a shallow ellipse in animation.\nNo background, no scenery, no floor, no shadows on background, no fog, no sparks around the silhouette. Actual transparent alpha outside AND inside the ring; no solid center. Clean natural edges, no matte halo. Square 1536x1536 or higher artwork.\n"
+    },
+    "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-02.txt": {
+      "sha256": "02ab60437ab08c5ba2ccaabafc78be85bea2786212bd308b5a196c4af2bb5ed4",
+      "exact_prompt": "Create the second Hearthvale opening shot: the Lanekeepers impose order on a world exhausted by war. The image must feel like an epic physical place transformed by powerful magic, with a strong transition from ash and ruined earth to three lanes of light.\n\nWorld and composition\nShow a broad ruined battlefield at low dawn, with fractured stone, abandoned shields, scorched banners and a distant valley disappearing into ash haze. Three cloaked Lanekeeper figures, seen from behind or in distant profile without invented names or readable insignia, anchor the scale. A monumental circular Accord seal is engraved into the ground and partly rises as suspended luminous rings. Exactly three straight, parallel lanes of gold light cross the field and continue through the seal into the distance. Their perspective must agree with the ground plane. The circle is aged carved stone and worked bronze with chipped edges and fine geometric grooves; it is not a thin flat vector emblem over a blurred map.\n\nAction and magic\nBright leading sparks run along all three lanes, leaving molten-gold light in the grooves. Gold dust and fragments lift from the carved surface and turn around the central ring at different depths. The lane cores are intense but narrow, with softer light falling onto the neighboring stone and the lower edges of cloaks. Around 3.3 seconds, the three lanes meet the seal and send a restrained expanding wave through the dust. The nearby ash lifts and opens, revealing warmer ground. The ring has subtle continued rotation and light pulses, while robes and ash respond to moving air. Magic must have weight, scale and interaction with surfaces. Do not fill the shot with unrelated sparks or illegible decorative writing.\n\nCamera and timing\nStart close to a damaged stone groove in the foreground and track alongside a traveling spark, then crane upward and drift around the seal to reveal exactly three complete lanes and the Lanekeepers. The camera movement must reveal depth rather than simply enlarge a still image. Use separate near stone fragments, figures, seal and far valley layers. The strongest reveal occurs by five seconds. The final seconds retain ring movement, rising dust and a calm, imposing view. Use a smooth closed camera arc or a motivated dust/light occlusion for the 10-second loop; no obvious ping-pong zoom or sudden reset.\n\nLook and lighting\nUse the same premium stylized fantasy world as the other four shots, with photorealistic material detail and carefully designed silhouettes. Make stone pores, bronze scratches, ash residue and woven cloak fibers visible in the near field. Gold magic is the key light, with cold blue-gray ambient light and a warm rim on every silhouette facing the seal. Thin dust layers catch light shafts. Add contact shadows under lifted debris, reflected gold in cracks, soft distance haze and controlled depth of field. The foreground must retain texture and black detail, and the seal must remain readable through the atmosphere. The lighting changes from cold desolation to warmth without becoming a flat yellow wash.\n\nDelivery\nA silent full-color 1920x1080 animated WebP with 300 distinct frames over 10 seconds at an average of 30 fps. Frame delays are [30,30,40] milliseconds repeated 100 times, with infinite looping. Encode original RGB renders at quality 80 and method 4. Save the static reduced-motion view separately as opening-02.poster.webp. Maintain a coherent repeating shot with continuous motion. Exactly three lanes, one circular Accord seal. No text, readable runes, title, logo, interface, borders, new named characters or Player Hero. Keep the bottom fifth suitable for external story text, while retaining atmospheric detail. Avoid flat graphic rings, neon tubing, strobing, empty backgrounds and stationary dust.\n"
+    }
+  },
+  "renderer": {
+    "path": "scripts/campaign-opening-gifs/hearthvale/opening-02.py",
+    "sha256": "75e79575d391794dd88ae1ceab5d22af6c05c3d6f74a79e5c9e0023ceca78a0e",
+    "python": "3.14.7",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "dependencies_added": false,
+    "memory": "Shared streaming GIF encoder and incremental decode; no 300-frame RGB list. Review keeps small contact thumbnails.",
+    "shared_encoder": {
+      "path": "scripts/campaign-opening-gifs/hearthvale/gif_delivery.py",
+      "sha256": "15b09c77febc01aacb065eafb9498224ba5e21ade4f0fcf9791c470dec4c3123"
+    }
+  },
+  "camera": {
+    "design": "Starts on a damaged foreground groove. A closed crane, truck, yaw and dolly arc reveals the whole seal by five seconds, then arcs back. Ground uses a virtual-plane homography. Far valley has low parallax, while generated near rubble passes the aperture.",
+    "x_radius_world_units": 118,
+    "z_center_world_units": 100,
+    "z_radius_world_units": 205,
+    "height_center_world_units": 565,
+    "height_radius_world_units": 95,
+    "aperture_width_pixels_range": [1000, 1572],
+    "aperture_center_y_range": [540, 750],
+    "camera_only_ground_0_to_5_seconds": {
+      "mean_absolute_rgb": 24.076322,
+      "changed_pixels": 1489514
+    }
+  },
+  "depth_layers": [
+    "far valley and sky",
+    "projected ground and carved seal",
+    "far Lanekeeper",
+    "suspended textured bronze ring",
+    "orbiting stone fragments and lane leaders",
+    "two near Lanekeepers",
+    "mid-distance ash",
+    "separately generated near rubble and damaged shield",
+    "near ash"
+  ],
+  "subject_motion": {
+    "design": "Three distinct actors have cloth mesh deformation and planted feet. The bronze ring turns three degrees per second and lifts. Three lane leaders reach the seal at about 3.3 seconds; a textured ash-pressure wave follows. Fourteen textured stone chips orbit and lift with contact shadows. Multi-depth ash drifts and gold dust rises.",
+    "local_actor_rgba_0_to_2_5_seconds": {
+      "1": {
+        "mean_absolute_rgb": 9.642095,
+        "changed_pixels": 31855
+      },
+      "2": {
+        "mean_absolute_rgb": 15.346087,
+        "changed_pixels": 10009
+      },
+      "3": {
+        "mean_absolute_rgb": 11.556125,
+        "changed_pixels": 29525
+      }
+    },
+    "fixed_camera_all_effects_0_to_2_5_seconds": {
+      "mean_absolute_rgb": 6.35087,
+      "changed_pixels": 1215912
+    }
+  },
+  "encoding": {
+    "source": "Original renderer RGB; no animated WebP transcode.",
+    "format": "GIF89a",
+    "lossless": false,
+    "full_color": false,
+    "palette_quantization": true,
+    "palette_limit_colors": 256,
+    "stable_palette": true,
+    "sample_unique_colors_full_resolution": {
+      "0": 256,
+      "150": 256
+    },
+    "sample_rgb_render_to_decoded_quality": {
+      "0": {
+        "psnr_db": 33.9266,
+        "mean_absolute_rgb": 2.8556,
+        "p95_absolute_channel_error": 9.0,
+        "p99_absolute_channel_error": 21.0
+      },
+      "75": {
+        "psnr_db": 33.7699,
+        "mean_absolute_rgb": 3.0481,
+        "p95_absolute_channel_error": 10.0,
+        "p99_absolute_channel_error": 20.0
+      },
+      "150": {
+        "psnr_db": 31.304,
+        "mean_absolute_rgb": 4.125,
+        "p95_absolute_channel_error": 14.0,
+        "p99_absolute_channel_error": 27.0
+      },
+      "225": {
+        "psnr_db": 33.7664,
+        "mean_absolute_rgb": 3.0708,
+        "p95_absolute_channel_error": 10.0,
+        "p99_absolute_channel_error": 20.0
+      },
+      "299": {
+        "psnr_db": 33.8889,
+        "mean_absolute_rgb": 2.8661,
+        "p95_absolute_channel_error": 9.0,
+        "p99_absolute_channel_error": 21.0
+      }
+    },
+    "gif_structure": {
+      "frame_delays_ms": [
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+        30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+      ],
+      "loop": 0,
+      "image_descriptors": 300,
+      "unique_palette_hashes": [
+        "e00bf3f9dcac1a55769db7717027122b7938735205c5700436f3f0967e2799aa"
+      ],
+      "global_palette_entries": 256,
+      "frame_rectangle_counts": {
+        "[0, 0, 1920, 1080]": 298,
+        "[0, 177, 1920, 903]": 1,
+        "[0, 181, 1920, 899]": 1
+      },
+      "disposal_counts": {
+        "1": 300
+      }
+    },
+    "shared_encoder_metrics": {
+      "encoder": "Pillow GifImagePlugin incremental GIF89a / LZW",
+      "input": "Original RGB renders sampled at cumulative presentation delays",
+      "palette": {
+        "type": "stable scene-global median-cut",
+        "colors": 256,
+        "sample_indices": [
+          0, 16, 31, 47, 63, 79, 94, 105, 110, 126, 142, 157, 173, 189, 205,
+          220, 236, 252, 268, 283, 299
+        ],
+        "sample_times_seconds": [
+          0.0, 0.53, 1.03, 1.56, 2.1, 2.63, 3.13, 3.5, 3.66, 4.2, 4.73, 5.23,
+          5.76, 6.3, 6.83, 7.33, 7.86, 8.4, 8.93, 9.43, 9.96
+        ],
+        "training_thumbnail_size": [320, 180],
+        "sha256": "e00bf3f9dcac1a55769db7717027122b7938735205c5700436f3f0967e2799aa"
+      },
+      "dither": "Floyd-Steinberg: retain smoke and sky gradients; fine moving grain is visible",
+      "dither_comparison_sample_mae": {
+        "0": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 2.855559
+          },
+          "none": {
+            "mean_absolute_rgb": 2.748846
+          }
+        },
+        "105": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 3.468524
+          },
+          "none": {
+            "mean_absolute_rgb": 3.054227
+          }
+        },
+        "225": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 3.070798
+          },
+          "none": {
+            "mean_absolute_rgb": 2.823667
+          }
+        }
+      },
+      "compression": {
+        "method": "GIF lossless LZW with opaque changed-bounding-box frames",
+        "spatial_or_temporal_reduction": false,
+        "local_palettes": false,
+        "frame_merging": false,
+        "disposal": 1,
+        "raw_rgb_bytes": 1866240000,
+        "encoded_bytes": 502039147,
+        "encoded_to_raw_ratio": 0.269011,
+        "mean_frame_rectangle_fraction": 0.998895
+      },
+      "memory_strategy": "One original RGB frame, current/previous indexed frame, small training atlas and bounded decoder state; no retained 300-frame RGB list",
+      "unique_quantized_frames": 300,
+      "independent_decode": {
+        "format": "GIF",
+        "decoded_frames": 300,
+        "unique_decoded_frames": 300,
+        "dimensions": [[1920, 1080]],
+        "all_delays_ms": [
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+        ],
+        "total_ms": 10000,
+        "loop": 0,
+        "bytes": 502039147,
+        "sha256": "c8490e380712090956525849867c840b58e9ea7861c1fa78549c8226e0069d97"
+      },
+      "elapsed_seconds": 251.265,
+      "limits": [
+        "GIF has at most 256 colors per scene. Palette quantization loses color detail.",
+        "Dithering reduces broad gradient bands but adds fine grain and temporal shimmer.",
+        "Full camera and subject motion is retained. Broad motion limits lossless delta compression."
+      ]
+    },
+    "compression": {
+      "method": "GIF LZW after stable palette quantization; see shared encoder metrics.",
+      "original_rgb_bytes": 1866240000,
+      "gif_to_original_rgb_ratio": 0.269011,
+      "reduction_from_original_rgb_percent": 73.0989
+    },
+    "delivery_override": "Exact saved prompts are unchanged. The later user instruction requires GIF instead of the WebP delivery stated in those prompts."
+  },
+  "boundary_last_to_first": {
+    "mean_absolute_rgb": 10.071926,
+    "changed_pixels": 1751727,
+    "ratio_to_median_neighbor": 0.620914
+  },
+  "neighbor_comparison": {
+    "min_mean_absolute_rgb": 5.318185,
+    "median_mean_absolute_rgb": 16.221122,
+    "max_mean_absolute_rgb": 21.643887
+  },
+  "analytic_0_to_10_equal": true,
+  "sampled_decoded_frame_hashes": {
+    "0": "8e1d0de4fe95837b05bd8a197b008aa9697369d805ed05096a6900768fd6ad08",
+    "75": "d55688c3b6eeca9a19e109c47f2822d0ebf5a2ddba3047f0d8b339d7c95d3bf8",
+    "150": "d2a1cbf3458bc76f00eea9b8c762facbd08e2d3583230f015f2380c897b288c9",
+    "225": "b34b4687752823c90c576a11bcfe3d1b02f01f5674a8744d82884aee6c6fc24c",
+    "299": "49bdf2b80d9c0300aec690f79b48be9615cc75bad26de52defd07a85801dee1f"
+  },
+  "review_artifacts": "out/story-scenes/cinematic-gif/opening-02",
+  "visual_review": {
+    "status": "Decoded GIF sample inspection complete; numeric checks passed.",
+    "decoded_frames_reviewed": [0, 75, 99, 150, 225, 298, 299],
+    "other_reviews": [
+      "decoded contact sheet",
+      "last-first strip",
+      "75-150 onion image",
+      "four-time local cloth sequence for all three actors",
+      "full-resolution frame 150",
+      "original RGB versus decoded frame 150 detail crops",
+      "independent static poster"
+    ],
+    "assessment": "The wide reveal shows three lanes, the seal, and three cloaked figures. Stone damage, bronze texture, and cloak folds remain readable. The decoded contact and last-first strip show a coherent camera path with no sampled reset. The close opening retains the damaged groove. Dither grain is visible in the sky and ash, and the brightest gold loses smooth color detail. The static poster retains smoother color gradients. This review used decoded still samples; it does not measure temporal shimmer."
+  },
+  "quality_limits": [
+    "Environment source is 1672x941. Output and close camera views are resampled to 1920x1080; native full-HD texture is not available.",
+    "One generated environment is split into far scenery and a projected ground plane. Full 3D disocclusion is not available.",
+    "Actors use cloth and sleeve deformation, not walking or combat skeletal animation.",
+    "The plate already shows three lit lanes. Traveling leaders and the pressure wave add the act of drawing, but grooves do not start fully dark.",
+    "The slow ring repeats one generated bronze sector for cyclic continuity.",
+    "GIF uses at most 256 palette colors. Quantization and dithering can add grain and reduce smooth gradients in ash, stone shadows, and gold light. LZW is lossless only after palette quantization.",
+    "The cold-to-warm transition is restrained because the source plate already has warm dawn and lit grooves.",
+    "The GIF is 502,039,147 bytes. Broad camera and material motion leave little unchanged area for lossless frame cropping. The delivery keeps all resolution, timing, and subject motion."
+  ],
+  "unresolved_issues": [],
+  "verification": {
+    "final_path_all_frames_decode": "Passed after atomic publish; all dimensions, 300 distinct decoded hashes, exact delays, total duration, loop, bytes, and SHA-256 match the evidence.",
+    "final_decode_report": "out/story-scenes/cinematic-gif/opening-02/final-decode.json",
+    "v4_source_artwork_and_prompts": "All saved hashes match the prior evidence. Exact prompt text is unchanged.",
+    "v4_motion_diagnostics": "Camera, local actor deformation, fixed-camera action, depth layers, and alpha diagnostics exactly match prior evidence.",
+    "v4_animation_and_poster": "Original v4 file hashes match prior evidence. The independent v5 static poster has the same hash as v4.",
+    "resource_sample": {
+      "render_process_rss_kib": 211968,
+      "elapsed_at_sample_seconds": 59,
+      "measurement": "Single ps RSS sample during encoding; this is not peak memory.",
+      "subprocess_thread_limits": {
+        "OMP_NUM_THREADS": 1,
+        "OPENBLAS_NUM_THREADS": 1,
+        "MKL_NUM_THREADS": 1,
+        "VECLIB_MAXIMUM_THREADS": 1,
+        "NUMEXPR_NUM_THREADS": 1
+      }
+    }
+  }
+}

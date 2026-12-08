@@ -22,7 +22,7 @@ interface FaceCrop {
 /** Face centers and square widths, measured as fractions of each source image. */
 const FACE_CROPS = new Map<string, FaceCrop>([
   ["baron-brassbelly", { x: 0.485, y: 0.215, width: 0.26 }],
-  ["boss-snikkit", { x: 0.54, y: 0.33, width: 0.34 }],
+  ["gilda-gleamgrab", { x: 0.53, y: 0.25, width: 0.3 }],
   ["lady-glimmerbough", { x: 0.51, y: 0.16, width: 0.28 }],
   ["old-bramble", { x: 0.57, y: 0.25, width: 0.34 }],
   ["queen-marrow", { x: 0.53, y: 0.16, width: 0.26 }],

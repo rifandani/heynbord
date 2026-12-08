@@ -4,6 +4,7 @@ import type { CSSProperties, ReactElement } from "react";
 
 import { RankGems } from "@/core/components/game/rank-gems";
 import { DAMAGE_COLORS, RANK_COLORS } from "@/core/components/game/tokens";
+import type { Keyword } from "@/features/battle/card-text";
 import { GlyphIcon } from "@/features/battle/components/glyph-icon";
 import { GraveyardIcon } from "@/features/battle/components/graveyard-icon";
 import { StatusIcon } from "@/features/battle/components/status-icon";
@@ -11,6 +12,24 @@ import { DAMAGE_GLYPH } from "@/features/battle/glyphs";
 import { StarIcon } from "@/features/campaign/components/campaign-icons";
 import type { EntryIcon } from "@/features/handbook/handbook";
 import { BalanceIcon } from "@/features/town/components/balance-icon";
+
+/** The painted icon of a Keyword (`public/keywords/`). It keeps its own colors. */
+const KeywordArt = ({
+  keyword,
+  className,
+}: {
+  readonly keyword: Keyword;
+  readonly className?: string;
+}) => (
+  <img
+    src={`/keywords/${keyword}.webp`}
+    alt=""
+    aria-hidden
+    draggable={false}
+    loading="lazy"
+    className={cn("object-contain", className)}
+  />
+);
 
 /** One Rank Gem: the small form of a Rank, for a list row or a tab. */
 const Gem = ({ rank }: { readonly rank: keyof typeof RANK_COLORS }) => (
@@ -56,6 +75,13 @@ export const SmallIcon = ({
       return (
         <span className={box} style={style} aria-hidden>
           <StatusIcon status={icon.status} className="size-full" />
+        </span>
+      );
+    }
+    case "keyword": {
+      return (
+        <span className={box} style={style} aria-hidden>
+          <KeywordArt keyword={icon.keyword} className="size-full" />
         </span>
       );
     }
@@ -108,6 +134,9 @@ const LargeFace = ({ icon }: { readonly icon: EntryIcon }): ReactElement => {
     }
     case "status": {
       return <StatusIcon status={icon.status} className={size} />;
+    }
+    case "keyword": {
+      return <KeywordArt keyword={icon.keyword} className={size} />;
     }
     case "rank": {
       return (

@@ -20,7 +20,7 @@ The game rules of Heynbord: Battles, cards, Decks, progression and rewards. This
 
 **Summon Zone**: A Side's Columns 1 to 3, in all Lanes. The Heroes of that Side summon Units only into it. The one exception is a Unit with Wall, which can also go into Columns 4 and 5. _Avoid_: Summon Column, spawn zone, deploy row
 
-**Field Effect**: An effect from a Skill Card that stays on a Square area for a number of Turns. In each End Phase of its owner, it hits the enemy Units in its area. The player selects the corner Square of the area that is nearest to their Hero, in the upper Lane of the area. _Avoid_: tile effect, battlefield skill, aura
+**Field Effect**: An effect from a Skill Card that stays on one Square for a number of Turns. A Field Effect card puts one Field Effect on each Square of its area. In each End Phase of its owner, each Field Effect hits the enemy Unit on its Square. The player selects the corner Square of the area that is nearest to their Hero, in the upper Lane of the area. When the same Hero plays the same card on a Square that has its Field Effect, the Turns of that Field Effect stack ([ADR-0061](../../docs/adr/0061-a-field-effect-is-on-one-square-and-stacks.md)). _Avoid_: tile effect, battlefield skill, aura
 
 ### Battle
 
@@ -266,7 +266,7 @@ The game rules of Heynbord: Battles, cards, Decks, progression and rewards. This
 
 **Base Rank**: The lowest Rank in which a Card exists. A Creature Card with Base Rank Legendary is a Specialist. _Avoid_: rarity, starting tier
 
-**Specialist**: A Creature Card with Base Rank Legendary. It has one Class, and a Hero can put it in a Deck only when the Hero has that Class. Every Specialist has Unique. Only a Specialist has a Class. _Avoid_: class creature, restricted card, legendary unit
+**Specialist**: A Creature Card with Base Rank Legendary. It has one Class, and a Hero can put it in a Deck only when the Hero has that Class. Every Specialist has Unique. Only a Specialist has a Class, and only a Specialist has Unique. _Avoid_: class creature, restricted card, legendary unit
 
 ### Progression
 
@@ -390,7 +390,11 @@ The game rules of Heynbord: Battles, cards, Decks, progression and rewards. This
 
 **Start Unit**: A Unit that a Stage puts on the enemy Side of the Board before the first Turn, for example the Boss's bodyguard. It is a copy of a Card, so its Rank is at least the Card's Base Rank. _Avoid_: pre-placed Unit, spawn, Unique boss Unit
 
-**Boss**: An enemy Hero with a name and special rules. One Boss is one Hero. _Avoid_: Dungeon Boss, boss Unit, elite, champion
+**Boss**: An enemy Hero with a name and special rules. One Boss is one Hero. A Boss is a different character from every Creature Card. _Avoid_: boss Unit, elite, champion
+
+**Region Boss**: The Boss of the last Stage of a Region. A Region Boss is a different character from every Dungeon Boss. _Avoid_: Campaign Boss, region champion
+
+**Dungeon Boss**: One of the Bosses that the Player fights together in a Dungeon. Each Dungeon Boss is a different character from every Region Boss. _Avoid_: raid boss, dungeon champion
 
 **Boss Rule**: A rule of a Boss that activates automatically, one time, when the HP of the Boss goes to or below a set percentage of its maximum HP. It is part of the Boss data, not a Card. _Avoid_: Phase, enrage, ability, passive, special rule
 

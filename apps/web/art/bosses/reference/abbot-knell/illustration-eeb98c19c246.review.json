@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.png",
+  "sha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+  "export": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.webp",
+  "exportSha256": "4c4c64235077c9d041815dde702088579f61fd6714927aa1be9ee159a1e17d03",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/abbot-knell/illustration-eeb98c19c246.prompt.txt",
+  "promptSha256": "6befcd2badee488281534300bd4536f9f0da03b11b2ee0c8eb571e916b4a44ca",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "eeb98c19c246d14d4cb8fc0cc78760eedbdf7524dfc57fc97cd6b057c28d9f61",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

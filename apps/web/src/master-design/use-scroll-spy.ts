@@ -1,3 +1,4 @@
+import { useRouter } from "@tanstack/react-router";
 import type { RefObject } from "react";
 import { useEffect, useRef, useState } from "react";
 
@@ -62,12 +63,14 @@ interface ScrollSpy {
  * viewport, with a bottom-of-page override so short trailing sections can still
  * win. During a click-initiated smooth scroll the spy is suppressed so the
  * highlight jumps straight to the target instead of flickering through every
- * section it passes. The active id is mirrored to the URL hash via
- * `replaceState` (no history spam) and honored on first load for deep links.
+ * section it passes. The active id is mirrored to the URL hash through a
+ * router `replace` navigation that does not scroll (no history spam, no snap)
+ * and honored on first load for deep links.
  *
  * `ids` is expected to be a stable reference (the module-level registry order).
  */
 export const useScrollSpy = (ids: string[]): ScrollSpy => {
+  const router = useRouter();
   const [activeId, setActiveId] = useState<string | null>(ids[0] ?? null);
   const suppressedRef = useRef(false);
   const settleTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -111,14 +114,21 @@ export const useScrollSpy = (ids: string[]): ScrollSpy => {
   }, [ids]);
 
   useEffect(() => {
-    if (!activeId) {
+    if (!activeId || window.location.hash === `#${activeId}`) {
       return;
     }
-    const fragment = `#${activeId}`;
-    if (window.location.hash !== fragment) {
-      window.history.replaceState(null, "", fragment);
-    }
-  }, [activeId]);
+    // TanStack Router patches `history.replaceState` and scrolls the hash
+    // target into view on every hash change. That snapped the page to the top
+    // of the newly active section while the reader scrolled up. Go through the
+    // router and opt out of that scroll instead.
+    void router.navigate({
+      hash: activeId,
+      hashScrollIntoView: false,
+      replace: true,
+      resetScroll: false,
+      search: true,
+    });
+  }, [activeId, router]);
 
   const scrollTo = (id: string) => {
     const el = document.querySelector(`#${id}`);

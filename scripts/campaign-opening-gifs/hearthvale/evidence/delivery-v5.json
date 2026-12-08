@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-08",
+  "delivery": "apps/web/public/story/hearthvale/v5",
+  "manifest_sha256": "ec714a7eb39d40ec74ac85f5619a47c4bba4b93b165bd18a6ae63b445cdada99",
+  "animation_bytes": 2512339027,
+  "configuration": {
+    "width": 1920,
+    "height": 1080,
+    "distinct_frames_per_scene": 300,
+    "duration_ms_per_scene": 10000,
+    "average_fps": 30,
+    "delay_pattern_ms": [30, 30, 40],
+    "loop": 0
+  },
+  "validation": {
+    "command": "rtk proxy out/story-scenes/venv/bin/python scripts/campaign-opening-gifs/hearthvale/verify.py",
+    "passed": true,
+    "scenes": 5,
+    "all_decoded_frames": 1500,
+    "static_posters": 5
+  },
+  "unit_tests": {
+    "command": "rtk proxy bun run test:unit --project web apps/web/src/features/campaign/story-scenes.unit.test.ts",
+    "passed": 13
+  },
+  "browser_tests": {
+    "project": "chromium",
+    "workers": 1,
+    "passed": 8,
+    "commands": [
+      "rtk proxy bun run test e2e/story-scenes.spec.ts --project=chromium --workers=1 --grep 'Story controls and text fit|failed Story media|the first Boss Fight' --reporter=line",
+      "rtk proxy bun run test e2e/story-scenes.spec.ts --project=chromium --workers=1 --grep 'interruption, early Continue|keeps the static poster' --reporter=line"
+    ],
+    "coverage": [
+      "English and Indonesian on desktop and landscape phone",
+      "Reduced-motion player and Story menu request no animated GIFs",
+      "All five real GIFs load at 1920 pixel width",
+      "Early Continue, reload, 11-second reading hold, Skip and Battle Tutorial",
+      "Failed GIF retains valid static poster",
+      "Missing clips, posters and audio retain usable story controls",
+      "Hearthvale Boss conversation starts Battle"
+    ]
+  },
+  "visual_review": {
+    "scope": "Decoded contact sheets for all five scenes; scene evidence contains palette crops, motion diagnostics and loop checks. Browser tests check player behavior; they do not measure real-time frame cadence.",
+    "limits": [
+      "Layered 2.5D animation from generated still art; not temporal video output.",
+      "Main art is resampled from 1672x941.",
+      "GIF palette quantization and dithering add grain, color loss and possible temporal shimmer."
+    ]
+  },
+  "typecheck": "rtk proxy bun run web:typecheck",
+  "lint": "rtk proxy bunx ultracite check apps/web/src/features/campaign/story-scenes.ts apps/web/src/features/campaign/story-scenes.unit.test.ts apps/web/e2e/story-scenes.spec.ts",
+  "retired_public_delivery": {
+    "former_path": "apps/web/public/story/hearthvale/v4",
+    "preserved_archive": "out/story-scenes/retired-deliveries/hearthvale-v4",
+    "method": "Directory rename after decoded and browser validation; no art or user work deleted."
+  }
+}

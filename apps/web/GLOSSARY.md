@@ -90,9 +90,15 @@ React app on TanStack Start. The server renders and streams each page.
 
 **Patch**: The record that a Unit Model changes one **Base Clip**. It names the clip and the override of the **Unit Spec**, and it can replace the timing. _Avoid_: mod, variant
 
-**Unit Spec**: The per-unit record that a Body Plan and the model kit read to build one Unit Model. It names the Body Plan, the height, the palette, the parts, the props and the clip overrides. _Avoid_: config, manifest, model data
+**Unit Spec**: The build description of one Unit Model. It names the Body Plan, the height, the palette, the parts, the props and the clip overrides. _Avoid_: config, manifest, model data
 
-**Turnaround**: The approved four-view drawing of one Unit Model: front, three-quarter, side and back, with a detail sheet. It is the target for every side of the model. _Avoid_: reference sheet, model sheet, concept sheet
+**Turnaround**: The approved four-view drawing of one Unit or Boss character: front, three-quarter, side and back, with a detail sheet. It fixes the appearance of the character from each side. A biped stands in a T-pose, and a beast stands in a neutral pose. The character holds and rides nothing. It keeps its armor, clothes and worn items. _Avoid_: reference sheet, model sheet, concept sheet
+
+**Boss Illustration**: The main full-body painting of one Region Boss or Dungeon Boss. It defines the appearance of that character for its other images. _Avoid_: boss card art, Boss portrait (for the full-body painting)
+
+**Illustration Cutout**: The front figure of a **Turnaround**, painted on transparent pixels, with no background or ground shadow. It keeps the appearance of its source illustration, but not its pose or held items. _Avoid_: Cutout (a 3D review render), sprite, flat Unit Model
+
+**Prop Sheet**: The three-view drawing of one item that a character holds, drawn apart from the character, at true scale to the character. An upright item (a sword, a shield, a banner) has a front, a side and a back view. A level item that points forward (a crossbow) has a side, a top and a front view, because its front and its back show the same outline. A weapon, a shield, a banner, a staff, a wand and a bow each get a Prop Sheet. A mount gets its own **Turnaround**. _Avoid_: weapon sheet, item sheet, prop turnaround
 
 **Review Scene**: The fixed camera, light and clip setup that captures a Unit Model for review. It shows the Unit Model as the player sees it. _Avoid_: preview, viewer, render scene
 

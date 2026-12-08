@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/rootkeeper-torv/details-d27b8e1821fa.png",
+  "sha256": "d27b8e1821faae289ec24484f505ddb58357f849a70c21f60b4a3cccc274c20c",
+  "export": "apps/web/art/bosses/reference/rootkeeper-torv/details-d27b8e1821fa.webp",
+  "exportSha256": "98cd7dfb67acbf34d680f5aad6b58951d89b6b9f1abace51a8c11b15f881e98d",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/details-d27b8e1821fa.prompt.txt",
+  "promptSha256": "a32d90715840a2be87d024877a04b01989311418e6d474b4f28a133fdc9ceba5",
+  "illustrationSha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "d27b8e1821faae289ec24484f505ddb58357f849a70c21f60b4a3cccc274c20c",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

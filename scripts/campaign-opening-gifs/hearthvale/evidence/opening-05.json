@@ -1,0 +1,365 @@
+{
+  "scene": "opening-05",
+  "method": "Built-in imagegen still key art plus layered/code motion. No temporal video model.",
+  "format": "GIF",
+  "average_fps": 30.0,
+  "delivery_override": "GIF v5 replaces the WebP delivery named in the preserved source prompt.",
+  "dimensions": [1920, 1080],
+  "decoded_frames": 300,
+  "unique_decoded_frames": 300,
+  "total_ms": 10000,
+  "delay_pattern_ms": [30, 30, 40],
+  "delay_counts_ms": {
+    "30": 200,
+    "40": 100
+  },
+  "loop": 0,
+  "every_delay_matches_contract": true,
+  "sample_times_seconds": {
+    "0": 0.0,
+    "75": 2.5,
+    "150": 5.0,
+    "225": 7.5,
+    "299": 9.96
+  },
+  "decoded_sample_sha256": {
+    "0": "f4d1cdb69a9ae12bbff6e262fbf21587ed84154f8e22220c3f087dc9bde234e0",
+    "75": "2a8ea4b0ef69e7c884b265d972d8370a678e79ad66d7978f3ac6278e75473c13",
+    "150": "a8a4ca71b3a08ef4702707ed790417199f914d98e0335d70718f81b54d7e47a9",
+    "225": "353bac25b85b8e49849b5952533bbbbd6ebbbd771b67c2ee595adbccc68d126f",
+    "299": "2456f3f4201bd6cb55f357aa72fee52aae3ebf8b90df51320da1d1106d9ba3ec"
+  },
+  "animation": {
+    "path": "apps/web/public/story/hearthvale/v5/opening-05.gif",
+    "bytes": 497758641,
+    "sha256": "e49dd6f1eccb2b1c1013388c1b753c05f9ff9d097095a34b963e55714e3afc2d"
+  },
+  "poster": {
+    "path": "apps/web/public/story/hearthvale/v5/opening-05.poster.webp",
+    "time_seconds": 6.5,
+    "bytes": 831148,
+    "sha256": "7a6ea797d1ea9e3fcebf9feeb6e073b9fef80c14f1d4356ad8f1c051a25b77c7",
+    "source": "Independent original RGB render at 6.5 seconds; static WebP, quality 92, method 6."
+  },
+  "art": [
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-05/main.png",
+      "sha256": "8c553531658eb51bba0f77d9684f834282dffa4bc6fef63d79e8a42eafe8da87",
+      "dimensions": [1672, 941],
+      "mode": "RGB"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-05/banner.png",
+      "sha256": "ec68d49bcbb1e5b28ec1328cf53e70868e119df8bfafbbc1289326a5c6a98cbe",
+      "dimensions": [1086, 1448],
+      "mode": "RGBA"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-05/bank.png",
+      "sha256": "802e846440916e768de16c12619cfaa8f5391edba3b5b41babd47f354b0003e6",
+      "dimensions": [1448, 1086],
+      "mode": "RGBA"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-05/water-mask.png",
+      "sha256": "e29cac23ab057614beb81769f37f63fcbc4c642f437acf61964d4c22d950c524",
+      "dimensions": [1920, 1080],
+      "mode": "L"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-05/road.json",
+      "sha256": "4c72334bf08bd89046f17236db7bf2638509b4c9852d68a2c7b5cc8d0ff02fa6"
+    }
+  ],
+  "prompts": [
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-05-art-bank.txt",
+      "sha256": "4dbb10065b60265fc01cb743498c839b4fb76a29a0c03a9e4b0375b8df776821",
+      "exact_prompt": "Use case: stylized-concept\nAsset type: new isolated foreground riverbank depth element on a real transparent background.\nPrimary request: A close low-camera cluster of golden ripe wheat stems, wild grasses and three wet moss-covered river stones, placed as a natural right-edge foreground bank for a Hearthvale cinematic shot. The supplied image is style and world reference only. New detailed artwork with real RGBA transparency between stems and around rocks, no landscape or ground rectangle, no checkerboard.\nComposition: Landscape 4:3 object cutout. Heavy damp stones and dark earthy roots occupy the bottom right; long gracefully arching wheat stems rise from the lower right and lean toward the open left, with individually separated seed heads. Around twelve major wheat ears, not a dense wall. Small ferns and a few seed-bearing grasses. Open negative transparent area toward the left. All essential rock forms and wheat ears inside the canvas with transparent margins. Suitable to sit across the lower-right corner at water level.\nStyle and light: Premium stylized fantasy shapes with photorealistic wet stone texture, fine green moss, water beads, linen-gold fibrous wheat awns, individual seeds. Warm sunlight from upper left, dramatic amber rim light on wheat, soft cool sky fill on stone shadows. Extremely tactile and naturally sharp, no thick outlines, no painted black shadow or glow halo.\nConstraints: True transparency, no background color, no scene, no people, no text, no banner, no UI, no water plane. The stems will bend separately from the rooted stones in code.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-05-art-banner.txt",
+      "sha256": "afe03a2ec19c87c67f1dcb5e030372059f45f0e89b553e14be90767d9d727fb5",
+      "exact_prompt": "Use case: stylized-concept\nAsset type: separate foreground gold banner and pole, true RGBA transparent background, cinematic fantasy depth layer.\nPrimary request: Generate a substantial unmarked golden linen banner on a weathered dark wooden pole, close to a low 28 mm camera at a riverbank. The supplied Hearthvale image is a world, material and style reference only. Produce new art, not a crop. Single isolated object group with real alpha transparency around and between every part. No scene background, no ground plane, no shadow outside the object, no checkerboard.\nComposition: Entire pole visible, almost vertical with a slight lean right, located around 20% of this asset width. Bronze spear-tip finial at top, bound cord ties. A large heavy gold linen banner hangs from the upper pole and unfurls to the right across most of the asset width. Its silhouette has broad flowing folds and a shallow swallowtail at the free edge. The cloth begins at about 12% of asset height, extends down to about 65%, with a clean pole continuing to the bottom. Preserve cloth thickness and readable hem. Give the fabric enough horizontal breadth for later wind deformation. No heraldry, letters or emblem.\nMaterials and light: Premium feature-film fantasy art with photorealistic linen weave, stitched seams and slightly frayed hem, broad real tension folds, ochre shadow valleys, warm golden sun shining from upper left through thin edge folds, strong amber rim light, cool reflected blue in deep folds. Pole has bark wear, visible wood grain and weathered bronze ties. Sharp high-definition object, natural surface contrast, no smooth plastic.\nConstraints: Entire isolated banner and pole fully inside the canvas with transparent padding, 3:4 portrait composition. No white or colored matte, no glow halo, no duplicate banners, no floating particles, no human, no landscape. Actual transparent background, preserve fine frayed cloth edges. This art will be deformed with pinned cloth vertices in code so the banner must be one coherent connected textile.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-05-art-main.txt",
+      "sha256": "16472f8a4b792d5c9c76073332229d59b4ff1753d845054160101571a846e4c3",
+      "exact_prompt": "Use case: stylized-concept\nAsset type: new cinematic landscape plate for a layered 1920x1080 fantasy film shot, landscape 16:9, high definition.\nPrimary request: Create a completely new ground-level view of Hearthvale, at Muddy Ford, looking up the winding Trail toward the distant Brassbelly Hall. The first supplied image is WORLD AND ARCHITECTURE REFERENCE ONLY, not an edit target or a map to reuse. The second is a material and fantasy style reference only. Render an immersive new perspective, not a map or miniature.\nScene and composition: A 28 mm cinematic lens is just above the shallow river. Clear blue-green water and large wet mossy stones fill the bottom third. The river flows across the foreground from the left toward the right. The ford's worn gravel track emerges from the water around image x=57%, y=75%, then curves left toward x=45%, y=61%, right through x=67%, y=51%, and climbs into wooded golden hills toward x=72%, y=29%. The continuous road connects a small timber bridge, timber-framed village clearings, a fortified wooden toll gate, wheat fields and wooded hills. Suggest Hearthvale's ten successive clearings by natural wide places in the continuous road at decreasing depth, never circular UI markers. A small but unmistakable hall at upper right, x=73%, y=27%, has the broad drooping pointed hat-shaped gold roof, feather finial, timber walls and palisade of the reference. A restrained deep red gate and windows make it a distant threat. The road remains visible as a coherent physical route. Horizon around the upper third. Near-left bank leaves open space for a separately composited large gold cloth banner; do not paint any foreground banner or pole. Near-right edge leaves space for a separately composited wheat-and-rock foreground layer. No people, no Player Hero.\nLook and materials: Premium fantasy feature-film key art, stylized Hearthvale architectural silhouettes and warm rich colors, with photorealistic material detail. Sharp individual gravel, damp soil wheel ruts, moss and lichen on stone, translucent water with refracted submerged pebbles and plausible foam curls around stones, weathered bridge timbers, tiny distant cottages. Near field extremely detailed and tactile, midground clear, far wooded hills progressively softer through aerial perspective. No flat generic countryside.\nLighting: Warm sunlight breaking through clouds after a storm from upper left, strong golden rim lighting on banks, volumetric light through thin mist along the road, cool blue sky reflections in water and shadows, wet natural specular highlights. Hope in the foreground and a subtle red glow at the remote hall are one coherent world. Natural film contrast, detailed highlights, no overblown bloom or oversharpening.\nConstraints: Landscape 16:9 image with generous painted overscan on edges for camera movement. No text, letters, title, logo, interface, route line, floating circles, border, collage or map view. No banner in this base plate. Do not put critical action in the bottom fifth; real water and stone detail can fill it. This is a still art plate for later layered animation, not a request for a video.\n"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-05.txt",
+      "sha256": "bff26b42eb54d1c8116a23aa80e9fbcb0918cbbac0f61183e6e4e06586c24360",
+      "exact_prompt": "Create the fifth Hearthvale opening shot: a determined journey starts at Muddy Ford and follows the road toward Brassbelly Hall. The viewer should feel present at the ford, with a clear destination and a strong invitation to begin the adventure.\n\nWorld and composition\nUse a ground-near perspective at the shallow river crossing. Detailed wet stones and clear flowing water fill the near field, with golden wheat and a real cloth banner on the riverbank. A winding dirt road climbs from the ford through timber bridges, village clearings, a fortified toll point and wooded hills toward the recognizable hat-roofed hall. Preserve the broad direction of Hearthvale's established Trail and its ten clearings without forcing a flat map diagram into the sky. The hall is a small but unmistakable distant threat. The Player Hero stays outside the image; the viewer occupies that place.\n\nAction and journey\nA substantial gold fabric banner catches a gust, briefly unfurls and then moves with real cloth folds. Its pole is planted in the earth and casts a consistent shadow. Sunlight glances from the water and small currents move around stones. Gold light advances as a restrained band or a cluster of traveling sparks along the actual ground road. The nearest clearing receives light first, with smaller distant clearings responding in sequence toward the hall. The effect should feel like the road opening, with light reflecting on wet edges and lifting a little dust, rather than a string of round interface markers. The hall carries a subtle, menacing red light in its gate or windows. Add drifting seeds, near wheat motion and far birds only if they support the journey.\n\nCamera and timing\nStart low over the ford with a wet stone or banner cloth near the lens. Move forward and crane slightly upward as the road comes into view. Use an elegant lateral arc that creates strong foreground parallax between river stones, pole, wheat, road and hall. The traveling light begins about one second in; the camera follows its direction without racing along an impossible full map path. By seconds six to eight the banner frames the road and the hall is clearly established as the goal. Let foreground cloth or near mist motivate the loop join, or build a smooth closed arc without an obvious reverse or reset. Keep the world alive through the entire 10-second shot.\n\nLook and lighting\nPremium fantasy feature-film art with the stylized shapes and rich colors of Hearthvale, supported by photorealistic materials. Show linen weave and stitched hems in the banner, soil and fine gravel on the road, moss on river stones, refracted water and wet specular highlights. Use warm sunlight after the storm, dramatic gold rim light on banner edges and wheat, cool reflected sky under folds, and thin mist catching volumetric beams along the road. Keep near objects sharp, midground clear and distant hills progressively softer. The hope in the foreground should contrast through composition and motivated lighting with the distant red hall, without splitting the frame into unrelated color blocks.\n\nDelivery\nA silent 1920x1080 animated WebP, 300 frames over 10 seconds at an average of 30 fps, with a smooth repeating shot. No title, lettering, captions, logo, interface, border, visible Player Hero or drawn route UI. Leave the bottom fifth readable under the game's external narration scrim while retaining real foreground detail. Avoid a flat overview with a tiny rectangular flag, rigid cloth, floating circles, reverse river flow, disconnected road segments or a static destination postcard.\n"
+    }
+  ],
+  "generation": {
+    "tool": "Built-in tools.image_gen__imagegen",
+    "model_version": "Not exposed by tool",
+    "assets_generated": 3,
+    "transparent_background": {
+      "main": false,
+      "banner": true,
+      "bank": true
+    },
+    "reference_art": [
+      {
+        "path": "apps/web/public/battle/hearthvale-region.webp",
+        "sha256": "8a9d9ffe869c686f5c15285175e08b92eb02971a2fb7ff494d60900f786ec2f9"
+      },
+      {
+        "path": "apps/web/public/dungeons/stop-3.webp",
+        "sha256": "e5626df556dd3cb97aa3f064ce27b9111a0be4f1b6879be28bac0cce4146cea6"
+      }
+    ]
+  },
+  "renderer": {
+    "path": "scripts/campaign-opening-gifs/hearthvale/opening-05.py",
+    "sha256": "9b22db30c404e9ae1cf17ff0b37e47d86cf1d5c028856a3323696e0eb5f7888f",
+    "python": "3.14.7",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "camera": {
+    "design": "Closed elliptical lateral dolly and slight crane, row-dependent perspective. Maximum forward move at 5s; slow arc continues through 6-8s and returns to start without a cut.",
+    "near_banner_lateral_range_px": [-65, 65],
+    "near_wheat_lateral_range_px": [-96, 96],
+    "camera_only_t0_t2_5": {
+      "mean_absolute_rgb": 38.308129,
+      "changed_pixels": 2071918
+    },
+    "destination": "Small hat-roof hall, fixed on the road above the toll point."
+  },
+  "depth_layers": [
+    "Generated landscape with row-depth perspective",
+    "Masked refracted river currents",
+    "Road-surface light and seeds",
+    "Thin drifting river mist",
+    "Generated pinned cloth/pole at near-left",
+    "Generated wheat and wet stones at near-right"
+  ],
+  "physical_action": {
+    "banner": "Pinned pole and tied edge; three gust cycles and traveling deformations in the free cloth; real generated folds and weave, not a rigid translation.",
+    "wheat": "Flexible upper stems bend while root/rock region remains fixed.",
+    "water": "Masked refractive waves propagate left-to-right in open channels, avoiding large boulders.",
+    "journey": "One ground-following light pool starts at 1s, reaches hall near 8.1s. Ten sequential small ground responses; no route UI or floating circles.",
+    "cloth_locked_layer_difference_2s_2_3s": {
+      "mean_absolute_rgb": 2.387291,
+      "changed_pixels": 146640
+    },
+    "wheat_locked_layer_difference_2s_2_3s": {
+      "mean_absolute_rgb": 7.979137,
+      "changed_pixels": 159968
+    },
+    "all_action_camera_locked_2s_2_3s": {
+      "mean_absolute_rgb": 2.304614,
+      "changed_pixels": 616269
+    }
+  },
+  "encoding": {
+    "format": "gif",
+    "source": "original RGB renders",
+    "encoder": "gif_delivery.encode_gif",
+    "encoder_sha256": "15b09c77febc01aacb065eafb9498224ba5e21ade4f0fcf9791c470dec4c3123",
+    "metrics": {
+      "encoder": "Pillow GifImagePlugin incremental GIF89a / LZW",
+      "input": "Original RGB renders sampled at cumulative presentation delays",
+      "palette": {
+        "type": "stable scene-global median-cut",
+        "colors": 256,
+        "sample_indices": [
+          0, 16, 31, 47, 63, 79, 94, 105, 110, 126, 142, 157, 173, 189, 205,
+          220, 236, 252, 268, 283, 299
+        ],
+        "sample_times_seconds": [
+          0.0, 0.53, 1.03, 1.56, 2.1, 2.63, 3.13, 3.5, 3.66, 4.2, 4.73, 5.23,
+          5.76, 6.3, 6.83, 7.33, 7.86, 8.4, 8.93, 9.43, 9.96
+        ],
+        "training_thumbnail_size": [320, 180],
+        "sha256": "a5da76238e3a26ea9946be84a8fbcd34aa62bd48afd02d8bd4991f3d285d8325"
+      },
+      "dither": "Floyd-Steinberg: retain smoke and sky gradients; fine moving grain is visible",
+      "dither_comparison_sample_mae": {
+        "0": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 5.948374
+          },
+          "none": {
+            "mean_absolute_rgb": 4.849567
+          }
+        },
+        "105": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 5.946597
+          },
+          "none": {
+            "mean_absolute_rgb": 4.864881
+          }
+        },
+        "225": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 5.906332
+          },
+          "none": {
+            "mean_absolute_rgb": 4.809293
+          }
+        }
+      },
+      "compression": {
+        "method": "GIF lossless LZW with opaque changed-bounding-box frames",
+        "spatial_or_temporal_reduction": false,
+        "local_palettes": false,
+        "frame_merging": false,
+        "disposal": 1,
+        "raw_rgb_bytes": 1866240000,
+        "encoded_bytes": 497758641,
+        "encoded_to_raw_ratio": 0.266717,
+        "mean_frame_rectangle_fraction": 1.0
+      },
+      "memory_strategy": "One original RGB frame, current/previous indexed frame, small training atlas and bounded decoder state; no retained 300-frame RGB list",
+      "unique_quantized_frames": 300,
+      "independent_decode": {
+        "format": "GIF",
+        "decoded_frames": 300,
+        "unique_decoded_frames": 300,
+        "dimensions": [[1920, 1080]],
+        "all_delays_ms": [
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+        ],
+        "total_ms": 10000,
+        "loop": 0,
+        "bytes": 497758641,
+        "sha256": "e49dd6f1eccb2b1c1013388c1b753c05f9ff9d097095a34b963e55714e3afc2d"
+      },
+      "elapsed_seconds": 141.562,
+      "limits": [
+        "GIF has at most 256 colors per scene. Palette quantization loses color detail.",
+        "Dithering reduces broad gradient bands but adds fine grain and temporal shimmer.",
+        "Full camera and subject motion is retained. Broad motion limits lossless delta compression."
+      ]
+    },
+    "color": "indexed palette, at most 256 colors; RGB quantization is lossy",
+    "frame_memory": "Shared encoder streams frames; verification retains five samples only.",
+    "global_palette_entries": 256,
+    "global_palette_sha256": "a5da76238e3a26ea9946be84a8fbcd34aa62bd48afd02d8bd4991f3d285d8325",
+    "raw_rgb_bytes": 1866240000,
+    "compressed_bytes": 497758641,
+    "raw_rgb_to_gif_ratio": 3.7492869963055044,
+    "byte_reduction_from_raw_rgb_percent": 73.32826212062757,
+    "palette_quality_vs_original_rgb_samples": {
+      "0": {
+        "mean_absolute_rgb": 5.948373317718506,
+        "root_mean_square_rgb": 8.34818541403048,
+        "peak_signal_to_noise_db": 29.698961884193448,
+        "max_absolute_channel_error": 99
+      },
+      "75": {
+        "mean_absolute_rgb": 5.933146953582764,
+        "root_mean_square_rgb": 8.320007146685539,
+        "peak_signal_to_noise_db": 29.728329621891643,
+        "max_absolute_channel_error": 92
+      },
+      "150": {
+        "mean_absolute_rgb": 5.9552226066589355,
+        "root_mean_square_rgb": 8.353294828082108,
+        "peak_signal_to_noise_db": 29.693647408193865,
+        "max_absolute_channel_error": 97
+      },
+      "225": {
+        "mean_absolute_rgb": 5.906332492828369,
+        "root_mean_square_rgb": 8.300037650517014,
+        "peak_signal_to_noise_db": 29.74920236025475,
+        "max_absolute_channel_error": 93
+      },
+      "299": {
+        "mean_absolute_rgb": 5.943756580352783,
+        "root_mean_square_rgb": 8.341562963165657,
+        "peak_signal_to_noise_db": 29.705854963593357,
+        "max_absolute_channel_error": 105
+      }
+    }
+  },
+  "adjacent": {
+    "rgb_mae_mean": 7.201305357859532,
+    "rgb_mae_max": 9.9635,
+    "rgb_mae_min": 4.594368,
+    "changed_pixels_min": 846906,
+    "mean_by_interval_ms": {
+      "30": 6.86618287,
+      "40": 7.878320484848485
+    }
+  },
+  "loop_seam": {
+    "last_to_first": {
+      "mean_absolute_rgb": 9.896294,
+      "changed_pixels": 1267490
+    },
+    "analytical_0s_10s": {
+      "mean_absolute_rgb": 0.0,
+      "changed_pixels": 0
+    },
+    "last_interval_ms": 40,
+    "seam_over_mean_adjacent": 1.374236129176101
+  },
+  "sampled_differences": {
+    "0_to_75": {
+      "mean_absolute_rgb": 38.397574,
+      "changed_pixels": 1906051
+    },
+    "75_to_150": {
+      "mean_absolute_rgb": 37.218832,
+      "changed_pixels": 1898102
+    },
+    "150_to_225": {
+      "mean_absolute_rgb": 38.249955,
+      "changed_pixels": 1904718
+    },
+    "225_to_299": {
+      "mean_absolute_rgb": 36.958398,
+      "changed_pixels": 1895411
+    }
+  },
+  "review": {
+    "decoded_frames": [0, 75, 150, 225, 299],
+    "contact_sheet": "out/story-scenes/cinematic/opening-05-v5/decoded-strip.jpg",
+    "cloth_sequence": "out/story-scenes/cinematic/opening-05-v5/cloth-sequence.jpg",
+    "loop_boundary": "out/story-scenes/cinematic/opening-05-v5/loop-boundary.jpg",
+    "palette_detail_crops": "out/story-scenes/cinematic/opening-05-v5/palette-detail-crops.png",
+    "status": "Inspected final decoded GIF contacts, full-size original/decoded detail crops and last-to-first boundary with image tools.",
+    "findings": "Large moving cloth folds, road, distant hall, water and separate wheat remain clear. The contact sheet and boundary show no missing layer, matte rectangle, cutout halo or reset cut. Native-size comparisons show visible dither grain and reduced color detail, strongest in sky/cloud gradients and darker cloth folds. Water highlights and wheat edges remain distinct. These are GIF palette limits; camera and all authored action are unchanged.",
+    "animation_sha256": "e49dd6f1eccb2b1c1013388c1b753c05f9ff9d097095a34b963e55714e3afc2d",
+    "inspected_files": [
+      "decoded-strip.jpg",
+      "palette-detail-crops.png",
+      "loop-boundary.jpg",
+      "cloth-sequence.jpg"
+    ],
+    "scope": "Static decoded samples and motion diagnostics; browser playback review remains with the parent."
+  },
+  "quality_limits": [
+    "Generated base plate is 1672x941, resampled once to 1920x1080; near assets are generated RGBA.",
+    "This is 2.5D animation from three generated still assets, not full 3D reconstruction or generated temporal footage.",
+    "Ten road responses are staged in perspective; distant terrain hides some clearings, rather than presenting a flat literal ten-stop map.",
+    "GIF uses at most 256 palette colors. Quantization and dithering can add grain or bands to sky, mist, water and cloth gradients.",
+    "Continuous camera motion changes most pixels; lossless GIF index compression still produces a large download.",
+    "Background mill wheel, camp fire and far chimney smoke belong to the still plate; only the explicitly listed effects move."
+  ]
+}

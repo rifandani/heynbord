@@ -1,0 +1,15 @@
+{
+  "status": "generated",
+  "approval": "rejected",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-b97d9bd2b500.png",
+  "sha256": "b97d9bd2b500f87149cc4daa08a944cc31bed4af647d16e16c9cc2ad4ac1a17b",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-b97d9bd2b500.webp",
+  "exportSha256": "d48768b11f1b03824fd3c7fb4ae79b1f6c99c3ad6cb4a910cea160db35580b15",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-b97d9bd2b500.prompt.txt",
+  "promptSha256": "9fbd4b9fd5130a5fa4a5f1ec982ddd320ba360b25d3d3f103686f38265555d63",
+  "illustrationSha256": null,
+  "reviewNotes": "Rejected by the maintainer: missing near bow limb and the near string segment. See scrawl capture 1794404544708.scrawl, frames 1 and 2."
+}

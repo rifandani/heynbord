@@ -57,7 +57,10 @@ import {
   startClass,
   unopenedGroups,
 } from "@/features/packs/packs";
-import { PACKS_SEGMENT_SHADOW } from "@/features/packs/tokens";
+import {
+  PACKS_NO_SCROLLBAR,
+  PACKS_SEGMENT_SHADOW,
+} from "@/features/packs/tokens";
 import { useCoinFormat } from "@/features/packs/use-coin-format";
 import { useGuaranteeText } from "@/features/packs/use-guarantee-text";
 import { usePacks } from "@/features/packs/use-packs";
@@ -222,7 +225,11 @@ const PoolPlate = ({
       // oxlint-disable-next-line jsx-a11y/prefer-tag-over-role -- a fieldset cannot be a flex HUD plate in all browsers
       role="group"
       aria-label={tr("packs.pool.label")}
-      className={cn(PLATE, "max-w-full overflow-x-auto p-1")}
+      className={cn(
+        PLATE,
+        "max-w-full overflow-x-auto p-1",
+        PACKS_NO_SCROLLBAR
+      )}
       data-testid="pack-pool"
       data-kind={choice.kind}
     >
@@ -430,7 +437,7 @@ const GuaranteeLine = ({
   );
 };
 
-/** The two buttons of a Pack: Open and Open ×10 (Royal: Open ×10 (+1)). */
+/** The two buttons of a Pack: the price, and the ×10 mark (Royal: ×10 (+1)). */
 const OpenButton = ({
   order,
   coin,
@@ -449,6 +456,9 @@ const OpenButton = ({
   const title = ten
     ? tr(order.pack === "royal" ? "packs.openTenPlus" : "packs.openTen")
     : tr("packs.open");
+  const mark = ten
+    ? tr(order.pack === "royal" ? "packs.tenPlus" : "packs.ten")
+    : null;
   const label =
     missing > 0
       ? tr("packs.missingLabel", {
@@ -473,9 +483,11 @@ const OpenButton = ({
       )}
       data-testid={`pack-open${ten ? "-ten" : ""}-${order.pack}`}
     >
-      <span className="text-sm font-bold whitespace-nowrap [@media(max-height:500px)]:text-xs">
-        {title}
-      </span>
+      {mark === null ? null : (
+        <span className="text-sm font-bold whitespace-nowrap [@media(max-height:500px)]:text-xs">
+          {mark}
+        </span>
+      )}
       {missing > 0 ? (
         <span className="text-xs font-semibold whitespace-nowrap [@media(max-height:500px)]:text-[10px]">
           {tr("packs.need", { amount: short(missing) })}
@@ -484,7 +496,7 @@ const OpenButton = ({
         <CoinPrice
           parts={coinDenominations(price)}
           format={format}
-          // Open is the gold button, Open ×10 the wood one.
+          // The single Pack is the gold button, ×10 the wood one.
           tone={ten ? "dark" : "light"}
           className="text-xs font-bold [@media(max-height:500px)]:text-[10px]"
         />
@@ -494,9 +506,9 @@ const OpenButton = ({
 };
 
 /**
- * One Pack on the shelf: the painted Pack, then a plate with its name, its
- * job, the Rank bar of its Drop Rates, its Pack Guarantee line and the Open
- * buttons. On a short screen, the Pack stands at the left of its plate.
+ * One Pack on the shelf: the painted Pack, then a plate with its name, the
+ * Rank bar of its Drop Rates, its Pack Guarantee line and the buy buttons. On a
+ * short screen, the Pack stands at the left of its plate.
  */
 const PackStand = ({
   pack,
@@ -549,9 +561,6 @@ const PackStand = ({
           >
             {tr(`packs.names.${pack.id}`)}
           </h2>
-          <p className="text-cream-dim mt-0.5 min-h-[2lh] text-xs leading-snug [@media(max-height:500px)]:sr-only">
-            {tr(`packs.jobs.${pack.id}`)}
-          </p>
         </div>
         <RankBar pack={pack} />
         <GuaranteeLine

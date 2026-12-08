@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/archivist-nera-quill/front-25dfc4cad9da.png",
+  "sha256": "25dfc4cad9dae97e80c9a353de4cabdc6425c027973615b7afecbff0518e7907",
+  "export": "apps/web/art/bosses/reference/archivist-nera-quill/front-25dfc4cad9da.webp",
+  "exportSha256": "faa8137e44bd6a2636174eed354d0546d62077d72c5880ad6c81c44b7b4c3ec3",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/archivist-nera-quill/front-25dfc4cad9da.prompt.txt",
+  "promptSha256": "2bd14c54973b6e337fcd7677c9dd563f17249156b5f0c6c5bfb436d02c69c22e",
+  "illustrationSha256": "75cfc9374a6dc1497c98e58ade0d049ea554065305cc3a2a684e43a41854c98f",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "25dfc4cad9dae97e80c9a353de4cabdc6425c027973615b7afecbff0518e7907",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

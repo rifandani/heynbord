@@ -46,7 +46,7 @@ Every Creature Card and every Token has a **Unit Model**: a rigged 3D model that
 
 With reduced motion, `idle` and `lowHp` stop on their first frame. The event clips still play, because they give information.
 
-- **Look:** a tabletop miniature: the head is about 1/5 of the height, the shapes are large and clear, and the colors are flat paint from the card painting. The game draws it with toon shading (3 light bands) and a dark ink outline, so it does not look like a plastic toy next to the painted cards.
+- **Look:** a tabletop miniature with heroic proportions, not a chibi toy: a Human, Elf, Orc or Undead figure is about 7 heads tall, a goblin about 5, and a beast keeps the proportions of its card painting. The shapes are large and clear, and the colors are flat paint from the card painting. The game draws it with toon shading (3 light bands) and a dark ink outline, so it does not look like a plastic toy next to the painted cards.
 - **Source:** a Python build script in Blender, `scripts/unit-model/<name>.py`, with the helpers in `scripts/unit-model/unit_model_kit.py`. The script makes the parts, the armature, the IK and bow controls and the clips, bakes the clips to plain keys and exports `apps/web/art/units/raw/<name>.glb` (not in git). The script is the source: run it again to change the model.
 - **Pack:** `bun unit-model:pack <name>` applies Meshopt compression, then checks the published clip names, skinning and budget, and writes `apps/web/public/models/units/<name>.glb`. Budget for each model: at most 8,000 triangles, 30 bones, 1 KTX2 texture of 1024² (vertex colors need none) and 1,572,864 published bytes (1.5 MiB). Uncompressed or over-limit results fail.
 - **Register:** add the card to `UNIT_MODELS` in `apps/web/src/features/battle/scene/unit-models.ts`.
@@ -142,6 +142,13 @@ The style bible has:
 
 2. The prompt scripts for Creature Cards (see 5.2) and Skill Cards (see 5.2.1), the prompt script for the Region Maps and the Battle Paintings (`bun campaign:prompts`, see [12 — Region Concepts, 3](./12-region-concepts.md#3-prompts)), and the prompt script for the Town painting, the Town Bar icons and the Pack art (`bun town:prompts`, see [11 — Town Concepts, 3](./11-town-concepts.md#3-prompts)).
 3. A character sheet for each Hero, boss and important Unit (front view, colors, key shapes).
+
+Boss art outside Battle follows [25 — Boss Illustrations](./25-boss-illustrations.md).
+Each of the five Region Bosses and seven separate Dungeon Bosses has a main
+painting, transparent cutout and five separate reference images. Campaign
+Boss Stage panels show the full painting. Dungeon dossiers show face crops.
+The Broken Vault painting shows its new Dungeon cast. Battle Hero banners
+keep their current Class glyphs.
 4. A list of words that are not permitted in prompts: the names of living artists, other games, and other companies' characters.
 
 ### 5.2 Prompts for Creature Cards
@@ -177,6 +184,8 @@ A Skill Card has a Class, not a Race. Its image must not show a Race, because a 
 4. Fix problems by hand or with inpainting (hands, weapons, extra parts).
 5. Make the card art export (600 × 800 portrait, with background).
 6. Compress the textures (see Technical Design, section 6). For the card art, use `cwebp -q 80 -resize 600 800 <file>.png -o <file>.webp`. A unit test fails if a card art file is not 600 × 800.
+
+The Human, Orc, Goblin and Elf Creature Cards are the exception: their art is 1200 × 1600 (a high-definition re-render of the same paintings). The Human cards were made with `cwebp -q 82-88 -m 6 -sharp_yuv -resize 1200 1600`. The Elf cards were made with a neural upscale and checked at 100%, as in ADR-0022 (Real-ESRGAN x4plus, 85% model and 15% source, WebP quality 82, method 6). The 10 Warrior Skill Cards are also 1200 × 1600, made with the same neural upscale (ADR-0022). Their thumbnails stay 200 × 267. Run `bun web thumbs:gen` after a change of card art.
 
 ### 5.4 Review checklist
 

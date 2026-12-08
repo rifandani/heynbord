@@ -141,27 +141,18 @@ describe("targetAt", () => {
 
 describe("markerPaint", () => {
   it("gives the focused target a cream rim at full strength and more gold", () => {
-    expect(markerPaint(1, 1, 3)).toEqual({ fill: 0.32, rim: 1 });
+    expect(markerPaint(1, 1)).toEqual({ fill: 0.32, rim: 1 });
   });
 
-  it("keeps the gold weak, and pulses the rim from 55% to 95%", () => {
-    expect(markerPaint(0, 1, 0)).toEqual({ fill: 0.22, rim: 0.75 });
-    expect(markerPaint(0, 1, Math.PI / 12).rim).toBeCloseTo(0.95);
-    expect(markerPaint(0, 1, -Math.PI / 12).rim).toBeCloseTo(0.55);
-  });
-
-  it("holds the rim still with reduced motion", () => {
-    expect(markerPaint(0, 1, Math.PI / 12, { reducedMotion: true })).toEqual({
-      fill: 0.22,
-      rim: 0.75,
-    });
+  it("gives the other targets weak gold and no rim", () => {
+    expect(markerPaint(0, 1)).toEqual({ fill: 0.22, rim: 0 });
   });
 
   it("clears the focused marker when a focus ring marks it", () => {
-    expect(markerPaint(1, 1, 3, { ringed: true })).toEqual({ fill: 0, rim: 0 });
-    expect(markerPaint(0, 1, 0, { ringed: true })).toEqual({
+    expect(markerPaint(1, 1, { ringed: true })).toEqual({ fill: 0, rim: 0 });
+    expect(markerPaint(0, 1, { ringed: true })).toEqual({
       fill: 0.22,
-      rim: 0.75,
+      rim: 0,
     });
   });
 });

@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/seer-vell/front-e4fe5cac0979.png",
+  "sha256": "e4fe5cac09797f20ed4341f5af89326a662d1851e7044d9e8a06c5afd4ed823d",
+  "export": "apps/web/art/bosses/reference/seer-vell/front-e4fe5cac0979.webp",
+  "exportSha256": "736e00f9116b277ed6336833841c9a57ccd74385ef0014ab80e6dd111f8edeca",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/seer-vell/front-e4fe5cac0979.prompt.txt",
+  "promptSha256": "551cabfafdab5ad3a7e3df26a392dbbe3e773a585da80cb46eb5de931921ff6e",
+  "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "e4fe5cac09797f20ed4341f5af89326a662d1851e7044d9e8a06c5afd4ed823d",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

@@ -199,6 +199,25 @@ const entriesOf = (log: BattleLogBook) =>
     events: log.events.slice(entry.start, entry.end).map((event) => event._tag),
   }));
 
+/** A Field Effect of `cardId` on one Square. */
+const placed = (id: number, cardId: string) =>
+  Event.FieldEffectPlaced({
+    fields: [
+      {
+        id,
+        owner: "player",
+        hero: 0,
+        card: { instanceId: id, cardId, rank: "rare" },
+        lane: 0,
+        position: 6,
+        amount: 2,
+        damageType: "fire",
+        turns: 2,
+      },
+    ],
+    turns: 2,
+  });
+
 describe("buildBattleLog: the Log Entries", () => {
   it("keeps a Token Summon in the card play of its Unit", () => {
     const token = snapshot(11, "player", 2, 3, "human.militiaRecruit", {
@@ -349,8 +368,12 @@ describe("buildBattleLog: the Log Entries", () => {
     ]);
   });
 
-  it("gives each Field Effect hit its own entry", () => {
+  it("gives the Square hits of each Field Effect card one entry (ADR-0061)", () => {
     const log = book([
+      placed(1, "mage.wildfire"),
+      placed(3, "mage.wildfire"),
+      placed(2, "mage.blizzard"),
+      Event.FieldEffectStruck({ fieldId: 3, turns: 1 }),
       Event.FieldEffectStruck({ fieldId: 1, turns: 1 }),
       hit(2, 2, 3, "field", { damageType: "fire" }),
       Event.FieldEffectStruck({ fieldId: 2, turns: 0 }),
@@ -359,11 +382,12 @@ describe("buildBattleLog: the Log Entries", () => {
       Event.TurnEnded({ side: "player" }),
     ]);
     expect(entriesOf(log).map((entry) => entry.kind)).toEqual([
+      "action",
       "field",
       "field",
     ]);
     // The end of the Field Effect and of the Turn wait for a next entry. With none, they stay in the last one.
-    expect(log.entries.at(-1)?.end).toBe(6);
+    expect(log.entries.at(-1)?.end).toBe(10);
   });
 
   it("gives Sudden Death its own entry in the Start Phase", () => {

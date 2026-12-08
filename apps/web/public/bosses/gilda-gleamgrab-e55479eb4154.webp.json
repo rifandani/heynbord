@@ -1,0 +1,9 @@
+{
+  "bossId": "gildaGleamgrab",
+  "source": "apps/web/art/bosses/reference/gilda-gleamgrab/illustration-b90bd9ae15af.png",
+  "sourceSha256": "b90bd9ae15af13a5c6b266f639fe3899cb59a15c9ee01b0147feafd37a8a78f8",
+  "sha256": "e55479eb4154b09c0bf4c03cfc4cbbb5275e541a0470637e61a16156498d2c83",
+  "prompt": "apps/web/art/bosses/reference/gilda-gleamgrab/illustration-b90bd9ae15af.prompt.txt",
+  "generator": "built-in image_gen",
+  "humanApproval": "approved"
+}

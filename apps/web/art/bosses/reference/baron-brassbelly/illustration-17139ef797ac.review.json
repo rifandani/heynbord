@@ -1,0 +1,36 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-17139ef797ac.png",
+  "sha256": "17139ef797ac687c66a2a30807f43af27e381bcc4825cee18d23fbe44e7d2e26",
+  "export": "apps/web/art/bosses/reference/baron-brassbelly/illustration-17139ef797ac.webp",
+  "exportSha256": "8a364f077f334970d6b880c519bb172be06ba22deaf98d0064b059c980d9e4c1",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-17139ef797ac.prompt.txt",
+  "promptSha256": "3efb90752ab1a8c6d3edb048a84ec88ce1c05bbdf34f0d72a4da28e1f09d1503",
+  "illustrationSha256": null,
+  "reviewNotes": "The missing painted parts now exist, but the string layout is still not coherent. Do not describe this image as fully corrected or use it in the game.",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "needs-revision",
+    "humanApproval": "pending",
+    "method": "Viewed the full 1086 x 1448 PNG and a native-resolution crossbow crop with view_image, detail original. Compared with the inspected original and marked frames.",
+    "inspectionCrop": "apps/web/art/bosses/raw/baron-brassbelly/illustration-crossbow-review.png",
+    "inspectionBounds": {
+      "left": 500,
+      "top": 580,
+      "width": 500,
+      "height": 300
+    },
+    "limbs": "Both curved limbs are visible and joined to the front mount. The new lower limb has a complete tip.",
+    "strings": "Both main tan string lines are visible. The upper line meets the top rear fitting near (600, 646); the lower line meets a separate lower fitting near (555, 692). A short extra tan line also descends from the upper tip toward the rail. The two main lines do not form one clear V at a common rear point.",
+    "identityAndScene": "The same character identity, face, expression, full-body pose, clothing, other props and background composition remain recognizable. Small painted details and brushwork changed; exact pixel preservation is not established.",
+    "result": "The missing painted parts now exist, but the string layout is still not coherent. Do not describe this image as fully corrected or use it in the game."
+  },
+  "correctionRecord": "apps/web/art/bosses/reference/baron-brassbelly/crossbow-correction-creature-style.json",
+  "inputSource": "apps/web/art/bosses/reference/baron-brassbelly/illustration-b97d9bd2b500.png",
+  "inputSha256": "b97d9bd2b500f87149cc4daa08a944cc31bed4af647d16e16c9cc2ad4ac1a17b"
+}

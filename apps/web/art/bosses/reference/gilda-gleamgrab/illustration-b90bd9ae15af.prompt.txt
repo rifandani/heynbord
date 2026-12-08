@@ -1,0 +1,26 @@
+Use case: illustration-story. Asset type: full-body Boss Illustration for Heynbord, a fantasy card battle game.
+
+The Creature Card references control the style only. Do not copy their characters or their scenes.
+
+This is a new character. Use the written identity below.
+
+Character: Gilda Gleamgrab. Region Boss. Race: Goblin. Class: Ranger.
+Subject: A young, plump Goblin woman with bright green skin, round cheeks, a wide gap-toothed grin with gold-painted teeth, large pointed ears with gold rings and quick amber eyes. Her hair is a thick black bun.
+Costume: A crown of red rocks painted gold, with drips of wet gold paint. A short dark brown work dress with a wide apron that is covered in gold paint drips and handprints, brown leather gloves painted gold at the fingertips, a belt with a small paint pot, and bare feet with gold-painted toenails.
+Props: A large paint brush with a long wooden handle and gold bristles, held up like a royal scepter, and a leather sling loaded with a gold-painted rock.
+Palette: Dusty red stone, wet bright gold, warm brown, green Goblin skin and a little orange torch light.
+Identity note: A new character, not Creature Card goblin.bossSnikkit (ADR-0062). Keep her young, plump shape, green skin, wet gold paint and rock crown distinct from Snikkit's old grey body, white beard, bucket crown, torch and mine cart. She has no mount.
+
+Prop review: every illustrated prop must look complete. Check joined shapes, hand contact and perspective. No floating pieces, missing curved sides, broken shafts or parts that merge into clothes.
+
+Pose: Full body in a right-facing three-quarter stance on a small pile of gold-painted rocks, chest toward the right. The brush is raised high in her right hand, and the sling hangs ready from her left hand.
+
+Scene: A simple red-stone landing at the top of the mine rails, with a soft scrap-metal gate behind her.
+
+Humor note: She paints everything gold, also her own teeth, and the paint is never dry.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One portrait image, 3:4 aspect. Show the whole subject, including all feet, headwear and carried props, with clear space around the silhouette. The full figure fills about 85% of image height. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.
+
+Paint one new illustration of this Boss. Do not make a contact sheet or multiple views.

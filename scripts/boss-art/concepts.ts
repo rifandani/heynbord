@@ -8,9 +8,6 @@ import type {
   View,
 } from "../unit-model/turnaround/turnaround.ts";
 import {
-  heldItemsOf,
-  mountFileOf,
-  mountOf,
   propFileOf,
   propViewsOf,
   VIEWS,
@@ -121,8 +118,6 @@ export interface BossTurnaround {
   readonly pose: PoseGroup;
   /** Each held item gets a Prop Sheet. Worn items stay on the figure. */
   readonly heldItems: readonly HeldItem[];
-  /** The mount of a mounted Boss gets its own Turnaround, and the rider stands. */
-  readonly mount?: HeldItem;
   /**
    * Palette limits above the shared limit of the admission, for a Boss
    * Illustration in a strong colored light. The views have a neutral light.
@@ -138,8 +133,8 @@ export interface BossTurnaround {
 
 /**
  * The ADR-0023 Turnaround of each Boss: square views, a T-pose or a neutral
- * pose with nothing held, a Prop Sheet for each held item, a mount Turnaround
- * for a mounted Boss and an Illustration Cutout of the front view.
+ * pose with nothing held, a Prop Sheet for each held item and an Illustration
+ * Cutout of the front view.
  */
 const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
   [
@@ -165,15 +160,33 @@ const BOSS_TURNAROUNDS = new Map<string, BossTurnaround>([
     },
   ],
   [
-    // Boss Snikkit is Creature Card goblin.bossSnikkit, and his Boss
-    // Illustration is that card painting. His Boss Turnaround is the unit
-    // Turnaround that the maintainer approved in #216, so the two agree.
-    // The bucket crown and the stolen hourglass on its chain are worn items.
-    "boss-snikkit",
+    // Gilda Gleamgrab is a new character, not Creature Card goblin.bossSnikkit
+    // (ADR-0062). The rock crown, the apron and the paint pot on her belt are worn items.
+    "gilda-gleamgrab",
     {
       pose: "biped",
-      heldItems: heldItemsOf({ name: "boss-snikkit" }),
-      mount: mountOf({ name: "boss-snikkit" }),
+      heldItems: [
+        {
+          item: "paint brush",
+          scale:
+            "From the end of the handle to the tip of the bristles, it is a little taller than she is. The head of bristles is about as wide as her head. The handle fits one gloved hand.",
+          detail:
+            "Copy the brush of the Boss Illustration: a long, straight handle of warm brown wood with a brass band under the bristles, and a large, flat head of thick bristles that are wet with bright gold paint. Drips of gold paint run down the brass band and the top of the handle.",
+        },
+        {
+          item: "sling",
+          scale:
+            "From the end of one cord to the end of the other cord, it is about as long as her arm. The pouch holds one rock about as large as her fist.",
+          detail:
+            "Copy the sling of the Boss Illustration: two thin brown leather cords and a small leather pouch between them. The pouch holds one round red rock that is painted gold, with a drip of wet paint on it.",
+        },
+      ],
+      palette: {
+        max: 0.15,
+        propMax: 0.16,
+        calibration:
+          "The Boss Illustration is in strong warm sunlight, and its wet gold paint has a strong gloss. On 2026-12-08 the gate measured the three-quarter view at 0.14, the paint brush back at 0.123 and the sling Prop Sheet at 0.141 to 0.153 (the sling side after one global Lab correction toward the illustration). The other views pass the shared limit.",
+      },
     },
   ],
   [
@@ -381,19 +394,9 @@ const propKeysOf = (boss: { readonly file: string }): string[] =>
     propViewsOf(held).map((view) => propFileOf(held.item, view))
   );
 
-/** The asset keys of the mount Turnaround of a mounted Boss: `mount-front`. */
-const mountKeysOf = (boss: { readonly file: string }): string[] =>
-  turnaroundOf(boss).mount ? VIEWS.map(mountFileOf) : [];
-
-/** The mount view of a mount asset key (`mount-side` gives `side`), or `undefined`. */
-export const mountViewOf = (asset: string): View | undefined =>
-  VIEWS.find((view) => mountFileOf(view) === asset);
-
-/** Every asset of the review record of a Boss, in the order of the contact sheet. */
 export const assetKeysOf = (boss: { readonly file: string }): string[] => [
   "illustration",
   "cutout",
   ...VIEWS,
   ...propKeysOf(boss),
-  ...mountKeysOf(boss),
 ];

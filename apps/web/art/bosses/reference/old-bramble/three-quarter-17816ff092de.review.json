@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/old-bramble/three-quarter-17816ff092de.png",
+  "sha256": "17816ff092ded474cb93bf53bc95a4bc7e588bb63591688c3706e194333a23ca",
+  "export": "apps/web/art/bosses/reference/old-bramble/three-quarter-17816ff092de.webp",
+  "exportSha256": "5961d285c29736a2e2bf5d9cbdce151b6f767986211b55357b8476f9da79e616",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/old-bramble/three-quarter-17816ff092de.prompt.txt",
+  "promptSha256": "7fe60c9dd31dafd1b10975535e17f300fb62b6a4e51e8054d81c916c3aff5ca8",
+  "illustrationSha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "17816ff092ded474cb93bf53bc95a4bc7e588bb63591688c3706e194333a23ca",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

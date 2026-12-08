@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/seer-vell/three-quarter-cfc21d628026.png",
+  "sha256": "cfc21d62802608c16f742fb84af1f69eac99210eb3817723908cab3997b0d4c6",
+  "export": "apps/web/art/bosses/reference/seer-vell/three-quarter-cfc21d628026.webp",
+  "exportSha256": "8c5e2daf5e71af9bb9c921eee8ee2381b4e86942e723eeabe2acd14c12829cc9",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/seer-vell/three-quarter-cfc21d628026.prompt.txt",
+  "promptSha256": "f3e4e2bbcf4f373cfdb851d51e4465a119a00e895f51c276847a54ae8bf937e1",
+  "illustrationSha256": "7993c9ec2692d11500255d7561222e4940aaf15c6bf1b880cce73ffb2b8796e6",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "cfc21d62802608c16f742fb84af1f69eac99210eb3817723908cab3997b0d4c6",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

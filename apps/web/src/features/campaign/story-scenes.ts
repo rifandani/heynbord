@@ -7,7 +7,7 @@ export type StoryKind = "opening" | "boss" | "ending";
 export type StorySpeaker =
   | "narrator"
   | "baron"
-  | "snikkit"
+  | "gilda"
   | "grukka"
   | "glimmerbough"
   | "lethiel"
@@ -42,15 +42,13 @@ interface StoryRegion {
    */
   readonly lines: Record<StoryKind, readonly (readonly StorySpeaker[])[]>;
   /**
-   * Effect cues per Story Moment, in seconds from the start of its clip. Each
-   * table is `CUES` in `scripts/campaign-story/<region>/src/audio.rs`.
+   * Effect cues per Story Moment, in seconds from the start of the moment. The
+   * still image of a moment has no motion; its cues are the sound.
    */
   readonly cues: Record<StoryKind, readonly (readonly StoryCue[])[]>;
 }
 
 export const STORY_MOMENTS = 5;
-/** Each clip finishes its action here; the rest loops while the Player reads. */
-export const STORY_LOOP_START = 5;
 
 const narration = Array.from({ length: STORY_MOMENTS }, () => [
   "narrator" as const,
@@ -154,11 +152,11 @@ const RED_MESAS: StoryRegion = {
   lines: {
     opening: narration,
     boss: [
-      ["narrator", "snikkit"],
-      ["snikkit", "hero", "snikkit"],
-      ["snikkit", "hero", "snikkit"],
-      ["hero", "snikkit", "snikkit"],
-      ["snikkit", "grukka", "hero"],
+      ["narrator", "gilda"],
+      ["gilda", "hero", "gilda"],
+      ["gilda", "hero", "gilda"],
+      ["hero", "gilda", "gilda"],
+      ["gilda", "grukka", "hero"],
     ],
     ending: [
       ["narrator"],
@@ -837,8 +835,15 @@ export const storyRoot = (region: number): string => storyRegion(region).root;
 
 export const storyMap = (region: number): string => storyRegion(region).map;
 
-export const storyMedia = (region: number, kind: StoryKind, moment: number) =>
-  `${storyRoot(region)}/${kind}-0${moment + 1}`;
+/** Hearthvale's opening has its own folder and file names; the rest use the Region root. */
+const storyOwnFolder = (region: number, kind: StoryKind): boolean =>
+  region === 1 && kind === "opening";
+
+/** The still image of a Story Moment. Its sound comes from the cues. */
+export const storyPoster = (region: number, kind: StoryKind, moment: number) =>
+  storyOwnFolder(region, kind)
+    ? `/story/hearthvale/v5/${kind}-0${moment + 1}.poster.webp`
+    : `${storyRoot(region)}/${kind}-0${moment + 1}.webp`;
 
 /** The speakers of each line of a Story Moment. */
 export const storyLines = (

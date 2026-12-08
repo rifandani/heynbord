@@ -1,6 +1,15 @@
+import type { RaceId } from "@workspace/rules";
+import { creaturePower, getCard, TOKENS, tokenPower } from "@workspace/rules";
 import type { Key } from "react";
-import { lazy, Suspense, useState, useSyncExternalStore } from "react";
+import { lazy, Suspense, useState } from "react";
 
+import { Label } from "@/core/components/ui/field";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+} from "@/core/components/ui/select";
 import { Switch, SwitchField } from "@/core/components/ui/switch";
 import {
   ToggleGroup,
@@ -15,6 +24,7 @@ import {
   unitModelCards,
 } from "@/features/battle/scene/unit-models";
 
+import { useInBrowser } from "../use-in-browser";
 import { Variant } from "../variant";
 
 // The stage has Three.js: it loads in its own chunk, and only in the browser.
@@ -25,24 +35,51 @@ const UnitModelReviewStage = lazy(async () => {
   return { default: stage.UnitModelReviewStage };
 });
 
-const noSubscribe = () => () => {
-  // The browser flag never changes.
-};
-
-/** True in the browser, false in the server render: WebGL needs the browser. */
-const useInBrowser = () =>
-  useSyncExternalStore(
-    noSubscribe,
-    () => true,
-    () => false
-  );
-
 const isClipName = (key: Key | undefined): key is UnitClipName =>
   UNIT_CLIP_NAMES.some((clip) => clip === key);
 
-const MODEL_CARDS = unitModelCards();
+/** The Races in the order of the dropdown: Human first. */
+const RACE_ORDER: readonly RaceId[] = [
+  "human",
+  "elf",
+  "undead",
+  "orc",
+  "goblin",
+  "feral",
+];
 
-const isModelCard = (key: Key | undefined): key is string =>
+/** The Race and the Power Points of a card or a Token, at its Base Rank. */
+const raceAndPower = (id: string) => {
+  const token = Object.values(TOKENS).find((candidate) => candidate.id === id);
+  if (token) {
+    return {
+      race: token.race,
+      power: tokenPower(token, "common"),
+    };
+  }
+  const card = getCard(id);
+  if (card.kind !== "creature") {
+    throw new Error(`A Unit Model is for a Creature Card or a Token: ${id}`);
+  }
+  return { race: card.race, power: creaturePower(card) };
+};
+
+/** By Race, then from the highest Power Points to the lowest. */
+const sortedCards = (ids: readonly string[]): string[] =>
+  ids
+    .map((id) => ({ id, ...raceAndPower(id) }))
+    .toSorted(
+      (a, b) =>
+        RACE_ORDER.indexOf(a.race) - RACE_ORDER.indexOf(b.race) ||
+        b.power - a.power
+    )
+    .map(({ id }) => id);
+
+const MODEL_CARDS = sortedCards(unitModelCards());
+
+const MODEL_CARD_ITEMS = MODEL_CARDS.map((id) => ({ id }));
+
+const isModelCard = (key: Key | null | undefined): key is string =>
   MODEL_CARDS.some((id) => id === key);
 
 /** The largest z-index: the dev tools and the toasts must not show in a capture. */
@@ -93,24 +130,21 @@ export const UnitModelShowcase = () => {
 
   return (
     <div className="flex w-full flex-col gap-4">
-      <Variant label="card">
-        <ToggleGroup
-          selectedKeys={[cardId]}
-          disallowEmptySelection
-          onSelectionChange={(keys) => {
-            const [key] = [...keys];
-            if (isModelCard(key)) {
-              setCardId(key);
-            }
-          }}
-        >
-          {MODEL_CARDS.map((id) => (
-            <ToggleGroupItem key={id} id={id}>
-              {id}
-            </ToggleGroupItem>
-          ))}
-        </ToggleGroup>
-      </Variant>
+      <Select
+        className="w-80"
+        selectedKey={cardId}
+        onSelectionChange={(key) => {
+          if (isModelCard(key)) {
+            setCardId(key);
+          }
+        }}
+      >
+        <Label>Card</Label>
+        <SelectTrigger />
+        <SelectContent items={MODEL_CARD_ITEMS}>
+          {(item) => <SelectItem id={item.id}>{item.id}</SelectItem>}
+        </SelectContent>
+      </Select>
       <Variant label="clip">
         <ToggleGroup
           selectedKeys={[clip]}

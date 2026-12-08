@@ -185,10 +185,10 @@ export const DUNGEONS: readonly DungeonDefinition[] = [
     ],
   },
   // Dungeon 3 (The Broken Vault): an old Lanekeeper vault under the hills,
-  // where 3 Bosses of the Campaign join to take revenge on the Player. It is
-  // the final challenge: Fronts of 1, 2 and 1 Lanes, with the Old Bramble in
-  // the 2 center Lanes. Each Boss keeps its Campaign bodyguard, and the 3
-  // Bosses have 3 different Classes: Baron Brassbelly is a Ranger here.
+  // where Tamsin, Torv and Nera guard its supplies, roots and records. These
+  // Dungeon Bosses are separate from the Region Bosses (ADR-0060).
+  // The final challenge has Fronts of 1, 2 and 1 Lanes, with Torv in the
+  // 2 center Lanes. Each Boss has a bodyguard and a different Class.
   // With 3 Hands, each Boss Deck is only 4 cards: the start Hand. The Bosses
   // get their power from Gear (25 on Weapon, Trinket and Banner), bodyguards
   // and Boss Rules. In the sim, the Pinning Shot makes the gap between a
@@ -201,10 +201,8 @@ export const DUNGEONS: readonly DungeonDefinition[] = [
     closedLanes: [],
     bosses: [
       {
-        // The bandit lord of Hearthvale, with his outlaws behind his Epic
-        // Shieldbearer, as in Stage 1-10. Here he leads his crossbows as a
-        // Ranger, so the 3 Bosses have 3 different Classes.
-        id: "baronBrassbelly",
+        // The Human captain guards the vault supplies with her crossbows.
+        id: "captainTamsinLockbolt",
         front: [0],
         heroHp: 20,
         classId: "ranger",
@@ -217,7 +215,7 @@ export const DUNGEONS: readonly DungeonDefinition[] = [
         startUnits: [
           { cardId: "human.shieldbearer", rank: "epic", lane: 0, position: 9 },
         ],
-        // Boss Rule: at half HP, the Baron calls the warden of his hall gate.
+        // Boss Rule: at half HP, Tamsin calls the vault gate warden.
         bossRules: [
           {
             threshold: 50,
@@ -232,9 +230,9 @@ export const DUNGEONS: readonly DungeonDefinition[] = [
         ],
       },
       {
-        // The forest giant of the Thornwood. The Player can hit it in 2
-        // Lanes, so it has the most HP. A Bramble Nest grows in Lane 2.
-        id: "oldBramble",
+        // The Elf rootkeeper holds 2 Lanes and has the most HP. A Bramble
+        // Nest guards the roots that hold the vault together.
+        id: "rootkeeperTorv",
         front: [1, 2],
         heroHp: 34,
         classId: "warrior",
@@ -248,8 +246,8 @@ export const DUNGEONS: readonly DungeonDefinition[] = [
         startUnits: [
           { cardId: "elf.brambleNest", rank: "uncommon", lane: 1, position: 8 },
         ],
-        // Boss Rule: at half HP, the giant wakes up angry, and its Mountain
-        // Colossus comes out of the roots. It comes in Lane 3, not behind the
+        // Boss Rule: at half HP, Torv calls a Mountain Colossus from the
+        // roots. It comes in Lane 3, not behind the
         // Bramble Nest: the Colossus is Heavy, and a Wall never moves.
         bossRules: [
           {
@@ -265,9 +263,9 @@ export const DUNGEONS: readonly DungeonDefinition[] = [
         ],
       },
       {
-        // The ruler of the Undead, behind a Bone Rampart from her castle
-        // wall, as in Stage 5-10. Sir Odo, the Last Taxman, collects for her.
-        id: "queenMarrow",
+        // The Undead archivist keeps the vault records behind a Bone
+        // Rampart. Sir Odo helps her check the inventory.
+        id: "archivistNeraQuill",
         front: [3],
         heroHp: 20,
         classId: "mage",

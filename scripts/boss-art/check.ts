@@ -12,7 +12,6 @@ import {
   sizeProblemsOf,
 } from "../unit-model/turnaround/check.ts";
 import {
-  mountFileOf,
   propFileOf,
   propViewsOf,
 } from "../unit-model/turnaround/turnaround.ts";
@@ -113,9 +112,6 @@ const referenceProblemsOf = async (
       )
     )
   );
-  const mount = turnaround.mount
-    ? await loadedViewsOf(VIEWS, mountFileOf)
-    : undefined;
   const cutout = assets.cutout?.export
     ? await cutoutOf(full(assets.cutout.export))
     : undefined;
@@ -128,8 +124,8 @@ const referenceProblemsOf = async (
     })),
     loadedPropSheets: propSheets,
     cutout,
-    mounted: turnaround.mount !== undefined,
-    mount,
+    mounted: false,
+    mount: undefined,
     painting: painting.image,
     maxOffPalette: turnaround.palette?.max,
     // The admission uses the view limit when a Boss gives no Prop Sheet limit.

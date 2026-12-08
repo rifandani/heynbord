@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-11",
+  "status": "blocked",
+  "generator": "built-in image_gen",
+  "source": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/illustration-f3ee08fa8c83.png",
+  "sourceSha256": "f3ee08fa8c83b05ca080912f7840c678332fd90f3989c80cfe8b075bccd7b999",
+  "prompt": "apps/web/art/bosses/reference/captain-tamsin-lockbolt/crossbow-correction.prompt.txt",
+  "referenceFrames": "scrawl capture 1794404544708.scrawl",
+  "attempts": [
+    {
+      "requestId": "da882be0-366f-4984-ae37-08554d78c6ac",
+      "result": "HTTP 400 moderation_blocked",
+      "category": "violence"
+    },
+    {
+      "requestId": "8d255c93-8d26-4249-b511-a15a50eccd1c",
+      "result": "HTTP 400 moderation_blocked",
+      "category": "violence"
+    }
+  ],
+  "output": null,
+  "notes": "No corrected image was generated. The original sample remains rejected."
+}

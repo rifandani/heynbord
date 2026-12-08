@@ -13,8 +13,8 @@ const WIDTH = 200;
 const HEIGHT = 267;
 const QUALITY = 68;
 
-/** The Tokens are not cards, and no grid shows them. */
-const ART_FILE = /^(?:creature\/(?!token\/)|skills\/)[^/]+\/[^/]+\.webp$/u;
+/** The art of each Creature Card, Skill Card and Token (`creature/token/`). */
+const ART_FILE = /^(?:creature|skills)\/[^/]+\/[^/]+\.webp$/u;
 
 const makeThumbnail = async (file: string) => {
   const source = path.join(publicRoot, file);
@@ -40,5 +40,5 @@ const sizes = await Promise.all(
 const total = (read: (size: (typeof sizes)[number]) => number) =>
   sizes.reduce((sum, size) => sum + read(size), 0);
 console.log(
-  `${sizes.length} cards: art ${total((size) => size.before)} bytes, thumbnails ${total((size) => size.after)} bytes.`
+  `${sizes.length} paintings: art ${total((size) => size.before)} bytes, thumbnails ${total((size) => size.after)} bytes.`
 );

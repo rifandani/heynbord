@@ -45,6 +45,14 @@
     {
       "file": "apps/web/src/features/hero/components/hero-model-preview.tsx",
       "exports": ["HeroModelPreview"]
+    },
+    {
+      "file": "scripts/boss-art/concepts.ts",
+      "exports": ["*"]
+    },
+    {
+      "file": "scripts/unit-model/turnaround/turnaround.ts",
+      "exports": ["*"]
     }
   ],
   "ignorePatterns": ["repos/**", "apps/web/public/**"],

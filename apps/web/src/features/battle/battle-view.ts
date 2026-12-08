@@ -220,8 +220,9 @@ export const hasManyHeroes = (view: BattleView, side: Side): boolean =>
   view.sides[side].heroes.length > 1;
 
 /**
- * A Field Effect on the Board (GDD 4.8): its area and the hits that are left.
- * `FieldEffectStruck` lowers `turns`, and `FieldEffectEnded` removes it.
+ * A Field Effect on one Square of the Board (GDD 4.8, ADR-0061): its Square
+ * and the hits that are left. `FieldEffectPlaced` adds it or stacks its
+ * turns, `FieldEffectStruck` lowers `turns`, and `FieldEffectEnded` removes it.
  */
 export interface FieldEffectView {
   readonly id: number;
@@ -229,8 +230,6 @@ export interface FieldEffectView {
   readonly cardId: string;
   readonly lane: number;
   readonly position: number;
-  readonly lanes: number;
-  readonly columns: number;
   readonly damageType: DamageType;
   readonly turns: number;
 }
@@ -320,8 +319,6 @@ const fieldEffectView = (field: Readonly<FieldEffect>): FieldEffectView => ({
   cardId: field.card.cardId,
   lane: field.lane,
   position: field.position,
-  lanes: field.lanes,
-  columns: field.columns,
   damageType: field.damageType,
   turns: field.turns,
 });
@@ -536,10 +533,16 @@ const applyDamage = (
 const applyFieldEvent = (view: BattleView, event: BattleEvent): BattleView => {
   switch (event._tag) {
     case "FieldEffectPlaced": {
-      return {
-        ...view,
-        fieldEffects: [...view.fieldEffects, fieldEffectView(event.field)],
-      };
+      // A stacked Square keeps its place in the order of play (ADR-0061).
+      const placed = new Map(
+        event.fields.map((field) => [field.id, fieldEffectView(field)])
+      );
+      const kept = view.fieldEffects.map((field) => {
+        const stacked = placed.get(field.id);
+        placed.delete(field.id);
+        return stacked ?? field;
+      });
+      return { ...view, fieldEffects: [...kept, ...placed.values()] };
     }
     case "FieldEffectStruck": {
       return {

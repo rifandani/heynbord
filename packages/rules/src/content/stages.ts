@@ -606,10 +606,10 @@ export const STAGES: readonly StageDefinition[] = [
         ...copies(1, "ranger.quickShot", "common"),
         ...copies(1, "ranger.harryingShot", "common"),
       ],
-      // Boss rule (GDD 8.1): Warchief Grukka, whom Boss Snikkit pays in
+      // Boss rule (GDD 8.1): Warchief Grukka, whom Gilda Gleamgrab pays in
       // painted-rock "gold", holds the middle Lane. Junk Barricades hold the
-      // other Lanes. The Grukka card of the Deck waits while he is on the
-      // Board, because he is Unique.
+      // other Lanes. Grukka has no Unique (ADR-0059), so the Grukka card of
+      // the Deck can come to the Board while he is on it.
       startUnits: [
         { cardId: "orc.warchiefGrukka", rank: "epic", lane: 1, position: 10 },
         {

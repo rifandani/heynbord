@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.png",
+  "sha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+  "export": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.webp",
+  "exportSha256": "91b7e695627ba5d2827b3edfc39bea82bdc9507962f005fadf12f5da44cf7793",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/old-bramble/illustration-7269ccbfe942.prompt.txt",
+  "promptSha256": "e38c5cc067a2684c9ff5b7d0789d065602c324ad1048e2ca2306f2bcd3ae35bb",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "7269ccbfe94288b6d59cf88f5fcbdadf4c0760c3dff3e093427f428c0635e3b7",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

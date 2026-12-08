@@ -143,7 +143,7 @@ const HEARTHVALE: RegionMap = {
 const RED_MESAS: RegionMap = {
   region: 2,
   image: "/battle/red-mesas-region.webp",
-  // Snikkit's Throne Hall, from its bucket crown to its gate. The Boss
+  // Gilda's Throne Hall, from the bucket on its roof to its gate. The Boss
   // clearing is the end of the road, in front of the gate.
   bossLandmark: { left: 1080, top: 10, right: 1300, bottom: 200 },
   stops: [

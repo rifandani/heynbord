@@ -1,0 +1,11 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4bf379dcd322.png",
+  "sha256": "4bf379dcd322ecba4d435fa4973ac93e08262b9ca701c4cc1da8d82ad9ba1c85",
+  "prompt": "apps/web/art/bosses/reference/baron-brassbelly/illustration-4bf379dcd322.prompt.txt",
+  "visualReview": {
+    "status": "needs-revision",
+    "notes": "Both limbs and both main strings exist. A thin stray cord remains inside the upper curved limb. A further local edit is in progress."
+  }
+}

@@ -24,7 +24,6 @@ import {
   RingGeometry,
 } from "three";
 
-import { SIDE_COLORS } from "@/core/components/game/tokens";
 import type { FallenUnit } from "@/features/battle/battle-log";
 import type { PlayingEvent } from "@/features/battle/battle-session";
 import type { UnitView } from "@/features/battle/battle-view";
@@ -35,6 +34,7 @@ import {
 } from "@/features/battle/battle.atoms";
 import { sourceId } from "@/features/battle/card-art";
 import { unitDroop } from "@/features/battle/scene/defeat";
+import { FocusRing } from "@/features/battle/scene/focus-ring";
 import { fxList } from "@/features/battle/scene/fx";
 import {
   fxAtlas,
@@ -80,7 +80,6 @@ import { useUnitModel } from "@/features/battle/scene/use-unit-model";
 import { enemyUnitDissolve, unitCheer } from "@/features/battle/scene/victory";
 import {
   FALLEN_RING as FALLEN_RING_COLOR,
-  FOCUS_RING as FOCUS_RING_COLOR,
   LOG_RING as LOG_RING_COLOR,
   DEFEAT_UNIT_TINT,
   VICTORY_MOTE,
@@ -93,10 +92,6 @@ const SHADOW = new CircleGeometry(0.5, 20);
 // The hidden hit box for hover and long press: the figure and the stat line.
 const HIT = new BoxGeometry(0.8, 1.75, 0.8);
 HIT.translate(0, 0.675, 0);
-// The focus ring of an inspected Unit uses its Side color.
-const FOCUS_RING = new RingGeometry(0.43, 0.52, 40);
-const FOCUS_RING_EDGE = new RingGeometry(0.4, 0.56, 40);
-const FOCUS_RING_HALO = new RingGeometry(0.56, 0.61, 40);
 // The Battle Log ring of a Unit that the selected Log Entry changed: a light
 // parchment band with an ink edge, so that it stays clear on the grey Board.
 const LOG_RING = new RingGeometry(0.54, 0.66, 48);
@@ -281,39 +276,6 @@ const ModelBody = ({
   );
   return <primitive object={rig.root} />;
 };
-
-/** The Side-colored ring on the ground under the inspected Unit. */
-const FocusRing = ({ owner }: { readonly owner: UnitView["owner"] }) => (
-  <group rotation-x={-Math.PI / 2} position-y={0.12}>
-    <mesh geometry={FOCUS_RING_HALO} renderOrder={3}>
-      <meshBasicMaterial
-        color={FOCUS_RING_COLOR.halo}
-        transparent
-        depthWrite={false}
-        toneMapped={false}
-      />
-    </mesh>
-    <mesh geometry={FOCUS_RING_EDGE} renderOrder={3}>
-      <meshBasicMaterial
-        color={FOCUS_RING_COLOR.edge}
-        transparent
-        depthWrite={false}
-        toneMapped={false}
-      />
-    </mesh>
-    <mesh geometry={FOCUS_RING} renderOrder={3}>
-      {/* Transparent, so it draws after the Lane runner of a Board skin:
-          three.js draws all opaque meshes before the transparent ones, and
-          renderOrder sorts only within one pass. */}
-      <meshBasicMaterial
-        color={SIDE_COLORS[owner].main}
-        transparent
-        depthWrite={false}
-        toneMapped={false}
-      />
-    </mesh>
-  </group>
-);
 
 /** The ring of a Unit that the selected Log Entry changed (GDD 11.2). */
 const LogRing = () => (

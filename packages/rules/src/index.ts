@@ -76,6 +76,7 @@ export type {
   CollectionEntry,
   DeckInput,
 } from "./collection/deck-building";
+export { creaturePower, tokenPower } from "./content/balance";
 export { CARDS, getCard } from "./content/cards";
 export { coinDenominations } from "./content/coin";
 export type { CoinDenomination, CoinPart } from "./content/coin";

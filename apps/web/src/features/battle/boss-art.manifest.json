@@ -1,0 +1,50 @@
+{
+  "baronBrassbelly": {
+    "illustration": "/bosses/baron-brassbelly-b04ec324ba35.webp",
+    "portrait": "/bosses/baron-brassbelly-portrait-c35bfe088bce.webp"
+  },
+  "gildaGleamgrab": {
+    "illustration": "/bosses/gilda-gleamgrab-e55479eb4154.webp",
+    "portrait": "/bosses/gilda-gleamgrab-portrait-9acf0c50d8fe.webp"
+  },
+  "ladyGlimmerbough": {
+    "illustration": "/bosses/lady-glimmerbough-02d4981a057e.webp",
+    "portrait": "/bosses/lady-glimmerbough-portrait-57113d374cf9.webp"
+  },
+  "oldBramble": {
+    "illustration": "/bosses/old-bramble-91b7e695627b.webp",
+    "portrait": "/bosses/old-bramble-portrait-930f70fe6900.webp"
+  },
+  "queenMarrow": {
+    "illustration": "/bosses/queen-marrow-0e5c67fc1786.webp",
+    "portrait": "/bosses/queen-marrow-portrait-fd017c2f661f.webp"
+  },
+  "foremanGritjaw": {
+    "illustration": "/bosses/foreman-gritjaw-eaccbe80fdb7.webp",
+    "portrait": "/bosses/foreman-gritjaw-portrait-38d00f66c784.webp"
+  },
+  "rootwardenSylla": {
+    "illustration": "/bosses/rootwarden-sylla-685e23a28da1.webp",
+    "portrait": "/bosses/rootwarden-sylla-portrait-da623cce4489.webp"
+  },
+  "abbotKnell": {
+    "illustration": "/bosses/abbot-knell-4c4c64235077.webp",
+    "portrait": "/bosses/abbot-knell-portrait-27aab72eedd1.webp"
+  },
+  "seerVell": {
+    "illustration": "/bosses/seer-vell-f0704447fffc.webp",
+    "portrait": "/bosses/seer-vell-portrait-88a29cf610b9.webp"
+  },
+  "captainTamsinLockbolt": {
+    "illustration": "/bosses/captain-tamsin-lockbolt-a041a5f082b6.webp",
+    "portrait": "/bosses/captain-tamsin-lockbolt-portrait-8fa2b7b5c1a8.webp"
+  },
+  "rootkeeperTorv": {
+    "illustration": "/bosses/rootkeeper-torv-39705b9e3544.webp",
+    "portrait": "/bosses/rootkeeper-torv-portrait-d12f0400deb8.webp"
+  },
+  "archivistNeraQuill": {
+    "illustration": "/bosses/archivist-nera-quill-f693aba3e901.webp",
+    "portrait": "/bosses/archivist-nera-quill-portrait-01a40a0f9c3e.webp"
+  }
+}

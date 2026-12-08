@@ -29,7 +29,7 @@ import {
   STARTER_DECKS,
 } from "./decks";
 import { DUNGEON_REWARDS, DUNGEONS, getDungeon } from "./dungeons";
-import { FLOORS } from "./floors";
+import { BOSS_FLOOR_TEMPLATES, FLOORS } from "./floors";
 import {
   isRangedRange,
   keywordRange,
@@ -1138,7 +1138,7 @@ describe("card content (CRD-01, technical design 3.5)", () => {
     expect(power("undead.hushbow")).toBe(15);
     // Summon Restless Wisp: 2/8 at Rare. 2 × 2 + 8 + Frost 3 + 0.5 × 13.
     expect(power("undead.lanternWidow")).toBe(27.5);
-    // Rebirth and Charge 2 at Epic: 5/8. 5 × 2 + 8 + 5 + 2.
+    // Rebirth, Charge 2 and Regenerate 1 at Epic: 5/7 (ADR-0059).
     expect(power("undead.sirOdoLastTaxman")).toBe(39);
     // Wall: 0/12 at Epic. 12 + Bulwark 2 × 3 + Rebirth 5.
     expect(power("undead.boneRampart")).toBe(32);
@@ -1266,11 +1266,11 @@ describe("Race shape (GDD 12, ADR-0013)", () => {
   });
 
   it.each(FULL_RACES)(
-    "gives %s one Unique card in its Epic pair and one Unique Specialist (ADR-0048)",
+    "gives %s no Unique card in its Epic pair and one Unique Specialist (ADR-0059)",
     (race) => {
       const epics = raceCards(race).filter((card) => card.baseRank === "epic");
       expect(epics).toHaveLength(2);
-      expect(epics.filter((card) => card.keywords.unique)).toHaveLength(1);
+      expect(epics.filter((card) => card.keywords.unique)).toEqual([]);
       const legendary = raceCards(race).filter(
         (card) => card.baseRank === "legendary"
       );
@@ -1278,10 +1278,7 @@ describe("Race shape (GDD 12, ADR-0013)", () => {
       expect(legendary[0]?.keywords.unique).toBe(true);
       expect(
         creatures.filter(
-          (card) =>
-            card.keywords.unique &&
-            card.baseRank !== "epic" &&
-            card.baseRank !== "legendary"
+          (card) => card.keywords.unique && card.baseRank !== "legendary"
         )
       ).toEqual([]);
     }
@@ -1985,32 +1982,60 @@ describe("Dungeons (GDD 8.4)", () => {
     }
   });
 
-  it("gives Dungeon 3 the Campaign Bosses of Regions 1, 4 and 5 (Fronts 1 + 2 + 1), with 3 different Classes and 1 Boss Rule each", () => {
+  it("makes every Boss a different character from every Creature Card (ADR-0062)", () => {
+    const creatureNames = new Set(
+      CARDS.filter((card) => card.kind === "creature").map(
+        (card) => card.id.split(".")[1]
+      )
+    );
+    const bossIds = [
+      ...BOSS_FLOOR_TEMPLATES.map((boss) => boss.id),
+      ...DUNGEONS.flatMap((entry) => entry.bosses.map((boss) => boss.id)),
+    ];
+    expect(bossIds).toContain("gildaGleamgrab");
+    for (const bossId of bossIds) {
+      expect(creatureNames, bossId).not.toContain(bossId);
+    }
+  });
+
+  it("gives Dungeon 3 its own Bosses (Fronts 1 + 2 + 1), with 3 different Classes and 1 Boss Rule each", () => {
     const dungeon = getDungeon("dungeon-3");
     expect(dungeon.unlockLevel).toBe(UNLOCK_LEVELS.dungeon3);
     expect(dungeon.bosses.map((boss) => boss.id)).toEqual([
-      "baronBrassbelly",
-      "oldBramble",
-      "queenMarrow",
+      "captainTamsinLockbolt",
+      "rootkeeperTorv",
+      "archivistNeraQuill",
     ]);
     expect(dungeon.bosses.map((boss) => boss.front)).toEqual([
       [0],
       [1, 2],
       [3],
     ]);
-    // Baron Brassbelly is a Warrior in Stage 1-10, but a Ranger here, so
-    // the 3 Bosses have 3 different Classes.
+    // The three vault keepers have different Classes.
     expect(dungeon.bosses.map((boss) => boss.classId)).toEqual([
       "ranger",
-      getStage("4-10").enemy.classId,
-      getStage("5-10").enemy.classId,
+      "warrior",
+      "mage",
     ]);
+    const dungeonBossIds = DUNGEONS.flatMap((entry) =>
+      entry.bosses.map((boss) => boss.id)
+    );
+    expect(new Set(dungeonBossIds).size).toBe(7);
+    for (const regionBoss of [
+      "baronBrassbelly",
+      "gildaGleamgrab",
+      "ladyGlimmerbough",
+      "oldBramble",
+      "queenMarrow",
+    ]) {
+      expect(dungeonBossIds).not.toContain(regionBoss);
+    }
     expect(new Set(dungeon.bosses.map((boss) => boss.classId)).size).toBe(3);
-    const [brassbelly, bramble, marrow] = dungeon.bosses;
-    // The Old Bramble holds the 2 center Lanes, so it is the easiest to hit
+    const [tamsin, torv, nera] = dungeon.bosses;
+    // Torv holds the 2 center Lanes, so he is the easiest to hit
     // and has the most HP.
-    expect(bramble?.heroHp).toBeGreaterThan(brassbelly?.heroHp ?? 0);
-    expect(bramble?.heroHp).toBeGreaterThan(marrow?.heroHp ?? 0);
+    expect(torv?.heroHp).toBeGreaterThan(tamsin?.heroHp ?? 0);
+    expect(torv?.heroHp).toBeGreaterThan(nera?.heroHp ?? 0);
     for (const boss of dungeon.bosses) {
       expect(boss.bossRules, `${boss.id} Boss Rules`).toHaveLength(1);
       expect(boss.startUnits.length, `${boss.id} bodyguard`).toBeGreaterThan(0);

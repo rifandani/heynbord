@@ -1,0 +1,25 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/rootkeeper-torv/illustration-8120eee1cfab.png",
+  "sha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+  "export": "apps/web/art/bosses/reference/rootkeeper-torv/illustration-8120eee1cfab.webp",
+  "exportSha256": "39705b9e35445d59c50d278e5450109272acefe86b3ee93ee720030d0a309098",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/rootkeeper-torv/illustration-8120eee1cfab.prompt.txt",
+  "promptSha256": "c2e057bbf25b60cc976fbd8a911cc83d843ae33070a9f1cbe10decb58b6a1ce6",
+  "illustrationSha256": null,
+  "visualReview": {
+    "status": "ready-for-maintainer-review",
+    "reviewer": "implementation agent",
+    "notes": "Inspected the full generated painting. Full figure, established identity or accepted new brief, required props, right-facing three-quarter pose and approved painted style are present."
+  },
+  "referenceSelection": {
+    "status": "selected",
+    "sha256": "8120eee1cfabd9b0d42cf6fae0cc127469509b52e2201e6c2e473a6731a97fbb",
+    "by": "implementation agent",
+    "reason": "Visually inspected under the maintainer-approved pilot style and continuation instruction."
+  }
+}

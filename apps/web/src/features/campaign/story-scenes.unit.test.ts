@@ -12,7 +12,7 @@ import {
   storyCues,
   storyLineKey,
   storyLines,
-  storyMedia,
+  storyPoster,
 } from "./story-scenes";
 
 /** Every line of a Story Scene, over its moments. */
@@ -207,12 +207,23 @@ describe("Region Story Scenes", () => {
     expect(pendingStory(won, 4)).toBe("ending");
   });
 
-  it("each Region requests its own versioned media", () => {
-    expect(storyMedia(1, "boss", 0)).toBe("/story/hearthvale/v2/boss-01");
-    expect(storyMedia(2, "ending", 4)).toBe("/story/red-mesas/v1/ending-05");
-    expect(storyMedia(4, "boss", 1)).toBe("/story/thornwood/v1/boss-02");
-    expect(storyMedia(5, "ending", 4)).toBe(
-      "/story/hollow-marches/v1/ending-05"
+  it("each Region requests its own versioned still image", () => {
+    expect(storyPoster(1, "opening", 0)).toBe(
+      "/story/hearthvale/v5/opening-01.poster.webp"
+    );
+    expect(storyPoster(1, "opening", 4)).toBe(
+      "/story/hearthvale/v5/opening-05.poster.webp"
+    );
+    expect(storyPoster(1, "boss", 0)).toBe("/story/hearthvale/v2/boss-01.webp");
+    expect(storyPoster(2, "opening", 0)).toBe(
+      "/story/red-mesas/v1/opening-01.webp"
+    );
+    expect(storyPoster(2, "ending", 4)).toBe(
+      "/story/red-mesas/v1/ending-05.webp"
+    );
+    expect(storyPoster(4, "boss", 1)).toBe("/story/thornwood/v1/boss-02.webp");
+    expect(storyPoster(5, "ending", 4)).toBe(
+      "/story/hollow-marches/v1/ending-05.webp"
     );
     expect(storyCues(5, "boss", 4)).toHaveLength(5);
     expect(storyCues(5, "boss", 4)[0]).toEqual({

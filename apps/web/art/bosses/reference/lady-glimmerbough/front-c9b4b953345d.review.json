@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/lady-glimmerbough/front-c9b4b953345d.png",
+  "sha256": "c9b4b953345d4231b949d92dc2479081641eb1c3d79f5805c50efd044d912c27",
+  "export": "apps/web/art/bosses/reference/lady-glimmerbough/front-c9b4b953345d.webp",
+  "exportSha256": "4f8c3205e86d39c5b2f2b67ed2f212501d661d7cbf231e2c7ea0fa3aa02ee850",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/lady-glimmerbough/front-c9b4b953345d.prompt.txt",
+  "promptSha256": "47bf4a6d35eb28f6753fafaf9b38c9be11a03f5d640888e42014c4fe1f2d78eb",
+  "illustrationSha256": "619d2e2ca4a7fc7e5a5e4983a067fd22205c7a1073003c3741195a34d909ee17",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "c9b4b953345d4231b949d92dc2479081641eb1c3d79f5805c50efd044d912c27",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

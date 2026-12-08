@@ -652,19 +652,20 @@ describe("the Paralyzed and Field Effect view", () => {
     const placed = applyEvent(
       base,
       BattleEvent.FieldEffectPlaced({
-        field: {
-          id: 9,
-          owner: "player",
-          hero: 0,
-          card: { instanceId: 1, cardId: "mage.wildfire", rank: "rare" },
-          lane: 0,
-          position: 6,
-          lanes: 2,
-          columns: 2,
-          amount: 2,
-          damageType: "fire",
-          turns: 2,
-        },
+        fields: [
+          {
+            id: 9,
+            owner: "player",
+            hero: 0,
+            card: { instanceId: 1, cardId: "mage.wildfire", rank: "rare" },
+            lane: 0,
+            position: 6,
+            amount: 2,
+            damageType: "fire",
+            turns: 2,
+          },
+        ],
+        turns: 2,
       })
     );
     expect(placed.fieldEffects).toEqual([
@@ -674,8 +675,6 @@ describe("the Paralyzed and Field Effect view", () => {
         cardId: "mage.wildfire",
         lane: 0,
         position: 6,
-        lanes: 2,
-        columns: 2,
         damageType: "fire",
         turns: 2,
       },
@@ -1219,11 +1218,12 @@ describe("a card that Unique blocks (GDD 5.4)", () => {
         gear: { weapon: 0, armor: 0, trinket: 0, banner: 0 },
       },
     });
-    const voss = "human.marshalElianVoss";
+    // Only a Specialist has Unique (ADR-0059).
+    const aldric = "human.serAldricStonewall";
     for (const hero of state.sides.player.heroes) {
       hero.hand = [
-        { instanceId: 901, cardId: voss, rank: "epic", countdown: 0 },
-        { instanceId: 902, cardId: voss, rank: "legendary", countdown: 0 },
+        { instanceId: 901, cardId: aldric, rank: "legendary", countdown: 0 },
+        { instanceId: 902, cardId: aldric, rank: "legendary", countdown: 0 },
       ];
     }
     const before = viewFromState(state);
@@ -1245,7 +1245,7 @@ describe("a card that Unique blocks (GDD 5.4)", () => {
     ]);
     const unitId =
       played.units.find(
-        (unit) => unit.source._tag === "Card" && unit.source.cardId === voss
+        (unit) => unit.source._tag === "Card" && unit.source.cardId === aldric
       )?.id ?? -1;
     const died = applyEvent(played, BattleEvent.UnitDied({ unitId }));
     expect(heroOf(died, "player").hand[0]?.blocked).toBe(false);

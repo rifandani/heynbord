@@ -1,0 +1,41 @@
+{
+  "tool": "tools.image_gen__imagegen (built-in)",
+  "model_version": "Not exposed by the built-in tool",
+  "method": "New key art from references, followed by layered code animation. No video generation or external image API.",
+  "calls": [
+    {
+      "output": "mill-plate.png",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-main.txt",
+      "references": [
+        "apps/web/public/battle/hearthvale-region.webp",
+        "apps/web/public/creature/orc/tusk-brute.webp"
+      ],
+      "transparent_background": false
+    },
+    {
+      "output": "actor-sheet.png",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-actors.txt",
+      "references": [
+        "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/mill-plate.png",
+        "apps/web/public/creature/orc/tusk-brute.webp"
+      ],
+      "transparent_background": true
+    },
+    {
+      "output": "foreground-shield.png",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-foreground.txt",
+      "references": [
+        "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/mill-plate.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "output": "smoke-volume.png",
+      "prompt": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-01-art-smoke.txt",
+      "references": [
+        "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-01/mill-plate.png"
+      ],
+      "transparent_background": true
+    }
+  ]
+}

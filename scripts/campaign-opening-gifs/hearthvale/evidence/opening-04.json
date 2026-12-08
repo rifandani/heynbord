@@ -1,0 +1,453 @@
+{
+  "scene": "opening-04",
+  "format": "GIF",
+  "method": "Built-in image generation of four new key-art assets; layered 2.5D camera and connected mesh actor/effect motion in Pillow. No temporal video model.",
+  "dimensions": [1920, 1080],
+  "decoded_frames": 300,
+  "distinct_decoded_frames": 300,
+  "distinct_original_RGB_frames": 300,
+  "delay_pattern_ms": [30, 30, 40],
+  "delay_distribution": {
+    "30": 200,
+    "40": 100
+  },
+  "all_delays_match": true,
+  "total_ms": 10000,
+  "loop": 0,
+  "gif_path": "apps/web/public/story/hearthvale/v5/opening-04.gif",
+  "poster_path": "apps/web/public/story/hearthvale/v5/opening-04.poster.webp",
+  "gif_bytes": 536376741,
+  "poster_bytes": 3123510,
+  "gif_sha256": "59a4ce2631a0161baf380ac99a2c147b3837d6fed0b4b7c7fa8c2152230d0d94",
+  "poster_sha256": "d7911444e8c8119618a2079835de15cccf571a0712f9c8483f99e6059f567e49",
+  "poster_dimensions": [1920, 1080],
+  "poster_is_static": true,
+  "sample_time": "Cumulative presentation delays.",
+  "gif_validation": {
+    "frames": 300,
+    "dimensions_match_every_frame": true,
+    "durations_match": true,
+    "loop": 0,
+    "average_fps": 30
+  },
+  "boundary_comparison": {
+    "mean_absolute_channel_difference": 7.4933,
+    "changed_pixel_percent": 57.9763
+  },
+  "adjacent_frame_difference": {
+    "min": 3.09914,
+    "mean": 12.204411872909699,
+    "max": 25.65735,
+    "p95": 22.251533999999996
+  },
+  "continuous_endpoint_exact_match": true,
+  "encoding": {
+    "source": "Original RGB render at every cumulative frame time; no lossy animation transcode.",
+    "shared_encoder_metrics": {
+      "encoder": "Pillow GifImagePlugin incremental GIF89a / LZW",
+      "input": "Original RGB renders sampled at cumulative presentation delays",
+      "palette": {
+        "type": "stable scene-global median-cut",
+        "colors": 256,
+        "sample_indices": [
+          0, 16, 31, 47, 63, 79, 94, 105, 110, 126, 142, 157, 173, 189, 205,
+          220, 236, 252, 268, 283, 299
+        ],
+        "sample_times_seconds": [
+          0.0, 0.53, 1.03, 1.56, 2.1, 2.63, 3.13, 3.5, 3.66, 4.2, 4.73, 5.23,
+          5.76, 6.3, 6.83, 7.33, 7.86, 8.4, 8.93, 9.43, 9.96
+        ],
+        "training_thumbnail_size": [320, 180],
+        "sha256": "e477893993fc5c68e656079f31a34c529aa113c7ef99e22964f9e959644fec99"
+      },
+      "dither": "Floyd-Steinberg: retain smoke and sky gradients; fine moving grain is visible",
+      "dither_comparison_sample_mae": {
+        "0": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 5.071215
+          },
+          "none": {
+            "mean_absolute_rgb": 4.252691
+          }
+        },
+        "105": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 5.741537
+          },
+          "none": {
+            "mean_absolute_rgb": 4.599612
+          }
+        },
+        "225": {
+          "floyd_steinberg": {
+            "mean_absolute_rgb": 5.71332
+          },
+          "none": {
+            "mean_absolute_rgb": 4.576239
+          }
+        }
+      },
+      "compression": {
+        "method": "GIF lossless LZW with opaque changed-bounding-box frames",
+        "spatial_or_temporal_reduction": false,
+        "local_palettes": false,
+        "frame_merging": false,
+        "disposal": 1,
+        "raw_rgb_bytes": 1866240000,
+        "encoded_bytes": 536376741,
+        "encoded_to_raw_ratio": 0.28741,
+        "mean_frame_rectangle_fraction": 1.0
+      },
+      "memory_strategy": "One original RGB frame, current/previous indexed frame, small training atlas and bounded decoder state; no retained 300-frame RGB list",
+      "unique_quantized_frames": 300,
+      "independent_decode": {
+        "format": "GIF",
+        "decoded_frames": 300,
+        "unique_decoded_frames": 300,
+        "dimensions": [[1920, 1080]],
+        "all_delays_ms": [
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40,
+          30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30,
+          40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40, 30,
+          30, 40, 30, 30, 40, 30, 30, 40, 30, 30, 40
+        ],
+        "total_ms": 10000,
+        "loop": 0,
+        "bytes": 536376741,
+        "sha256": "59a4ce2631a0161baf380ac99a2c147b3837d6fed0b4b7c7fa8c2152230d0d94"
+      },
+      "elapsed_seconds": 240.056,
+      "limits": [
+        "GIF has at most 256 colors per scene. Palette quantization loses color detail.",
+        "Dithering reduces broad gradient bands but adds fine grain and temporal shimmer.",
+        "Full camera and subject motion is retained. Broad motion limits lossless delta compression."
+      ]
+    },
+    "rgb_bytes_before_quantization": 1866240000,
+    "gif_to_raw_RGB_ratio": 0.28741,
+    "compression_reduction_percent": 71.259,
+    "sample_decoded_vs_original_RGB_difference": {
+      "0": {
+        "mean_absolute_channel_difference": 5.07121,
+        "changed_pixel_percent": 99.6457,
+        "p95_absolute_channel_difference": 18.0,
+        "psnr_db": 29.65689
+      },
+      "75": {
+        "mean_absolute_channel_difference": 5.06696,
+        "changed_pixel_percent": 99.6829,
+        "p95_absolute_channel_difference": 17.0,
+        "psnr_db": 29.78611
+      },
+      "150": {
+        "mean_absolute_channel_difference": 5.69853,
+        "changed_pixel_percent": 99.8142,
+        "p95_absolute_channel_difference": 20.0,
+        "psnr_db": 28.85581
+      },
+      "225": {
+        "mean_absolute_channel_difference": 5.71332,
+        "changed_pixel_percent": 99.8167,
+        "p95_absolute_channel_difference": 20.0,
+        "psnr_db": 28.85036
+      },
+      "299": {
+        "mean_absolute_channel_difference": 5.07126,
+        "changed_pixel_percent": 99.6443,
+        "p95_absolute_channel_difference": 18.0,
+        "psnr_db": 29.65371
+      }
+    },
+    "frame_150_region_quality": {
+      "skin": {
+        "mean_absolute_channel_difference": 7.93134,
+        "changed_pixel_percent": 99.8879,
+        "p95_absolute_channel_difference": 27.0,
+        "psnr_db": 26.39086
+      },
+      "brass": {
+        "mean_absolute_channel_difference": 5.99896,
+        "changed_pixel_percent": 99.4011,
+        "p95_absolute_channel_difference": 21.0,
+        "psnr_db": 28.88004
+      },
+      "mist": {
+        "mean_absolute_channel_difference": 5.10476,
+        "changed_pixel_percent": 99.7102,
+        "p95_absolute_channel_difference": 19.0,
+        "psnr_db": 29.98393
+      },
+      "rain_and_wood": {
+        "mean_absolute_channel_difference": 3.91967,
+        "changed_pixel_percent": 99.7025,
+        "p95_absolute_channel_difference": 13.0,
+        "psnr_db": 32.15691
+      }
+    },
+    "palette_quantization": true,
+    "indexed_bytes_before_LZW": 622080000,
+    "gif_to_raw_indexed_ratio": 0.862231,
+    "compression_scope": "The raw RGB comparison includes palette color loss. LZW is lossless after quantization. Broad motion can require full-frame rectangles.",
+    "frame_150_region_boxes": {
+      "skin": [1080, 235, 1240, 380],
+      "brass": [1080, 490, 1300, 660],
+      "mist": [680, 90, 900, 250],
+      "rain_and_wood": [290, 520, 510, 740]
+    }
+  },
+  "source_art": [
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/baron.webp",
+      "sha256": "f9436f785b7c2c9aa52e481e3dfdc0bcf562dcaf4ebcfa00295020866f551b5c",
+      "dimensions": [1145, 1374],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "fully_transparent_percent": 42.932
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/beam-layer.webp",
+      "sha256": "8bffc2631626ea71ab114f3dfb3ab3ee2dc4e52ab29aacaf04de353f440b199c",
+      "dimensions": [666, 222],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "fully_transparent_percent": 56.8
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/cart-layer.webp",
+      "sha256": "ebbf1a94954b6782d61f81c5e1073ee9d85eb86f628f6a38d8f031f9cbe704f5",
+      "dimensions": [298, 346],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "fully_transparent_percent": 19.791
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/clean.webp",
+      "sha256": "8acd72b17c4e178365951d2febc14fa37bf51dc09a3f60a2c85d54dbd236b090",
+      "dimensions": [1672, 941],
+      "mode": "RGB"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/gate.webp",
+      "sha256": "ad06e05c62059a1a10f6df1f0c7c9faede9e0cf3a58add6656dd08fd7ff40291",
+      "dimensions": [1672, 941],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "fully_transparent_percent": 51.034
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/left-layer.webp",
+      "sha256": "c2e6d4fd3a74a122873db2eb7ddc6bef9a9b9778111e47bbd990fe3cca612de7",
+      "dimensions": [396, 579],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "fully_transparent_percent": 26.051
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/plate.webp",
+      "sha256": "ae0b1257f20f8346b60e53b55132261c9246cd5c789b4df9726ca9857a8b27d4",
+      "dimensions": [1672, 941],
+      "mode": "RGB"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/art/cinematic/opening-04/right-layer.webp",
+      "sha256": "1b4d853ef58cc0acd1b02e89c6a73eb02e61811b210f5410427c0ae7925cb88d",
+      "dimensions": [570, 441],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "fully_transparent_percent": 62.939
+    }
+  ],
+  "reference_art": [
+    {
+      "path": "apps/web/public/battle/hearthvale-region.webp",
+      "sha256": "8a9d9ffe869c686f5c15285175e08b92eb02971a2fb7ff494d60900f786ec2f9"
+    },
+    {
+      "path": "apps/web/public/dungeons/stop-3.webp",
+      "sha256": "e5626df556dd3cb97aa3f064ce27b9111a0be4f1b6879be28bac0cce4146cea6"
+    },
+    {
+      "path": "apps/web/public/creature/orc/tusk-brute.webp",
+      "sha256": "56b5d5be62cf72f63866dde3efb668cd0e76b60bc68fd649097cebad8c452bcb"
+    }
+  ],
+  "main_prompt": {
+    "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-04.txt",
+    "text": "Create the fourth Hearthvale opening shot: Baron Brassbelly and his hired Orc soldiers control the valley's roads. Stage it as an imposing character reveal at an actual blockade, with the threat visible in faces, materials, movement and light.\n\nIdentity and setting\nUse the existing Baron in the Dungeon 3 painting as the identity reference: a heavy, proud outlaw lord with a curled moustache, a broad feathered hat, rich red clothing, an oversized brass or gold belly plate, and his recognizable crossbow. Rebuild him as a fully integrated figure in the new shot; do not paste the old cutout over a map. He stands beside a muddy road toll barrier near his timber hall. Thick wooden gates, rope, iron fittings and dark red banners close the road. At least two distinct hired Orc soldiers flank the road, with heavy armor, rough green skin, damaged shields and substantial weapons based on the game's Orc art. A halted bread cart and its driver show the cost of the blockade. The distant hall and valley remain recognizable through storm mist.\n\nCharacter and action\nBegin on a gloved hand turning a heavy gold coin, or a toll barrier moving into place. Reveal the Baron as he shifts his weight, lifts his crossbow or makes a commanding arm motion. His feather and coat respond to gusts. An Orc advances a shield or brings a spear across the road; the stopped cart remains behind the barrier. A few gold coins catch light near the Baron's hand or a heavy purse. Around three seconds, a distant lightning event gives a brief, localized cold rim to the figures, with a subtle camera impact matching the existing thunder and drum cues. Rain falls at several depths and breaks into small splashes on the road. The action should show control and intimidation, not a random battle or newly invented defeat.\n\nCamera and timing\nUse a low three-quarter angle that makes the Baron imposing without hiding his face. Track along the wet barrier in the first two seconds, then arc around its edge to reveal him and the Orcs. Give the near fence, Baron, guards, cart and far hall distinct parallax. Let the camera settle with the Baron as the main focal subject by five seconds; retain character breathing, feather motion, rain and practical light. Use a coherent closed arc or a moving foreground banner/fog veil to form the 10-second loop. Never slide a rigid character cutout across the screen.\n\nLook and lighting\nA high-budget stylized fantasy antagonist shot with photorealistic surface detail: hammered and tarnished brass, engraved metal, rain beads on leather, coarse red cloth, worn velvet, individual feather strands, muddy wood and convincing skin. Use a warm torch or hall light as a motivated key, a narrow deep-red rim near the shoulder, and cold storm backlight to separate hat, crossbow and Orc silhouettes. Let the wet road reflect broken torch shapes and blue sky. Build rich atmospheric depth with near rain streaks, medium-distance mist, smoky torches and softer distant architecture. Use natural contact shadows, restrained bloom, readable eyes and a strong face light. Avoid flat blue-gray grading, overblown gold, and artificial red outline halos.\n\nDelivery\nA silent full-color 1920x1080 animated WebP, 300 distinct frames in 10 seconds at an average of 30 fps, with [30,30,40] ms delays repeated 100 times and an infinite smooth loop. Encode from original RGB renders at quality 82, method 5, mixed compression. Deliver opening-04.webp as the animation and opening-04.poster.webp as the separate static poster. Keep the face, crossbow and road threat above the bottom fifth. No name plate, captions, text, interface, logo, border or visible Player Hero. No pasted dungeon background around the boots, sharp rectangular crop edges, floating fences, miniature card stickers, or meaningless lightning flashes.\n",
+    "sha256": "e92271cd1ad1a53f66ecdad346119886e4e81ae1c5d4ba7a4951e42a176eea10"
+  },
+  "delivery_override": "The source prompt is kept exactly. The current user request changes delivery to compressed GIF v5 from original RGB; the static WebP poster stays independent.",
+  "exact_art_prompts": [
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-04-art-baron.txt",
+      "text": "Use case: stylized-concept. Asset type: full-body transparent actor for a cinematic layered fantasy film shot.\nReferences: Dungeon 3 is Baron Brassbelly's IDENTITY reference, not a background; new rainy toll-road plate is lighting and camera reference.\nCreate Baron Brassbelly alone, full body, facing three-quarter toward camera left but looking down toward the viewer with a smug commanding expression. A short, very stout human outlaw lord, large round belly, curled black moustache, rosy weathered cheeks, readable brown eyes. EXACT distinctive costume: huge wide dark purple feathered cavalier hat with several sweeping ivory and red plumes; worn rich dark red velvet coat with ivory fur trim, purple cloth below, oversized tarnished hammered brass belly plate with engraved ornament, heavy belt, brass leg guards, wet dark leather gloves and boots. Match the reference's playful-but-threatening fantasy identity.\nHe holds an elaborate compact wood-and-brass CROSSBOW in his right hand, lifted beside his torso, bow arms clearly visible and believable. His left gloved hand is held out at waist height toward the viewer, pinching ONE heavy gold coin between thumb and forefinger. Natural hands, five fingers, coherent weapon, no sword, no spear. He has a heavy gold purse at his belt. Both arms away from torso enough for later articulation. Feet apart, weight heavy and grounded. Tail of red coat fans to his left; feather separates cleanly from hat. Full feet visible, ample clear margin, no cropped hat or weapon. Keep all edges clean for compositing, preserve fine feather filaments.\nCamera: low three-quarter waist-height lens 32mm, actor integrated as if standing on the empty center-right road of the scene plate. Warm fire from frame-left illuminates face, brass and wet cloth; narrow natural crimson reflection on right shoulder, cool storm blue backlight on hat rim. Photorealistic rain beads, metal scratches, coarse wet velvet, individual feather strands and fine skin texture with stylized fantasy proportions. High-budget fantasy antagonist, not plastic toy or flat painted sticker.\nTRANSPARENT BACKGROUND with real alpha, absolutely no road, environment, rectangle, cast shadow, background glow, other figure, text, logo or border. No halo, no hard shadow attached to feet, no white matte. Single actor only, high-resolution portrait canvas.\n",
+      "sha256": "46a47645f5c14640e1f9aa5adef9d0761cc17880f13b751de16868ca2e0bd76c"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-04-art-clean.txt",
+      "text": "Use case: precise-object-edit. Asset type: clean environment depth plate for the same cinematic shot.\nEdit the rainy toll-road image only. Remove BOTH Orc soldiers with their held weapons and shields, the bread cart with all its contents and its human driver, and the horizontal toll barrier beam and its middle support posts. Reconstruct the empty muddy road, grass, distant landscape and wet ground that were behind them. Keep the SAME camera, geometry, light, rain, 16:9 framing, pine valley, hat-roof hall, left timber shelter, hanging brazier, red banners hanging above and far-right fence. Keep the near left mossy fence post and rope. There must be NO person, no guard, no cart, no duplicate weapon, no new structure. Preserve the warmth from the brazier and the rich cool storm depth. This will be the background behind independently moving cut-out figures from the unedited source. High-definition textured natural painting, no extra text or effects.\n",
+      "sha256": "7a656b3a2436016d41fcd5ec11cdc0584baadcf7e486a3094f56cba812112ba6"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-04-art-gate.txt",
+      "text": "Use case: stylized-concept. Asset type: transparent foreground depth prop for a low-angle fantasy film toll-road shot.\nReference image is material and lighting only. Create ONE very close wooden toll gate corner: a massive wet vertical square timber post at the left third of a wide 16:9 transparent canvas, running nearly the full height, dark iron bands with large hand-forged rivets, coiled rope near mid-height. From the post a thick rough horizontal gate beam extends toward the right frame edge across the LOWER THIRD, viewed obliquely low from the side. A torn deep crimson cloth banner hangs from the upper part of the post to mid-height; rich heavy wet velvet with frayed bottom, NO symbols or words. The top right two-thirds stays fully transparent. Actual transparent background. Photorealistic saturated wood grain, moss, rain beads, iron rust, fiber ropes, narrow warm torch highlights on frame-left and cold blue storm edge on frame-right. Substantial construction with joined post and beam, believable weight, high detail. No environment, no people, no flame, no text, no background matte, no floor, no cast shadow, no white halo. The object is a close foreground occluder, its entire outline should have real alpha except where post touches canvas edges. 1920x1080 wide high-resolution.\n",
+      "sha256": "d22911613744823561545bcff3f24ec9697ea7d47f3adf6a086a371a56eb2e4d"
+    },
+    {
+      "path": "scripts/campaign-opening-gifs/hearthvale/prompts/cinematic/opening-04-art-plate.txt",
+      "text": "Use case: stylized-concept.\nAsset type: new high-definition cinematic environment plate for an animated fantasy opening, wide 16:9 2560x1440 composition.\nReference images: the Hearthvale valley map is world design reference only, not a camera or background to reuse; the Dungeon 3 painting defines the feather-hat timber hall and theatrical fantasy detail; the Orc card defines green leathery skin, tusks, battered iron and rough leather.\nGenerate an entirely NEW low three-quarter eye-level-at-waist cinematic view from a muddy toll road in Hearthvale during a blue dusk rainstorm. A wealthy outlaw controls the bread roads. The tall curving ochre hat-roof timber hall stands on a hill in the background upper right, behind mist and pine forests. Distant layered fields, river and mountains are softened by storm atmosphere.\nComposition: a wet timber toll barrier crosses the middle ground from left toward center, with heavy iron hinges, rope bindings, red pennants and broken warm reflections in puddles. On the left middle ground (x20%, y45%), a broad green tusked Orc guard in battered dark steel plate holds a heavy dented round shield forward and a lowered substantial sword. On the far right middle ground (x88%, y47%), a DIFFERENT tall green Orc guard in scarred leather and armor braces a long spear diagonally across the road. Natural readable faces, clear hands gripping weapons, no malformed fingers. Behind the barrier at left center (x40%,y52%), a halted two-wheel bread cart full of bread sacks, round loaves and a worried human driver in a brown hood. Both guards and the cart grounded, feet in mud with contact shadows.\nKeep the foreground center-right (x52-77%, y22-95%) as EMPTY WET ROAD: reserve that space for the separate Baron actor. Do not put any Baron, main hero, human portrait, horse, gold armor or other person there. Guards should be visible outside this actor space. The camera looks along the thick near barrier toward this reserved area; detailed mossy wet fenceposts frame the left edge, not across the reserved face position.\nHigh-budget fantasy film still with photorealistic surface textures and stylized fantasy proportions. Believable wet grain, rust, iron nails, coarse crimson cloth, leather scuffs, rain beads, muddy ruts, stone and soft grass. Cold blue storm backlight separates figures; warm practical brazier at left adds golden key light to guards and the reserved actor position. Deep crimson banner light reflects in wet wood. Rich atmospheric depth, near details crisp, distant hall soft. Eye-level low angle, 32mm lens, restrained bloom, natural rich tonal range, face lighting readable, dark areas still detailed. Important faces and weapons above bottom fifth. No text, captions, interface, border, card art, map view, floating props, isolated stickers, exaggerated neon outlines, lightning bolt, huge flame or battle defeat. This is a single new artwork, not a collage.\n",
+      "sha256": "82219c64db4a8b4739b20f104d0e2e50e107ef7b94eff0d05de6fcff17c19c1a"
+    }
+  ],
+  "camera": {
+    "type": "Low three-quarter 2.5D track and closed return arc",
+    "timing": "0-5s passes wet foreground post; holds 5-7.5s; returns 7.5-10s",
+    "background_zoom": [1.024, 1.043],
+    "baron_parallax_px": 82,
+    "foreground_travel_px": 1580,
+    "foreground_scale": [1.38, 1.15],
+    "depth_layers": [
+      "hall/valley/road",
+      "mist",
+      "cart/driver",
+      "far spear guard",
+      "near shield guard",
+      "toll beam",
+      "Baron",
+      "near gate/banner",
+      "rain"
+    ]
+  },
+  "subject_motion": {
+    "baron": "Connected mesh with anchored feet: crossbow lift, hand gesture, breathing, weight shift, feather bending and coat gusts",
+    "guards": "Shield advance with shoulder deformation; spear-blade sweep with grip near anchor",
+    "gate": "2-degree hinge lowering; close gate corner occludes and reveals scene",
+    "weather": "Three rain depths, 80 expanding puddle ripples, drifting textured mist, local practical light",
+    "lightning": "Double local storm-light event at 3.03/3.23s, cold actor fill and 2px camera response",
+    "fixed_camera_actor_image_differences": {
+      "0-2.5s": {
+        "mean_absolute_channel_difference": 20.76339,
+        "changed_pixel_percent": 57.3118,
+        "crossbow_arm": {
+          "mean_absolute_channel_difference": 32.25441,
+          "changed_pixel_percent": 59.9414
+        },
+        "feather": {
+          "mean_absolute_channel_difference": 33.18982,
+          "changed_pixel_percent": 67.1091
+        },
+        "coat_tail": {
+          "mean_absolute_channel_difference": 16.875,
+          "changed_pixel_percent": 72.2791
+        }
+      },
+      "2.5-5s": {
+        "mean_absolute_channel_difference": 20.8357,
+        "changed_pixel_percent": 56.9225,
+        "crossbow_arm": {
+          "mean_absolute_channel_difference": 28.47697,
+          "changed_pixel_percent": 56.5263
+        },
+        "feather": {
+          "mean_absolute_channel_difference": 26.73988,
+          "changed_pixel_percent": 67.0338
+        },
+        "coat_tail": {
+          "mean_absolute_channel_difference": 17.32775,
+          "changed_pixel_percent": 72.2003
+        }
+      },
+      "5-7.5s": {
+        "mean_absolute_channel_difference": 24.40206,
+        "changed_pixel_percent": 57.4239,
+        "crossbow_arm": {
+          "mean_absolute_channel_difference": 32.96334,
+          "changed_pixel_percent": 61.9374
+        },
+        "feather": {
+          "mean_absolute_channel_difference": 39.40863,
+          "changed_pixel_percent": 69.553
+        },
+        "coat_tail": {
+          "mean_absolute_channel_difference": 31.16279,
+          "changed_pixel_percent": 71.7384
+        }
+      }
+    },
+    "fixed_camera_guard_image_differences": {
+      "left": {
+        "mean_absolute_channel_difference": 16.25175,
+        "changed_pixel_percent": 73.1346
+      },
+      "right": {
+        "mean_absolute_channel_difference": 11.80231,
+        "changed_pixel_percent": 38.8738
+      }
+    },
+    "nominal_deformation_amplitudes_px": {
+      "crossbow_lift": 38,
+      "feather_gust": 24,
+      "coat_gust": 28,
+      "shield_advance": 19,
+      "spear_peak_to_peak": 58
+    },
+    "metric_scope": "Actor and guard differences compare isolated deformed art at a fixed camera; whole-frame metrics are not proof of actor movement."
+  },
+  "renderer": {
+    "python": "3.14.7",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "code_sha256": "0cdc82baf97a96521b7dc7d6ac13ce22ce9785b3fbbffdbd021828eedb26ca52",
+    "memory": "Shared streaming GIF encoder; current/previous decoded RGB frames and small review images; no 300-frame RGB list",
+    "new_project_dependencies": [],
+    "observed_export_RSS_MiB": 301.625,
+    "observed_export_RSS_scope": "One process sample during full export; this is not a measured peak."
+  },
+  "review": {
+    "decoded_frames": [0, 60, 90, 150, 225, 299],
+    "contact_sheet": "out/story-scenes/cinematic/opening-04-gif-v5/decoded-contact.jpg",
+    "short_sequence": "out/story-scenes/cinematic/opening-04-gif-v5/action-strip.jpg",
+    "loop_seam": "out/story-scenes/cinematic/opening-04-gif-v5/decoded-loop-seam-298-299-000-001.jpg",
+    "palette_detail": "out/story-scenes/cinematic/opening-04-gif-v5/palette-detail-original-top-decoded-bottom.png",
+    "status": "Inspected decoded contact, action strip, loop boundary and original-versus-decoded material details with image tools.",
+    "dither_choice": "out/story-scenes/cinematic/opening-04-gif-v5/dither-choice-original-none-final.png",
+    "findings": [
+      "The foreground gate reveals the Baron, both Orc guards, the halted bread cart and the hall. The saved composition and camera path remain.",
+      "The 298/299/0/1 contact shows continuous foreground position with small rain changes. The render at 10 seconds equals the render at 0 seconds exactly.",
+      "Floyd-Steinberg keeps smoother skin and mist tonal transitions than the no-dither review sample, but adds visible fine color grain. Brass and wood remain readable.",
+      "Full-frame decoded samples have mean absolute RGB channel differences of 5.06696 to 5.71332 on a 0-255 scale. The face crop has more visible palette error.",
+      "The mean changed rectangle fraction is 1.0, so frame cropping gives no measured size reduction for this moving shot."
+    ]
+  },
+  "limits": [
+    "2.5D camera cannot reveal unseen sides or change the true 3D view of actors.",
+    "Actor uses connected local deformation of one pose, not a fully rigged 3D character.",
+    "Coin has hand articulation and glint, not a complete physical coin flip.",
+    "Source scene contains some baked rain streaks and a still torch flame under added moving weather and light.",
+    "Scene source is 1672x941; Baron is 1145x1374. Final 1920x1080 uses high-quality resampling.",
+    "GIF quantizes RGB to a trained palette with at most 256 colors; skin, brass, mist and rain can lose color detail or show dither texture. The independent poster is lossless WebP.",
+    "Floyd-Steinberg dithering adds visible fine grain and can cause temporal shimmer."
+  ],
+  "provenance_validation": {
+    "source_and_reference_hashes_match_previous_evidence": true,
+    "exact_prompts_unchanged": true,
+    "camera_and_original_motion_diagnostics_unchanged": true,
+    "v4_animation_sha256_unchanged": "6adeec9acbbf1810496cb672ecd289c178a2854aea50eedf6ea2abaf11be7e3d",
+    "v4_poster_sha256_unchanged": "d7911444e8c8119618a2079835de15cccf571a0712f9c8483f99e6059f567e49",
+    "independent_v5_static_poster_matches_original_RGB_poster": true
+  }
+}

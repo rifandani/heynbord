@@ -1,0 +1,22 @@
+{
+  "status": "generated",
+  "approval": "pending",
+  "source": "apps/web/art/bosses/reference/rootwarden-sylla/details-64cf426f0358.png",
+  "sha256": "64cf426f03584379f0f96ecf51c7e9afdbb501b69f0349e8b6d8c4098a9bb588",
+  "export": "apps/web/art/bosses/reference/rootwarden-sylla/details-64cf426f0358.webp",
+  "exportSha256": "51489bec790fb0c8e98598721a28a3311ecd24f8c36a72b23763ac900baadde4",
+  "width": 1086,
+  "height": 1448,
+  "generator": "built-in image_gen",
+  "prompt": "apps/web/art/bosses/reference/rootwarden-sylla/details-64cf426f0358.prompt.txt",
+  "promptSha256": "3dcaa4f6ae96dc5993c9fd24c7540f2244ff7c097bc2c5fe1eb405a6e6298d97",
+  "illustrationSha256": "e4e8573841691aa4b074f62b7bc513ee0f6d738d79d8b5c5fdf114244decb5c7",
+  "visualReview": {
+    "date": "2026-11-11",
+    "reviewer": "implementation agent",
+    "status": "ready-for-maintainer-review",
+    "sha256": "64cf426f03584379f0f96ecf51c7e9afdbb501b69f0349e8b6d8c4098a9bb588",
+    "method": "Viewed the seven-image character contact sheet, in main/cutout/front/three-quarter/side/back/details order.",
+    "notes": "Face, body, costume, palette, props and complete silhouette agree with the selected source. Separate views contain one character; details are a sheet. Human approval remains separate."
+  }
+}

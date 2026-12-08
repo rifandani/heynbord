@@ -109,6 +109,8 @@ test.describe("Packs", () => {
     await open.click();
     const reveal = page.getByTestId("pack-reveal");
     await expect(reveal).toBeVisible();
+    // The ritual: the Player tears the Pack open first.
+    await page.getByTestId("pack-tear").click();
     await page.getByTestId("reveal-all").click();
     await expect(
       reveal.getByTestId("reveal-cards").locator("[data-flipped]")
@@ -150,6 +152,8 @@ test.describe("Packs", () => {
     await expect(races).toBeHidden();
     const reveal = page.getByTestId("pack-reveal");
     await expect(reveal.getByTestId("race-stamp").first()).toBeAttached();
+    // The ritual: the Player tears the Pack open first.
+    await page.getByTestId("pack-tear").click();
     await page.getByTestId("reveal-all").click();
     const cards = await revealedCards(page);
     expect(cards).toHaveLength(5);
@@ -166,6 +170,8 @@ test.describe("Packs", () => {
     await openPacks(page);
     await setCoin(page, 350);
     await page.getByTestId("pack-open-peddler").click();
+    // The ritual: the Player tears the Pack open first.
+    await page.getByTestId("pack-tear").click();
     await page.getByTestId("reveal-all").click();
     const cards = await revealedCards(page);
     await page.getByTestId("reveal-done").click();
@@ -224,6 +230,8 @@ test.describe("Packs", () => {
     const reveal = page.getByTestId("pack-reveal");
     await expect(reveal).toBeVisible();
     await expect(reveal.getByTestId("class-stamp").first()).toBeAttached();
+    // The ritual: the Player tears the Pack open first.
+    await page.getByTestId("pack-tear").click();
     await page.getByTestId("reveal-all").click();
     const cards = await revealedCards(page);
     expect(cards).toHaveLength(5);

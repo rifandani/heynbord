@@ -372,6 +372,18 @@ describe("Thunderstorm (GDD 5.5)", () => {
   });
 });
 
+/** The Field Effect of a Rare Wildfire of the player on one Square. */
+const wildfireOn = (lane: number, position: number) =>
+  expect.objectContaining({
+    owner: "player",
+    lane,
+    position,
+    // A Rank table: 4 at Rare.
+    amount: 4,
+    damageType: "fire",
+    turns: 2,
+  });
+
 describe("Field Effects (GDD 4.8): Wildfire and Blizzard", () => {
   it("targets each corner Square of an area inside the Board: Wildfire 2 × 2, Blizzard 3 × 3", () => {
     const state = emptyBattle({ lanes: 3 });
@@ -431,29 +443,26 @@ describe("Field Effects (GDD 4.8): Wildfire and Blizzard", () => {
     });
     preventRout(state);
     const placed = run(state, play(0, square(0, 6)));
+    // One Field Effect on each Square of the area (ADR-0061).
     expect(eventsOfType(placed.events, "FieldEffectPlaced")).toEqual([
       expect.objectContaining({
-        field: expect.objectContaining({
-          owner: "player",
-          lane: 0,
-          position: 6,
-          lanes: 2,
-          columns: 2,
-          // A Rank table: 4 at Rare.
-          amount: 4,
-          damageType: "fire",
-          turns: 2,
-        }),
+        turns: 2,
+        fields: [
+          wildfireOn(0, 6),
+          wildfireOn(0, 7),
+          wildfireOn(1, 6),
+          wildfireOn(1, 7),
+        ],
       }),
     ]);
-    expect(placed.state.fieldEffects).toHaveLength(1);
+    expect(placed.state.fieldEffects).toHaveLength(4);
     // No hit before the End Phase.
     expect(eventsOfType(placed.events, "DamageDealt")).toEqual([]);
 
     const firstEnd = run(placed.state, Command.EndTurn());
-    expect(eventsOfType(firstEnd.events, "FieldEffectStruck")).toEqual([
-      expect.objectContaining({ turns: 1 }),
-    ]);
+    expect(eventsOfType(firstEnd.events, "FieldEffectStruck")).toEqual(
+      Array.from({ length: 4 }, () => expect.objectContaining({ turns: 1 }))
+    );
     const fieldHits = eventsOfType(firstEnd.events, "DamageDealt").filter(
       (event) => event.source === "field"
     );
@@ -467,17 +476,19 @@ describe("Field Effects (GDD 4.8): Wildfire and Blizzard", () => {
     }
     expect(unitById(firstEnd.state, outside.id)?.hp).toBe(20);
     expect(unitById(firstEnd.state, friend.id)?.hp).toBe(20);
-    expect(firstEnd.state.fieldEffects[0]?.turns).toBe(1);
+    expect(firstEnd.state.fieldEffects.map((each) => each.turns)).toEqual([
+      1, 1, 1, 1,
+    ]);
 
     // No hit in the enemy End Phase.
     const enemyEnd = run(firstEnd.state, Command.EndTurn());
     expect(eventsOfType(enemyEnd.events, "FieldEffectStruck")).toEqual([]);
 
     const secondEnd = run(enemyEnd.state, Command.EndTurn());
-    expect(eventsOfType(secondEnd.events, "FieldEffectStruck")).toEqual([
-      expect.objectContaining({ turns: 0 }),
-    ]);
-    expect(eventsOfType(secondEnd.events, "FieldEffectEnded")).toHaveLength(1);
+    expect(eventsOfType(secondEnd.events, "FieldEffectStruck")).toEqual(
+      Array.from({ length: 4 }, () => expect.objectContaining({ turns: 0 }))
+    );
+    expect(eventsOfType(secondEnd.events, "FieldEffectEnded")).toHaveLength(4);
     expect(secondEnd.state.fieldEffects).toEqual([]);
   });
 
@@ -509,19 +520,91 @@ describe("Field Effects (GDD 4.8): Wildfire and Blizzard", () => {
     expect(current.fieldEffects).toEqual([]);
   });
 
-  it("two Field Effects on the same Square both hit", () => {
+  it("two Field Effects of different cards on the same Square both hit", () => {
+    const state = emptyBattle({ lanes: 3 });
+    giveHand(state, "player", [
+      ["mage.wildfire", 0, "rare"],
+      ["mage.blizzard", 0, "epic"],
+    ]);
+    const enemy = unitAt(state, "enemy", 6, { hp: 20, maxHp: 20, speed: 0 });
+    preventRout(state);
+    const first = run(state, play(0, square(0, 6)));
+    const second = run(first.state, play(0, square(0, 6)));
+    // Wildfire has 4 Squares and Blizzard has 9: no stack.
+    expect(second.state.fieldEffects).toHaveLength(13);
+    const ended = run(second.state, Command.EndTurn());
+    expect(eventsOfType(ended.events, "FieldEffectStruck")).toHaveLength(13);
+    expect(unitById(ended.state, enemy.id)?.hp).toBe(20 - 4 - 5);
+  });
+
+  it("the same card on the same Squares stacks the turns of each Square (ADR-0061)", () => {
     const state = emptyBattle({ lanes: 2 });
     giveHand(state, "player", [
       ["mage.wildfire", 0, "rare"],
       ["mage.wildfire", 0, "rare"],
     ]);
-    const enemy = unitAt(state, "enemy", 6, { hp: 20, maxHp: 20, speed: 0 });
+    const enemy = unitAt(state, "enemy", 6, { hp: 40, maxHp: 40, speed: 0 });
     preventRout(state);
     const first = run(state, play(0, square(0, 6)));
+    // The second area is 1 Square nearer to the player Hero: Column 6 is in
+    // both areas, Column 5 is new, and Column 7 keeps its 2 turns.
     const second = run(first.state, play(0, square(0, 5)));
-    const ended = run(second.state, Command.EndTurn());
-    expect(eventsOfType(ended.events, "FieldEffectStruck")).toHaveLength(2);
-    expect(unitById(ended.state, enemy.id)?.hp).toBe(20 - 4 - 4);
+    expect(eventsOfType(second.events, "FieldEffectPlaced")).toEqual([
+      expect.objectContaining({
+        turns: 2,
+        fields: [
+          expect.objectContaining({ lane: 0, position: 5, turns: 2 }),
+          expect.objectContaining({ lane: 0, position: 6, turns: 4 }),
+          expect.objectContaining({ lane: 1, position: 5, turns: 2 }),
+          expect.objectContaining({ lane: 1, position: 6, turns: 4 }),
+        ],
+      }),
+    ]);
+    const turnsAt = (lane: number, position: number) =>
+      second.state.fieldEffects
+        .filter((field) => field.lane === lane && field.position === position)
+        .map((field) => field.turns);
+    expect(turnsAt(0, 6)).toEqual([4]);
+    expect(turnsAt(0, 7)).toEqual([2]);
+    expect(turnsAt(0, 5)).toEqual([2]);
+    expect(second.state.fieldEffects).toHaveLength(6);
+
+    // The stack hits 1 time in each End Phase of its owner, for 4 Turns.
+    let current = second.state;
+    const hits: number[] = [];
+    for (let turn = 0; turn < 8; turn += 1) {
+      const next = run(current, Command.EndTurn());
+      hits.push(
+        eventsOfType(next.events, "DamageDealt").filter(
+          (event) =>
+            event.source === "field" &&
+            event.target._tag === "Unit" &&
+            event.target.unitId === enemy.id
+        ).length
+      );
+      current = next.state;
+    }
+    expect(hits).toEqual([1, 0, 1, 0, 1, 0, 1, 0]);
+    expect(current.fieldEffects).toEqual([]);
+  });
+
+  it("a stack keeps the higher amount and its card", () => {
+    const state = emptyBattle({ lanes: 2 });
+    giveHand(state, "player", [
+      ["mage.wildfire", 0, "legendary"],
+      ["mage.wildfire", 0, "rare"],
+    ]);
+    preventRout(state);
+    const first = run(state, play(0, square(0, 6)));
+    const second = run(first.state, play(0, square(0, 6)));
+    expect(second.state.fieldEffects).toHaveLength(4);
+    for (const field of second.state.fieldEffects) {
+      expect(field).toMatchObject({
+        amount: 6,
+        turns: 4,
+        card: expect.objectContaining({ rank: "legendary" }),
+      });
+    }
   });
 
   it("is normal Skill damage: Bulwark does not reduce Fire, and the caster's Trinket Crit applies", () => {

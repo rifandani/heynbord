@@ -1,0 +1,22 @@
+Paint ONE full-body fantasy character in ONE view. Exactly one figure in the image. No lineup, no extra heads, no other angles, no inset panels, no detail sheet and no contact sheet.
+
+The attached approved main illustration of Gilda Gleamgrab is the identity and style reference. Keep the same face, body, costume, palette and proportions. Do not copy its pose, its scene or its held items.
+
+Character: Gilda Gleamgrab. Region Boss. Race: Goblin. Class: Ranger.
+Subject: A young, plump Goblin woman with bright green skin, round cheeks, a wide gap-toothed grin with gold-painted teeth, large pointed ears with gold rings and quick amber eyes. Her hair is a thick black bun.
+Costume: A crown of red rocks painted gold, with drips of wet gold paint. A short dark brown work dress with a wide apron that is covered in gold paint drips and handprints, brown leather gloves painted gold at the fingertips, a belt with a small paint pot, and bare feet with gold-painted toenails.
+Props: A large paint brush with a long wooden handle and gold bristles, held up like a royal scepter, and a leather sling loaded with a gold-painted rock.
+Palette: Dusty red stone, wet bright gold, warm brown, green Goblin skin and a little orange torch light.
+Identity note: A new character, not Creature Card goblin.bossSnikkit (ADR-0062). Keep her young, plump shape, green skin, wet gold paint and rock crown distinct from Snikkit's old grey body, white beard, bucket crown, torch and mine cart. She has no mount.
+
+Do not show these held items: paint brush, sling. Each one has its own Prop Sheet. The Props row above describes the illustration, not this image.
+
+View: three-quarter. The same camera angle as the main illustration. The subject turns to the right of the image: the chest points right. Pose: a T-pose. The arms go straight out to the sides at shoulder height, palms down, with empty hands and open fingers. The legs are straight, with the feet at shoulder width, flat on the ground. The figure has empty hands.
+
+- Empty hands: the figure holds nothing and stands on nothing. Armor, clothes and worn items (a quiver, a backpack, a scabbard) stay on the figure.
+
+A flat, plain pale-grey background of one color. No scene, floor line, gradient, cast shadow or scene companions.
+
+Match the attached Creature Card style references: bright, warm hand-painted fantasy, clear large shapes, painted material texture, expressive faces and a little humor. The subject must read at 128 pixels. Keep the painting rich but the background simple. Avoid photorealism, plastic 3D rendering, dark horror, gore and neon.
+
+One square image with a 1:1 aspect. Show the whole subject, including the feet and the headwear, with clear space around the silhouette. The subject fills at least three quarters of the height or the width of the image. Light from the upper left. No text, letters, labels, numbers, UI, frame, border, logo, signature or watermark.

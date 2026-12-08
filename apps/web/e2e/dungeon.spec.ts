@@ -508,7 +508,7 @@ test.describe("Dungeon 2", () => {
   });
 });
 
-/** Dungeon 3: 3 Campaign Bosses with Fronts of 1, 2 and 1 Lanes (GDD 8.4). */
+/** Dungeon 3: its three vault keepers have Fronts of 1, 2 and 1 Lanes (GDD 8.4). */
 test.describe("Dungeon 3", () => {
   test.use({ viewport: { width: 1600, height: 720 } });
 
@@ -526,19 +526,48 @@ test.describe("Dungeon 3", () => {
       3
     );
     await expect(page.getByTestId("dossier-0")).toContainText(
-      "Baron Brassbelly"
+      "Captain Tamsin Lockbolt"
     );
     await expect(page.getByTestId("dossier-1")).toContainText(
-      "The Old Bramble"
+      "Rootkeeper Torv"
     );
     await expect(page.getByTestId("dossier-1")).toContainText(
       "Holds Lanes 2, 3"
     );
-    await expect(page.getByTestId("dossier-2")).toContainText("Queen Marrow");
+    await expect(page.getByTestId("dossier-2")).toContainText(
+      "Archivist Nera Quill"
+    );
+    const portraits = page.getByTestId("dungeon-boss-portrait");
+    await expect(portraits).toHaveCount(3);
+    await expect
+      .poll(() =>
+        portraits.evaluateAll((images) =>
+          images.every(
+            (image) =>
+              image instanceof HTMLImageElement &&
+              image.complete &&
+              image.naturalWidth === 128
+          )
+        )
+      )
+      .toBe(true);
     await openPanel(page);
     await expect(page.getByTestId("dungeon-reward-card")).toHaveText(
       "Sir Odo, the Last Taxman"
     );
+    await page.screenshot({
+      path: test.info().outputPath("boss-dossiers-desktop.png"),
+      animations: "disabled",
+      style: "[data-sonner-toaster] { visibility: hidden; }",
+    });
+    await page.setViewportSize({ width: 844, height: 390 });
+    await expect(page.getByTestId("dungeon-fight")).toBeInViewport();
+    await page.screenshot({
+      path: test.info().outputPath("boss-dossiers-phone.png"),
+      animations: "disabled",
+      style: "[data-sonner-toaster] { visibility: hidden; }",
+    });
+    await page.setViewportSize({ width: 1600, height: 720 });
     // A Unit at the start is in the dossier of its Boss, and hover shows its Card Details.
     const startUnit = page.getByTestId("dossier-start-unit").first();
     await expect(startUnit).toHaveAccessibleName(

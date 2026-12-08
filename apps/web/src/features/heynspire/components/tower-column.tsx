@@ -18,6 +18,7 @@ import {
   HEYNSPIRE_ART_SIZE,
   heynspireArt,
   PAINTED_PART_WIDTH,
+  STOREY_OVERLAP,
 } from "@/features/heynspire/heynspire-art";
 import {
   HEYNSPIRE_COLORS as C,
@@ -480,6 +481,9 @@ export const TowerColumn = ({
             >
               {(stop) => {
                 const boss = stop.boss ? getFloor(stop.number).enemy : null;
+                const kind = stop.boss ? "bossStorey" : "storey";
+                // The cornice of a painted storey covers the foot of the storey above it. The top storey has the summit above it.
+                const covers = heynspireArt(kind) !== null && stop !== stops[0];
                 return (
                   <ListBoxItem
                     id={stop.number}
@@ -490,6 +494,13 @@ export const TowerColumn = ({
                         ? "cursor-default"
                         : "cursor-pointer"
                     )}
+                    style={
+                      covers
+                        ? {
+                            marginTop: `calc(var(--tower-w) * -${STOREY_OVERLAP[kind]})`,
+                          }
+                        : undefined
+                    }
                     data-floor={stop.number}
                     data-state={stop.state}
                     data-testid={`floor-${stop.number}`}

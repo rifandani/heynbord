@@ -55,7 +55,7 @@ A Main Keyword is the signature of that Race. The Race that gives a signature up
 | No. | Region | Main enemies | Debut Race | Lanes | Boss (draft) |
 | --- | --- | --- | --- | --- | --- |
 | 1 | **Hearthvale** | Human outlaws and the Orc sellswords that the Baron pays | Human and Orc | 3 | **Baron Brassbelly**, a bandit lord with a very large hat |
-| 2 | **The Red Mesas** | The Orc tribes of the mesas and the Goblin mines under them | Goblin | 3 | **Boss Snikkit**, the goblin mine king (Ranger) |
+| 2 | **The Red Mesas** | The Orc tribes of the mesas and the Goblin mines under them | Goblin | 3 | **Gilda Gleamgrab**, the Gilt Queen of the goblin mines (Ranger) |
 | 3 | **The Glowcap Hollows** | Goblin tunnels that break into an Elf grove of giant glowing mushrooms | Elf | 3 | **Lady Glimmerbough**, an Elf grove warden |
 | 4 | **The Thornwood** | Elves and the Feral creatures of the deep forest | Feral | 3 | **The Old Bramble**, a forest giant that wakes up angry |
 | 5 | **The Hollow Marches** | The Feral beasts of the frozen marsh and the Undead | Undead | 3 | **Queen Marrow**, ruler of the Undead |
@@ -118,7 +118,7 @@ Each Turn of the active side has these phases:
    - The active side's Units act one at a time. Section 4.4 gives the order.
    - The other side's Units do not act. They can only use Retaliate and First Strike.
 4. **End Phase**
-   1. Each **Field Effect** of the active side hits the enemy Units in its area, in the order of play (see 4.8). Then Burn damage hits burning Units of the active side. Poison damage then hits Poisoned Units of the active side: 1 damage per stack, then the Unit loses 1 stack.
+   1. Each **Field Effect** of the active side hits the enemy Unit on its Square, in the order of play (see 4.8). Then Burn damage hits burning Units of the active side. Poison damage then hits Poisoned Units of the active side: 1 damage per stack, then the Unit loses 1 stack.
    2. Durations go down by 1 (Field Effects and other timed effects). Freeze has no duration: it ends when the Unit skips its action (see 4.4).
    3. Units with 0 HP leave the Board.
    4. The Turn goes to the other side.
@@ -243,12 +243,13 @@ To calculate damage, do these steps in this order:
 - **Bonus Attack** from a Skill Card (*Call to Arms*) lasts until the end of the caster's next Turn: it counts 2 End Phases of its owner. It adds to the Attack (4.7, step 2), so it also adds to Retaliate and First Strike. A Unit with Base Attack 0 gets no bonus, the same as for Rally. A new bonus Attack replaces the old one and its duration. Units that come into the Lane later do not get it. Rebirth ends it.
 - **Bonus Range** from a Skill Card (*Hunter's Focus*) lasts until the end of the caster's next Turn, as bonus Attack does. It has its own count: a new bonus Attack from another card (for example *Call to Arms*) replaces the bonus Attack, but the bonus Range keeps its count. A new bonus Range replaces the old one and its duration. A Unit with Base Attack 0 gets no bonus, and Rebirth ends it. There is no maximum Range: a Unit with Long-range can have Range 4 for this time. A Melee Unit (Range 1) with bonus Range 1 is a Ranged Unit with Range 2 until the bonus ends. All the Ranged rules apply: an enemy Unit does not Retaliate against it and does not use First Strike against it, and it does not use Trample, Knockback or Pivot.
 - After the effect, roll **Recall**. When the effect ends the Battle, no Recall roll occurs. If the roll succeeds, the card goes back to the Hand with its full Countdown. If the roll fails, the card goes to the **Graveyard**.
-- A **Field Effect** is a Skill Card effect that stays on a Square area for a number of Turns (*Wildfire*, *Blizzard*, 5.5).
+- A **Field Effect** is a Skill Card effect that stays on one Square for a number of Turns (*Wildfire*, *Blizzard*, 5.5). A Field Effect card puts one Field Effect on each Square of its area, and each Square counts its Turns ([ADR-0061](../adr/0061-a-field-effect-is-on-one-square-and-stacks.md)).
   - **Area target.** The player selects the corner Square of the area that is nearest to their Hero, in the upper Lane of the area. The area goes down from that Lane and toward the enemy Hero. The preview shows the full area. The area stays inside the Board, and no Square of it can be in a Closed Lane. It can include each Summon Zone and empty Squares.
   - It hits in each **End Phase of its owner**, first of all End Phase effects (4.3). The first hit is in the End Phase of the Turn when it is played, so "2 Turns" is 2 hits. Then its duration goes down by 1, and at 0 it leaves the Board.
-  - It hits only the enemy Units in its area at the moment of the hit, the same as *Fireball*. A Unit that comes into the area later is hit. A Hero is never hit.
+  - It hits only the enemy Unit on its Square at the moment of the hit, the same as *Fireball*. A Unit that comes into the area later is hit. A Hero is never hit.
   - Each hit is normal Skill damage: Bulwark reduces Physical damage, the Crit of the caster's Trinket and the Block of the target's Hero apply, and a Ward absorbs it. Fire gives Burn and Frost gives Freeze by the normal rules, also at 0 damage.
-  - Two Field Effects on the same Square both hit.
+  - **Stack.** When a Hero plays a Field Effect card on a Square that already has a Field Effect of the same card from the same Hero, the Square gets no second Field Effect. The Turns of the play add to the Turns that are left: a Blizzard with 2 Turns left and a new Blizzard give 4 Turns. The stack keeps the higher damage of the two Ranks. The other Squares of the area get a new Field Effect.
+  - Two Field Effects of different cards, or of different Heroes, on the same Square both hit.
   - It ends at once when its Hero is Defeated (4.10). In v1 each Side has 1 Hero, so the Battle then ends.
 - *Arc Lightning* hits its target Unit, then the enemy Unit in the same Column of the Lane above, then of the Lane below. With only 1 open Lane (Closed Lanes), it hits only its target.
 - *Thunderstorm* hits 3 different random enemy Units. With fewer than 3 enemy Units, it hits each one time. With 0, the play is legal and has no effect. It never hits a Hero. The Battle seed sets the random choice.
@@ -592,7 +593,7 @@ The enemy Hero of a **Boss Stage** is a **Boss**: an enemy Hero with a name and 
 | 8 | 8, 18, 28, 38, 48 | Warboss Gnash | Warrior | Orc and Goblin |
 | 9 | 9, 19, 29, 39, 49 | Rimecaller Isolde | Mage | Undead and Feral |
 
-- **Boss Floors.** Each 10th Floor is a **Boss Floor**. The 5 Campaign Bosses come back in Region order: Floor 10 is Baron Brassbelly, Floor 20 is Boss Snikkit, Floor 30 is Lady Glimmerbough, Floor 40 is the Old Bramble and Floor 50 is Queen Marrow. Each Boss has a new Floor Deck, and it keeps the Class and the Start Units of its Boss Stage. A Boss Floor has no Boss Rules.
+- **Boss Floors.** Each 10th Floor is a **Boss Floor**. The 5 Campaign Bosses come back in Region order: Floor 10 is Baron Brassbelly, Floor 20 is Gilda Gleamgrab, Floor 30 is Lady Glimmerbough, Floor 40 is the Old Bramble and Floor 50 is Queen Marrow. Each Boss has a new Floor Deck, and it keeps the Class and the Start Units of its Boss Stage. A Boss Floor has no Boss Rules.
 - **Strength curve.** For the Floor number, the curve gives the Rank steps, the Hero HP, the Gear and the Deck size (the largest at the Recommended level). One Rank step on all copies changes a win rate by too much, so the curve gives 1 Rank step to the first copies of a template Deck only. Each later group of 10 Floors adds Hero HP. No copy goes above Legendary.
 - **Targets.** The difficulty does not go up. A normal Floor has the target of a normal Stage (60% to 80%), and a Boss Floor has the target of a Boss Stage (30% to 50%), at its Recommended level, with no Gear and with the Expected Gear (see 13, step 6). The Recommended level and the Expected Gear come from the First-try Path: all Stages, then the earlier Floors.
 - Each Floor gives a reward for the first win. Each 10th Floor gives an earn-only Cosmetic, Essence and Heynstones.
@@ -651,12 +652,12 @@ A **Dungeon** is a named place outside the Campaign. In a Dungeon, the player fi
 | --- | --- | --- | --- | --- |
 | 1 | Player level 10 | 2 new Bosses | 4 | 2 + 2 |
 | 2 | Player level 20 | 2 new Bosses | 4 | 3 + 1 |
-| 3 | Player level 30 | Baron Brassbelly, the Old Bramble and Queen Marrow, with higher power than in the Campaign | 4 | 1 + 2 + 1 (the Old Bramble holds the 2 center Lanes) |
+| 3 | Player level 30 | Captain Tamsin Lockbolt, Rootkeeper Torv and Archivist Nera Quill | 4 | 1 + 2 + 1 (Torv holds the 2 center Lanes) |
 
 - Dungeon 1 teaches the multi-Boss rules in the simplest form: 2 Bosses with 2 Lanes each.
 - Dungeon 2 teaches Fronts of different sizes.
-- Dungeon 3 is the final challenge. It uses 3 of the 5 Campaign Bosses again, so it needs no new Boss characters.
-- The names of the Dungeons and the 4 new Bosses are drafts.
+- Dungeon 3 is the final challenge. Its three vault keepers are different characters from the five Region Bosses ([ADR-0060](../adr/0060-region-and-dungeon-bosses-have-separate-identities.md)).
+- The Dungeons have seven Boss characters. Their art briefs are in [Boss Illustrations](./25-boss-illustrations.md).
 
 **Dungeon 1: The Rootdeep Mine** (draft names). The Goblin diggers of the Red Mesas dug into the roots of the Glowcap Hollows. The first win gives Grand Gearjammer (Epic). [14 — Campaign Stages, section 7](./14-campaign-stages.md#7-dungeons) gives the Decks and the simulation results.
 
@@ -672,13 +673,13 @@ A **Dungeon** is a named place outside the Campaign. In a Dungeon, the player fi
 | Abbot Knell, the Undead abbot of the barrow, with his choir of cheap Undead | Lanes 1, 2 and 3 | Priest | 18 | Bone Rampart (Epic), Lane 3, Column 11 | At 50% HP: Summon a Chattering Cohort (Uncommon) in Lane 2, Column 11. |
 | Seer Vell, the Elf frost seer who keeps the cold beasts | Lane 4 | Mage | 12 | Boulder Tortoise (Uncommon), Lane 4, Column 10 | At 50% HP: Summon an Avalanche Yeti (Rare) in Lane 4, Column 11. |
 
-**Dungeon 3: The Broken Vault** (draft names). An old Lanekeeper vault under the hills, where 3 Bosses of the Campaign join to take revenge on the Player. Each Boss keeps its Campaign bodyguard. The 3 Bosses have 3 different Classes: Baron Brassbelly is a Warrior in the Campaign, but a Ranger here. They have higher power than in the Campaign from Gear (25 on Weapon, Trinket and Banner) and Boss Rules. With 3 Hands, each Boss Deck has only 4 cards: the start Hand. The first win gives Sir Odo, the Last Taxman (Epic). [14 — Campaign Stages, section 7.5](./14-campaign-stages.md#75-dungeon-3-the-broken-vault) gives the Decks and the simulation results.
+**Dungeon 3: The Broken Vault.** An old Lanekeeper vault under the hills. Captain Tamsin Lockbolt guards its supplies, Rootkeeper Torv guards its supporting roots, and Archivist Nera Quill guards its records. The three keepers refuse to let an expedition take anything without their agreement. They have different Classes, their own bodyguards, Gear 19 on Weapon, Trinket and Banner, and Boss Rules. With 3 Hands, each Boss Deck has only 4 cards: the start Hand. The first win gives Sir Odo, the Last Taxman (Epic). [14 — Campaign Stages, section 7.5](./14-campaign-stages.md#75-dungeon-3-the-broken-vault) gives the Decks and the simulation results.
 
 | Boss | Front | Class | Hero HP | Start Units | Boss Rule |
 | --- | --- | --- | --- | --- | --- |
-| Baron Brassbelly, the bandit lord of Hearthvale | Lane 1 | Ranger | 20 | Shieldbearer (Epic), Lane 1, Column 10 | At 50% HP: Summon a Gate Warden (Epic) in Lane 1, Column 11. |
-| The Old Bramble, the forest giant of the Thornwood | Lanes 2 and 3 | Warrior | 34 | Bramble Nest (Uncommon), Lane 2, Column 9 | At 50% HP: Summon a Mountain Colossus (Epic) in Lane 3, Column 11. |
-| Queen Marrow, the ruler of the Undead | Lane 4 | Mage | 20 | Bone Rampart (Epic), Lane 4, Column 9 | At 50% HP: Summon a Winter Maw (Epic) in Lane 4, Column 11. |
+| Captain Tamsin Lockbolt, the Human keeper of the supplies | Lane 1 | Ranger | 20 | Shieldbearer (Epic), Lane 1, Column 10 | At 50% HP: Summon a Gate Warden (Epic) in Lane 1, Column 11. |
+| Rootkeeper Torv, the Elf keeper of the roots | Lanes 2 and 3 | Warrior | 34 | Bramble Nest (Uncommon), Lane 2, Column 9 | At 50% HP: Summon a Mountain Colossus (Epic) in Lane 3, Column 11. |
+| Archivist Nera Quill, the Undead keeper of the records | Lane 4 | Mage | 20 | Bone Rampart (Epic), Lane 4, Column 9 | At 50% HP: Summon a Winter Maw (Epic) in Lane 4, Column 11. |
 
 ## 9. Enemy AI
 
@@ -848,7 +849,7 @@ The Campaign screen shows one **Region Map** at a time: a flat 2D painting of on
 - **Stage Panel.** A modal dialog in the center of the screen. The map is dim behind it. It shows the Stage ID, the enemy Hero, the first-win reward or the repeat-win reward, the best Stars, the 3 Star conditions with the Star Turn of the Stage (see 4.11), the Deck and a **Fight** button. The Deck is a choice of the Deck slots that have cards, with the active Deck selected: the last Deck that the Player used. "Edit Deck" opens the Deck builder. A Deck that is not valid cannot start a Battle, and the panel shows the first reason. Fight takes the focus when the panel opens. Esc, a close button and a click outside close the panel.
 - **Keyboard.** Focus moves through the Stage Markers in the order of the Trail. Esc closes the Stage Panel. When no panel is open, Esc goes back to the Town (see 11.4).
 - **Motion.** The Stage Markers rise onto their clearings in Trail order, and the solid part of the progress line draws in from the Trail entry. The Open Stage Marker pulses. After a win opens a Stage, its marker wakes up once. With reduced motion, all of this stops.
-- Story Scenes (MOD-07) are a v2 feature. A [trial is designed](./23-region-story-scenes.md) for Hearthvale, the Red Mesas, the Glowcap Hollows and the Thornwood, with fframes motion clips and Player-controlled text. Stage names are not part of this screen now.
+- Story Scenes (MOD-07) are a v2 feature. A [trial is designed](./23-region-story-scenes.md) for Hearthvale, the Red Mesas, the Glowcap Hollows and the Thornwood, with still images, sound and Player-controlled text. Stage names are not part of this screen now.
 
 ## 12. Content for v1
 
@@ -860,7 +861,7 @@ The Campaign screen shows one **Region Map** at a time: a flat 2D painting of on
 | Tokens | About 8; the Creature Card draft defines 2 |
 | Campaign Stages | 50 (5 Regions, with 5 Boss Stages) |
 | Heynspire Floors | 50 |
-| Dungeons | 3 (with 4 new Bosses, and 3 of the 5 Campaign Bosses again in Dungeon 3) |
+| Dungeons | 3 (with 7 Bosses, all separate from the 5 Region Bosses) |
 | Achievements | About 40 |
 | Cosmetics | About 30 (8 earn-only, the rest in the Bazaar) |
 
@@ -878,7 +879,7 @@ Skill Cards use a separate Base Rank mix. In v1, only a Specialist has Base Rank
 
 A Race shows its identity through its Main Keywords and its Race Keyword (3.2), not through a profile of card types ([ADR-0029](../adr/0029-keywords-set-speed-and-range-and-there-are-no-roles.md)).
 
-Each Race has 12 Physical Creature Cards and 4 Creature Cards with its secondary Damage Type: Holy for Human and Elf, Frost for Undead and Feral, and Fire for Orc and Goblin. Feral has 1 card with Countdown 1: Bristleback Boar. Each Race has one Uncommon melee Pivot Card. Its two Epic Cards are one named champion with Unique and one archetypal powerhouse. Its 1 Legendary Card is a Specialist: a named champion with Unique, one Class and 2 or 3 Main Keywords of the set ([ADR-0013](../adr/0013-v1-has-90-creature-cards.md), [ADR-0048](../adr/0048-a-base-rank-legendary-creature-card-is-a-specialist.md), [ADR-0054](../adr/0054-each-specialist-has-a-second-keyword.md)).
+Each Race has 12 Physical Creature Cards and 4 Creature Cards with its secondary Damage Type: Holy for Human and Elf, Frost for Undead and Feral, and Fire for Orc and Goblin. Feral has 1 card with Countdown 1: Bristleback Boar. Each Race has one Uncommon melee Pivot Card. Its two Epic Cards are one named champion and one archetypal powerhouse, and no Epic Card has Unique. Its 1 Legendary Card is a Specialist: a named champion with Unique, one Class and 2 or 3 Main Keywords of the set ([ADR-0013](../adr/0013-v1-has-90-creature-cards.md), [ADR-0048](../adr/0048-a-base-rank-legendary-creature-card-is-a-specialist.md), [ADR-0054](../adr/0054-each-specialist-has-a-second-keyword.md), [ADR-0059](../adr/0059-only-a-specialist-has-unique.md)).
 
 ## 13. Balance process
 

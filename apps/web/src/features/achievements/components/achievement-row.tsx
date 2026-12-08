@@ -7,6 +7,7 @@ import {
   achievementFrame,
   rewardText,
 } from "@/features/achievements/achievements";
+import { AchievementBadge } from "@/features/achievements/components/achievement-badge";
 import { GlyphIcon } from "@/features/battle/components/glyph-icon";
 import { useGameText } from "@/features/battle/use-game-text";
 import {
@@ -150,8 +151,8 @@ const RewardChip = ({
  * progress Feat shows "Not done" and has no floor. The frame says what the
  * Achievement is worth: gold for an earn-only Cosmetic, silver for a Feat.
  * `stamp` is the wait of the stamp of a card that the Player claimed while the
- * dialog is open. Each card is its own grid, so the reward column has a fixed
- * width that holds the Cosmetic badge: the states of all cards stay in line.
+ * dialog is open. The badge has a fixed column. The name and goal sit above
+ * the state and reward, so the art leaves room for the words on a book page.
  */
 export const AchievementRow = ({
   row,
@@ -192,10 +193,11 @@ export const AchievementRow = ({
       {frame === "plain" ? null : <FrameCorners frame={frame} floor={!feat} />}
       <div
         className={cn(
-          "grid grid-cols-[minmax(0,1fr)_auto_8.5rem] items-center gap-x-3 px-4 py-2",
-          "[@media(max-height:500px)]:grid-cols-[minmax(0,1fr)_auto_7.5rem] [@media(max-height:500px)]:gap-x-2 [@media(max-height:500px)]:px-3 [@media(max-height:500px)]:py-1"
+          "grid grid-cols-[3.5rem_minmax(0,1fr)] items-center gap-x-3 gap-y-2 px-4 py-2",
+          "[@media(max-height:500px)]:grid-cols-[2.5rem_minmax(0,1fr)] [@media(max-height:500px)]:gap-x-2 [@media(max-height:500px)]:gap-y-1 [@media(max-height:500px)]:px-3 [@media(max-height:500px)]:py-1"
         )}
       >
+        <AchievementBadge id={id} state={state} />
         <div className="min-w-0">
           <p
             className={cn(
@@ -220,49 +222,53 @@ export const AchievementRow = ({
             {tr(`achievements.${id}.goal`)}
           </p>
         </div>
-        <div className="flex justify-end">
-          {state === "inProgress" && feat ? (
-            <span
-              className={cn(
-                "text-ink-faded flex items-center gap-1.5 text-[13px] font-semibold [@media(max-height:500px)]:text-[11px]",
-                STATE_SLOT
-              )}
-              data-testid="achievement-not-done"
-            >
-              <GlyphIcon glyph="hourglass" className="size-4 shrink-0" />
-              {tr("achievements.tab.notDone")}
-            </span>
-          ) : null}
-          {state === "completed" ? (
-            <ClaimToken
-              label={tr("achievements.tab.claimLabel", {
-                name,
-                reward: text(rewardText(achievement.reward, state, coin.words)),
-              })}
-              claimId={id}
-              testId="achievement-claim"
-              onClaim={() => onClaim(id)}
-              className={STATE_SLOT}
+        <div className="col-start-2 flex min-w-0 flex-wrap items-center justify-between gap-x-3 gap-y-1">
+          <div className="flex shrink-0 justify-end">
+            {state === "inProgress" && feat ? (
+              <span
+                className={cn(
+                  "text-ink-faded flex items-center gap-1.5 text-[13px] font-semibold [@media(max-height:500px)]:text-[11px]",
+                  STATE_SLOT
+                )}
+                data-testid="achievement-not-done"
+              >
+                <GlyphIcon glyph="hourglass" className="size-4 shrink-0" />
+                {tr("achievements.tab.notDone")}
+              </span>
+            ) : null}
+            {state === "completed" ? (
+              <ClaimToken
+                label={tr("achievements.tab.claimLabel", {
+                  name,
+                  reward: text(
+                    rewardText(achievement.reward, state, coin.words)
+                  ),
+                })}
+                claimId={id}
+                testId="achievement-claim"
+                onClaim={() => onClaim(id)}
+                className={STATE_SLOT}
+              />
+            ) : null}
+            {claimed ? (
+              <ClaimedBadge
+                stamp={stamp}
+                testId="achievement-claimed"
+                className={cn(
+                  STATE_SLOT,
+                  dark ? "text-cream-dim" : "text-ink-soft"
+                )}
+              />
+            ) : null}
+          </div>
+          <span className="ml-auto flex w-34 shrink-0 justify-end [@media(max-height:500px)]:w-30">
+            <RewardChip
+              reward={achievement.reward}
+              state={state}
+              surface={dark ? "plate" : "paper"}
             />
-          ) : null}
-          {claimed ? (
-            <ClaimedBadge
-              stamp={stamp}
-              testId="achievement-claimed"
-              className={cn(
-                STATE_SLOT,
-                dark ? "text-cream-dim" : "text-ink-soft"
-              )}
-            />
-          ) : null}
+          </span>
         </div>
-        <span className="flex justify-end">
-          <RewardChip
-            reward={achievement.reward}
-            state={state}
-            surface={dark ? "plate" : "paper"}
-          />
-        </span>
       </div>
       {progress === null ? null : (
         <FloorProgress

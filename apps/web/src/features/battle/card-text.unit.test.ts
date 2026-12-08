@@ -564,21 +564,20 @@ describe("cardText (CRD-08)", () => {
       "Wall",
     ]);
     expect(names("human.marshalElianVoss", "epic")).toEqual([
-      "Unique",
       "Bulwark 2",
       "Rally 2",
       "Mid-range",
     ]);
     expect(names("orc.warchiefGrukka", "epic")).toEqual([
-      "Unique",
       "Charge 2",
       "Heroic 3",
       "Swift",
     ]);
-    expect(names("feral.oldFrostmaw", "epic")).toEqual([
+    expect(names("human.serAldricStonewall", "legendary")).toEqual([
       "Unique",
-      "Bleed 2",
-      "Trample",
+      "Rally 2",
+      "Iron Guard",
+      "Wallbreaker",
     ]);
     const [rally] = creature("orc.warhowlerDrummer", "uncommon").keywords;
     expect(rally && resolve(rally.rule)).toBe(
